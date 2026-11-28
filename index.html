@@ -191,9 +191,9 @@
     const CACHE_KEY = 'um_events_v17';
     const CACHE_TTL = 10 * 60 * 1000;
     /* ⬆️ AMPLIADO a 6h para que un partido largo siga apareciendo como EN VIVO */
-    const HORAS_LIMITE_MS = 6 * 60 * 60 * 1000;
+    const HORAS_LIMITE_MS = 2 * 60 * 60 * 1000;
     /* Ventana de "EN VIVO" (un evento es live si empezó en las últimas 6h) */
-    const LIVE_WINDOW_MS = 6 * 60 * 60 * 1000;
+    const LIVE_WINDOW_MS = 2 * 60 * 60 * 1000;
     let cachedPool = [];
     let lastTickerHtml = '';
     let lastSyncOk = true;
