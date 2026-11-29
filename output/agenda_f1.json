@@ -1,5 +1,130 @@
 {
-  "fecha_actualizacion": "2026-11-28T22:05:00Z",
-  "total": 0,
-  "eventos": []
+  "fecha_actualizacion": "2026-11-29T11:31:38Z",
+  "total": 7,
+  "eventos": [
+    {
+      "id": "evt_1",
+      "titulo": "GP Valencia – Moto3, Moto2 y MotoGP | Carrera",
+      "hora": "04:45",
+      "fecha_completa": "2026-11-29T04:45:00-05:00",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        }
+      ],
+      "torneo": "MotoGP",
+      "source": "json",
+      "deporte": "F1"
+    },
+    {
+      "id": "evt_5",
+      "titulo": "GP Lusail – Carrera Principal",
+      "hora": "07:00",
+      "fecha_completa": "2026-11-29T07:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        }
+      ],
+      "torneo": "F2",
+      "source": "json",
+      "deporte": "F1"
+    },
+    {
+      "id": "evt_25",
+      "titulo": "GP Qatar – Carrera",
+      "hora": "11:00",
+      "fecha_completa": "2026-11-29T11:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney16"
+        },
+        {
+          "nombre": "FOX Sports 1 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=fox1ar"
+        },
+        {
+          "nombre": "DAZN F1",
+          "url": "https://streamxhd1.com/live1.php?stream=daznf1"
+        },
+        {
+          "nombre": "Sportv 3 BR",
+          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr3"
+        }
+      ],
+      "torneo": "F1",
+      "source": "json",
+      "deporte": "F1"
+    },
+    {
+      "id": "evt_26",
+      "titulo": "GP Qatar – Carrera - Race Hub",
+      "hora": "11:00",
+      "fecha_completa": "2026-11-29T11:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney17"
+        }
+      ],
+      "torneo": "F1",
+      "source": "json",
+      "deporte": "F1"
+    },
+    {
+      "id": "evt_27",
+      "titulo": "GP Qatar – Carrera - Cámara On Board",
+      "hora": "11:00",
+      "fecha_completa": "2026-11-29T11:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney18"
+        }
+      ],
+      "torneo": "F1",
+      "source": "json",
+      "deporte": "F1"
+    },
+    {
+      "id": "evt_28",
+      "titulo": "GP Qatar – Carrera - On Board Colapinto",
+      "hora": "11:00",
+      "fecha_completa": "2026-11-29T11:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney19"
+        }
+      ],
+      "torneo": "F1",
+      "source": "json",
+      "deporte": "F1"
+    },
+    {
+      "id": "evt_29",
+      "titulo": "GP Qatar – Carrera - On Board Leclerc",
+      "hora": "11:00",
+      "fecha_completa": "2026-11-29T11:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney20"
+        }
+      ],
+      "torneo": "F1",
+      "source": "json",
+      "deporte": "F1"
+    }
+  ]
 }

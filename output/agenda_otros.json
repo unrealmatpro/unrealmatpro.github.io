@@ -1,36 +1,124 @@
 {
-  "fecha_actualizacion": "2026-11-28T22:05:00Z",
-  "total": 2,
+  "fecha_actualizacion": "2026-11-29T11:31:38Z",
+  "total": 7,
   "eventos": [
     {
-      "id": "evt_11",
-      "titulo": "WarGames",
-      "hora": "16:00",
-      "fecha_completa": "2026-11-28T18:00:00-05:00",
+      "id": "evt_36",
+      "titulo": "Cincinnati Bengals vs New Orleans Saints",
+      "hora": "13:00",
+      "fecha_completa": "2026-11-29T13:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "Netflix",
-          "url": "https://streamxhd1.com/live1.php?stream=evento8"
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        },
+        {
+          "nombre": "FOX One",
+          "url": "https://streamxhd1.com/live1.php?stream=foxone"
         }
       ],
-      "torneo": "WWE Survivor Series",
+      "torneo": "NFL",
       "source": "json",
       "deporte": "OTROS"
     },
     {
-      "id": "evt_11",
-      "titulo": "WarGames",
-      "hora": "23:00",
-      "fecha_completa": "2026-11-28T18:00:00-05:00",
+      "id": "evt_37",
+      "titulo": "Indianapolis Colts vs New York Giants",
+      "hora": "13:00",
+      "fecha_completa": "2026-11-29T13:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "Netflix",
-          "url": "https://streamxhd1.com/live1.php?stream=evento8"
+          "nombre": "ESPN 7",
+          "url": "https://streamxhd1.com/live1.php?stream=espn7"
         }
       ],
-      "torneo": "WWE Survivor Series",
+      "torneo": "NFL",
+      "source": "json",
+      "deporte": "OTROS"
+    },
+    {
+      "id": "evt_39",
+      "titulo": "Jacksonville Jaguars vs Tennessee Titans",
+      "hora": "13:00",
+      "fecha_completa": "2026-11-29T13:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "FOX One 2",
+          "url": "https://streamxhd1.com/live1.php?stream=foxone2"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "deporte": "OTROS"
+    },
+    {
+      "id": "evt_58",
+      "titulo": "Los Angeles Chargers vs New England Patriots",
+      "hora": "16:05",
+      "fecha_completa": "2026-11-29T16:05:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 7",
+          "url": "https://streamxhd1.com/live1.php?stream=espn7"
+        },
+        {
+          "nombre": "FOX One",
+          "url": "https://streamxhd1.com/live1.php?stream=foxone"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "deporte": "OTROS"
+    },
+    {
+      "id": "evt_61",
+      "titulo": "Arizona Cardinals vs Washington Commanders",
+      "hora": "16:25",
+      "fecha_completa": "2026-11-29T16:25:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "FOX One 2",
+          "url": "https://streamxhd1.com/live1.php?stream=foxone2"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "deporte": "OTROS"
+    },
+    {
+      "id": "evt_66",
+      "titulo": "Boston Bruins vs Vancouver Canucks",
+      "hora": "17:00",
+      "fecha_completa": "2026-11-29T17:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney3"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "deporte": "OTROS"
+    },
+    {
+      "id": "evt_84",
+      "titulo": "Cleveland Browns vs Las Vegas Raiders",
+      "hora": "20:20",
+      "fecha_completa": "2026-11-29T20:20:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        }
+      ],
+      "torneo": "NFL",
       "source": "json",
       "deporte": "OTROS"
     }
