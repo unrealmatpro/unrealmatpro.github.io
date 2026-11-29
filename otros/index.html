@@ -205,9 +205,14 @@
   function jsonAttr(s){ return escapeHTML(JSON.stringify(s==null?'':s)); }
   function normalizar(t){ return (t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase(); }
   function isValidStreamUrl(url){
-    if(!url || typeof url !== 'string') return false;
-    try{ const u = new URL(url); if(u.protocol !== 'https:' && u.protocol !== 'http:') return false; return u.hostname.toLowerCase().startsWith('streamxhd'); }catch(e){ return false; }
-  }
+  if(!url || typeof url !== 'string') return false;
+  try{
+    const u = new URL(url);
+    if(u.protocol !== 'https:' && u.protocol !== 'http:') return false;
+    // Acepta streamxhd.com, streamxhd1.com, streamxhd2.com, ..., streamxhd.st, streamxhd.click, streamxhd.sbs
+    return /^streamxhd\d*\.[a-z]{2,}$/.test(u.hostname.toLowerCase());
+  }catch(e){ return false; }
+}
   function parseEventDate(e){
     if(e.fecha_completa){ let d=new Date(e.fecha_completa); if(!isNaN(d.getTime())) return d; if(/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(e.fecha_completa)){ let d2=new Date(e.fecha_completa.replace(" ","T")+":00-05:00"); if(!isNaN(d2.getTime())) return d2; } }
     if(e.hora && e.hora!=="00:00"){ const now=new Date(); const utc=new Date(now.getTime()-(5*60*60*1000)); const iso=`${utc.getUTCFullYear()}-${String(utc.getUTCMonth()+1).padStart(2,'0')}-${String(utc.getUTCDate()).padStart(2,'0')}T${e.hora}:00-05:00`; let d3=new Date(iso); if(!isNaN(d3.getTime())) return d3; }
