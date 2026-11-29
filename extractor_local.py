@@ -21,7 +21,7 @@ WAIT_AFTER_LOAD = 5000
 
 CANALES_NOMBRES = {
     "disney": "DISNEY+", "disney1": "DISNEY+ 1", "disney2": "DISNEY+ 2", "disney3": "DISNEY+ 3", "disney4": "DISNEY+ 4", "disney5": "DISNEY+ 5", "disney6": "DISNEY+ 6", "disney7": "DISNEY+ 7", "disney8": "DISNEY+ 8", "disney9": "DISNEY+ 9", "disney10": "DISNEY+ 10", "disney11": "DISNEY+ 11", "disney12": "DISNEY+ 12", "disney13": "DISNEY+ 13", "disney14": "DISNEY+ 14", "disney15": "DISNEY+ 15", "disney16": "DISNEY+ 16",
-    "espn": "ESPN", "espn2": "ESPN 2", "espn3": "ESPN 3", "espn4": "ESPN 4", "espn5": "ESPN 5", "espn6": "ESPN 6", "espn7": "ESPN 7", "espn2ar": "ESPN 2 AR", "espnar": "ESPN AR", "espnpremium": "ESPN PREMIUM", "espnplus1": "ESPN +", "espnplus2": "ESPN + 2", "espndeportes": "ESPN DEPORTES", "espnknockout": "ESPN KNOCKOUT", "espn_knockout": "ESPN KNOCKOUT",
+    "espn": "ESPN", "espn2": "ESPN 2", "espn3": "ESPN 3", "espn4": "ESPN 4", "espn5": "ESPN 5", "espn6": "ESPN 6", "espn7": "ESPN 7", "espn2ar": "ESPN 2 AR", "espnar": "ESPN AR", "espnpremium": "ESPN PREMIUM", "espnplus1": "ESPN +", "espnplus2": "ESPN + 2", "espndeportes": "ESPN DEPORTES", "espnknockout": "ESPN KNOCKOUT",
     "fox1ar": "FOX SPORTS 1 AR", "fox2ar": "FOX SPORTS 2 AR", "fox3ar": "FOX SPORTS 3 AR", "foxone": "FOX ONE", "fox_deportes_usa": "FOX DEPORTES USA",
     "l1max": "LIGA 1 MAX", "max1": "MAX 1", "max2": "MAX 2", "premiere1": "PREMIERE 1", "premiere2": "PREMIERE 2", "tigo1": "TIGO SPORTS 1", "tudn_usa": "TUDN USA", "winplus": "WIN SPORTS +", "winsports": "WIN SPORTS", "zapping_ec": "ZAPPING EC", "vix1": "VIX 1",
     "nba": "NBA TV", "nba1": "NBA LEAGUE PASS 1", "nba2": "NBA LEAGUE PASS 2", "nba3": "NBA LEAGUE PASS 3", "nba4": "NBA LEAGUE PASS 4", "nba5": "NBA LEAGUE PASS 5", "nba6": "NBA LEAGUE PASS 6", "nba7": "NBA LEAGUE PASS 7", "nba8": "NBA LEAGUE PASS 8", "nba9": "NBA LEAGUE PASS 9",
@@ -48,7 +48,7 @@ def clave_dedup(titulo: str, hora: str) -> str:
 # ============================================================
 F1_KEYWORDS = [normalizar(k) for k in [
     "F1", "FORMULA 1", "FIA F1", "F1 ACADEMY", "FORMULA 2", "F2", "FORMULA 3", "F3",
-    "INDYCAR", "FORMULA E", "FE", "MOTOGP", "MOTO GP", "MOTO2", "MOTO3",
+    "INDYCAR", "FORMULA E", "MOTOGP", "MOTO GP", "MOTO2", "MOTO3",
     "PRACTICA", "FREE PRACTICE", "CLASIFICACION", "QUALY", "SPRINT", "GRAND PRIX", "GRAN PREMIO",
     "VERSTAPPEN", "HAMILTON", "LECLERC", "SAINZ", "ALONSO", "PEREZ", "RED BULL", "FERRARI", "MCLAREN",
     "FP1", "FP2", "FP3", "ON BOARD", "COLAPINTO", "QATAR",
@@ -59,14 +59,13 @@ MLB_KEYWORDS = [normalizar(k) for k in ["MLB", "BASEBALL", "BEISBOL", "YANKEES",
 NHL_KEYWORDS = [normalizar(k) for k in ["NHL", "HOCKEY", "AVALANCHE", "MAPLE LEAFS", "WILD", "CANADIENS", "CAPITALS", "SENATORS", "DEVILS", "JETS", "PANTHERS", "BLUE JACKETS", "PREDATORS", "ISLANDERS", "SHARKS", "OILERS", "RANGERS", "FLYERS", "CANUCKS", "BRUINS", "LIGHTNING", "STARS", "GOLDEN KNIGHTS", "HURRICANES", "PENGUINS", "BLACKHAWKS", "BLUES", "FLAMES", "KRAKEN", "DUCKS", "COYOTES", "SABRES"]]
 UFC_KEYWORDS = [normalizar(k) for k in ["UFC", "MMA", "PELEA", "FIGHT", "BELLATOR", "PFL", "ONE CHAMPIONSHIP", "CANELO", "MCGREGOR", "MAKHACHEV", "JONES", "NOCHE DE PELEA", "UFC FIGHT NIGHT", "UFC NOCHE"]]
 WRESTLING_KEYWORDS = [normalizar(k) for k in ["WWE", "AEW", "TNA", "NJPW", "IMPACT", "SMACKDOWN", "RAW", "WRESTLEMANIA", "ROYAL RUMBLE", "SUMMERSLAM", "SURVIVOR SERIES", "DYNAMITE", "RAMPAGE", "COLLISION", "WRESTLING"]]
-BOXEO_KEYWORDS = [normalizar(k) for k in ["BOXING", "BOXEO", "KNOCKOUT", "ESPN KNOCKOUT", "ESPN KO", "GOLDEN BOY", "MATCHROOM", "TOP RANK", "QUEENSBERRY", "PBC", "PREMIER BOXING CHAMPIONS", "TITULO MUNDIAL", "TITULO MUNDIAL DE BOXEO"]]
-TENIS_KEYWORDS = [normalizar(k) for k in ["TENIS", "TENNIS", "ATP", "WTA", "GRAND SLAM", "WIMBLEDON", "ROLAND GARROS", "US OPEN", "AUSTRALIAN OPEN", "MASTERS 1000", "DAVIS CUP", "COPA DAVIS", "BILLIE JEAN KING", "NITTO ATP"]]
+BOXEO_KEYWORDS = [normalizar(k) for k in ["BOXING", "BOXEO", "KNOCKOUT", "ESPN KNOCKOUT", "ESPN KO", "GOLDEN BOY", "MATCHROOM", "TOP RANK", "QUEENSBERRY", "PBC", "PREMIER BOXING CHAMPIONS", "TITULO MUNDIAL"]]
+TENIS_KEYWORDS = [normalizar(k) for k in ["TENIS", "TENNIS", "ATP", "WTA", "WTP", "GRAND SLAM", "WIMBLEDON", "ROLAND GARROS", "US OPEN", "AUSTRALIAN OPEN", "MASTERS 1000", "DAVIS CUP", "COPA DAVIS", "BILLIE JEAN KING", "NITTO ATP"]]
 RUGBY_KEYWORDS = [normalizar(k) for k in ["RUGBY", "SIX NATIONS", "SEIS NACIONES", "THE RUGBY CHAMPIONSHIP", "SUPER RUGBY", "PREMIERSHIP RUGBY", "TOP 14", "PRO14", "CURRIE CUP", "MUNDIAL DE RUGBY"]]
 MOTOR_OTROS_KEYWORDS = [normalizar(k) for k in ["WRC", "RALLY", "RALLYCROSS", "WORLD RALLY", "DAKAR", "NASCAR", "SUPERCARS", "DTM", "WTCC", "WEC", "LE MANS", "24 HORAS"]]
 
-# ============================================================
-# REGEX PARA EXTRAER URLs
-# ============================================================
+ONBOARD_RE = re.compile(r"\bON\s*-?\s*BOARD\b", re.IGNORECASE)
+
 SERVER_URL_RE = re.compile(r"(https?://streamxhd\d*\.[a-z]+/(?:live\d*\.php\?[^\s\"'<>]+))")
 GENERIC_STREAM_RE = re.compile(r"(https?://streamxhd\d*\.[a-z]+/[^\s\"'<>]+\.php\?[^\s\"'<>]+)")
 
@@ -82,9 +81,6 @@ def extraer_stream_id(full_url: str) -> str:
     except Exception:
         return ""
 
-# ============================================================
-# SCRAPING
-# ============================================================
 async def _scrape_url(url: str) -> List[Dict]:
     eventos: List[Dict] = []
     stats = {"total_articles": 0, "sin_titulo": 0, "sin_servidores": 0, "ok": 0}
@@ -168,7 +164,7 @@ async def _scrape_url(url: str) -> List[Dict]:
                     league_tag = art.find("span", class_="compact-list-league")
                     if league_tag: torneo = league_tag.text.strip()
 
-                # ==== SPORT HINT (con TENIS, RUGBY, BOXEO, ESPN KNOCKOUT, MOTOR OTROS) ====
+                # ==== SPORT HINT ====
                 sport_hint = ""
                 for tag in art.find_all("span", class_="tag"):
                     tag_txt = tag.text.strip()
@@ -178,11 +174,14 @@ async def _scrape_url(url: str) -> List[Dict]:
                     elif "HOCKEY" in tag_up: sport_hint = "NHL"
                     elif "BASEBALL" in tag_up or "BEISBOL" in tag_up: sport_hint = "MLB"
                     elif "NFL" in tag_up or "AMERICAN FOOTBALL" in tag_up: sport_hint = "NFL"
+                    elif "F2" in tag_up or "FORMULA 2" in tag_up: sport_hint = "F2"
+                    elif "MOTOGP" in tag_up or "MOTO GP" in tag_up: sport_hint = "MOTOGP"
                     elif "RACING" in tag_up or "MOTOR" in tag_up or "FORMULA" in tag_up: sport_hint = "F1"
                     elif "WRESTLING" in tag_up: sport_hint = "WRESTLING"
-                    elif "MMA" in tag_up or "UFC" in tag_up or "FIGHT" in tag_up: sport_hint = "UFC"
+                    elif "MMA" in tag_up: sport_hint = "MMA"
+                    elif "UFC" in tag_up: sport_hint = "UFC"
                     elif "BOXING" in tag_up or "BOXEO" in tag_up or "KNOCKOUT" in tag_up: sport_hint = "BOXEO"
-                    elif "TENNIS" in tag_up or "TENIS" in tag_up: sport_hint = "TENIS"
+                    elif "TENNIS" in tag_up or "TENIS" in tag_up or "ATP" in tag_up or "WTP" in tag_up or "WTA" in tag_up: sport_hint = "TENIS"
                     elif "RUGBY" in tag_up: sport_hint = "RUGBY"
                     elif "RALLY" in tag_up or "WRC" in tag_up or "DAKAR" in tag_up or "NASCAR" in tag_up: sport_hint = "MOTOR_OTROS"
 
@@ -190,7 +189,6 @@ async def _scrape_url(url: str) -> List[Dict]:
                 servidores = []
                 seen = set()
 
-                # Estrategia 1: div.compact-server-row
                 rows = art.find_all("div", class_="compact-server-row")
                 for row in rows:
                     name_div = row.find("div", class_="compact-server-name")
@@ -215,7 +213,6 @@ async def _scrape_url(url: str) -> List[Dict]:
                                 seen.add(full_url)
                                 servidores.append({"nombre": display_name, "url": full_url})
 
-                # Estrategia 2
                 if not servidores:
                     for btn in art.find_all("button", class_="compact-server-action") + art.find_all("button", class_="server"):
                         stream_url = btn.get("data-url") or btn.get("data-copy") or ""
@@ -231,7 +228,6 @@ async def _scrape_url(url: str) -> List[Dict]:
                                     seen.add(full_url)
                                     servidores.append({"nombre": CANALES_NOMBRES.get(stream_id, stream_id.upper()), "url": full_url})
 
-                # Estrategia 3
                 if not servidores:
                     for srv_div in art.find_all("div", class_="compact-server-url"):
                         stream_url = srv_div.get("title") or srv_div.text.strip()
@@ -313,34 +309,117 @@ def deduplicar_eventos(eventos: List[Dict]) -> List[Dict]:
     return list(dedup.values())
 
 # ============================================================
-# CLASIFICACIÓN (sport_hint PRIMERO, luego keywords, luego fallback)
+# AGRUPAR ON BOARD
+# ============================================================
+def _extraer_base_onboard(titulo: str) -> str:
+    """
+    Extrae el título base quitando el sufijo On Board y el nombre del piloto/canal.
+    Ejemplos:
+      "Qatar GP FP1 - On Board Verstappen" -> "Qatar GP FP1"
+      "Qatar GP FP1 OnBoard #1" -> "Qatar GP FP1"
+      "Qatar GP FP1 | On Board" -> "Qatar GP FP1"
+    """
+    partes = ONBOARD_RE.split(titulo, maxsplit=1)
+    base = partes[0].strip(" -|·:→").strip()
+    return base
+
+def agrupar_onboard(eventos: List[Dict]) -> List[Dict]:
+    """
+    Agrupa eventos On Board dentro de su evento base.
+    - Los servidores On Board se añaden al evento base con tipo='onboard'.
+    - Si NO hay evento base, el On Board se deja como evento independiente
+      (con subdeporte='ONBOARD') para no perder la señal.
+    """
+    # 1. Separar base vs onboard
+    bases = []
+    onboards = []
+    for e in eventos:
+        if ONBOARD_RE.search(e["titulo"]):
+            onboards.append(e)
+        else:
+            bases.append(e)
+
+    if not onboards:
+        return eventos
+
+    # 2. Para cada On Board, buscar base (mismo título normalizado + hora ±30min)
+    for ob in onboards:
+        base_titulo = _extraer_base_onboard(ob["titulo"])
+        base_norm = normalizar(base_titulo).replace(" ", "")
+        try:
+            ob_ts = datetime.fromisoformat(ob["fecha_completa"].replace("Z","+00:00")).timestamp() if ob.get("fecha_completa") else 0
+        except Exception:
+            ob_ts = 0
+
+        encontrado = None
+        for base in bases:
+            base_norm2 = normalizar(base["titulo"]).replace(" ", "")
+            if not base_norm or not base_norm2: continue
+            if base_norm in base_norm2 or base_norm2 in base_norm:
+                if ob_ts:
+                    try:
+                        base_ts = datetime.fromisoformat(base["fecha_completa"].replace("Z","+00:00")).timestamp() if base.get("fecha_completa") else 0
+                    except Exception:
+                        base_ts = 0
+                    if abs(base_ts - ob_ts) <= 30*60:
+                        encontrado = base
+                        break
+                else:
+                    encontrado = base
+                    break
+
+        if encontrado:
+            # Extraer el sufijo del On Board (nombre del piloto/canal si lo hay)
+            suffix = ob["titulo"][ob["titulo"].find(ob["titulo"].split("On Board")[0] if "On Board" in ob["titulo"] else ob["titulo"]):] if "On Board" in ob["titulo"] else ""
+            sufijo_limpio = ONBOARD_RE.split(ob["titulo"], maxsplit=1)
+            sufijo_limpio = sufijo_limpio[1].strip(" -|·:→").strip() if len(sufijo_limpio) > 1 else ""
+
+            for srv in ob["servidores"]:
+                srv_copia = dict(srv)
+                srv_copia["tipo"] = "onboard"
+                if sufijo_limpio:
+                    srv_copia["nombre"] = f"OnBoard {sufijo_limpio} - {srv['nombre']}"
+                else:
+                    srv_copia["nombre"] = f"OnBoard - {srv['nombre']}"
+                encontrado["servidores"].append(srv_copia)
+            # (no añadimos el evento ob a `eventos`, ya está fusionado)
+        else:
+            # Sin base: dejarlo como evento independiente
+            ob["subdeporte"] = "ONBOARD"
+            ob["torneo"] = f"OnBoard · {ob.get('torneo','')}"
+            bases.append(ob)
+
+    return bases
+
+# ============================================================
+# CLASIFICACIÓN
 # ============================================================
 def clasificar_evento(titulo: str, torneo: str, sport_hint: str) -> Tuple[str, str, str]:
-    """
-    Devuelve (deporte, torneo_final, subdeporte).
-    deporte: 'futbol' | 'nba' | 'f1' | 'otros'
-    subdeporte: 'FUTBOL' | 'NBA' | 'F1' | 'NFL' | 'NHL' | 'MLB' | 'UFC' | 'BOXEO' | 'WRESTLING' | 'TENIS' | 'RUGBY' | 'ESPN_KNOCKOUT' | 'MOTOR_OTROS' | 'OTROS'
-    """
     t = normalizar(titulo)
     torneo_upper = normalizar(torneo)
     hint_upper = normalizar(sport_hint)
 
-    # ==== PRIORIDAD 1: sport_hint ====
     if hint_upper == "F1":          return "f1",     torneo, "F1"
+    if hint_upper == "F2":          return "f1",     torneo, "F2"
+    if hint_upper == "MOTOGP":      return "f1",     torneo, "MOTOGP"
+    if hint_upper == "MOTOR_OTROS": return "f1",     torneo, "MOTOR_OTROS"
     if hint_upper == "NBA":         return "nba",    torneo, "NBA"
     if hint_upper == "NFL":         return "otros",  torneo if torneo_upper and torneo_upper != "DEPORTE" else "NFL", "NFL"
     if hint_upper == "MLB":         return "otros",  torneo if torneo_upper and torneo_upper != "DEPORTE" else "MLB", "MLB"
     if hint_upper == "NHL":         return "otros",  torneo if torneo_upper and torneo_upper != "DEPORTE" else "NHL", "NHL"
+    if hint_upper == "MMA":         return "otros",  torneo if torneo_upper and torneo_upper != "DEPORTE" else "MMA", "MMA"
     if hint_upper == "UFC":         return "otros",  torneo if torneo_upper and torneo_upper != "DEPORTE" else "UFC", "UFC"
-    if hint_upper == "WRESTLING":   return "otros",  torneo if torneo_upper and torneo_upper != "DEPORTE" else "WRESTLING", "WRESTLING"
     if hint_upper == "BOXEO":       return "otros",  torneo if torneo_upper and torneo_upper != "DEPORTE" else "BOXEO", "BOXEO"
+    if hint_upper == "WRESTLING":   return "otros",  torneo if torneo_upper and torneo_upper != "DEPORTE" else "WRESTLING", "WRESTLING"
     if hint_upper == "TENIS":       return "otros",  torneo if torneo_upper and torneo_upper != "DEPORTE" else "TENIS", "TENIS"
     if hint_upper == "RUGBY":       return "otros",  torneo if torneo_upper and torneo_upper != "DEPORTE" else "RUGBY", "RUGBY"
-    if hint_upper == "MOTOR_OTROS": return "otros",  torneo if torneo_upper and torneo_upper != "DEPORTE" else "MOTOR", "MOTOR_OTROS"
     if hint_upper == "FUTBOL":      return "futbol", torneo, "FUTBOL"
 
-    # ==== PRIORIDAD 2: keywords ====
     if re.search(r"\bF1\b", torneo_upper) or re.search(r"\bF1\b", t) or any(k in t or k in torneo_upper for k in F1_KEYWORDS):
+        # Distinguir F2 / MOTOGP / MOTOR_OTROS dentro de F1
+        if re.search(r"\bF2\b", t) or "FORMULA 2" in t: return "f1", torneo, "F2"
+        if "MOTOGP" in t or "MOTO GP" in t or "MOTO2" in t or "MOTO3" in t: return "f1", torneo, "MOTOGP"
+        if "INDYCAR" in t or "FORMULA E" in t or "WRC" in t: return "f1", torneo, "MOTOR_OTROS"
         return "f1", torneo, "F1"
 
     if re.search(r"\bNBA\b", torneo_upper) or re.search(r"\bNBA\b", t) or any(k in t or k in torneo_upper for k in NBA_KEYWORDS):
@@ -371,10 +450,8 @@ def clasificar_evento(titulo: str, torneo: str, sport_hint: str) -> Tuple[str, s
         return "otros", torneo if torneo_upper and torneo_upper != "DEPORTE" else "RUGBY", "RUGBY"
 
     if any(k in t or k in torneo_upper for k in MOTOR_OTROS_KEYWORDS):
-        return "otros", torneo if torneo_upper and torneo_upper != "DEPORTE" else "MOTOR", "MOTOR_OTROS"
+        return "f1", torneo, "MOTOR_OTROS"
 
-    # ==== PRIORIDAD 3: fallback ====
-    # Si el hint es FUTBOL → fútbol (ya cubierto arriba). Si no, "otros".
     return "otros", torneo if torneo_upper and torneo_upper != "DEPORTE" else "OTROS", "OTROS"
 
 def clasificar_eventos(eventos: List[Dict]) -> Dict[str, List[Dict]]:
@@ -386,15 +463,13 @@ def clasificar_eventos(eventos: List[Dict]) -> Dict[str, List[Dict]]:
         e["torneo"] = torneo_final
         e["deporte"] = deporte.upper()
         e["subdeporte"] = subdeporte
-        # ESPN Knockout: si el título/nombre del canal lo menciona, subdeporte específico
-        if subdeporte == "BOXEO" and re.search(r"ESPN\s*KNOCKOUT|ESPN\s*KO", normalizar(e["titulo"] + ' ' + e.get("torneo", ""))):
-            e["subdeporte"] = "ESPN_KNOCKOUT"
+        # ESPN Knockout: si el título menciona ESPN Knockout pero el deporte es UFC/Boxeo,
+        # priorizamos el deporte (UFC/BOXEO) como subdeporte.
         e.pop("sport_hint", None)
         clasificados[deporte].append(e)
     return clasificados
 
 def _ts(fecha_iso: str) -> float:
-    """Convierte fecha ISO a timestamp Unix (0 si falla)."""
     if not fecha_iso: return 0
     try:
         return datetime.fromisoformat(fecha_iso.replace("Z", "+00:00")).timestamp()
@@ -419,18 +494,29 @@ async def main():
         return 1
 
     eventos = deduplicar_eventos(eventos_crudos)
+    LOG.info(f"Después de dedup: {len(eventos)} eventos")
+
+    eventos = agrupar_onboard(eventos)
+    LOG.info(f"Después de agrupar OnBoard: {len(eventos)} eventos")
+
     clasificados = clasificar_eventos(eventos)
     ahora = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     LOG.info(f"Clasificación → Fútbol={len(clasificados['futbol'])} NBA={len(clasificados['nba'])} F1={len(clasificados['f1'])} OTROS={len(clasificados['otros'])}")
 
-    # Desglose de subdeportes en OTROS
     subdeportes_count = {}
     for e in clasificados["otros"]:
         sub = e.get("subdeporte", "OTROS")
         subdeportes_count[sub] = subdeportes_count.get(sub, 0) + 1
     if subdeportes_count:
         LOG.info(f"   Subdeportes en OTROS: {subdeportes_count}")
+
+    f1_sub = {}
+    for e in clasificados["f1"]:
+        sub = e.get("subdeporte", "F1")
+        f1_sub[sub] = f1_sub.get(sub, 0) + 1
+    if f1_sub:
+        LOG.info(f"   Subdeportes en F1: {f1_sub}")
 
     for deporte, lista in clasificados.items():
         payload = {"fecha_actualizacion": ahora, "total": len(lista), "eventos": lista}
