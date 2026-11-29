@@ -72,18 +72,19 @@
     .card-live { font-size: 9px; font-family: 'JetBrains Mono'; font-weight: bold; padding: 2px 6px; border-radius: 2px; }
     .card-title { font-size: 14px; font-weight: 700; margin-bottom: 8px; }
     .card-bottom { display: flex; justify-content: space-between; color: var(--text-soft); font-size: 11px; }
+    .badge-sub { font-size: 8px; font-weight: 800; padding: 2px 5px; border-radius: 3px; text-transform: uppercase; letter-spacing: 0.3px; }
     .badge-WRESTLING { background: rgba(255,183,0,0.2); color: #ffb700; border: 1px solid rgba(255,183,0,0.5); }
-.badge-UFC { background: rgba(220,38,38,0.2); color: #f87171; border: 1px solid rgba(220,38,38,0.5); }
-.badge-MMA { background: rgba(220,38,38,0.2); color: #f87171; border: 1px solid rgba(220,38,38,0.5); }
-.badge-BOXEO { background: rgba(147,51,234,0.2); color: #c084fc; border: 1px solid rgba(147,51,234,0.5); }
-.badge-ESPN_KNOCKOUT { background: rgba(236,72,153,0.2); color: #f472b6; border: 1px solid rgba(236,72,153,0.5); }
-.badge-NFL { background: rgba(34,197,94,0.2); color: #4ade80; border: 1px solid rgba(34,197,94,0.5); }
-.badge-NHL { background: rgba(56,189,248,0.2); color: #7dd3fc; border: 1px solid rgba(56,189,248,0.5); }
-.badge-MLB { background: rgba(239,68,68,0.2); color: #fca5a5; border: 1px solid rgba(239,68,68,0.5); }
-.badge-TENIS { background: rgba(132,204,22,0.2); color: #bef264; border: 1px solid rgba(132,204,22,0.5); }
-.badge-RUGBY { background: rgba(161,98,7,0.2); color: #d4a373; border: 1px solid rgba(161,98,7,0.5); }
-.badge-MOTOR_OTROS { background: rgba(102,102,102,0.2); color: #aaa; border: 1px solid rgba(102,102,102,0.5); }
-.badge-OTROS { background: rgba(157,78,221,0.2); color: #c77dff; border: 1px solid rgba(157,78,221,0.5); }
+    .badge-UFC { background: rgba(220,38,38,0.2); color: #f87171; border: 1px solid rgba(220,38,38,0.5); }
+    .badge-MMA { background: rgba(220,38,38,0.2); color: #f87171; border: 1px solid rgba(220,38,38,0.5); }
+    .badge-BOXEO { background: rgba(147,51,234,0.2); color: #c084fc; border: 1px solid rgba(147,51,234,0.5); }
+    .badge-ESPN_KNOCKOUT { background: rgba(236,72,153,0.2); color: #f472b6; border: 1px solid rgba(236,72,153,0.5); }
+    .badge-NFL { background: rgba(34,197,94,0.2); color: #4ade80; border: 1px solid rgba(34,197,94,0.5); }
+    .badge-NHL { background: rgba(56,189,248,0.2); color: #7dd3fc; border: 1px solid rgba(56,189,248,0.5); }
+    .badge-MLB { background: rgba(239,68,68,0.2); color: #fca5a5; border: 1px solid rgba(239,68,68,0.5); }
+    .badge-TENIS { background: rgba(132,204,22,0.2); color: #bef264; border: 1px solid rgba(132,204,22,0.5); }
+    .badge-RUGBY { background: rgba(161,98,7,0.2); color: #d4a373; border: 1px solid rgba(161,98,7,0.5); }
+    .badge-MOTOR_OTROS { background: rgba(102,102,102,0.2); color: #aaa; border: 1px solid rgba(102,102,102,0.5); }
+    .badge-OTROS { background: rgba(157,78,221,0.2); color: #c77dff; border: 1px solid rgba(157,78,221,0.5); }
     .source-badge { display: inline-flex; align-items: center; gap: 3px; font-size: 8px; font-weight: 800; padding: 2px 5px; border-radius: 3px; text-transform: uppercase; letter-spacing: 0.3px; }
     .source-badge.json { background: rgba(0,255,136,0.1); color: #00ff88; border: 1px solid rgba(0,255,136,0.3); }
     .source-badge.calendar { background: rgba(244,208,63,0.1); color: #f4d03f; border: 1px solid rgba(244,208,63,0.3); }
@@ -128,7 +129,7 @@
   <div class='stadium-app' id='stadium-app-wrapper'>
     <header>
       <div class='brand-box'>
-        <h1>UNREALMAT <span>MOTOR</span></h1>
+        <h1>UNREALMAT <span>OTROS</span></h1>
         <a class='btn-return' href='/'>WEB PRINCIPAL</a>
         <button class='btn-refresh' onclick='recargarBlog(this)'><i class='fas fa-sync-alt'></i> ACTUALIZAR</button>
       </div>
@@ -155,27 +156,27 @@
 
       <aside class='stadium-sidebar' id='app-sidebar-stadium'>
         <div class='hero-match'>
-          <div class='hero-label'><i class='fas fa-flag-checkered'></i> MOTOR EN VIVO</div>
-          <div class='hero-title'>Sesiones del Día</div>
+          <div class='hero-label'><i class='fas fa-trophy'></i> OTROS DEPORTES EN VIVO</div>
+          <div class='hero-title'>Eventos del Día</div>
           <div class='hero-time'>ONLINE</div>
         </div>
-        <nav class='tab-navigation'><button class='tab-link active-tab'>Agenda Motor</button></nav>
+        <nav class='tab-navigation'><button class='tab-link active-tab'>Agenda Otros Deportes</button></nav>
         <div class='filtros-container'>
           <select class='filtro-select' id='filtro-sub' onchange='aplicarFiltros()'>
-  <option value='TODOS'>Todos los deportes</option>
-  <option value='WRESTLING'>Wrestling</option>
-  <option value='UFC'>UFC</option>
-  <option value='MMA'>MMA</option>
-  <option value='BOXEO'>Boxeo</option>
-  <option value='ESPN_KNOCKOUT'>ESPN Knockout</option>
-  <option value='NFL'>NFL</option>
-  <option value='NHL'>NHL</option>
-  <option value='MLB'>MLB</option>
-  <option value='TENIS'>Tenis</option>
-  <option value='RUGBY'>Rugby</option>
-  <option value='MOTOR_OTROS'>Motor otros</option>
-  <option value='OTROS'>Otros</option>
-</select>
+            <option value='TODOS'>Todos los deportes</option>
+            <option value='WRESTLING'>Wrestling</option>
+            <option value='UFC'>UFC</option>
+            <option value='MMA'>MMA</option>
+            <option value='BOXEO'>Boxeo</option>
+            <option value='ESPN_KNOCKOUT'>ESPN Knockout</option>
+            <option value='NFL'>NFL</option>
+            <option value='NHL'>NHL</option>
+            <option value='MLB'>MLB</option>
+            <option value='TENIS'>Tenis</option>
+            <option value='RUGBY'>Rugby</option>
+            <option value='MOTOR_OTROS'>Motor otros</option>
+            <option value='OTROS'>Otros</option>
+          </select>
           <select class='filtro-select' id='filtro-estado' onchange='aplicarFiltros()'>
             <option value='TODOS'>Todos los estados</option>
             <option value='EN VIVO'>En Vivo</option>
@@ -185,17 +186,17 @@
         </div>
         <div class='search-container'>
             <i class='fas fa-search search-icon'></i>
-            <input class='search-input' id='search-input' onkeyup='filtrarBusqueda()' placeholder='Buscar GP o sesión...' type='text'/>
+            <input class='search-input' id='search-input' onkeyup='filtrarBusqueda()' placeholder='Buscar evento o torneo...' type='text'/>
         </div>
         <div class='tab-content' id='panel-agenda-content'>
-          <div id='stadium-feed-target'><div style='padding:20px; text-align:center; opacity:0.6;'><i class='fas fa-circle-notch fa-spin'></i> Sincronizando sesiones...</div></div>
+          <div id='stadium-feed-target'><div style='padding:20px; text-align:center; opacity:0.6;'><i class='fas fa-circle-notch fa-spin'></i> Sincronizando agenda...</div></div>
         </div>
       </aside>
     </main>
   </div>
 
   <script>
-    let allEvents = []; let filteredEvents = [];
+    let allEvents = [];
     let slotData = []; let activeSlotIndex = 0; let targetSlotIndex = 0;
     const DEPORTE_ACTUAL = 'OTROS';
     const notifiedEventKeys = new Map();
@@ -206,15 +207,35 @@
     let filtroSub = 'TODOS';
     let filtroEstado = 'TODOS';
 
+    const ALLOWED_STREAM_HOSTS = new Set([
+      'streamxhd.com',
+      'streamxhd1.com',
+      'streamxhd.st',
+      'streamxhd.click',
+      'streamxhd.sbs'
+    ]);
+
+    const SUBDEPORTES_VALIDOS = new Set([
+      'WRESTLING', 'UFC', 'MMA', 'BOXEO', 'ESPN_KNOCKOUT',
+      'NFL', 'NHL', 'MLB', 'TENIS', 'RUGBY', 'MOTOR_OTROS', 'OTROS'
+    ]);
+
     /* ============ DURACIONES ============ */
     const HOUR_MS = 60 * 60 * 1000;
     const DURACION_MS = {
-  WRESTLING: 6*HOUR_MS, UFC: 6*HOUR_MS, MMA: 6*HOUR_MS, BOXEO: 6*HOUR_MS, ESPN_KNOCKOUT: 6*HOUR_MS,
-  NFL: 3*HOUR_MS, NHL: 3*HOUR_MS, MLB: 3*HOUR_MS, TENIS: 3*HOUR_MS, RUGBY: 3*HOUR_MS,
-  MOTOR_OTROS: 2*HOUR_MS, OTROS: 3*HOUR_MS
-};
-function getDuracionMs(sub){ return DURACION_MS[sub] || DURACION_MS.OTROS; }
+      WRESTLING: 6*HOUR_MS, UFC: 6*HOUR_MS, MMA: 6*HOUR_MS, BOXEO: 6*HOUR_MS, ESPN_KNOCKOUT: 6*HOUR_MS,
+      NFL: 3*HOUR_MS, NHL: 3*HOUR_MS, MLB: 3*HOUR_MS, TENIS: 3*HOUR_MS, RUGBY: 3*HOUR_MS,
+      MOTOR_OTROS: 2*HOUR_MS, OTROS: 3*HOUR_MS
+    };
     function getDuracionMs(sub){ return DURACION_MS[sub] || DURACION_MS.OTROS; }
+
+    function resolverSubdeporte(e){
+      const rawSub = normalizar(e.subdeporte || '').replace(/\s+/g, '_');
+      if(rawSub && SUBDEPORTES_VALIDOS.has(rawSub)) return rawSub;
+      const rawTorneo = normalizar(e.torneo || '').replace(/\s+/g, '_');
+      if(rawTorneo && SUBDEPORTES_VALIDOS.has(rawTorneo)) return rawTorneo;
+      return 'OTROS';
+    }
 
     /* ============ BANNER OFFLINE ============ */
     function ensureOfflineBanner(){
@@ -251,7 +272,7 @@ function getDuracionMs(sub){ return DURACION_MS[sub] || DURACION_MS.OTROS; }
         }catch(err){
           if(attempt === retries) throw err;
           const delay = baseDelayMs * Math.pow(2, attempt);
-          console.warn(`[F1] Reintento ${attempt+1}/${retries} en ${delay}ms: ${err.message}`);
+          console.warn(`[OTROS] Reintento ${attempt+1}/${retries} en ${delay}ms: ${err.message}`);
           await new Promise(r => setTimeout(r, delay));
         }
       }
@@ -260,23 +281,37 @@ function getDuracionMs(sub){ return DURACION_MS[sub] || DURACION_MS.OTROS; }
     function recargarBlog(btn){ btn.classList.add('spinning'); setTimeout(()=>location.reload(),500); }
     function escapeHTML(str){ if(!str) return ''; return String(str).replace(/[&<>'"]/g, t=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[t])); }
     function jsonAttr(s){ return escapeHTML(JSON.stringify(s==null?'':s)); }
-    function normalizar(t){ return (t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase(); }
+    function normalizar(t){ return (t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase().trim(); }
     function isValidStreamUrl(url){
       if(!url || typeof url !== 'string') return false;
       try{
         const u = new URL(url);
         if(u.protocol !== 'https:' && u.protocol !== 'http:') return false;
-        return /^streamxhd\d*\.[a-z]{2,}$/.test(u.hostname.toLowerCase());
+        const host = u.hostname.toLowerCase();
+        return ALLOWED_STREAM_HOSTS.has(host) || /^streamxhd\d*\.(com|st|click|sbs)$/.test(host);
       }catch(e){ return false; }
     }
     function parseEventDate(e){
-      if(e.fecha_completa){ let d=new Date(e.fecha_completa); if(!isNaN(d.getTime())) return d; if(/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(e.fecha_completa)){ let d2=new Date(e.fecha_completa.replace(" ","T")+":00-05:00"); if(!isNaN(d2.getTime())) return d2; } }
-      if(e.hora && e.hora!=="00:00"){ const now=new Date(); const utc=new Date(now.getTime()-(5*60*60*1000)); const iso=`${utc.getUTCFullYear()}-${String(utc.getUTCMonth()+1).padStart(2,'0')}-${String(utc.getUTCDate()).padStart(2,'0')}T${e.hora}:00-05:00`; let d3=new Date(iso); if(!isNaN(d3.getTime())) return d3; }
+      if(e.fecha_completa){
+        let d = new Date(e.fecha_completa);
+        if(!isNaN(d.getTime())) return d;
+        if(/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(e.fecha_completa)){
+          let d2 = new Date(e.fecha_completa.replace(" ","T")+":00-05:00");
+          if(!isNaN(d2.getTime())) return d2;
+        }
+      }
+      if(e.hora && e.hora!=="00:00"){
+        const now = new Date();
+        const utc = new Date(now.getTime()-(5*60*60*1000));
+        const iso = `${utc.getUTCFullYear()}-${String(utc.getUTCMonth()+1).padStart(2,'0')}-${String(utc.getUTCDate()).padStart(2,'0')}T${e.hora}:00-05:00`;
+        let d3 = new Date(iso);
+        if(!isNaN(d3.getTime())) return d3;
+      }
       return null;
     }
     function getDynamicStatus(date, sub){
       if(!date) return "PRÓXIMO";
-      const dur = getDuracionMs(sub || 'F1');
+      const dur = getDuracionMs(sub || 'OTROS');
       const diff = (new Date().getTime() - date.getTime());
       if(diff < 0) return "PRÓXIMO";
       if(diff <= dur) return "EN VIVO";
@@ -287,7 +322,7 @@ function getDuracionMs(sub){ return DURACION_MS[sub] || DURACION_MS.OTROS; }
 
     function createSlotElement(i){
       const div=document.createElement('div'); div.className='stadium-monitor'+(i===0?' focus-pitch':''); div.id='stadium-slot-'+i; div.onclick=()=>focusSlot(i);
-      div.innerHTML=`<div class="monitor-tag" onclick="event.stopPropagation(); focusSlot(${i})"><i class="fas fa-play-circle"></i> PANTALLA 0${i+1}</div><div id="stadium-core-${i}" class="stadium-core"><i class="fas fa-tv" style="font-size:40px; margin-bottom:10px;"></i><span style="font-size:12px; font-weight:600; text-align:center; padding:0 10px;">Selecciona una sesión</span></div><div class="mute-badge" id="mute-badge-${i}" onclick="event.stopPropagation(); focusSlot(${i})"><i class="fas fa-volume-mute"></i> Activar audio</div>`;
+      div.innerHTML=`<div class="monitor-tag" onclick="event.stopPropagation(); focusSlot(${i})"><i class="fas fa-play-circle"></i> PANTALLA 0${i+1}</div><div id="stadium-core-${i}" class="stadium-core"><i class="fas fa-tv" style="font-size:40px; margin-bottom:10px;"></i><span style="font-size:12px; font-weight:600; text-align:center; padding:0 10px;">Selecciona un evento</span></div><div class="mute-badge" id="mute-badge-${i}" onclick="event.stopPropagation(); focusSlot(${i})"><i class="fas fa-volume-mute"></i> Activar audio</div>`;
       return div;
     }
     function buildStadiumGrid(slots, button){
@@ -325,7 +360,7 @@ function getDuracionMs(sub){ return DURACION_MS[sub] || DURACION_MS.OTROS; }
     }
     function loadInTarget(url){
       if(!url) return;
-      if(!isValidStreamUrl(url)){ console.warn('[F1] URL bloqueada:', url); return; }
+      if(!isValidStreamUrl(url)){ console.warn('[OTROS] URL bloqueada:', url); return; }
       if(targetSlotIndex < 0 || targetSlotIndex >= getSlotCount()){ openInNewSlot(url); return; }
       const isMuted=(targetSlotIndex!==activeSlotIndex);
       slotData[targetSlotIndex]={url, blogUrl: location.pathname};
@@ -335,7 +370,7 @@ function getDuracionMs(sub){ return DURACION_MS[sub] || DURACION_MS.OTROS; }
     }
     function openInNewSlot(url){
       if(!url || isExpandingGrid) return;
-      if(!isValidStreamUrl(url)){ console.warn('[F1] URL bloqueada:', url); return; }
+      if(!isValidStreamUrl(url)){ console.warn('[OTROS] URL bloqueada:', url); return; }
       isExpandingGrid = true;
       try{
         let slotCount = getSlotCount();
@@ -381,21 +416,36 @@ function getDuracionMs(sub){ return DURACION_MS[sub] || DURACION_MS.OTROS; }
       try{
         let jsonEvents = [];
         try{
-          const res = await fetchWithBackoff(`../output/agenda_otros.json`);
+          const res = await fetchWithBackoff('../output/agenda_otros.json');
           const data = await res.json();
           jsonEvents = (data.eventos || []).map(e => {
-            e.source = 'json';
-            if(e.titulo && !e.summary) e.summary = e.titulo;
-            if(e.servidores) e.servidores = e.servidores.map(s => ({ nombre: s.nombre||'Opción', url: s.url||'', tipo: s.tipo || 'principal' }));
-            e.eventDateObj = parseEventDate(e);
-            return e;
+            const item = Object.assign({}, e);
+            item.source = item.source || 'json';
+            item.deporte = item.deporte || DEPORTE_ACTUAL;
+            if(item.titulo && !item.summary) item.summary = item.titulo;
+            if(Array.isArray(item.servidores)){
+              item.servidores = item.servidores.map(s => ({
+                nombre: s.nombre || 'Opción',
+                url: s.url || '',
+                tipo: s.tipo || 'principal'
+              }));
+            } else {
+              item.servidores = [];
+            }
+            item.subdeporte = resolverSubdeporte(item);
+            item.eventDateObj = parseEventDate(item);
+            return item;
           });
-        }catch(err){ console.warn('[F1] JSON falló:', err); }
+        }catch(err){
+          console.warn('[OTROS] JSON falló:', err);
+          throw err;
+        }
 
+        const merged = [...jsonEvents];
         const ahora = new Date();
         allEvents = merged.filter(e => {
           if(!e.eventDateObj) return true;
-          const sub = e.subdeporte || 'F1';
+          const sub = e.subdeporte || 'OTROS';
           const dur = getDuracionMs(sub);
           return (ahora.getTime() - e.eventDateObj.getTime()) <= dur;
         });
@@ -423,78 +473,54 @@ function getDuracionMs(sub){ return DURACION_MS[sub] || DURACION_MS.OTROS; }
       renderSidebarFeed();
     }
 
+    function construirCardHTML(e, realIndex){
+      const num = e.servidores ? e.servidores.length : 0;
+      const numOnboard = e.servidores ? e.servidores.filter(s => s.tipo === 'onboard').length : 0;
+      let safeTime = 'Por confirmar';
+      if(e.eventDateObj){
+        const f = e.eventDateObj.toLocaleDateString([],{day:'2-digit',month:'2-digit'});
+        const h = e.eventDateObj.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});
+        safeTime = `${f} · ${h}`;
+      }
+      const sub = e.subdeporte || 'OTROS';
+      const status = getDynamicStatus(e.eventDateObj, sub);
+      let bt, bs;
+      if(status==='FINALIZADO'){ bt='FINALIZADO'; bs='background:rgba(139,163,181,0.2);color:#8ba3b5;border:1px solid rgba(139,163,181,0.4);'; }
+      else if(status==='EN VIVO'){ bt='EN VIVO'; bs='background:rgba(225,6,0,0.2);color:#e10600;border:1px solid #e10600;'; }
+      else { bt='PRÓXIMO'; bs='background:rgba(56,189,248,0.2);color:#38bdf8;border:1px solid #38bdf8;'; }
+      const op = status==='FINALIZADO' ? 'opacity:.65;' : '';
+      const subBadge = `<span class="badge-sub badge-${sub}">${sub.replace('_',' ')}</span>`;
+      const sourceBadge = e.source === 'json'
+        ? '<span class="source-badge json"><i class="fas fa-check"></i> SEÑAL</span>'
+        : '<span class="source-badge calendar"><i class="fas fa-calendar"></i> CAL</span>';
+      const onboardInfo = numOnboard > 0 ? ` · 🎥 ${numOnboard} OnBoard` : '';
+      return `<div class="stadium-card" onclick="prepararPartido(${realIndex})" style="${op}">
+        <div class="card-top"><span class="card-league">${escapeHTML(e.torneo||sub)} ${subBadge} ${sourceBadge}</span><span class="card-live" style="${bs}">${bt}</span></div>
+        <div class="card-title">${escapeHTML(e.titulo||e.summary)}</div>
+        <div class="card-bottom"><span><i class="fas fa-clock"></i> ${safeTime}</span><span><i class="fas fa-satellite-dish"></i> ${num} Señales${onboardInfo}</span></div>
+      </div>`;
+    }
+
     function renderSidebarFeed(){
       const box = document.getElementById('stadium-feed-target');
       if(!box) return;
+      const query = normalizar(document.getElementById('search-input')?.value || '');
       let filtered = allEvents;
-      if(filtroSub !== 'TODOS') filtered = filtered.filter(e => (e.subdeporte||'F1') === filtroSub);
-      if(filtroEstado !== 'TODOS') filtered = filtered.filter(e => getDynamicStatus(e.eventDateObj, e.subdeporte||'F1') === filtroEstado);
+      if(query){
+        filtered = filtered.filter(e => normalizar(e.titulo||e.summary).includes(query) || normalizar(e.torneo||'').includes(query));
+      }
+      if(filtroSub !== 'TODOS') filtered = filtered.filter(e => (e.subdeporte||'OTROS') === filtroSub);
+      if(filtroEstado !== 'TODOS') filtered = filtered.filter(e => getDynamicStatus(e.eventDateObj, e.subdeporte||'OTROS') === filtroEstado);
 
       if(filtered.length === 0){
-        box.innerHTML = '<div style="padding:20px;opacity:.5;text-align:center;"><i class="fas fa-calendar-times" style="font-size:24px;margin-bottom:10px;"></i><br>No hay sesiones con estos filtros.</div>';
+        box.innerHTML = `<div style="padding:20px;opacity:.5;text-align:center;"><i class="fas fa-${query ? 'search' : 'calendar-times'}" style="font-size:24px;margin-bottom:10px;"></i><br>${query ? 'Sin resultados.' : 'No hay eventos con estos filtros.'}</div>`;
         return;
       }
-      box.innerHTML = filtered.map((e) => {
-        const realIndex = allEvents.indexOf(e);
-        const num = e.servidores ? e.servidores.length : 0;
-        const numOnboard = e.servidores ? e.servidores.filter(s => s.tipo === 'onboard').length : 0;
-        let safeTime = 'Por confirmar';
-        if(e.eventDateObj){ const f=e.eventDateObj.toLocaleDateString([],{day:'2-digit',month:'2-digit'}); const h=e.eventDateObj.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'}); safeTime=`${f} · ${h}`; }
-        const sub = e.subdeporte || 'F1';
-        const status = getDynamicStatus(e.eventDateObj, sub);
-        let bt, bs;
-        if(status==='FINALIZADO'){ bt='FINALIZADO'; bs='background:rgba(139,163,181,0.2);color:#8ba3b5;border:1px solid rgba(139,163,181,0.4);'; }
-        else if(status==='EN VIVO'){ bt='EN VIVO'; bs='background:rgba(225,6,0,0.2);color:#e10600;border:1px solid #e10600;'; }
-        else { bt='PRÓXIMO'; bs='background:rgba(56,189,248,0.2);color:#38bdf8;border:1px solid #38bdf8;'; }
-        const op = status==='FINALIZADO' ? 'opacity:.65;' : '';
-        const subBadge = `<span class="badge-sub badge-${sub}">${sub.replace('_',' ')}</span>`;
-        const sourceBadge = e.source === 'json'
-          ? '<span class="source-badge json"><i class="fas fa-check"></i> SEÑAL</span>'
-          : '<span class="source-badge calendar"><i class="fas fa-calendar"></i> CAL</span>';
-        const onboardInfo = numOnboard > 0 ? ` · 🎥 ${numOnboard} OnBoard` : '';
-        return `<div class="stadium-card" onclick="prepararPartido(${realIndex})" style="${op}">
-          <div class="card-top"><span class="card-league">${escapeHTML(e.torneo||sub)} ${subBadge} ${sourceBadge}</span><span class="card-live" style="${bs}">${bt}</span></div>
-          <div class="card-title">${escapeHTML(e.titulo||e.summary)}</div>
-          <div class="card-bottom"><span><i class="fas fa-clock"></i> ${safeTime}</span><span><i class="fas fa-satellite-dish"></i> ${num} Señales${onboardInfo}</span></div>
-        </div>`;
-      }).join('');
+      box.innerHTML = filtered.map((e) => construirCardHTML(e, allEvents.indexOf(e))).join('');
     }
 
     function filtrarBusqueda(){
-      const input = normalizar(document.getElementById('search-input').value);
-      const box = document.getElementById('stadium-feed-target');
-      if(!input){ renderSidebarFeed(); return; }
-      let filtered = allEvents.filter(e => normalizar(e.titulo||e.summary).includes(input) || normalizar(e.torneo||'').includes(input));
-      if(filtroSub !== 'TODOS') filtered = filtered.filter(e => (e.subdeporte||'F1') === filtroSub);
-      if(filtroEstado !== 'TODOS') filtered = filtered.filter(e => getDynamicStatus(e.eventDateObj, e.subdeporte||'F1') === filtroEstado);
-      if(filtered.length === 0){
-        box.innerHTML = '<div style="padding:20px;opacity:.5;text-align:center;"><i class="fas fa-search" style="font-size:24px;margin-bottom:10px;"></i><br>Sin resultados.</div>';
-        return;
-      }
-      box.innerHTML = filtered.map((e) => {
-        const realIndex = allEvents.indexOf(e);
-        const num = e.servidores ? e.servidores.length : 0;
-        const numOnboard = e.servidores ? e.servidores.filter(s => s.tipo === 'onboard').length : 0;
-        let safeTime = 'Por confirmar';
-        if(e.eventDateObj){ const f=e.eventDateObj.toLocaleDateString([],{day:'2-digit',month:'2-digit'}); const h=e.eventDateObj.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'}); safeTime=`${f} · ${h}`; }
-        const sub = e.subdeporte || 'F1';
-        const status = getDynamicStatus(e.eventDateObj, sub);
-        let bt, bs;
-        if(status==='FINALIZADO'){ bt='FINALIZADO'; bs='background:rgba(139,163,181,0.2);color:#8ba3b5;border:1px solid rgba(139,163,181,0.4);'; }
-        else if(status==='EN VIVO'){ bt='EN VIVO'; bs='background:rgba(225,6,0,0.2);color:#e10600;border:1px solid #e10600;'; }
-        else { bt='PRÓXIMO'; bs='background:rgba(56,189,248,0.2);color:#38bdf8;border:1px solid #38bdf8;'; }
-        const op = status==='FINALIZADO' ? 'opacity:.65;' : '';
-        const subBadge = `<span class="badge-sub badge-${sub}">${sub.replace('_',' ')}</span>`;
-        const sourceBadge = e.source === 'json'
-          ? '<span class="source-badge json"><i class="fas fa-check"></i> SEÑAL</span>'
-          : '<span class="source-badge calendar"><i class="fas fa-calendar"></i> CAL</span>';
-        const onboardInfo = numOnboard > 0 ? ` · 🎥 ${numOnboard} OnBoard` : '';
-        return `<div class="stadium-card" onclick="prepararPartido(${realIndex})" style="${op}">
-          <div class="card-top"><span class="card-league">${escapeHTML(e.torneo||sub)} ${subBadge} ${sourceBadge}</span><span class="card-live" style="${bs}">${bt}</span></div>
-          <div class="card-title">${escapeHTML(e.titulo||e.summary)}</div>
-          <div class="card-bottom"><span><i class="fas fa-clock"></i> ${safeTime}</span><span><i class="fas fa-satellite-dish"></i> ${num} Señales${onboardInfo}</span></div>
-        </div>`;
-      }).join('');
+      renderSidebarFeed();
     }
 
     function prepararPartido(index){
@@ -551,16 +577,15 @@ function getDuracionMs(sub){ return DURACION_MS[sub] || DURACION_MS.OTROS; }
       const WINDOW_START = -3 * 60 * 1000;
       const WINDOW_END = 10 * 60 * 1000;
       for(const e of allEvents){
-        if(e.deporte === DEPORTE_ACTUAL) continue;
         if(!e.eventDateObj) continue;
         const t = e.eventDateObj.getTime();
         if(t < now + WINDOW_START) continue;
         if(t > now + WINDOW_END) continue;
         if(!e.servidores || e.servidores.length === 0) continue;
         const url = e.servidores[0].url;
-        if(!url) continue;
+        if(!url || !isValidStreamUrl(url)) continue;
         if(slotData.some(s => s && s.url === url)) continue;
-        const key = (e.deporte||'F1') + '|' + normalizar(e.titulo||e.summary) + '|' + t;
+        const key = (e.deporte||DEPORTE_ACTUAL) + '|' + normalizar(e.titulo||e.summary) + '|' + t;
         if(notifiedEventKeys.has(key)) continue;
         notifiedEventKeys.set(key, now);
         showNotification(e);
@@ -573,8 +598,8 @@ function getDuracionMs(sub){ return DURACION_MS[sub] || DURACION_MS.OTROS; }
       const startsIn = e.eventDateObj.getTime() - now;
       const isLive = startsIn <= 0;
       const timeLabel = isLive ? 'EN VIVO ahora' : (startsIn < 60000 ? 'Comienza en menos de 1 min' : `Comienza en ${Math.ceil(startsIn/60000)} min`);
-      const sportIcon = '🏎️';
-      const sportName = e.deporte || 'Motor';
+      const sportIcon = '🏆';
+      const sportName = e.subdeporte || e.torneo || e.deporte || 'Otros Deportes';
       const id = 'toast-' + Date.now() + '-' + Math.random().toString(36).substr(2, 5);
       _notificationData[id] = { url: e.servidores[0].url };
       const title = e.titulo || e.summary || 'Evento';
@@ -582,7 +607,7 @@ function getDuracionMs(sub){ return DURACION_MS[sub] || DURACION_MS.OTROS; }
       const toast = document.createElement('div');
       toast.className = 'um-toast'; toast.id = id;
       toast.innerHTML = `
-        <div class="um-toast-header"><span class="um-toast-icon">${sportIcon}</span><span>${sportName}${torneo ? ' · ' + escapeHTML(torneo) : ''}</span></div>
+        <div class="um-toast-header"><span class="um-toast-icon">${sportIcon}</span><span>${escapeHTML(sportName)}${torneo && normalizar(torneo) !== normalizar(sportName) ? ' · ' + escapeHTML(torneo) : ''}</span></div>
         <div class="um-toast-title">${escapeHTML(title)}</div>
         <div class="um-toast-meta">${timeLabel}</div>
         <div class="um-toast-actions">
@@ -643,7 +668,14 @@ function getDuracionMs(sub){ return DURACION_MS[sub] || DURACION_MS.OTROS; }
           const agendaLista = allEvents && slot0;
           if(agendaLista){
             clearInterval(tryLoad);
-            if(auto){ const url = decodeURIComponent(auto); slotData[0]={url, blogUrl: location.pathname}; renderStream(0,url,false); applyMuteStates(); return; }
+            if(auto){
+              const url = decodeURIComponent(auto);
+              if(!isValidStreamUrl(url)) return;
+              slotData[0]={url, blogUrl: location.pathname};
+              renderStream(0,url,false);
+              applyMuteStates();
+              return;
+            }
             if(eventName){
               const objetivo = normalizar(eventName);
               const idx = allEvents.findIndex(e => normalizar(e.titulo||e.summary).includes(objetivo));
