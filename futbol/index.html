@@ -158,7 +158,7 @@
   </div>
 
 <script>
-  let allEvents = []; let filteredEvents = []; let currentSport = 'FUTBOL';
+  let allEvents = []; let filteredEvents = [];
   let slotData = []; let activeSlotIndex = 0; let targetSlotIndex = 0;
   const DEPORTE_ACTUAL = 'FUTBOL';
   const notifiedEventKeys = new Map();
@@ -166,6 +166,15 @@
   let isExpandingGrid = false;
   let lastSyncOk = true;
   let retryInProgress = false;
+  let filtroLiga = 'TODAS';
+  let filtroEstado = 'TODOS';
+
+  /* ============================================================
+     DURACIONES POR DEPORTE (ms)
+     ============================================================ */
+  const HOUR_MS = 60 * 60 * 1000;
+  const DURACION_MS = { FUTBOL: 2*HOUR_MS, NBA: 2.5*HOUR_MS, F1: 1.5*HOUR_MS, NFL: 3*HOUR_MS, NHL: 3*HOUR_MS, MLB: 3*HOUR_MS, TENIS: 3*HOUR_MS, UFC: 6*HOUR_MS, MMA: 6*HOUR_MS, BOXEO: 6*HOUR_MS, WRESTLING: 6*HOUR_MS, OTROS: 3*HOUR_MS };
+  function getDuracionMs(sportKey){ return DURACION_MS[sportKey] || DURACION_MS.OTROS; }
 
   /* ============ BANNER OFFLINE ============ */
   function ensureOfflineBanner(){
@@ -173,10 +182,7 @@
     const div = document.createElement('div');
     div.id = 'offline-banner';
     div.className = 'offline-banner';
-    div.innerHTML = `
-      <i class="fas fa-wifi" style="text-decoration: line-through;"></i>
-      <span id="offline-msg">Sin conexión. Mostrando datos en caché.</span>
-      <button class="retry-btn" onclick="manualRetry()">Reintentar</button>`;
+    div.innerHTML = `<i class="fas fa-wifi" style="text-decoration: line-through;"></i><span id="offline-msg">Sin conexión. Mostrando datos en caché.</span><button class="retry-btn" onclick="manualRetry()">Reintentar</button>`;
     document.body.insertBefore(div, document.body.firstChild);
     const style = document.createElement('style');
     style.textContent = `
@@ -186,27 +192,27 @@
       .offline-banner .retry-btn:hover { background: #333; }
       .offline-banner .retry-btn:disabled { opacity: 0.6; cursor: not-allowed; }
       @media(max-width: 900px) { .offline-banner { font-size: 11px; padding: 6px 10px; } }
+      @media (prefers-reduced-motion: reduce) {
+        .um-toast { animation: none !important; }
+        .ticker-track { animation-duration: 180s !important; }
+      }
     `;
     document.head.appendChild(style);
   }
   function showOfflineBanner(msg){
     ensureOfflineBanner();
-    const b = document.getElementById('offline-banner');
-    const m = document.getElementById('offline-msg');
+    const b = document.getElementById('offline-banner'); const m = document.getElementById('offline-msg');
     if(!b || !m) return;
     m.textContent = msg || 'Sin conexión. Mostrando datos en caché.';
     b.classList.add('visible');
   }
-  function hideOfflineBanner(){
-    const b = document.getElementById('offline-banner');
-    if(b) b.classList.remove('visible');
-  }
+  function hideOfflineBanner(){ const b = document.getElementById('offline-banner'); if(b) b.classList.remove('visible'); }
 
   /* ============ BACKOFF ============ */
   async function fetchWithBackoff(url, retries=3, baseDelayMs=1000){
     for(let attempt=0; attempt<=retries; attempt++){
       try{
-        const res = await fetch(url);
+        const res = await fetch(url + (url.includes('?')?'&':'?') + 'v=' + Date.now());
         if(!res.ok) throw new Error(`HTTP ${res.status}`);
         return res;
       }catch(err){
@@ -223,21 +229,30 @@
   function jsonAttr(s){ return escapeHTML(JSON.stringify(s==null?'':s)); }
   function normalizar(t){ return (t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase(); }
   function iniciarReloj(){ setInterval(()=>{ document.getElementById('current-time-display').textContent = new Date().toLocaleTimeString('es-ES'); },1000); }
+
+  /* ============ isValidStreamUrl UNIFICADO ============ */
   function isValidStreamUrl(url){
-  if(!url || typeof url !== 'string') return false;
-  try{
-    const u = new URL(url);
-    if(u.protocol !== 'https:' && u.protocol !== 'http:') return false;
-    // Acepta streamxhd.com, streamxhd1.com, streamxhd2.com, ..., streamxhd.st, streamxhd.click, streamxhd.sbs
-    return /^streamxhd\d*\.[a-z]{2,}$/.test(u.hostname.toLowerCase());
-  }catch(e){ return false; }
-}
+    if(!url || typeof url !== 'string') return false;
+    try{
+      const u = new URL(url);
+      if(u.protocol !== 'https:' && u.protocol !== 'http:') return false;
+      return /^streamxhd\d*\.[a-z]{2,}$/.test(u.hostname.toLowerCase());
+    }catch(e){ return false; }
+  }
+
   function parseEventDate(e){
     if(e.fecha_completa){ let d=new Date(e.fecha_completa); if(!isNaN(d.getTime())) return d; if(/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(e.fecha_completa)){ let d2=new Date(e.fecha_completa.replace(" ","T")+":00-05:00"); if(!isNaN(d2.getTime())) return d2; } }
     if(e.hora && e.hora!=="00:00"){ const now=new Date(); const utc=new Date(now.getTime()-(5*60*60*1000)); const iso=`${utc.getUTCFullYear()}-${String(utc.getUTCMonth()+1).padStart(2,'0')}-${String(utc.getUTCDate()).padStart(2,'0')}T${e.hora}:00-05:00`; let d3=new Date(iso); if(!isNaN(d3.getTime())) return d3; }
     return null;
   }
-  function getDynamicStatus(date, orig){ if(!date) return orig||"PRÓXIMO"; const diff=(new Date().getTime()-date.getTime())/(1000*60*60); if(diff<0) return "PRÓXIMO"; if(diff<=2.5) return "EN VIVO"; return "FINALIZADO"; }
+  function getDynamicStatus(date, orig){
+    if(!date) return orig||"PRÓXIMO";
+    const dur = getDuracionMs(DEPORTE_ACTUAL);
+    const diff = (new Date().getTime() - date.getTime());
+    if(diff < 0) return "PRÓXIMO";
+    if(diff <= dur) return "EN VIVO";
+    return "FINALIZADO";
+  }
   function getSlotCount(){ return document.querySelectorAll('.stadium-monitor').length; }
   function findFirstEmptySlot(){ for(let i=0;i<getSlotCount();i++){ if(!slotData[i]||!slotData[i].url) return i; } return -1; }
 
@@ -333,13 +348,14 @@
     }
   }
 
-  /* Carga solo agenda_futbol.json con backoff + cache fallback */
+  /* ============ CARGA: solo agenda_futbol.json con duración 2h ============ */
   async function cargarAgenda(){
     try{
-      const res = await fetchWithBackoff(`../output/agenda_futbol.json?v=${Date.now()}`);
+      const res = await fetchWithBackoff(`../output/agenda_futbol.json`);
       const data = await res.json();
       const lista = data.eventos || [];
       const ahora = new Date();
+      const dur = getDuracionMs(DEPORTE_ACTUAL);
       lista.forEach(e => {
         e.deporte = 'FUTBOL';
         if(e.titulo && !e.summary) e.summary = e.titulo;
@@ -348,49 +364,86 @@
       });
       allEvents = lista.filter(e => {
         if(!e.eventDateObj) return true;
-        const diffHours = (ahora.getTime()-e.eventDateObj.getTime())/(1000*60*60);
-        return diffHours <= 2.5;
+        const diff = ahora.getTime() - e.eventDateObj.getTime();
+        return diff <= dur;
       });
       allEvents.sort((a,b) => {
         if(!a.eventDateObj) return 1;
         if(!b.eventDateObj) return -1;
         return a.eventDateObj.getTime() - b.eventDateObj.getTime();
       });
-      filteredEvents = allEvents;
       lastSyncOk = true;
       hideOfflineBanner();
-      renderSidebarFeed(filteredEvents);
+      actualizarFiltros();
+      renderSidebarFeed();
       actualizarTicker();
       checkUpcomingEvents();
+      console.info(`[Fútbol] ${allEvents.length} eventos cargados (ventana ${dur/HOUR_MS}h)`);
     }catch(e){
       console.error("Error cargando agenda:", e);
       lastSyncOk = false;
-      /* E10: si falla, mostrar lo que haya en memoria + banner */
       showOfflineBanner('Sin conexión. Mostrando datos en caché.');
-      if(allEvents.length > 0){
-        renderSidebarFeed(filteredEvents);
-        actualizarTicker();
-      } else {
-        document.getElementById('stadium-feed-target').innerHTML='<div style="padding:20px;text-align:center;color:#ff3b30;"><i class="fas fa-exclamation-triangle"></i> Sin conexión. Reintentando...</div>';
-      }
+      if(allEvents.length > 0){ renderSidebarFeed(); actualizarTicker(); }
+      else { document.getElementById('stadium-feed-target').innerHTML='<div style="padding:20px;text-align:center;color:#ff3b30;"><i class="fas fa-exclamation-triangle"></i> Sin conexión. Reintentando...</div>'; }
     }
   }
-  function renderSidebarFeed(events){
-    const box=document.getElementById('stadium-feed-target');
-    if(!events||events.length===0){ box.innerHTML='<div style="padding:20px;opacity:.5;text-align:center;"><i class="fas fa-calendar-times" style="font-size:24px;margin-bottom:10px;"></i><br>No hay eventos disponibles ahora.</div>'; return; }
-    box.innerHTML=events.map((e)=>{
+
+  /* ============ FILTROS POR LIGA Y ESTADO ============ */
+  function actualizarFiltros(){
+    const box = document.getElementById('stadium-feed-target');
+    if(!box) return;
+    // Recolectar ligas únicas
+    const ligas = [...new Set(allEvents.map(e => (e.torneo||'').trim()).filter(Boolean))].sort();
+    let filtrosHTML = `
+      <div style="display:flex; gap:6px; margin-bottom:10px; flex-wrap:wrap;">
+        <select id="filtro-liga" onchange="aplicarFiltros()" style="flex:1; min-width:120px; background:#03070a; color:#fff; border:1px solid #1e293b; padding:6px 8px; border-radius:4px; font-size:11px; font-weight:600;">
+          <option value="TODAS">Todas las ligas</option>
+          ${ligas.map(l => `<option value="${escapeHTML(l)}">${escapeHTML(l)}</option>`).join('')}
+        </select>
+        <select id="filtro-estado" onchange="aplicarFiltros()" style="flex:1; min-width:120px; background:#03070a; color:#fff; border:1px solid #1e293b; padding:6px 8px; border-radius:4px; font-size:11px; font-weight:600;">
+          <option value="TODOS">Todos los estados</option>
+          <option value="EN VIVO">En Vivo</option>
+          <option value="PRÓXIMO">Próximos</option>
+          <option value="FINALIZADO">Finalizados</option>
+        </select>
+      </div>
+      <div id="lista-eventos"></div>
+    `;
+    // Insertar antes de la lista actual
+    box.innerHTML = filtrosHTML;
+    if(filtroLiga !== 'TODAS'){ const sel = document.getElementById('filtro-liga'); if(sel) sel.value = filtroLiga; }
+    if(filtroEstado !== 'TODOS'){ const sel = document.getElementById('filtro-estado'); if(sel) sel.value = filtroEstado; }
+  }
+  function aplicarFiltros(){
+    filtroLiga = document.getElementById('filtro-liga')?.value || 'TODAS';
+    filtroEstado = document.getElementById('filtro-estado')?.value || 'TODOS';
+    renderSidebarFeed();
+  }
+
+  function renderSidebarFeed(){
+    const lista = document.getElementById('lista-eventos') || document.getElementById('stadium-feed-target');
+    if(!lista) return;
+    let filtered = allEvents;
+    if(filtroLiga !== 'TODAS') filtered = filtered.filter(e => (e.torneo||'') === filtroLiga);
+    if(filtroEstado !== 'TODOS') filtered = filtered.filter(e => getDynamicStatus(e.eventDateObj, e.status) === filtroEstado);
+
+    if(filtered.length === 0){
+      lista.innerHTML = '<div style="padding:20px;opacity:.5;text-align:center;"><i class="fas fa-calendar-times" style="font-size:24px;margin-bottom:10px;"></i><br>No hay eventos con estos filtros.</div>';
+      return;
+    }
+    lista.innerHTML = filtered.map(e => {
       const realIndex = allEvents.indexOf(e);
-      const safeTitle=escapeHTML(e.summary||e.titulo);
-      const safeLeague=escapeHTML(e.leagueName||e.torneo||"FÚTBOL");
-      let safeTime='Por confirmar';
-      if(e.eventDateObj) safeTime=e.eventDateObj.toLocaleTimeString([], { hour:'2-digit', minute:'2-digit' });
-      const status=getDynamicStatus(e.eventDateObj, e.status);
-      const numOpciones=e.servidores?e.servidores.length:0;
+      const safeTitle = escapeHTML(e.summary||e.titulo);
+      const safeLeague = escapeHTML(e.leagueName||e.torneo||"FÚTBOL");
+      let safeTime = 'Por confirmar';
+      if(e.eventDateObj) safeTime = e.eventDateObj.toLocaleTimeString([], { hour:'2-digit', minute:'2-digit' });
+      const status = getDynamicStatus(e.eventDateObj, e.status);
+      const numOpciones = e.servidores ? e.servidores.length : 0;
       let bt, bs;
       if(status==='FINALIZADO'){ bt='FINALIZADO'; bs='background:rgba(139,163,181,0.2);color:#8ba3b5;border:1px solid rgba(139,163,181,0.4);'; }
       else if(status==='EN VIVO'){ bt='EN VIVO'; bs='background:rgba(255,59,48,0.2);color:#ff3b30;border:1px solid #ff3b30;'; }
       else { bt='PRÓXIMO'; bs='background:rgba(56,189,248,0.2);color:#38bdf8;border:1px solid #38bdf8;'; }
-      const op=status==='FINALIZADO'?'opacity:.65;':'';
+      const op = status==='FINALIZADO' ? 'opacity:.65;' : '';
       return `<div class="stadium-card" onclick="prepararPartido(${realIndex})" style="${op}">
         <div class="card-top"><span class="card-league">${safeLeague}</span><span class="card-live" style="${bs}">${bt}</span></div>
         <div class="card-title">${safeTitle}</div>
@@ -398,17 +451,42 @@
       </div>`;
     }).join('');
   }
-  function filterBySport(sport, element){
-    currentSport=sport;
-    if(element){ document.querySelectorAll('.sport-tab').forEach(t=>t.classList.remove('active')); element.classList.add('active'); }
-    filteredEvents=allEvents;
-    renderSidebarFeed(filteredEvents);
-  }
+
   function filtrarBusqueda(){
-    const input=normalizar(document.getElementById('search-input').value);
-    if(!input){ renderSidebarFeed(allEvents); return; }
-    renderSidebarFeed(allEvents.filter(e=>normalizar(e.summary).includes(input)||normalizar(e.torneo||"").includes(input)));
+    const input = normalizar(document.getElementById('search-input').value);
+    if(!input){ renderSidebarFeed(); return; }
+    // Aplicar búsqueda encima de los filtros actuales
+    const lista = document.getElementById('lista-eventos') || document.getElementById('stadium-feed-target');
+    let filtered = allEvents;
+    if(filtroLiga !== 'TODAS') filtered = filtered.filter(e => (e.torneo||'') === filtroLiga);
+    if(filtroEstado !== 'TODOS') filtered = filtered.filter(e => getDynamicStatus(e.eventDateObj, e.status) === filtroEstado);
+    filtered = filtered.filter(e => normalizar(e.summary).includes(input) || normalizar(e.torneo||"").includes(input));
+    // Re-render
+    if(filtered.length === 0){
+      lista.innerHTML = '<div style="padding:20px;opacity:.5;text-align:center;"><i class="fas fa-search" style="font-size:24px;margin-bottom:10px;"></i><br>Sin resultados.</div>';
+      return;
+    }
+    lista.innerHTML = filtered.map(e => {
+      const realIndex = allEvents.indexOf(e);
+      const safeTitle = escapeHTML(e.summary||e.titulo);
+      const safeLeague = escapeHTML(e.leagueName||e.torneo||"FÚTBOL");
+      let safeTime = 'Por confirmar';
+      if(e.eventDateObj) safeTime = e.eventDateObj.toLocaleTimeString([], { hour:'2-digit', minute:'2-digit' });
+      const status = getDynamicStatus(e.eventDateObj, e.status);
+      const numOpciones = e.servidores ? e.servidores.length : 0;
+      let bt, bs;
+      if(status==='FINALIZADO'){ bt='FINALIZADO'; bs='background:rgba(139,163,181,0.2);color:#8ba3b5;border:1px solid rgba(139,163,181,0.4);'; }
+      else if(status==='EN VIVO'){ bt='EN VIVO'; bs='background:rgba(255,59,48,0.2);color:#ff3b30;border:1px solid #ff3b30;'; }
+      else { bt='PRÓXIMO'; bs='background:rgba(56,189,248,0.2);color:#38bdf8;border:1px solid #38bdf8;'; }
+      const op = status==='FINALIZADO' ? 'opacity:.65;' : '';
+      return `<div class="stadium-card" onclick="prepararPartido(${realIndex})" style="${op}">
+        <div class="card-top"><span class="card-league">${safeLeague}</span><span class="card-live" style="${bs}">${bt}</span></div>
+        <div class="card-title">${safeTitle}</div>
+        <div class="card-bottom"><span><i class="fas fa-clock"></i> ${safeTime}</span><span><i class="fas fa-satellite-dish"></i> ${numOpciones} Opciones</span></div>
+      </div>`;
+    }).join('');
   }
+
   function prepararPartido(index){
     const partido=allEvents[index]; if(!partido) return;
     const panel=document.getElementById('alternative-servers-panel'); const list=document.getElementById('alt-servers-list');
@@ -514,7 +592,6 @@
     if(t){ t.style.animation = 'toastSlideOut 0.3s ease'; setTimeout(() => t.remove(), 300); }
   }
 
-  /* ============ RETRY MANUAL ============ */
   async function manualRetry(){
     if(retryInProgress) return;
     retryInProgress = true;
@@ -533,7 +610,6 @@
     }
   }
 
-  /* ============ LISTENERS ============ */
   window.addEventListener('offline', () => showOfflineBanner('Sin conexión. Mostrando datos en caché.'));
   window.addEventListener('online', () => { hideOfflineBanner(); manualRetry(); });
 
@@ -543,7 +619,6 @@
     iniciarReloj();
     cargarAgenda();
     setInterval(checkUpcomingEvents, 60000);
-    /* re-intento periódico cada 60s si el último sync falló */
     setInterval(() => { if(!lastSyncOk && navigator.onLine) cargarAgenda(); }, 60000);
 
     (function handleDeepLink(){
