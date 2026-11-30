@@ -3,7 +3,7 @@
 import asyncio, base64, json, logging, os, re, sys, unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import List, Dict, Tuple, Optional
+from typing import List, Dict, Tuple, Optional, Set
 from bs4 import BeautifulSoup
 from playwright.async_api import async_playwright
 
@@ -34,14 +34,63 @@ sh = logging.StreamHandler()
 sh.setFormatter(logging.Formatter("%(asctime)s [%(levelname)s] %(message)s"))
 LOG.addHandler(sh)
 
+STOPWORDS_TITULO = {
+    "FC", "CF", "SC", "AC", "CD", "CA", "SD", "UD", "RC", "RCD", "AS", "SS", "US",
+    "CLUB", "DEPORTIVO", "ATLETICO", "SPORTING", "REAL", "UNITED", "CITY",
+    "EN", "VIVO", "DIRECTO", "LIVE", "HD", "STREAM", "TRANSMISION", "FECHA", "JORNADA"
+}
+
 def normalizar(texto: str) -> str:
     if not texto: return ""
     return unicodedata.normalize("NFKD", texto).encode("ASCII", "ignore").decode("utf-8").upper().strip()
 
-def clave_dedup(titulo: str, hora: str) -> str:
-    t = re.sub(r"[\-–—_,\.\|]+", " ", normalizar(titulo))
+def _extraer_dia_evento(evento: Dict) -> str:
+    fc = (evento.get("fecha_completa") or "").strip()
+    m = re.match(r"^(\d{4}-\d{2}-\d{2})", fc)
+    if m:
+        return m.group(1)
+    return datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+def _titulo_canonico(titulo: str) -> str:
+    """
+    Genera una huella canónica del título independiente del orden 'A vs B' o 'B vs A',
+    signos de puntuación o ruido extra.
+    """
+    t = normalizar(titulo)
+    t = re.sub(r"\([^)]*\)|\[[^\]]*\]", " ", t)
+    t = re.sub(r"[\-_,\.\|:/]+", " ", t)
     t = re.sub(r"\s+", " ", t).strip()
-    return f"{t}__{(hora or '00:00').zfill(5)}"
+
+    # Si es un duelo "Equipo A vs Equipo B" (o v / v.), ordenar participantes canónicamente
+    partes_vs = re.split(r"\b(?:VS\.?|V\.?|CONTRA)\b", t)
+    if len(partes_vs) == 2:
+        p1 = re.sub(r"\s+", " ", partes_vs[0]).strip()
+        p2 = re.sub(r"\s+", " ", partes_vs[1]).strip()
+        if p1 and p2:
+            lado_a, lado_b = sorted([p1, p2])
+            return f"{lado_a} VS {lado_b}"
+
+    return t
+
+def _tokens_significativos(titulo: str) -> Set[str]:
+    t = _titulo_canonico(titulo)
+    tokens = {tok for tok in re.findall(r"[A-Z0-9]+", t) if len(tok) >= 2 and tok not in STOPWORDS_TITULO and tok != "VS"}
+    return tokens
+
+def clave_dedup(titulo: str, hora: str = "", fecha_completa: str = "") -> str:
+    """
+    Clave canónica basada en título normalizado + día del evento.
+    Ignora variaciones de hora entre espejos con distintos husos horarios.
+    """
+    t_can = _titulo_canonico(titulo)
+    dia = ""
+    if fecha_completa:
+        m = re.match(r"^(\d{4}-\d{2}-\d{2})", str(fecha_completa).strip())
+        if m:
+            dia = m.group(1)
+    if not dia:
+        dia = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    return f"{t_can}__{dia}"
 
 # ============================================================
 # KEYWORDS POR DEPORTE
@@ -80,6 +129,32 @@ def extraer_stream_id(full_url: str) -> str:
         return full_url.split("/")[-1].split("?")[0].lower()
     except Exception:
         return ""
+
+def _fusionar_servidores(destino: List[Dict], nuevos: List[Dict]) -> None:
+    """
+    Agrega servidores evitando duplicados por URL exacta y por stream_id (canal)
+    para no repetir el mismo canal desde espejos distintos.
+    """
+    urls_vistas = {s.get("url", "").strip() for s in destino if s.get("url")}
+    ids_vistos = {extraer_stream_id(s.get("url", "")) for s in destino if extraer_stream_id(s.get("url", ""))}
+
+    for srv in nuevos:
+        url = (srv.get("url") or "").strip()
+        if not url or url in urls_vistas:
+            continue
+        sid = extraer_stream_id(url)
+        # Si ya existe ese mismo canal (stream_id) con el mismo tipo (normal vs onboard), no duplicar
+        tipo_srv = srv.get("tipo", "normal")
+        ya_tiene_canal = any(
+            extraer_stream_id(existing.get("url", "")) == sid and existing.get("tipo", "normal") == tipo_srv
+            for existing in destino
+        ) if sid else False
+
+        if not ya_tiene_canal:
+            urls_vistas.add(url)
+            if sid:
+                ids_vistos.add(sid)
+            destino.append(dict(srv))
 
 async def _scrape_url(url: str) -> List[Dict]:
     eventos: List[Dict] = []
@@ -291,46 +366,103 @@ async def obtener_eventos() -> List[Dict]:
             LOG.error(f"Fallo total en {url}: {e}")
     return todos_los_eventos
 
+def _prioridad_status(status: str) -> int:
+    s = (status or "").upper()
+    if s == "EN VIVO":
+        return 3
+    if s == "PRONTO":
+        return 2
+    return 1
+
+def _fusionar_evento(base: Dict, nuevo: Dict) -> None:
+    """
+    Combina dos registros del mismo evento preservando los mejores metadatos
+    y uniendo los servidores sin duplicar canales.
+    """
+    _fusionar_servidores(base["servidores"], nuevo.get("servidores", []))
+
+    if _prioridad_status(nuevo.get("status", "")) > _prioridad_status(base.get("status", "")):
+        base["status"] = nuevo["status"]
+
+    # Preferir el torneo más específico si uno es genérico ("DEPORTE")
+    torneo_base = normalizar(base.get("torneo", ""))
+    torneo_nuevo = normalizar(nuevo.get("torneo", ""))
+    if (not torneo_base or torneo_base == "DEPORTE") and torneo_nuevo and torneo_nuevo != "DEPORTE":
+        base["torneo"] = nuevo["torneo"]
+
+    # Preferir sport_hint si el base no tenía
+    if not base.get("sport_hint") and nuevo.get("sport_hint"):
+        base["sport_hint"] = nuevo["sport_hint"]
+
+    # Preferir fecha_completa válida si el base carecía de ella
+    if not base.get("fecha_completa") and nuevo.get("fecha_completa"):
+        base["fecha_completa"] = nuevo["fecha_completa"]
+        if nuevo.get("hora") and nuevo["hora"] != "00:00":
+            base["hora"] = nuevo["hora"]
+
 def deduplicar_eventos(eventos: List[Dict]) -> List[Dict]:
-    dedup: Dict[str, Dict] = {}
+    """
+    Deduplicación global multinivel para cualquier deporte/blog:
+    1. Coincidencia canónica de título + día (independiente de orden A vs B o diferencias de hora entre espejos).
+    2. Coincidencia de mismo día + mismo stream_id + alta similitud de equipos/tokens (para nombres abreviados).
+    """
+    dedup_por_clave: Dict[str, Dict] = {}
+
     for e in eventos:
-        clave = clave_dedup(e["titulo"], e["hora"])
-        if clave not in dedup:
-            dedup[clave] = e
+        evento_copia = dict(e)
+        evento_copia["servidores"] = []
+        _fusionar_servidores(evento_copia["servidores"], e.get("servidores", []))
+
+        clave = clave_dedup(
+            evento_copia.get("titulo", ""),
+            evento_copia.get("hora", ""),
+            evento_copia.get("fecha_completa", "")
+        )
+
+        # Paso 1: Coincidencia directa por clave canónica + día
+        if clave in dedup_por_clave:
+            _fusionar_evento(dedup_por_clave[clave], evento_copia)
+            continue
+
+        # Paso 2: Coincidencia difusa el mismo día si comparten canal (stream_id) y tokens del título
+        dia_nuevo = _extraer_dia_evento(evento_copia)
+        tokens_nuevos = _tokens_significativos(evento_copia.get("titulo", ""))
+        ids_nuevos = {extraer_stream_id(s.get("url", "")) for s in evento_copia["servidores"] if extraer_stream_id(s.get("url", ""))}
+
+        clave_coincidente = None
+        if tokens_nuevos and ids_nuevos:
+            for k_existente, ev_existente in dedup_por_clave.items():
+                if _extraer_dia_evento(ev_existente) != dia_nuevo:
+                    continue
+                ids_existentes = {extraer_stream_id(s.get("url", "")) for s in ev_existente.get("servidores", []) if extraer_stream_id(s.get("url", ""))}
+                if not (ids_nuevos & ids_existentes):
+                    continue
+                tokens_existentes = _tokens_significativos(ev_existente.get("titulo", ""))
+                if not tokens_existentes:
+                    continue
+                interseccion = len(tokens_nuevos & tokens_existentes)
+                union = len(tokens_nuevos | tokens_existentes)
+                similitud = interseccion / union if union else 0.0
+                if similitud >= 0.65:
+                    clave_coincidente = k_existente
+                    break
+
+        if clave_coincidente:
+            _fusionar_evento(dedup_por_clave[clave_coincidente], evento_copia)
         else:
-            urls_vistas = {s["url"] for s in dedup[clave]["servidores"]}
-            for srv in e["servidores"]:
-                if srv["url"] not in urls_vistas:
-                    dedup[clave]["servidores"].append(srv)
-            if e["status"] == "EN VIVO":
-                dedup[clave]["status"] = "EN VIVO"
-            elif e["status"] == "PRONTO" and dedup[clave]["status"] == "FINALIZADO":
-                dedup[clave]["status"] = "PRONTO"
-    return list(dedup.values())
+            dedup_por_clave[clave] = evento_copia
+
+    return list(dedup_por_clave.values())
 
 # ============================================================
 # AGRUPAR ON BOARD
 # ============================================================
 def _extraer_base_onboard(titulo: str) -> str:
-    """
-    Extrae el título base quitando el sufijo On Board y el nombre del piloto/canal.
-    Ejemplos:
-      "Qatar GP FP1 - On Board Verstappen" -> "Qatar GP FP1"
-      "Qatar GP FP1 OnBoard #1" -> "Qatar GP FP1"
-      "Qatar GP FP1 | On Board" -> "Qatar GP FP1"
-    """
     partes = ONBOARD_RE.split(titulo, maxsplit=1)
     base = partes[0].strip(" -|·:→").strip()
     return base
 
 def agrupar_onboard(eventos: List[Dict]) -> List[Dict]:
-    """
-    Agrupa eventos On Board dentro de su evento base.
-    - Los servidores On Board se añaden al evento base con tipo='onboard'.
-    - Si NO hay evento base, el On Board se deja como evento independiente
-      (con subdeporte='ONBOARD') para no perder la señal.
-    """
-    # 1. Separar base vs onboard
     bases = []
     onboards = []
     for e in eventos:
@@ -342,7 +474,6 @@ def agrupar_onboard(eventos: List[Dict]) -> List[Dict]:
     if not onboards:
         return eventos
 
-    # 2. Para cada On Board, buscar base (mismo título normalizado + hora ±30min)
     for ob in onboards:
         base_titulo = _extraer_base_onboard(ob["titulo"])
         base_norm = normalizar(base_titulo).replace(" ", "")
@@ -369,11 +500,10 @@ def agrupar_onboard(eventos: List[Dict]) -> List[Dict]:
                     break
 
         if encontrado:
-            # Extraer el sufijo del On Board (nombre del piloto/canal si lo hay)
-            suffix = ob["titulo"][ob["titulo"].find(ob["titulo"].split("On Board")[0] if "On Board" in ob["titulo"] else ob["titulo"]):] if "On Board" in ob["titulo"] else ""
             sufijo_limpio = ONBOARD_RE.split(ob["titulo"], maxsplit=1)
             sufijo_limpio = sufijo_limpio[1].strip(" -|·:→").strip() if len(sufijo_limpio) > 1 else ""
 
+            servidores_ob = []
             for srv in ob["servidores"]:
                 srv_copia = dict(srv)
                 srv_copia["tipo"] = "onboard"
@@ -381,10 +511,9 @@ def agrupar_onboard(eventos: List[Dict]) -> List[Dict]:
                     srv_copia["nombre"] = f"OnBoard {sufijo_limpio} - {srv['nombre']}"
                 else:
                     srv_copia["nombre"] = f"OnBoard - {srv['nombre']}"
-                encontrado["servidores"].append(srv_copia)
-            # (no añadimos el evento ob a `eventos`, ya está fusionado)
+                servidores_ob.append(srv_copia)
+            _fusionar_servidores(encontrado["servidores"], servidores_ob)
         else:
-            # Sin base: dejarlo como evento independiente
             ob["subdeporte"] = "ONBOARD"
             ob["torneo"] = f"OnBoard · {ob.get('torneo','')}"
             bases.append(ob)
@@ -416,7 +545,6 @@ def clasificar_evento(titulo: str, torneo: str, sport_hint: str) -> Tuple[str, s
     if hint_upper == "FUTBOL":      return "futbol", torneo, "FUTBOL"
 
     if re.search(r"\bF1\b", torneo_upper) or re.search(r"\bF1\b", t) or any(k in t or k in torneo_upper for k in F1_KEYWORDS):
-        # Distinguir F2 / MOTOGP / MOTOR_OTROS dentro de F1
         if re.search(r"\bF2\b", t) or "FORMULA 2" in t: return "f1", torneo, "F2"
         if "MOTOGP" in t or "MOTO GP" in t or "MOTO2" in t or "MOTO3" in t: return "f1", torneo, "MOTOGP"
         if "INDYCAR" in t or "FORMULA E" in t or "WRC" in t: return "f1", torneo, "MOTOR_OTROS"
@@ -463,8 +591,6 @@ def clasificar_eventos(eventos: List[Dict]) -> Dict[str, List[Dict]]:
         e["torneo"] = torneo_final
         e["deporte"] = deporte.upper()
         e["subdeporte"] = subdeporte
-        # ESPN Knockout: si el título menciona ESPN Knockout pero el deporte es UFC/Boxeo,
-        # priorizamos el deporte (UFC/BOXEO) como subdeporte.
         e.pop("sport_hint", None)
         clasificados[deporte].append(e)
     return clasificados
@@ -476,6 +602,15 @@ def _ts(fecha_iso: str) -> float:
     except Exception:
         return 0
 
+def _ordenar_y_reindexar(lista: List[Dict]) -> List[Dict]:
+    lista.sort(key=lambda x: _ts(x.get("fecha_completa") or ""))
+    resultado = []
+    for idx, item in enumerate(lista):
+        ev = dict(item)
+        ev["id"] = f"evt_{idx}"
+        resultado.append(ev)
+    return resultado
+
 def generar_agenda_all(clasificados: Dict[str, List[Dict]], ahora_iso: str) -> str:
     todos = []
     for deporte, lista in clasificados.items():
@@ -483,7 +618,7 @@ def generar_agenda_all(clasificados: Dict[str, List[Dict]], ahora_iso: str) -> s
             ev = dict(e)
             ev["deporte_upper"] = deporte.upper()
             todos.append(ev)
-    todos.sort(key=lambda x: _ts(x.get("fecha_completa") or ""))
+    todos = _ordenar_y_reindexar(todos)
     payload = {"fecha_actualizacion": ahora_iso, "total": len(todos), "eventos": todos}
     return json.dumps(payload, ensure_ascii=False, indent=2)
 
@@ -493,14 +628,18 @@ async def main():
         LOG.error("❌ No se extrajeron eventos válidos.")
         return 1
 
+    LOG.info(f"Eventos crudos extraídos: {len(eventos_crudos)}")
     eventos = deduplicar_eventos(eventos_crudos)
-    LOG.info(f"Después de dedup: {len(eventos)} eventos")
+    LOG.info(f"Después de dedup global: {len(eventos)} eventos únicos")
 
     eventos = agrupar_onboard(eventos)
     LOG.info(f"Después de agrupar OnBoard: {len(eventos)} eventos")
 
     clasificados = clasificar_eventos(eventos)
     ahora = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    for deporte in clasificados:
+        clasificados[deporte] = _ordenar_y_reindexar(clasificados[deporte])
 
     LOG.info(f"Clasificación → Fútbol={len(clasificados['futbol'])} NBA={len(clasificados['nba'])} F1={len(clasificados['f1'])} OTROS={len(clasificados['otros'])}")
 
