@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
   <meta charset='UTF-8'/>
-  <meta content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no' name='viewport'/>
+  <meta content='width=device-width, initial-scale=1.0' name='viewport'/>
   <title>UNREALMAT PRO+ | FÚTBOL EN VIVO</title>
   <link href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css' rel='stylesheet'/>
   <link href='https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800;900&family=Inter:wght@400;500;600;700&display=swap' rel='stylesheet'/>
@@ -36,7 +36,7 @@
     .stadium-monitor { background: #000; overflow: hidden; position: relative; border: 2px solid rgba(255,255,255,0.03); display: flex; align-items: center; justify-content: center; min-height: 0; }
     .stadium-monitor.focus-pitch { border-color: var(--cyan); box-shadow: inset 0 0 20px rgba(56, 189, 248, 0.1); }
     .monitor-tag { position: absolute; top: 10px; left: 10px; background: rgba(3, 7, 10, 0.85); padding: 4px 10px; border-radius: 4px; font-size: 10px; font-weight: 700; color: #fff; border-left: 3px solid var(--cyan); z-index: 10; cursor: pointer; }
-    .stadium-core { width: 100%; height: 100%; background: #000; display: flex; align-items: center; justify-content: center; flex-direction: column; color: #555; }
+    .stadium-core { width: 100%; height: 100%; background: #020405; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 8px; color: var(--text-soft); padding: 16px; }
     .mute-badge { position: absolute; top: 40px; right: 8px; background: rgba(56,189,248,0.92); color: #000; padding: 5px 10px; border-radius: 4px; font-size: 10px; font-weight: 800; z-index: 50; display: none; align-items: center; gap: 5px; cursor: pointer; border: 1px solid rgba(255,255,255,0.3); }
     .mute-badge.visible { display: flex; }
     .mute-badge:hover { background: #7dd3fc; }
@@ -46,11 +46,9 @@
     .alt-btn { background: #0f172a; color: #cbd5e1; border: 1px solid #334155; padding: 5px 10px; border-radius: 4px; cursor: pointer; font-size: 11px; font-weight: 700; transition: 0.2s; display: flex; align-items: center; gap: 6px; }
     .alt-btn:hover { background: var(--cyan); color: black; border-color: var(--cyan); }
     .stadium-sidebar { background: var(--bg-panel); border-left: 1px solid #1e293b; display: flex; flex-direction: column; height: 100%; min-height: 0; overflow: hidden; }
-    .sport-tabs { display: flex; background: #03070a; border-bottom: 1px solid #1e293b; flex-shrink: 0; }
-    .sport-tab { flex: 1; padding: 12px 5px; background: transparent; border: none; color: var(--text-soft); font-weight: 700; font-size: 11px; text-align: center; text-transform: uppercase; cursor: pointer; border-bottom: 2px solid transparent; transition: 0.2s; display: flex; align-items: center; justify-content: center; gap: 6px; }
-    .sport-tab.active { color: var(--cyan); border-bottom-color: var(--cyan); background: rgba(56, 189, 248, 0.05); }
     .tab-navigation { display: flex; background: #03070a; border-bottom: 1px solid #1e293b; flex-shrink: 0; }
-    .tab-link { flex: 1; padding: 10px 12px; background: transparent; border: none; color: var(--cyan); border-bottom: 2px solid var(--cyan); font-weight: 800; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .tab-link { flex: 1; padding: 11px 12px; background: transparent; border: none; color: var(--text-soft); font-weight: 800; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .tab-link.active-tab { color: var(--cyan); border-bottom: 2px solid var(--cyan); background: rgba(56, 189, 248, 0.05); }
     .search-container { padding: 10px 12px; background: var(--bg-panel); border-bottom: 1px solid #1e293b; position: relative; flex-shrink: 0; }
     .search-input { width: 100%; background: #03070a; border: 1px solid #1e293b; color: #fff; padding: 9px 10px 9px 32px; border-radius: 6px; font-family: 'Inter', sans-serif; font-size: 12px; outline: none; transition: 0.2s; }
     .search-input:focus { border-color: var(--cyan); box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.1); }
@@ -184,7 +182,7 @@
   const MAX_VISIBLE_TOASTS = 3;
   const DEFAULT_TZ_OFFSET = '-05:00';
   const notifiedEventKeys = new Map();
-  const _notificationData = {};
+  const notificationUrlById = new Map();
   let isExpandingGrid = false;
   let lastSyncOk = true;
   let retryInProgress = false;
@@ -192,11 +190,11 @@
   let filtroEstado = 'TODOS';
 
   /* ============================================================
-     DURACIONES POR DEPORTE (ms)
+     DURACIÓN DE PARTIDOS DE FÚTBOL (ms)
      ============================================================ */
   const HOUR_MS = 60 * 60 * 1000;
-  const DURACION_MS = { FUTBOL: 2*HOUR_MS, NBA: 2.5*HOUR_MS, F1: 1.5*HOUR_MS, NFL: 3*HOUR_MS, NHL: 3*HOUR_MS, MLB: 3*HOUR_MS, TENIS: 3*HOUR_MS, UFC: 6*HOUR_MS, MMA: 6*HOUR_MS, BOXEO: 6*HOUR_MS, WRESTLING: 6*HOUR_MS, OTROS: 3*HOUR_MS };
-  function getDuracionMs(sportKey){ return DURACION_MS[sportKey] || DURACION_MS.OTROS; }
+  const DURACION_MS = { FUTBOL: 2 * HOUR_MS, DEFAULT: 2 * HOUR_MS };
+  function getDuracionMs(sportKey){ return DURACION_MS[sportKey] || DURACION_MS.DEFAULT; }
 
   /* ============ BANNER OFFLINE Y CACHÉ REAL ============ */
   function ensureOfflineBanner(){
@@ -303,7 +301,15 @@
     }
   }
 
-  function recargarBlog(btn){ btn.classList.add('spinning'); setTimeout(()=>location.reload(),500); }
+  async function recargarBlog(btn){
+    if(!btn || btn.classList.contains('spinning')) return;
+    btn.classList.add('spinning');
+    try{
+      await cargarAgenda();
+    } finally {
+      setTimeout(() => btn.classList.remove('spinning'), 400);
+    }
+  }
   function escapeHTML(str){ if(!str) return ''; return String(str).replace(/[&<>'"]/g, t=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[t])); }
   function jsonAttr(s){ return escapeHTML(JSON.stringify(s==null?'':s)); }
   function normalizar(t){ return (t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase(); }
@@ -334,12 +340,10 @@
 
     if(e.fecha_completa){
       const raw = String(e.fecha_completa).trim();
-      // Si ya trae zona horaria explícita (Z o +HH:MM / -HH:MM), respetar tal cual
       if(/(Z|[+-]\d{2}:?\d{2})$/i.test(raw)){
         const dExplicit = new Date(raw.replace(' ', 'T'));
         if(!isNaN(dExplicit.getTime())) return dExplicit;
       }
-      // Formato YYYY-MM-DD HH:MM o YYYY-MM-DDTHH:MM(:SS) sin offset
       if(/^\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}(:\d{2})?$/.test(raw)){
         const normalizedIso = raw.includes('T') ? raw : raw.replace(' ', 'T');
         const withSec = normalizedIso.length === 16 ? normalizedIso + ':00' : normalizedIso;
@@ -358,7 +362,6 @@
         const mm = parts[1].padStart(2, '0');
         const ss = (parts[2] || '00').padStart(2, '0');
 
-        // Obtener fecha actual en el huso horario de referencia
         const now = new Date();
         let refMs = now.getTime();
         if(offset !== 'Z'){
@@ -391,7 +394,7 @@
 
   function createSlotElement(i){
     const div=document.createElement('div'); div.className='stadium-monitor'+(i===0?' focus-pitch':''); div.id='stadium-slot-'+i; div.onclick=()=>focusSlot(i);
-    div.innerHTML=`<div class="monitor-tag" onclick="event.stopPropagation(); focusSlot(${i})"><i class="fas fa-play-circle"></i> PANTALLA 0${i+1}</div><div id="stadium-core-${i}" class="stadium-core"><i class="fas fa-tv" style="font-size:40px; margin-bottom:10px;"></i><span style="font-size:12px; font-weight:600; text-align:center; padding:0 10px;">Selecciona un partido</span></div><div class="mute-badge" id="mute-badge-${i}" onclick="event.stopPropagation(); focusSlot(${i})"><i class="fas fa-volume-mute"></i> Activar audio</div>`;
+    div.innerHTML=`<div class="monitor-tag" onclick="event.stopPropagation(); focusSlot(${i})"><i class="fas fa-play-circle"></i> PANTALLA 0${i+1}</div><div id="stadium-core-${i}" class="stadium-core"><i class="fas fa-tv" style="font-size:40px;"></i><span style="font-size:12px; font-weight:600; text-align:center;">Selecciona un partido</span></div><div class="mute-badge" id="mute-badge-${i}" onclick="event.stopPropagation(); focusSlot(${i})"><i class="fas fa-volume-mute"></i> Activar audio</div>`;
     return div;
   }
   function buildStadiumGrid(slots, button){
@@ -693,7 +696,9 @@
     const container = document.getElementById('um-toast-container');
     if(!container) return;
     while(container.children.length >= MAX_VISIBLE_TOASTS){
-      container.firstElementChild.remove();
+      const oldest = container.firstElementChild;
+      if(oldest && oldest.id) notificationUrlById.delete(oldest.id);
+      oldest.remove();
     }
     const id = 'toast-sys-' + Date.now() + '-' + Math.random().toString(36).substr(2, 5);
     const toast = document.createElement('div');
@@ -739,22 +744,22 @@
     const container = document.getElementById('um-toast-container');
     if(!container) return;
     while(container.children.length >= MAX_VISIBLE_TOASTS){
-      container.firstElementChild.remove();
+      const oldest = container.firstElementChild;
+      if(oldest && oldest.id) notificationUrlById.delete(oldest.id);
+      oldest.remove();
     }
     const now = Date.now();
     const startsIn = e.eventDateObj.getTime() - now;
     const isLive = startsIn <= 0;
     const timeLabel = isLive ? 'EN VIVO ahora' : (startsIn < 60000 ? 'Comienza en menos de 1 min' : `Comienza en ${Math.ceil(startsIn/60000)} min`);
-    const sportIcon = '⚽';
-    const sportName = 'Fútbol';
     const id = 'toast-' + Date.now() + '-' + Math.random().toString(36).substr(2, 5);
-    _notificationData[id] = { url: e.servidores[0].url };
+    notificationUrlById.set(id, e.servidores[0].url);
     const title = e.titulo || e.summary || 'Evento';
     const torneo = e.torneo || e.leagueName || '';
     const toast = document.createElement('div');
     toast.className = 'um-toast'; toast.id = id;
     toast.innerHTML = `
-      <div class="um-toast-header"><span class="um-toast-icon">${sportIcon}</span><span>${sportName}${torneo ? ' · ' + escapeHTML(torneo) : ''}</span></div>
+      <div class="um-toast-header"><span class="um-toast-icon">⚽</span><span>Fútbol${torneo ? ' · ' + escapeHTML(torneo) : ''}</span></div>
       <div class="um-toast-title">${escapeHTML(title)}</div>
       <div class="um-toast-meta">${timeLabel}</div>
       <div class="um-toast-actions">
@@ -765,15 +770,14 @@
     setTimeout(() => { dismissNotification(id); }, 25000);
   }
   function openFromNotification(toastId){
-    const data = _notificationData[toastId];
-    if(data && data.url) openInNewSlot(data.url);
+    const url = notificationUrlById.get(toastId);
+    if(url) openInNewSlot(url);
     dismissNotification(toastId);
-    delete _notificationData[toastId];
   }
   function dismissNotification(toastId){
+    notificationUrlById.delete(toastId);
     const t = document.getElementById(toastId);
     if(t){ t.style.animation = 'toastSlideOut 0.3s ease'; setTimeout(() => t.remove(), 300); }
-    delete _notificationData[toastId];
   }
 
   async function manualRetry(){
