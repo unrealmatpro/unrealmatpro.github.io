@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-11-30T13:07:06Z",
-  "total": 10,
+  "fecha_actualizacion": "2026-11-30T14:24:52Z",
+  "total": 5,
   "eventos": [
     {
-      "id": "evt_15",
+      "id": "evt_0",
       "titulo": "Toros de Sincelejo vs Leones de Barranquilla",
-      "hora": "18:00",
+      "hora": "19:00",
       "fecha_completa": "2026-11-30T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -20,9 +20,9 @@
       "subdeporte": "MLB"
     },
     {
-      "id": "evt_18",
+      "id": "evt_1",
       "titulo": "Pittsburgh Penguins vs Columbus Blue Jackets",
-      "hora": "18:00",
+      "hora": "19:00",
       "fecha_completa": "2026-11-30T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -37,9 +37,9 @@
       "subdeporte": "NHL"
     },
     {
-      "id": "evt_21",
+      "id": "evt_2",
       "titulo": "Toronto Maple Leafs vs Philadelphia Flyers",
-      "hora": "18:30",
+      "hora": "19:30",
       "fecha_completa": "2026-11-30T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -54,9 +54,9 @@
       "subdeporte": "NHL"
     },
     {
-      "id": "evt_25",
+      "id": "evt_3",
       "titulo": "Tampa Bay Buccaneers vs Carolina Panthers",
-      "hora": "19:15",
+      "hora": "20:15",
       "fecha_completa": "2026-11-30T20:15:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -71,94 +71,9 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_26",
+      "id": "evt_4",
       "titulo": "Utah Mammoth vs Montreal Canadiens",
-      "hora": "20:30",
-      "fecha_completa": "2026-11-30T21:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney8"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_15",
-      "titulo": "Toros de Sincelejo vs Leones de Barranquilla",
-      "hora": "00:00",
-      "fecha_completa": "2026-11-30T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "Liga Colombia",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "MLB"
-    },
-    {
-      "id": "evt_18",
-      "titulo": "Pittsburgh Penguins vs Columbus Blue Jackets",
-      "hora": "00:00",
-      "fecha_completa": "2026-11-30T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney5"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_21",
-      "titulo": "Toronto Maple Leafs vs Philadelphia Flyers",
-      "hora": "00:30",
-      "fecha_completa": "2026-11-30T19:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney6"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_25",
-      "titulo": "Tampa Bay Buccaneers vs Carolina Panthers",
-      "hora": "01:15",
-      "fecha_completa": "2026-11-30T20:15:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_26",
-      "titulo": "Utah Mammoth vs Montreal Canadiens",
-      "hora": "02:30",
+      "hora": "21:30",
       "fecha_completa": "2026-11-30T21:30:00-05:00",
       "status": "PRONTO",
       "servidores": [

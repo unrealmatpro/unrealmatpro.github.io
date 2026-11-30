@@ -1,29 +1,11 @@
 {
-  "fecha_actualizacion": "2026-11-30T13:07:06Z",
-  "total": 56,
+  "fecha_actualizacion": "2026-11-30T14:24:52Z",
+  "total": 28,
   "eventos": [
     {
       "id": "evt_0",
       "titulo": "Croacia vs Uruguay",
-      "hora": "06:30",
-      "fecha_completa": "2026-11-30T07:30:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DSports",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports"
-        }
-      ],
-      "torneo": "Mundial Sub-17",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_0",
-      "titulo": "Croacia vs Uruguay",
-      "hora": "12:30",
+      "hora": "07:30",
       "fecha_completa": "2026-11-30T07:30:00-05:00",
       "status": "EN VIVO",
       "servidores": [
@@ -41,25 +23,7 @@
     {
       "id": "evt_1",
       "titulo": "Brasil vs Mozambique",
-      "hora": "07:00",
-      "fecha_completa": "2026-11-30T08:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
-        }
-      ],
-      "torneo": "Mundial Sub-17",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_1",
-      "titulo": "Brasil vs Mozambique",
-      "hora": "13:00",
+      "hora": "08:00",
       "fecha_completa": "2026-11-30T08:00:00-05:00",
       "status": "EN VIVO",
       "servidores": [
@@ -77,116 +41,46 @@
     {
       "id": "evt_2",
       "titulo": "México vs Argentina",
-      "hora": "09:00",
-      "fecha_completa": "2026-11-30T10:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports Plus",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
-        },
-        {
-          "nombre": "TyC Sports",
-          "url": "https://streamxhd1.com/live1.php?stream=tycsports"
-        },
-        {
-          "nombre": "TUDN MX",
-          "url": "https://streamxhd1.com/live1.php?stream=tudnmx"
-        },
-        {
-          "nombre": "Canal 9 MX",
-          "url": "https://streamxhd1.com/live1.php?stream=canal9mx"
-        }
-      ],
-      "torneo": "Mundial Sub-17",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_2",
-      "titulo": "México vs Argentina",
-      "hora": "15:00",
-      "fecha_completa": "2026-11-30T10:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports Plus",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
-        },
-        {
-          "nombre": "TyC Sports",
-          "url": "https://streamxhd1.com/live1.php?stream=tycsports"
-        },
-        {
-          "nombre": "TUDN MX",
-          "url": "https://streamxhd1.com/live1.php?stream=tudnmx"
-        },
-        {
-          "nombre": "Canal 9 MX",
-          "url": "https://streamxhd1.com/live1.php?stream=canal9mx"
-        }
-      ],
-      "torneo": "Mundial Sub-17",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_3",
-      "titulo": "Chile vs Marruecos",
-      "hora": "09:30",
-      "fecha_completa": "2026-11-30T10:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
-        }
-      ],
-      "torneo": "Mundial Sub-17",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_3",
-      "titulo": "Chile vs Marruecos",
-      "hora": "15:30",
-      "fecha_completa": "2026-11-30T10:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
-        }
-      ],
-      "torneo": "Mundial Sub-17",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_4",
-      "titulo": "Göztepe vs Trabzonspor",
       "hora": "10:00",
-      "fecha_completa": "2026-11-30T11:00:00-05:00",
+      "fecha_completa": "2026-11-30T10:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+          "nombre": "DSports Plus",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
         },
         {
-          "nombre": "FOX Sports 2 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=fox2ar"
+          "nombre": "TyC Sports",
+          "url": "https://streamxhd1.com/live1.php?stream=tycsports"
+        },
+        {
+          "nombre": "TUDN MX",
+          "url": "https://streamxhd1.com/live1.php?stream=tudnmx"
+        },
+        {
+          "nombre": "Canal 9 MX",
+          "url": "https://streamxhd1.com/live1.php?stream=canal9mx"
         }
       ],
-      "torneo": "Super Lig",
+      "torneo": "Mundial Sub-17",
+      "source": "json",
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL",
+      "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "evt_3",
+      "titulo": "Chile vs Marruecos",
+      "hora": "10:30",
+      "fecha_completa": "2026-11-30T10:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSports 2",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
+        }
+      ],
+      "torneo": "Mundial Sub-17",
       "source": "json",
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
@@ -195,7 +89,7 @@
     {
       "id": "evt_4",
       "titulo": "Göztepe vs Trabzonspor",
-      "hora": "16:00",
+      "hora": "11:00",
       "fecha_completa": "2026-11-30T11:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -217,37 +111,7 @@
     {
       "id": "evt_5",
       "titulo": "Lecce vs Atalanta",
-      "hora": "11:30",
-      "fecha_completa": "2026-11-30T12:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney1"
-        },
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        },
-        {
-          "nombre": "ESPN 2 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
-        },
-        {
-          "nombre": "Universo",
-          "url": "https://streamxhd1.com/live1.php?stream=universo"
-        }
-      ],
-      "torneo": "Serie A",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_5",
-      "titulo": "Lecce vs Atalanta",
-      "hora": "17:30",
+      "hora": "12:30",
       "fecha_completa": "2026-11-30T12:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -277,7 +141,7 @@
     {
       "id": "evt_6",
       "titulo": "Beşiktaş vs Galatasaray",
-      "hora": "12:00",
+      "hora": "13:00",
       "fecha_completa": "2026-11-30T13:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -295,43 +159,7 @@
     {
       "id": "evt_7",
       "titulo": "Korona Kielce vs Cracovia",
-      "hora": "12:00",
-      "fecha_completa": "2026-11-30T13:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "FOX Sports 3 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=fox3ar"
-        }
-      ],
-      "torneo": "Liga Polonia",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_6",
-      "titulo": "Beşiktaş vs Galatasaray",
-      "hora": "18:00",
-      "fecha_completa": "2026-11-30T13:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2"
-        }
-      ],
-      "torneo": "Super Lig",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_7",
-      "titulo": "Korona Kielce vs Cracovia",
-      "hora": "18:00",
+      "hora": "13:00",
       "fecha_completa": "2026-11-30T13:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -349,37 +177,7 @@
     {
       "id": "evt_8",
       "titulo": "Cagliari vs AC Milan",
-      "hora": "13:45",
-      "fecha_completa": "2026-11-30T14:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
-        },
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        },
-        {
-          "nombre": "ESPN 2 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
-        },
-        {
-          "nombre": "Universo",
-          "url": "https://streamxhd1.com/live1.php?stream=universo"
-        }
-      ],
-      "torneo": "Serie A",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_8",
-      "titulo": "Cagliari vs AC Milan",
-      "hora": "19:45",
+      "hora": "14:45",
       "fecha_completa": "2026-11-30T14:45:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -409,7 +207,7 @@
     {
       "id": "evt_9",
       "titulo": "Espanyol vs Getafe",
-      "hora": "14:00",
+      "hora": "15:00",
       "fecha_completa": "2026-11-30T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -433,475 +231,229 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_9",
-      "titulo": "Espanyol vs Getafe",
+      "id": "evt_10",
+      "titulo": "Benfica vs Famalicão",
+      "hora": "15:15",
+      "fecha_completa": "2026-11-30T15:15:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSports",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports"
+        }
+      ],
+      "torneo": "Liga Portugal",
+      "source": "json",
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL",
+      "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "evt_11",
+      "titulo": "Casa Pia vs Sporting Braga",
+      "hora": "15:15",
+      "fecha_completa": "2026-11-30T15:15:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSports 2",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
+        }
+      ],
+      "torneo": "Liga Portugal",
+      "source": "json",
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL",
+      "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "evt_12",
+      "titulo": "Mushuc Runa vs Técnico Universitario",
+      "hora": "15:30",
+      "fecha_completa": "2026-11-30T15:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Zapping EC",
+          "url": "https://streamxhd1.com/live1.php?stream=zapping_ec"
+        }
+      ],
+      "torneo": "Liga Ecuador",
+      "source": "json",
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL",
+      "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "evt_13",
+      "titulo": "Chile vs República Dominicana",
+      "hora": "17:40",
+      "fecha_completa": "2026-11-30T17:40:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSports Plus",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
+        }
+      ],
+      "torneo": "FIBA Copa Mundial",
+      "source": "json",
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_14",
+      "titulo": "Brasil vs México",
+      "hora": "18:10",
+      "fecha_completa": "2026-11-30T18:10:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSports 2",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
+        }
+      ],
+      "torneo": "FIBA Copa Mundial",
+      "source": "json",
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_15",
+      "titulo": "Charlotte Hornets vs Washington Wizards",
+      "hora": "19:00",
+      "fecha_completa": "2026-11-30T19:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "NBA League Pass 1",
+          "url": "https://streamxhd1.com/live1.php?stream=nba1"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_16",
+      "titulo": "Detroit Pistons vs Denver Nuggets",
+      "hora": "19:00",
+      "fecha_completa": "2026-11-30T19:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "NBA League Pass 2",
+          "url": "https://streamxhd1.com/live1.php?stream=nba2"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_17",
+      "titulo": "Toros de Sincelejo vs Leones de Barranquilla",
+      "hora": "19:00",
+      "fecha_completa": "2026-11-30T19:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        }
+      ],
+      "torneo": "Liga Colombia",
+      "source": "json",
+      "deporte": "OTROS",
+      "subdeporte": "MLB",
+      "deporte_upper": "OTROS"
+    },
+    {
+      "id": "evt_18",
+      "titulo": "Pittsburgh Penguins vs Columbus Blue Jackets",
+      "hora": "19:00",
+      "fecha_completa": "2026-11-30T19:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney5"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "deporte": "OTROS",
+      "subdeporte": "NHL",
+      "deporte_upper": "OTROS"
+    },
+    {
+      "id": "evt_19",
+      "titulo": "Brooklyn Nets vs Oklahoma City Thunder",
+      "hora": "19:30",
+      "fecha_completa": "2026-11-30T19:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "NBA League Pass 3",
+          "url": "https://streamxhd1.com/live1.php?stream=nba3"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_20",
+      "titulo": "Houston Rockets vs Los Angeles Lakers",
+      "hora": "19:30",
+      "fecha_completa": "2026-11-30T19:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney7"
+        },
+        {
+          "nombre": "NBA League Pass 4",
+          "url": "https://streamxhd1.com/live1.php?stream=nba4"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_21",
+      "titulo": "Toronto Maple Leafs vs Philadelphia Flyers",
+      "hora": "19:30",
+      "fecha_completa": "2026-11-30T19:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney6"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "deporte": "OTROS",
+      "subdeporte": "NHL",
+      "deporte_upper": "OTROS"
+    },
+    {
+      "id": "evt_22",
+      "titulo": "Dallas Mavericks vs Boston Celtics",
       "hora": "20:00",
-      "fecha_completa": "2026-11-30T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney4"
-        },
-        {
-          "nombre": "ESPN 3",
-          "url": "https://streamxhd1.com/live1.php?stream=espn3"
-        },
-        {
-          "nombre": "ESPN Deportes",
-          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
-        }
-      ],
-      "torneo": "LaLiga",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_10",
-      "titulo": "Benfica vs Famalicão",
-      "hora": "14:15",
-      "fecha_completa": "2026-11-30T15:15:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports"
-        }
-      ],
-      "torneo": "Liga Portugal",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_11",
-      "titulo": "Casa Pia vs Sporting Braga",
-      "hora": "14:15",
-      "fecha_completa": "2026-11-30T15:15:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
-        }
-      ],
-      "torneo": "Liga Portugal",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_10",
-      "titulo": "Benfica vs Famalicão",
-      "hora": "20:15",
-      "fecha_completa": "2026-11-30T15:15:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports"
-        }
-      ],
-      "torneo": "Liga Portugal",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_11",
-      "titulo": "Casa Pia vs Sporting Braga",
-      "hora": "20:15",
-      "fecha_completa": "2026-11-30T15:15:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
-        }
-      ],
-      "torneo": "Liga Portugal",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_12",
-      "titulo": "Mushuc Runa vs Técnico Universitario",
-      "hora": "14:30",
-      "fecha_completa": "2026-11-30T15:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Zapping EC",
-          "url": "https://streamxhd1.com/live1.php?stream=zapping_ec"
-        }
-      ],
-      "torneo": "Liga Ecuador",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_12",
-      "titulo": "Mushuc Runa vs Técnico Universitario",
-      "hora": "20:30",
-      "fecha_completa": "2026-11-30T15:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Zapping EC",
-          "url": "https://streamxhd1.com/live1.php?stream=zapping_ec"
-        }
-      ],
-      "torneo": "Liga Ecuador",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_13",
-      "titulo": "Chile vs República Dominicana",
-      "hora": "16:40",
-      "fecha_completa": "2026-11-30T17:40:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports Plus",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
-        }
-      ],
-      "torneo": "FIBA Copa Mundial",
-      "source": "json",
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_13",
-      "titulo": "Chile vs República Dominicana",
-      "hora": "22:40",
-      "fecha_completa": "2026-11-30T17:40:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports Plus",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
-        }
-      ],
-      "torneo": "FIBA Copa Mundial",
-      "source": "json",
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_14",
-      "titulo": "Brasil vs México",
-      "hora": "17:10",
-      "fecha_completa": "2026-11-30T18:10:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
-        }
-      ],
-      "torneo": "FIBA Copa Mundial",
-      "source": "json",
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_14",
-      "titulo": "Brasil vs México",
-      "hora": "23:10",
-      "fecha_completa": "2026-11-30T18:10:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
-        }
-      ],
-      "torneo": "FIBA Copa Mundial",
-      "source": "json",
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_16",
-      "titulo": "Charlotte Hornets vs Washington Wizards",
-      "hora": "18:00",
-      "fecha_completa": "2026-11-30T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA League Pass 1",
-          "url": "https://streamxhd1.com/live1.php?stream=nba1"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_17",
-      "titulo": "Detroit Pistons vs Denver Nuggets",
-      "hora": "18:00",
-      "fecha_completa": "2026-11-30T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA League Pass 2",
-          "url": "https://streamxhd1.com/live1.php?stream=nba2"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_16",
-      "titulo": "Charlotte Hornets vs Washington Wizards",
-      "hora": "00:00",
-      "fecha_completa": "2026-11-30T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA League Pass 1",
-          "url": "https://streamxhd1.com/live1.php?stream=nba1"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_17",
-      "titulo": "Detroit Pistons vs Denver Nuggets",
-      "hora": "00:00",
-      "fecha_completa": "2026-11-30T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA League Pass 2",
-          "url": "https://streamxhd1.com/live1.php?stream=nba2"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_15",
-      "titulo": "Toros de Sincelejo vs Leones de Barranquilla",
-      "hora": "18:00",
-      "fecha_completa": "2026-11-30T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "Liga Colombia",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "MLB",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_18",
-      "titulo": "Pittsburgh Penguins vs Columbus Blue Jackets",
-      "hora": "18:00",
-      "fecha_completa": "2026-11-30T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney5"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NHL",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_15",
-      "titulo": "Toros de Sincelejo vs Leones de Barranquilla",
-      "hora": "00:00",
-      "fecha_completa": "2026-11-30T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "Liga Colombia",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "MLB",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_18",
-      "titulo": "Pittsburgh Penguins vs Columbus Blue Jackets",
-      "hora": "00:00",
-      "fecha_completa": "2026-11-30T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney5"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NHL",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_19",
-      "titulo": "Brooklyn Nets vs Oklahoma City Thunder",
-      "hora": "18:30",
-      "fecha_completa": "2026-11-30T19:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA League Pass 3",
-          "url": "https://streamxhd1.com/live1.php?stream=nba3"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_20",
-      "titulo": "Houston Rockets vs Los Angeles Lakers",
-      "hora": "18:30",
-      "fecha_completa": "2026-11-30T19:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney7"
-        },
-        {
-          "nombre": "NBA League Pass 4",
-          "url": "https://streamxhd1.com/live1.php?stream=nba4"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_19",
-      "titulo": "Brooklyn Nets vs Oklahoma City Thunder",
-      "hora": "00:30",
-      "fecha_completa": "2026-11-30T19:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA League Pass 3",
-          "url": "https://streamxhd1.com/live1.php?stream=nba3"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_20",
-      "titulo": "Houston Rockets vs Los Angeles Lakers",
-      "hora": "00:30",
-      "fecha_completa": "2026-11-30T19:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney7"
-        },
-        {
-          "nombre": "NBA League Pass 4",
-          "url": "https://streamxhd1.com/live1.php?stream=nba4"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_21",
-      "titulo": "Toronto Maple Leafs vs Philadelphia Flyers",
-      "hora": "18:30",
-      "fecha_completa": "2026-11-30T19:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney6"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NHL",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_21",
-      "titulo": "Toronto Maple Leafs vs Philadelphia Flyers",
-      "hora": "00:30",
-      "fecha_completa": "2026-11-30T19:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney6"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NHL",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_22",
-      "titulo": "Dallas Mavericks vs Boston Celtics",
-      "hora": "19:00",
       "fecha_completa": "2026-11-30T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -919,43 +471,7 @@
     {
       "id": "evt_23",
       "titulo": "Milwaukee Bucks vs San Antonio Spurs",
-      "hora": "19:00",
-      "fecha_completa": "2026-11-30T20:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA League Pass 6",
-          "url": "https://streamxhd1.com/live1.php?stream=nba6"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_22",
-      "titulo": "Dallas Mavericks vs Boston Celtics",
-      "hora": "01:00",
-      "fecha_completa": "2026-11-30T20:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA League Pass 5",
-          "url": "https://streamxhd1.com/live1.php?stream=nba5"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_23",
-      "titulo": "Milwaukee Bucks vs San Antonio Spurs",
-      "hora": "01:00",
+      "hora": "20:00",
       "fecha_completa": "2026-11-30T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -973,25 +489,7 @@
     {
       "id": "evt_24",
       "titulo": "Colombia vs Estados Unidos",
-      "hora": "19:10",
-      "fecha_completa": "2026-11-30T20:10:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
-        }
-      ],
-      "torneo": "FIBA Copa Mundial",
-      "source": "json",
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_24",
-      "titulo": "Colombia vs Estados Unidos",
-      "hora": "01:10",
+      "hora": "20:10",
       "fecha_completa": "2026-11-30T20:10:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1009,25 +507,7 @@
     {
       "id": "evt_25",
       "titulo": "Tampa Bay Buccaneers vs Carolina Panthers",
-      "hora": "19:15",
-      "fecha_completa": "2026-11-30T20:15:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NFL",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_25",
-      "titulo": "Tampa Bay Buccaneers vs Carolina Panthers",
-      "hora": "01:15",
+      "hora": "20:15",
       "fecha_completa": "2026-11-30T20:15:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1045,25 +525,7 @@
     {
       "id": "evt_26",
       "titulo": "Utah Mammoth vs Montreal Canadiens",
-      "hora": "20:30",
-      "fecha_completa": "2026-11-30T21:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney8"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NHL",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_26",
-      "titulo": "Utah Mammoth vs Montreal Canadiens",
-      "hora": "02:30",
+      "hora": "21:30",
       "fecha_completa": "2026-11-30T21:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1081,29 +543,7 @@
     {
       "id": "evt_27",
       "titulo": "Sacramento Kings vs New Orleans Pelicans",
-      "hora": "21:00",
-      "fecha_completa": "2026-11-30T22:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney9"
-        },
-        {
-          "nombre": "NBA League Pass 7",
-          "url": "https://streamxhd1.com/live1.php?stream=nba7"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_27",
-      "titulo": "Sacramento Kings vs New Orleans Pelicans",
-      "hora": "03:00",
+      "hora": "22:00",
       "fecha_completa": "2026-11-30T22:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
