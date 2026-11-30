@@ -1,76 +1,34 @@
 {
-  "fecha_actualizacion": "2026-11-29T22:05:32Z",
-  "total": 30,
+  "fecha_actualizacion": "2026-11-30T13:07:06Z",
+  "total": 10,
   "eventos": [
     {
-      "id": "evt_11",
-      "titulo": "Los Angeles Chargers vs New England Patriots",
-      "hora": "21:05",
-      "fecha_completa": "2026-11-29T16:05:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 7",
-          "url": "https://streamxhd1.com/live1.php?stream=espn7"
-        },
-        {
-          "nombre": "FOX One",
-          "url": "https://streamxhd1.com/live1.php?stream=foxone"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_13",
-      "titulo": "San Francisco 49ers vs Seattle Seahawks",
-      "hora": "21:25",
-      "fecha_completa": "2026-11-29T16:25:00-05:00",
-      "status": "EN VIVO",
+      "id": "evt_15",
+      "titulo": "Toros de Sincelejo vs Leones de Barranquilla",
+      "hora": "18:00",
+      "fecha_completa": "2026-11-30T19:00:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
           "nombre": "ESPN 5",
           "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "Canal 9 MX",
-          "url": "https://streamxhd1.com/live1.php?stream=canal9mx"
         }
       ],
-      "torneo": "NFL",
+      "torneo": "Liga Colombia",
       "source": "json",
       "deporte": "OTROS",
-      "subdeporte": "NFL"
+      "subdeporte": "MLB"
     },
     {
-      "id": "evt_14",
-      "titulo": "Arizona Cardinals vs Washington Commanders",
-      "hora": "21:25",
-      "fecha_completa": "2026-11-29T16:25:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "FOX One 2",
-          "url": "https://streamxhd1.com/live1.php?stream=foxone2"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_19",
-      "titulo": "Boston Bruins vs Vancouver Canucks",
-      "hora": "22:00",
-      "fecha_completa": "2026-11-29T17:00:00-05:00",
-      "status": "EN VIVO",
+      "id": "evt_18",
+      "titulo": "Pittsburgh Penguins vs Columbus Blue Jackets",
+      "hora": "18:00",
+      "fecha_completa": "2026-11-30T19:00:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
           "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
+          "url": "https://streamxhd1.com/live1.php?stream=disney5"
         }
       ],
       "torneo": "NHL",
@@ -79,10 +37,27 @@
       "subdeporte": "NHL"
     },
     {
-      "id": "evt_37",
-      "titulo": "Cleveland Browns vs Las Vegas Raiders",
-      "hora": "01:20",
-      "fecha_completa": "2026-11-29T20:20:00-05:00",
+      "id": "evt_21",
+      "titulo": "Toronto Maple Leafs vs Philadelphia Flyers",
+      "hora": "18:30",
+      "fecha_completa": "2026-11-30T19:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney6"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "deporte": "OTROS",
+      "subdeporte": "NHL"
+    },
+    {
+      "id": "evt_25",
+      "titulo": "Tampa Bay Buccaneers vs Carolina Panthers",
+      "hora": "19:15",
+      "fecha_completa": "2026-11-30T20:15:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
@@ -96,7 +71,24 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_56",
+      "id": "evt_26",
+      "titulo": "Utah Mammoth vs Montreal Canadiens",
+      "hora": "20:30",
+      "fecha_completa": "2026-11-30T21:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney8"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "deporte": "OTROS",
+      "subdeporte": "NHL"
+    },
+    {
+      "id": "evt_15",
       "titulo": "Toros de Sincelejo vs Leones de Barranquilla",
       "hora": "00:00",
       "fecha_completa": "2026-11-30T19:00:00-05:00",
@@ -113,7 +105,7 @@
       "subdeporte": "MLB"
     },
     {
-      "id": "evt_59",
+      "id": "evt_18",
       "titulo": "Pittsburgh Penguins vs Columbus Blue Jackets",
       "hora": "00:00",
       "fecha_completa": "2026-11-30T19:00:00-05:00",
@@ -130,7 +122,7 @@
       "subdeporte": "NHL"
     },
     {
-      "id": "evt_62",
+      "id": "evt_21",
       "titulo": "Toronto Maple Leafs vs Philadelphia Flyers",
       "hora": "00:30",
       "fecha_completa": "2026-11-30T19:30:00-05:00",
@@ -147,7 +139,7 @@
       "subdeporte": "NHL"
     },
     {
-      "id": "evt_66",
+      "id": "evt_25",
       "titulo": "Tampa Bay Buccaneers vs Carolina Panthers",
       "hora": "01:15",
       "fecha_completa": "2026-11-30T20:15:00-05:00",
@@ -164,7 +156,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_67",
+      "id": "evt_26",
       "titulo": "Utah Mammoth vs Montreal Canadiens",
       "hora": "02:30",
       "fecha_completa": "2026-11-30T21:30:00-05:00",
@@ -173,362 +165,6 @@
         {
           "nombre": "Disney +",
           "url": "https://streamxhd1.com/live1.php?stream=disney8"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_69",
-      "titulo": "Cincinnati Bengals vs New Orleans Saints",
-      "hora": "18:00",
-      "fecha_completa": "2026-11-29T13:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "FOX One",
-          "url": "https://streamxhd1.com/live1.php?stream=foxone"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_70",
-      "titulo": "Indianapolis Colts vs New York Giants",
-      "hora": "18:00",
-      "fecha_completa": "2026-11-29T13:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 7",
-          "url": "https://streamxhd1.com/live1.php?stream=espn7"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_71",
-      "titulo": "Minnesota Vikings vs Atlanta Falcons",
-      "hora": "18:00",
-      "fecha_completa": "2026-11-29T13:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "Canal 9 MX",
-          "url": "https://streamxhd1.com/live1.php?stream=canal9mx"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_72",
-      "titulo": "Jacksonville Jaguars vs Tennessee Titans",
-      "hora": "18:00",
-      "fecha_completa": "2026-11-29T13:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "FOX One 2",
-          "url": "https://streamxhd1.com/live1.php?stream=foxone2"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_76",
-      "titulo": "Chicago Blackhawks vs Minnesota Wild",
-      "hora": "19:00",
-      "fecha_completa": "2026-11-29T14:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney28"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_11",
-      "titulo": "Los Angeles Chargers vs New England Patriots",
-      "hora": "14:05",
-      "fecha_completa": "2026-11-29T16:05:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 7",
-          "url": "https://streamxhd1.com/live1.php?stream=espn7"
-        },
-        {
-          "nombre": "FOX One",
-          "url": "https://streamxhd1.com/live1.php?stream=foxone"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_13",
-      "titulo": "San Francisco 49ers vs Seattle Seahawks",
-      "hora": "14:25",
-      "fecha_completa": "2026-11-29T16:25:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "Canal 9 MX",
-          "url": "https://streamxhd1.com/live1.php?stream=canal9mx"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_14",
-      "titulo": "Arizona Cardinals vs Washington Commanders",
-      "hora": "14:25",
-      "fecha_completa": "2026-11-29T16:25:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "FOX One 2",
-          "url": "https://streamxhd1.com/live1.php?stream=foxone2"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_19",
-      "titulo": "Boston Bruins vs Vancouver Canucks",
-      "hora": "15:00",
-      "fecha_completa": "2026-11-29T17:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_37",
-      "titulo": "Cleveland Browns vs Las Vegas Raiders",
-      "hora": "18:20",
-      "fecha_completa": "2026-11-29T20:20:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_56",
-      "titulo": "Toros de Sincelejo vs Leones de Barranquilla",
-      "hora": "17:00",
-      "fecha_completa": "2026-11-30T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "Liga Colombia",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "MLB"
-    },
-    {
-      "id": "evt_59",
-      "titulo": "Pittsburgh Penguins vs Columbus Blue Jackets",
-      "hora": "17:00",
-      "fecha_completa": "2026-11-30T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney5"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_62",
-      "titulo": "Toronto Maple Leafs vs Philadelphia Flyers",
-      "hora": "17:30",
-      "fecha_completa": "2026-11-30T19:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney6"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_66",
-      "titulo": "Tampa Bay Buccaneers vs Carolina Panthers",
-      "hora": "18:15",
-      "fecha_completa": "2026-11-30T20:15:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_67",
-      "titulo": "Utah Mammoth vs Montreal Canadiens",
-      "hora": "19:30",
-      "fecha_completa": "2026-11-30T21:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney8"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_69",
-      "titulo": "Cincinnati Bengals vs New Orleans Saints",
-      "hora": "11:00",
-      "fecha_completa": "2026-11-29T13:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "FOX One",
-          "url": "https://streamxhd1.com/live1.php?stream=foxone"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_70",
-      "titulo": "Indianapolis Colts vs New York Giants",
-      "hora": "11:00",
-      "fecha_completa": "2026-11-29T13:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 7",
-          "url": "https://streamxhd1.com/live1.php?stream=espn7"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_71",
-      "titulo": "Minnesota Vikings vs Atlanta Falcons",
-      "hora": "11:00",
-      "fecha_completa": "2026-11-29T13:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "Canal 9 MX",
-          "url": "https://streamxhd1.com/live1.php?stream=canal9mx"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_72",
-      "titulo": "Jacksonville Jaguars vs Tennessee Titans",
-      "hora": "11:00",
-      "fecha_completa": "2026-11-29T13:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "FOX One 2",
-          "url": "https://streamxhd1.com/live1.php?stream=foxone2"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_76",
-      "titulo": "Chicago Blackhawks vs Minnesota Wild",
-      "hora": "12:00",
-      "fecha_completa": "2026-11-29T14:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney28"
         }
       ],
       "torneo": "NHL",
