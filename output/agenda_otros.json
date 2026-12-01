@@ -1,13 +1,13 @@
 {
-  "fecha_actualizacion": "2026-11-30T14:24:52Z",
-  "total": 5,
+  "fecha_actualizacion": "2026-12-01T05:38:11Z",
+  "total": 6,
   "eventos": [
     {
       "id": "evt_0",
       "titulo": "Toros de Sincelejo vs Leones de Barranquilla",
-      "hora": "19:00",
+      "hora": "16:00",
       "fecha_completa": "2026-11-30T19:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN 5",
@@ -22,9 +22,9 @@
     {
       "id": "evt_1",
       "titulo": "Pittsburgh Penguins vs Columbus Blue Jackets",
-      "hora": "19:00",
+      "hora": "16:00",
       "fecha_completa": "2026-11-30T19:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "Disney +",
@@ -39,9 +39,9 @@
     {
       "id": "evt_2",
       "titulo": "Toronto Maple Leafs vs Philadelphia Flyers",
-      "hora": "19:30",
+      "hora": "16:30",
       "fecha_completa": "2026-11-30T19:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "Disney +",
@@ -56,9 +56,9 @@
     {
       "id": "evt_3",
       "titulo": "Tampa Bay Buccaneers vs Carolina Panthers",
-      "hora": "20:15",
+      "hora": "17:15",
       "fecha_completa": "2026-11-30T20:15:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -73,13 +73,30 @@
     {
       "id": "evt_4",
       "titulo": "Utah Mammoth vs Montreal Canadiens",
-      "hora": "21:30",
+      "hora": "18:30",
       "fecha_completa": "2026-11-30T21:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "Disney +",
           "url": "https://streamxhd1.com/live1.php?stream=disney8"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "deporte": "OTROS",
+      "subdeporte": "NHL"
+    },
+    {
+      "id": "evt_5",
+      "titulo": "Boston Bruins vs Colorado Avalanche",
+      "hora": "17:00",
+      "fecha_completa": "2026-12-01T20:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 3",
+          "url": "https://streamxhd1.com/live1.php?stream=espn3"
         }
       ],
       "torneo": "NHL",

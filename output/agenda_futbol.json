@@ -1,17 +1,17 @@
 {
-  "fecha_actualizacion": "2026-11-30T14:24:52Z",
-  "total": 13,
+  "fecha_actualizacion": "2026-12-01T05:38:11Z",
+  "total": 14,
   "eventos": [
     {
       "id": "evt_0",
-      "titulo": "Croacia vs Uruguay",
-      "hora": "07:30",
-      "fecha_completa": "2026-11-30T07:30:00-05:00",
-      "status": "EN VIVO",
+      "titulo": "mutinee-will-stops-you | Grecia vs Ecuador",
+      "hora": "06:30",
+      "fecha_completa": "2026-12-01T09:30:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DSports",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports"
+          "nombre": "DSports 2",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
         }
       ],
       "torneo": "Mundial Sub-17",
@@ -21,14 +21,14 @@
     },
     {
       "id": "evt_1",
-      "titulo": "Brasil vs Mozambique",
-      "hora": "08:00",
-      "fecha_completa": "2026-11-30T08:00:00-05:00",
-      "status": "EN VIVO",
+      "titulo": "next-week-it-will-be-better | Egipto vs Colombia",
+      "hora": "07:00",
+      "fecha_completa": "2026-12-01T10:00:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
+          "nombre": "DSports",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports"
         }
       ],
       "torneo": "Mundial Sub-17",
@@ -38,38 +38,26 @@
     },
     {
       "id": "evt_2",
-      "titulo": "México vs Argentina",
-      "hora": "10:00",
-      "fecha_completa": "2026-11-30T10:00:00-05:00",
+      "titulo": "Holstein Kiel vs FC Köln",
+      "hora": "09:00",
+      "fecha_completa": "2026-12-01T12:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
           "nombre": "DSports Plus",
           "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
-        },
-        {
-          "nombre": "TyC Sports",
-          "url": "https://streamxhd1.com/live1.php?stream=tycsports"
-        },
-        {
-          "nombre": "TUDN MX",
-          "url": "https://streamxhd1.com/live1.php?stream=tudnmx"
-        },
-        {
-          "nombre": "Canal 9 MX",
-          "url": "https://streamxhd1.com/live1.php?stream=canal9mx"
         }
       ],
-      "torneo": "Mundial Sub-17",
+      "torneo": "Copa de Alemania",
       "source": "json",
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
       "id": "evt_3",
-      "titulo": "Chile vs Marruecos",
-      "hora": "10:30",
-      "fecha_completa": "2026-11-30T10:30:00-05:00",
+      "titulo": "Stuttgart vs Dynamo Dresden",
+      "hora": "09:00",
+      "fecha_completa": "2026-12-01T12:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
@@ -77,106 +65,52 @@
           "url": "https://streamxhd1.com/live1.php?stream=dsports2"
         }
       ],
-      "torneo": "Mundial Sub-17",
+      "torneo": "Copa de Alemania",
       "source": "json",
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
       "id": "evt_4",
-      "titulo": "Göztepe vs Trabzonspor",
-      "hora": "11:00",
-      "fecha_completa": "2026-11-30T11:00:00-05:00",
+      "titulo": "Bayern München vs Hertha BSC",
+      "hora": "11:45",
+      "fecha_completa": "2026-12-01T14:45:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "FOX Sports 2 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=fox2ar"
+          "nombre": "DSports 2",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
         }
       ],
-      "torneo": "Super Lig",
+      "torneo": "Copa de Alemania",
       "source": "json",
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
       "id": "evt_5",
-      "titulo": "Lecce vs Atalanta",
-      "hora": "12:30",
-      "fecha_completa": "2026-11-30T12:30:00-05:00",
+      "titulo": "Borussia Mönchengladbach vs Darmstadt 98",
+      "hora": "11:45",
+      "fecha_completa": "2026-12-01T14:45:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney1"
-        },
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        },
-        {
-          "nombre": "ESPN 2 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
-        },
-        {
-          "nombre": "Universo",
-          "url": "https://streamxhd1.com/live1.php?stream=universo"
+          "nombre": "DSports Plus",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
         }
       ],
-      "torneo": "Serie A",
+      "torneo": "Copa de Alemania",
       "source": "json",
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
       "id": "evt_6",
-      "titulo": "Beşiktaş vs Galatasaray",
-      "hora": "13:00",
-      "fecha_completa": "2026-11-30T13:00:00-05:00",
+      "titulo": "Coventry City vs Ipswich Town",
+      "hora": "12:00",
+      "fecha_completa": "2026-12-01T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2"
-        }
-      ],
-      "torneo": "Super Lig",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_7",
-      "titulo": "Korona Kielce vs Cracovia",
-      "hora": "13:00",
-      "fecha_completa": "2026-11-30T13:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "FOX Sports 3 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=fox3ar"
-        }
-      ],
-      "torneo": "Liga Polonia",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_8",
-      "titulo": "Cagliari vs AC Milan",
-      "hora": "14:45",
-      "fecha_completa": "2026-11-30T14:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
-        },
         {
           "nombre": "ESPN 2",
           "url": "https://streamxhd1.com/live1.php?stream=espn2"
@@ -188,43 +122,22 @@
         {
           "nombre": "Universo",
           "url": "https://streamxhd1.com/live1.php?stream=universo"
-        }
-      ],
-      "torneo": "Serie A",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_9",
-      "titulo": "Espanyol vs Getafe",
-      "hora": "15:00",
-      "fecha_completa": "2026-11-30T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
+        },
         {
           "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney4"
-        },
-        {
-          "nombre": "ESPN 3",
-          "url": "https://streamxhd1.com/live1.php?stream=espn3"
-        },
-        {
-          "nombre": "ESPN Deportes",
-          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
+          "url": "https://streamxhd1.com/live1.php?stream=disney1"
         }
       ],
-      "torneo": "LaLiga",
+      "torneo": "Premier League",
       "source": "json",
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_10",
-      "titulo": "Benfica vs Famalicão",
-      "hora": "15:15",
-      "fecha_completa": "2026-11-30T15:15:00-05:00",
+      "id": "evt_7",
+      "titulo": "Inter de Milán vs Genoa",
+      "hora": "12:00",
+      "fecha_completa": "2026-12-01T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
@@ -232,41 +145,113 @@
           "url": "https://streamxhd1.com/live1.php?stream=dsports"
         }
       ],
-      "torneo": "Liga Portugal",
+      "torneo": "Copa Italia",
+      "source": "json",
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_8",
+      "titulo": "Numancia vs Athletic Club",
+      "hora": "12:00",
+      "fecha_completa": "2026-12-01T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN +",
+          "url": "https://streamxhd1.com/live1.php?stream=espnplus1"
+        }
+      ],
+      "torneo": "Copa del Rey",
+      "source": "json",
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_9",
+      "titulo": "Canadá vs México",
+      "hora": "14:00",
+      "fecha_completa": "2026-12-01T17:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "TUDN USA",
+          "url": "https://streamxhd1.com/live1.php?stream=tudn_usa"
+        }
+      ],
+      "torneo": "CONCACAF Campeonato Femenino",
+      "source": "json",
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_10",
+      "titulo": "Atlético Bucaramanga vs Deportivo Cali",
+      "hora": "15:20",
+      "fecha_completa": "2026-12-01T18:20:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Win Sports +",
+          "url": "https://streamxhd1.com/live1.php?stream=winplus"
+        },
+        {
+          "nombre": "Win Sports",
+          "url": "https://streamxhd1.com/live1.php?stream=winsports"
+        }
+      ],
+      "torneo": "Liga Colombia",
       "source": "json",
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
       "id": "evt_11",
-      "titulo": "Casa Pia vs Sporting Braga",
-      "hora": "15:15",
-      "fecha_completa": "2026-11-30T15:15:00-05:00",
+      "titulo": "Portmore United vs Mount Pleasant",
+      "hora": "16:00",
+      "fecha_completa": "2026-12-01T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney2"
         }
       ],
-      "torneo": "Liga Portugal",
+      "torneo": "Copa del Caribe",
       "source": "json",
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
       "id": "evt_12",
-      "titulo": "Mushuc Runa vs Técnico Universitario",
-      "hora": "15:30",
-      "fecha_completa": "2026-11-30T15:30:00-05:00",
+      "titulo": "Estados Unidos vs Jamaica",
+      "hora": "17:30",
+      "fecha_completa": "2026-12-01T20:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "Zapping EC",
-          "url": "https://streamxhd1.com/live1.php?stream=zapping_ec"
+          "nombre": "TUDN USA",
+          "url": "https://streamxhd1.com/live1.php?stream=tudn_usa"
         }
       ],
-      "torneo": "Liga Ecuador",
+      "torneo": "CONCACAF Campeonato Femenino",
+      "source": "json",
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_13",
+      "titulo": "América de Cali vs Millonarios",
+      "hora": "17:30",
+      "fecha_completa": "2026-12-01T20:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Win Sports +",
+          "url": "https://streamxhd1.com/live1.php?stream=winplus"
+        }
+      ],
+      "torneo": "Liga Colombia",
       "source": "json",
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
