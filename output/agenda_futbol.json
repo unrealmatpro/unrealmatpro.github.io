@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-01T05:38:11Z",
+  "fecha_actualizacion": "2026-12-01T15:46:04Z",
   "total": 14,
   "eventos": [
     {
@@ -7,7 +7,7 @@
       "titulo": "Grecia vs Ecuador",
       "hora": "06:30",
       "fecha_completa": "2026-12-01T09:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DSports 2",
@@ -24,7 +24,7 @@
       "titulo": "Egipto vs Colombia",
       "hora": "07:00",
       "fecha_completa": "2026-12-01T10:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DSports",
@@ -223,7 +223,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_12",
+      "id": "evt_17",
       "titulo": "Estados Unidos vs Jamaica",
       "hora": "17:30",
       "fecha_completa": "2026-12-01T20:30:00-05:00",
@@ -240,7 +240,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_13",
+      "id": "evt_18",
       "titulo": "América de Cali vs Millonarios",
       "hora": "17:30",
       "fecha_completa": "2026-12-01T20:30:00-05:00",
