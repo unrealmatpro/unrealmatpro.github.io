@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-01T15:46:04Z",
+  "fecha_actualizacion": "2026-12-01T20:38:01Z",
   "total": 8,
   "eventos": [
     {
-      "id": "evt_12",
+      "id": "evt_8",
       "titulo": "Philadelphia 76ers vs Memphis Grizzlies",
-      "hora": "16:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-01T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -20,9 +20,9 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_13",
+      "id": "evt_9",
       "titulo": "Cleveland Cavaliers vs Indiana Pacers",
-      "hora": "16:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-01T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -37,9 +37,9 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_14",
+      "id": "evt_10",
       "titulo": "Miami Heat vs Atlanta Hawks",
-      "hora": "16:30",
+      "hora": "19:30",
       "fecha_completa": "2026-12-01T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -54,9 +54,9 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_15",
+      "id": "evt_11",
       "titulo": "Chicago Bulls vs New York Knicks",
-      "hora": "17:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-01T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -75,9 +75,9 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_19",
+      "id": "evt_15",
       "titulo": "Houston Rockets vs Toronto Raptors",
-      "hora": "17:30",
+      "hora": "20:30",
       "fecha_completa": "2026-12-01T20:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -92,9 +92,9 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_20",
+      "id": "evt_16",
       "titulo": "Phoenix Suns vs Los Angeles Clippers",
-      "hora": "18:00",
+      "hora": "21:00",
       "fecha_completa": "2026-12-01T21:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -109,9 +109,9 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_21",
+      "id": "evt_17",
       "titulo": "Golden State Warriors vs Utah Jazz",
-      "hora": "19:00",
+      "hora": "22:00",
       "fecha_completa": "2026-12-01T22:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -126,9 +126,9 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_22",
+      "id": "evt_18",
       "titulo": "Portland Trail Blazers vs Minnesota Timberwolves",
-      "hora": "20:00",
+      "hora": "23:00",
       "fecha_completa": "2026-12-01T23:00:00-05:00",
       "status": "PRONTO",
       "servidores": [

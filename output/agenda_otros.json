@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-01T15:46:04Z",
+  "fecha_actualizacion": "2026-12-01T20:38:01Z",
   "total": 1,
   "eventos": [
     {
-      "id": "evt_16",
+      "id": "evt_12",
       "titulo": "Boston Bruins vs Colorado Avalanche",
-      "hora": "17:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-01T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [

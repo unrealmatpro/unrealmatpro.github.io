@@ -1,12 +1,12 @@
 {
-  "fecha_actualizacion": "2026-12-01T15:46:04Z",
-  "total": 14,
+  "fecha_actualizacion": "2026-12-01T20:38:01Z",
+  "total": 10,
   "eventos": [
     {
       "id": "evt_0",
-      "titulo": "Grecia vs Ecuador",
-      "hora": "06:30",
-      "fecha_completa": "2026-12-01T09:30:00-05:00",
+      "titulo": "Bayern München vs Hertha BSC",
+      "hora": "14:45",
+      "fecha_completa": "2026-12-01T14:45:00-05:00",
       "status": "EN VIVO",
       "servidores": [
         {
@@ -14,102 +14,34 @@
           "url": "https://streamxhd1.com/live1.php?stream=dsports2"
         }
       ],
-      "torneo": "Mundial Sub-17",
+      "torneo": "Copa de Alemania",
       "source": "json",
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
       "id": "evt_1",
-      "titulo": "Egipto vs Colombia",
-      "hora": "07:00",
-      "fecha_completa": "2026-12-01T10:00:00-05:00",
+      "titulo": "Borussia Mönchengladbach vs Darmstadt 98",
+      "hora": "14:45",
+      "fecha_completa": "2026-12-01T14:45:00-05:00",
       "status": "EN VIVO",
       "servidores": [
         {
-          "nombre": "DSports",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports"
+          "nombre": "DSports Plus",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
         }
       ],
-      "torneo": "Mundial Sub-17",
+      "torneo": "Copa de Alemania",
       "source": "json",
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
       "id": "evt_2",
-      "titulo": "Holstein Kiel vs FC Köln",
-      "hora": "09:00",
-      "fecha_completa": "2026-12-01T12:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports Plus",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
-        }
-      ],
-      "torneo": "Copa de Alemania",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_3",
-      "titulo": "Stuttgart vs Dynamo Dresden",
-      "hora": "09:00",
-      "fecha_completa": "2026-12-01T12:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
-        }
-      ],
-      "torneo": "Copa de Alemania",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_4",
-      "titulo": "Bayern München vs Hertha BSC",
-      "hora": "11:45",
-      "fecha_completa": "2026-12-01T14:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
-        }
-      ],
-      "torneo": "Copa de Alemania",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_5",
-      "titulo": "Borussia Mönchengladbach vs Darmstadt 98",
-      "hora": "11:45",
-      "fecha_completa": "2026-12-01T14:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports Plus",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
-        }
-      ],
-      "torneo": "Copa de Alemania",
-      "source": "json",
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_6",
       "titulo": "Coventry City vs Ipswich Town",
-      "hora": "12:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-01T15:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -134,11 +66,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_7",
+      "id": "evt_3",
       "titulo": "Inter de Milán vs Genoa",
-      "hora": "12:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-01T15:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DSports",
@@ -151,11 +83,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_8",
+      "id": "evt_4",
       "titulo": "Numancia vs Athletic Club",
-      "hora": "12:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-01T15:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN +",
@@ -168,9 +100,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_9",
+      "id": "evt_5",
       "titulo": "Canadá vs México",
-      "hora": "14:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-01T17:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -185,9 +117,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_10",
+      "id": "evt_6",
       "titulo": "Atlético Bucaramanga vs Deportivo Cali",
-      "hora": "15:20",
+      "hora": "18:20",
       "fecha_completa": "2026-12-01T18:20:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -206,9 +138,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_11",
+      "id": "evt_7",
       "titulo": "Portmore United vs Mount Pleasant",
-      "hora": "16:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-01T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -223,9 +155,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_17",
+      "id": "evt_13",
       "titulo": "Estados Unidos vs Jamaica",
-      "hora": "17:30",
+      "hora": "20:30",
       "fecha_completa": "2026-12-01T20:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -240,9 +172,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_18",
+      "id": "evt_14",
       "titulo": "América de Cali vs Millonarios",
-      "hora": "17:30",
+      "hora": "20:30",
       "fecha_completa": "2026-12-01T20:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
