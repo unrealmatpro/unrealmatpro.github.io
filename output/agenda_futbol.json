@@ -4,7 +4,7 @@
   "eventos": [
     {
       "id": "evt_0",
-      "titulo": "mutinee-will-stops-you | Grecia vs Ecuador",
+      "titulo": "Grecia vs Ecuador",
       "hora": "06:30",
       "fecha_completa": "2026-12-01T09:30:00-05:00",
       "status": "PRONTO",
@@ -21,7 +21,7 @@
     },
     {
       "id": "evt_1",
-      "titulo": "next-week-it-will-be-better | Egipto vs Colombia",
+      "titulo": "Egipto vs Colombia",
       "hora": "07:00",
       "fecha_completa": "2026-12-01T10:00:00-05:00",
       "status": "PRONTO",
