@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-01T20:38:01Z",
+  "fecha_actualizacion": "2026-12-01T21:00:05Z",
   "total": 10,
   "eventos": [
     {
       "id": "evt_0",
       "titulo": "Bayern München vs Hertha BSC",
-      "hora": "14:45",
+      "hora": "13:45",
       "fecha_completa": "2026-12-01T14:45:00-05:00",
       "status": "EN VIVO",
       "servidores": [
@@ -16,13 +16,19 @@
       ],
       "torneo": "Copa de Alemania",
       "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
       "id": "evt_1",
       "titulo": "Borussia Mönchengladbach vs Darmstadt 98",
-      "hora": "14:45",
+      "hora": "13:45",
       "fecha_completa": "2026-12-01T14:45:00-05:00",
       "status": "EN VIVO",
       "servidores": [
@@ -33,13 +39,19 @@
       ],
       "torneo": "Copa de Alemania",
       "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
       "id": "evt_2",
       "titulo": "Coventry City vs Ipswich Town",
-      "hora": "15:00",
+      "hora": "14:00",
       "fecha_completa": "2026-12-01T15:00:00-05:00",
       "status": "EN VIVO",
       "servidores": [
@@ -62,13 +74,19 @@
       ],
       "torneo": "Premier League",
       "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
       "id": "evt_3",
       "titulo": "Inter de Milán vs Genoa",
-      "hora": "15:00",
+      "hora": "14:00",
       "fecha_completa": "2026-12-01T15:00:00-05:00",
       "status": "EN VIVO",
       "servidores": [
@@ -79,13 +97,19 @@
       ],
       "torneo": "Copa Italia",
       "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
       "id": "evt_4",
       "titulo": "Numancia vs Athletic Club",
-      "hora": "15:00",
+      "hora": "14:00",
       "fecha_completa": "2026-12-01T15:00:00-05:00",
       "status": "EN VIVO",
       "servidores": [
@@ -96,13 +120,19 @@
       ],
       "torneo": "Copa del Rey",
       "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
       "id": "evt_5",
       "titulo": "Canadá vs México",
-      "hora": "17:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-01T17:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -113,13 +143,19 @@
       ],
       "torneo": "CONCACAF Campeonato Femenino",
       "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
       "id": "evt_6",
       "titulo": "Atlético Bucaramanga vs Deportivo Cali",
-      "hora": "18:20",
+      "hora": "17:20",
       "fecha_completa": "2026-12-01T18:20:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -134,13 +170,19 @@
       ],
       "torneo": "Liga Colombia",
       "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
       "id": "evt_7",
       "titulo": "Portmore United vs Mount Pleasant",
-      "hora": "19:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-01T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -151,13 +193,19 @@
       ],
       "torneo": "Copa del Caribe",
       "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
       "id": "evt_13",
       "titulo": "Estados Unidos vs Jamaica",
-      "hora": "20:30",
+      "hora": "19:30",
       "fecha_completa": "2026-12-01T20:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -168,13 +216,19 @@
       ],
       "torneo": "CONCACAF Campeonato Femenino",
       "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
       "id": "evt_14",
       "titulo": "América de Cali vs Millonarios",
-      "hora": "20:30",
+      "hora": "19:30",
       "fecha_completa": "2026-12-01T20:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -185,6 +239,12 @@
       ],
       "torneo": "Liga Colombia",
       "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     }

@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-01T20:38:01Z",
-  "total": 1,
+  "fecha_actualizacion": "2026-12-01T21:00:05Z",
+  "total": 2,
   "eventos": [
     {
       "id": "evt_12",
       "titulo": "Boston Bruins vs Colorado Avalanche",
-      "hora": "20:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-01T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -16,8 +16,35 @@
       ],
       "torneo": "NHL",
       "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
       "deporte": "OTROS",
       "subdeporte": "NHL"
+    },
+    {
+      "id": "wsl_live_ZbT9wFABL-8_0",
+      "titulo": "🔴 WATCH LIVE - Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026",
+      "hora": "21:00",
+      "fecha_completa": "2026-12-01T21:00:05Z",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=ZbT9wFABL-8",
+          "tipo": "youtube"
+        }
+      ],
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
+      "confirmado_en": [
+        "youtube_wsl"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "SURF"
     }
   ]
 }
