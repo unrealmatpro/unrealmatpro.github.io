@@ -282,12 +282,40 @@
     function escapeHTML(str){ if(!str) return ''; return String(str).replace(/[&<>'"]/g, t=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[t])); }
     function jsonAttr(s){ return escapeHTML(JSON.stringify(s==null?'':s)); }
     function normalizar(t){ return (t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase().trim(); }
+
+    /* ============ ADAPTADOR YOUTUBE ============ */
+    function getYouTubeVideoId(url){
+      if(!url || typeof url !== 'string') return null;
+      try{
+        const u = new URL(url);
+        const host = u.hostname.toLowerCase().replace(/^www\./, '');
+        if(host === 'youtu.be'){
+          const seg = u.pathname.split('/').filter(Boolean);
+          const id = seg[0];
+          return (id && /^[A-Za-z0-9_-]{6,}$/.test(id)) ? id : null;
+        }
+        if(host === 'youtube.com' || host === 'm.youtube.com' || host === 'music.youtube.com'){
+          if(u.pathname === '/watch'){
+            const v = u.searchParams.get('v');
+            return (v && /^[A-Za-z0-9_-]{6,}$/.test(v)) ? v : null;
+          }
+          const m = u.pathname.match(/^\/(?:embed|shorts|v)\/([A-Za-z0-9_-]{6,})/);
+          if(m) return m[1];
+        }
+        return null;
+      }catch(e){ return null; }
+    }
+
     function isValidStreamUrl(url){
       if(!url || typeof url !== 'string') return false;
       try{
         const u = new URL(url);
         if(u.protocol !== 'https:' && u.protocol !== 'http:') return false;
         const host = u.hostname.toLowerCase();
+        const hostNoWww = host.replace(/^www\./, '');
+        if(hostNoWww === 'youtube.com' || hostNoWww === 'm.youtube.com' || hostNoWww === 'music.youtube.com' || hostNoWww === 'youtu.be'){
+          return getYouTubeVideoId(url) !== null;
+        }
         return ALLOWED_STREAM_HOSTS.has(host) || /^streamxhd\d*\.(com|st|click|sbs)$/.test(host);
       }catch(e){ return false; }
     }
@@ -395,7 +423,13 @@
     function renderStream(slotIdx, url, muted){
       const core=document.getElementById('stadium-core-'+slotIdx); if(!core) return;
       if(!isValidStreamUrl(url)){ core.innerHTML='<div style="color:#ff3b30;padding:20px;text-align:center;"><i class="fas fa-shield-alt" style="font-size:30px;margin-bottom:10px;"></i><br>URL bloqueada.</div>'; return; }
-      let finalUrl=url; if(muted){ const sep=url.includes('?')?'&':'?'; finalUrl=url+sep+'mute=1'; }
+      let finalUrl=url;
+      const ytId = getYouTubeVideoId(url);
+      if(ytId){
+        finalUrl = `https://www.youtube.com/embed/${ytId}?autoplay=1&mute=${muted ? 1 : 0}`;
+      } else if(muted){
+        const sep=url.includes('?')?'&':'?'; finalUrl=url+sep+'mute=1';
+      }
       const isMobile=/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
       core.innerHTML='';
       const f=document.createElement('iframe');
@@ -527,8 +561,11 @@
       const partido=allEvents[index]; if(!partido) return;
       const panel=document.getElementById('alternative-servers-panel'); const list=document.getElementById('alt-servers-list');
       if(partido.servidores && partido.servidores.length){
-        const principales = partido.servidores.filter(s => (s.tipo||'principal') === 'principal');
-        const onboard = partido.servidores.filter(s => s.tipo === 'onboard');
+        const principales = partido.servidores.filter(s => {
+          const t = (s.tipo || 'principal').toLowerCase();
+          return t === 'principal' || t === 'youtube';
+        });
+        const onboard = partido.servidores.filter(s => (s.tipo || '').toLowerCase() === 'onboard');
         let html = '';
         if(principales.length > 0){
           html += `<div class="alt-servers-subtitle">📺 Señal principal</div>`;
