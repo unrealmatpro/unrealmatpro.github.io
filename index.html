@@ -30,6 +30,31 @@
     .hero-title { font-size: clamp(24px, 4vw, 36px); font-weight: 900; text-transform: uppercase; letter-spacing: 1px; line-height: 1.1; margin-bottom: 10px; color: #fff; text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
     .hero-title span { color: var(--accent); }
     .hero-subtitle { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--text-dim); letter-spacing: 2px; text-transform: uppercase; }
+
+    /* Banners de cuenta regresiva (banners.json) */
+    .countdown-banners-section { padding: 24px 4% 0 4%; max-width: 1400px; margin: 0 auto; }
+    .countdown-section-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+    .countdown-section-header h2 { font-size: 15px; font-weight: 900; letter-spacing: 2px; text-transform: uppercase; color: #fff; display: flex; align-items: center; gap: 8px; }
+    .countdown-section-header h2 i { color: var(--gold); }
+    .countdown-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+    .cd-banner-card { background: linear-gradient(135deg, rgba(5,44,26,0.92) 0%, rgba(2,13,8,0.96) 100%); border: 1px solid rgba(0,255,136,0.22); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; transition: 0.25s ease; }
+    .cd-banner-card:hover { border-color: var(--accent); transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0,255,136,0.12); }
+    .cd-banner-top { display: flex; gap: 12px; padding: 14px; align-items: center; }
+    .cd-banner-img { width: 72px; height: 54px; border-radius: 8px; object-fit: cover; border: 1px solid rgba(255,255,255,0.14); flex-shrink: 0; background: #000; }
+    .cd-banner-info { min-width: 0; flex: 1; }
+    .cd-banner-sport { font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 800; color: var(--gold); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
+    .cd-banner-title { font-size: 15px; font-weight: 800; color: #fff; line-height: 1.25; }
+    .cd-banner-sub { font-size: 11px; color: var(--text-dim); margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .cd-banner-clock { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 0 14px 12px 14px; }
+    .cd-unit { background: rgba(0,0,0,0.45); border: 1px solid var(--border); border-radius: 8px; padding: 7px 4px; text-align: center; }
+    .cd-unit-val { font-family: 'JetBrains Mono', monospace; font-size: 15px; font-weight: 800; color: var(--accent); display: block; line-height: 1.1; }
+    .cd-unit-lbl { font-size: 9px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.5px; }
+    .cd-banner-footer { padding: 10px 14px; border-top: 1px solid var(--border); background: rgba(0,0,0,0.25); display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .cd-banner-date { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--text-dim); }
+    .cd-banner-link { font-size: 11px; font-weight: 800; color: #000; background: var(--accent); text-decoration: none; padding: 6px 12px; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; transition: 0.2s; }
+    .cd-banner-link:hover { background: #7dffbe; }
+    .cd-started-badge { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 800; color: var(--live); background: rgba(255,0,76,0.15); border: 1px solid var(--live); padding: 8px; border-radius: 8px; text-align: center; margin: 0 14px 12px 14px; }
+
     .live-section { padding: 24px 4% 0 4%; max-width: 1400px; margin: 0 auto; display: none; }
     .live-section-header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
     .live-section-header h2 { font-size: 16px; font-weight: 900; letter-spacing: 2px; color: #fff; text-transform: uppercase; }
@@ -105,6 +130,13 @@
     <div class='hero-badge'>En Vivo y En Directo</div>
     <h1 class='hero-title'>Central de <span>Deportes</span></h1>
     <p class='hero-subtitle'>FÚTBOL &#183; NBA &#183; F1 &#183; OTROS</p>
+  </section>
+
+  <section class='countdown-banners-section' id='countdown-banners-section'>
+    <div class='countdown-section-header'>
+      <h2><i class='fas fa-stopwatch'></i> Próximas Grandes Competencias</h2>
+    </div>
+    <div class='countdown-grid' id='countdown-grid'></div>
   </section>
 
   <section class='live-section' id='live-section'>
@@ -189,6 +221,108 @@
     const SPORT_LABELS = { FUTBOL: 'Fútbol', NBA: 'NBA', F1: 'F1', OTROS: 'Otros Deportes' };
 
     /* ============================================================
+       BANNERS DE CUENTA REGRESIVA (banners.json)
+       ============================================================ */
+    const FALLBACK_BANNERS = [
+      {
+        id: 'euro-2028-sorteo',
+        deporte: 'FUTBOL',
+        titulo: 'Eurocopa 2028 · Sorteo Clasificación',
+        subtitulo: 'Belfast · 54 selecciones en 12 grupos',
+        fecha: '2026-12-06T08:00:00-03:00',
+        imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9goGGcrq5dkcEj6_3fe_Pe2GVrODNajFCaAFvYJXuGQ&s=10',
+        url: '/futbol/'
+      },
+      {
+        id: 'fiba-2027-sorteo',
+        deporte: 'NBA',
+        titulo: 'Mundial FIBA 2027 · Sorteo de Grupos',
+        subtitulo: 'Doha · 32 equipos en 8 grupos',
+        fecha: '2027-03-19T12:00:00-03:00',
+        imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsEaU2SweWPH7ZzRPIw14lTPL-znGrAWduM0sVWolGD6T-fJUIeJIFE4A&s=10',
+        url: '/nba/'
+      },
+      {
+        id: 'copa-america-2028',
+        deporte: 'FUTBOL',
+        titulo: 'Copa América 2028 · Inicio del Torneo',
+        subtitulo: 'Estados Unidos · 16 selecciones (CONMEBOL + Concacaf)',
+        fecha: '2028-06-09T18:00:00-03:00',
+        imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM2z2a_c4oFXoItPaHm3kh-z4TMSNNhbwjPXrbnIi3Yg&s=10',
+        url: '/futbol/'
+      }
+    ];
+    let hubBanners = FALLBACK_BANNERS.map(c => ({ ...c, ts: new Date(c.fecha).getTime() }));
+
+    function renderCountdownBanners(){
+      const grid = document.getElementById('countdown-grid');
+      if(!grid) return;
+      const now = Date.now();
+      const sorted = [...hubBanners].sort((a,b) => a.ts - b.ts);
+
+      grid.innerHTML = sorted.map(c => {
+        const diff = c.ts - now;
+        const sportKey = String(c.deporte || '').toUpperCase();
+        const sportLabel = SPORT_LABELS[sportKey] || c.deporte || 'DEPORTE';
+        const targetUrl = c.url || (sportKey === 'NBA' ? '/nba/' : sportKey === 'F1' ? '/F1/' : sportKey === 'OTROS' ? '/otros/' : '/futbol/');
+        const dateLabel = new Date(c.ts).toLocaleDateString('es-UY', { day: '2-digit', month: 'short', year: 'numeric' });
+
+        let middleHtml = '';
+        if(diff <= 0){
+          middleHtml = `<div class="cd-started-badge"><i class="fas fa-circle"></i> EVENTO INICIADO / EN CURSO</div>`;
+        } else {
+          const d = String(Math.floor(diff / 86400000)).padStart(2, '0');
+          const h = String(Math.floor((diff % 86400000) / 3600000)).padStart(2, '0');
+          const m = String(Math.floor((diff % 3600000) / 60000)).padStart(2, '0');
+          const s = String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
+          middleHtml = `
+            <div class="cd-banner-clock">
+              <div class="cd-unit"><span class="cd-unit-val">${d}</span><span class="cd-unit-lbl">Días</span></div>
+              <div class="cd-unit"><span class="cd-unit-val">${h}</span><span class="cd-unit-lbl">Hrs</span></div>
+              <div class="cd-unit"><span class="cd-unit-val">${m}</span><span class="cd-unit-lbl">Min</span></div>
+              <div class="cd-unit"><span class="cd-unit-val">${s}</span><span class="cd-unit-lbl">Seg</span></div>
+            </div>`;
+        }
+
+        return `
+          <article class="cd-banner-card">
+            <div class="cd-banner-top">
+              <img class="cd-banner-img" src="${escapeHtml(c.imagen || '')}" alt="${escapeHtml(c.titulo)}" loading="lazy"/>
+              <div class="cd-banner-info">
+                <div class="cd-banner-sport"><i class="fas fa-trophy"></i> ${escapeHtml(sportLabel)}</div>
+                <div class="cd-banner-title">${escapeHtml(c.titulo)}</div>
+                ${c.subtitulo ? `<div class="cd-banner-sub">${escapeHtml(c.subtitulo)}</div>` : ''}
+              </div>
+            </div>
+            ${middleHtml}
+            <div class="cd-banner-footer">
+              <span class="cd-banner-date"><i class="far fa-calendar-alt"></i> ${escapeHtml(dateLabel)}</span>
+              <a class="cd-banner-link" href="${escapeHtml(targetUrl)}">Ir al blog <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </article>`;
+      }).join('');
+    }
+
+    async function initHubCountdowns(){
+      renderCountdownBanners();
+      try{
+        const res = await fetch('./banners.json?v=' + Date.now(), { cache: 'no-store' });
+        if(res.ok){
+          const json = await res.json();
+          const list = Array.isArray(json) ? json : (Array.isArray(json.eventos) ? json.eventos : (Array.isArray(json.banners) ? json.banners : []));
+          const parsed = list
+            .map(c => ({ ...c, ts: new Date(c.fecha).getTime() }))
+            .filter(c => !isNaN(c.ts));
+          if(parsed.length){
+            hubBanners = parsed;
+            renderCountdownBanners();
+          }
+        }
+      }catch(_e){}
+      setInterval(renderCountdownBanners, 1000);
+    }
+
+    /* ============================================================
        DURACIONES POR DEPORTE (ms)
        ============================================================ */
     const HOUR_MS = 60 * 60 * 1000;
@@ -237,7 +371,6 @@
     function truncate(s,n){ s=String(s||''); return s.length>n?s.substring(0,n-1)+'…':s; }
     function timeElapsed(ts){ const m=Math.max(0,Math.floor((Date.now()-ts)/60000)); if(m<60) return `hace ${m} min`; const h=Math.floor(m/60); const r=m%60; return `hace ${h}h ${r}m`; }
 
-    /* isLive con duración dinámica por deporte */
     function isLive(e){
       const n = Date.now();
       const dur = getDuracionMs(e.sportKey, e.subdeporte);
@@ -339,7 +472,6 @@
         }
       }));
 
-      /* F1: si hay JSON events, ocultar los Calendar de F1 */
       const f1JsonCount = pool.filter(e=>e.sportKey==='F1' && e.source==='json').length;
       const filteredPool = f1JsonCount > 0
         ? pool.filter(e => !(e.sportKey==='F1' && e.source==='calendar'))
@@ -388,7 +520,7 @@
       const liveEvents=pool.filter(e=>isLive(e));
       const section=document.getElementById('live-section'); const grid=document.getElementById('live-grid');
       const counter=document.getElementById('live-counter'); const counterSpan=document.getElementById('live-count');
-      const emptyState=document.getElementById('empty-state'); const emptyMsg=document.getElementById('empty-msg'); const debugInfo=document.getElementById('debug-info');
+      const emptyState=document.getElementById('empty-state'); const emptyMsg=document.getElementById('empty-msg');
 
       if(liveEvents.length===0){
         section.style.display='none';
@@ -424,7 +556,6 @@
     }
     function refreshHome(){
       const nowTs=Date.now();
-      /* Filtrar SOLO eventos que están live según su deporte */
       const active=cachedPool.filter(e=>isLive(e) || e.time > nowTs);
       renderTicker(active);
       updateCards(active);
@@ -508,6 +639,7 @@
 
     document.addEventListener('DOMContentLoaded', ()=>{
       if(!navigator.onLine) showOfflineBanner('Sin conexión. Mostrando datos en caché.');
+      initHubCountdowns();
       syncEvents();
       setInterval(syncEvents, 5*60*1000);
       setInterval(refreshHome, 60*1000);
