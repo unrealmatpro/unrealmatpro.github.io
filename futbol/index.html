@@ -68,6 +68,18 @@
     .card-live { font-size: 9px; font-weight: 800; padding: 2px 6px; border-radius: 3px; flex-shrink: 0; }
     .card-title { font-size: 14px; font-weight: 800; line-height: 1.3; color: #fff; }
     .card-bottom { display: flex; justify-content: space-between; color: var(--text-soft); font-size: 11px; font-weight: 600; border-top: 1px solid #1e293b; padding-top: 8px; margin-top: 2px; }
+
+    /* Banners de cuenta regresiva en el sidebar de Fútbol (banners.json) */
+    .futbol-countdown-box { background: linear-gradient(135deg, rgba(19,29,39,0.95) 0%, rgba(10,16,24,0.98) 100%); border: 1px solid rgba(217, 177, 74, 0.35); border-radius: 8px; padding: 10px; margin-bottom: 10px; display: flex; flex-direction: column; gap: 8px; }
+    .futbol-countdown-header { display: flex; align-items: center; justify-content: space-between; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: var(--gold); }
+    .futbol-cd-item { background: rgba(3, 7, 10, 0.75); border: 1px solid #1e293b; border-radius: 6px; padding: 8px; display: flex; flex-direction: column; gap: 6px; }
+    .futbol-cd-top { display: flex; align-items: center; gap: 8px; }
+    .futbol-cd-img { width: 44px; height: 34px; border-radius: 4px; object-fit: cover; border: 1px solid rgba(255,255,255,0.12); flex-shrink: 0; background: #000; }
+    .futbol-cd-title { font-size: 12px; font-weight: 700; color: #fff; line-height: 1.25; }
+    .futbol-cd-sub { font-size: 10px; color: var(--text-soft); }
+    .futbol-cd-clock { font-family: monospace; font-size: 11px; font-weight: 800; color: var(--cyan); background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 4px; padding: 4px 8px; text-align: center; }
+    .futbol-cd-started { font-family: monospace; font-size: 10px; font-weight: 800; color: #ff3b30; background: rgba(255, 59, 48, 0.14); border: 1px solid #ff3b30; border-radius: 4px; padding: 4px 8px; text-align: center; }
+
     .stadium-ticker { height: 42px; background: #03070a; display: flex; overflow: hidden; border-top: 1px solid #1e293b; flex-shrink: 0; }
     .ticker-label { background: var(--cyan); color: black; display: flex; align-items: center; padding: 0 16px; font-size: 11px; font-weight: 900; z-index: 2; }
     .ticker-wrap { flex: 1; overflow: hidden; display: flex; align-items: center; }
@@ -164,6 +176,7 @@
           <input class='search-input' id='search-input' oninput='filtrarBusqueda()' placeholder='Buscar equipo o liga...' type='text'/>
         </div>
         <div class='tab-content' id='panel-agenda-content'>
+          <div id='futbol-countdown-target'></div>
           <div id='stadium-feed-target'><div style='padding:20px; text-align:center; opacity:0.6;'><i class='fas fa-circle-notch fa-spin'></i> Cargando partidos...</div></div>
         </div>
       </aside>
@@ -195,6 +208,92 @@
   const HOUR_MS = 60 * 60 * 1000;
   const DURACION_MS = { FUTBOL: 2 * HOUR_MS, DEFAULT: 2 * HOUR_MS };
   function getDuracionMs(sportKey){ return DURACION_MS[sportKey] || DURACION_MS.DEFAULT; }
+
+  /* ============================================================
+     BANNERS DE CUENTA REGRESIVA PARA FÚTBOL (banners.json)
+     ============================================================ */
+  const FALLBACK_FUTBOL_BANNERS = [
+    {
+      id: 'euro-2028-sorteo',
+      deporte: 'FUTBOL',
+      titulo: 'Eurocopa 2028 · Sorteo Clasificación',
+      subtitulo: 'Belfast · 54 selecciones en 12 grupos',
+      fecha: '2026-12-06T08:00:00-03:00',
+      imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9goGGcrq5dkcEj6_3fe_Pe2GVrODNajFCaAFvYJXuGQ&s=10'
+    },
+    {
+      id: 'copa-america-2028',
+      deporte: 'FUTBOL',
+      titulo: 'Copa América 2028 · Inicio del Torneo',
+      subtitulo: 'Estados Unidos · 16 selecciones (CONMEBOL + Concacaf)',
+      fecha: '2028-06-09T18:00:00-03:00',
+      imagen: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM2z2a_c4oFXoItPaHm3kh-z4TMSNNhbwjPXrbnIi3Yg&s=10'
+    }
+  ];
+  let futbolBanners = FALLBACK_FUTBOL_BANNERS.map(c => ({ ...c, ts: new Date(c.fecha).getTime() }));
+
+  function renderFutbolCountdowns(){
+    const target = document.getElementById('futbol-countdown-target');
+    if(!target) return;
+    if(!futbolBanners.length){
+      target.innerHTML = '';
+      return;
+    }
+    const now = Date.now();
+    const sorted = [...futbolBanners].sort((a,b) => a.ts - b.ts);
+
+    target.innerHTML = `
+      <div class="futbol-countdown-box">
+        <div class="futbol-countdown-header">
+          <span><i class="fas fa-stopwatch"></i> CUENTA REGRESIVA · FÚTBOL</span>
+        </div>
+        ${sorted.map(c => {
+          const diff = c.ts - now;
+          let clockHtml = '';
+          if(diff <= 0){
+            clockHtml = `<div class="futbol-cd-started"><i class="fas fa-circle"></i> EVENTO INICIADO / EN CURSO</div>`;
+          } else {
+            const d = String(Math.floor(diff / 86400000)).padStart(2, '0');
+            const h = String(Math.floor((diff % 86400000) / 3600000)).padStart(2, '0');
+            const m = String(Math.floor((diff % 3600000) / 60000)).padStart(2, '0');
+            const s = String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
+            clockHtml = `<div class="futbol-cd-clock">${d}d · ${h}h · ${m}m · ${s}s</div>`;
+          }
+
+          return `
+            <div class="futbol-cd-item">
+              <div class="futbol-cd-top">
+                ${c.imagen ? `<img class="futbol-cd-img" src="${escapeHTML(c.imagen)}" alt="${escapeHTML(c.titulo)}" loading="lazy"/>` : ''}
+                <div>
+                  <div class="futbol-cd-title">${escapeHTML(c.titulo)}</div>
+                  ${c.subtitulo ? `<div class="futbol-cd-sub">${escapeHTML(c.subtitulo)}</div>` : ''}
+                </div>
+              </div>
+              ${clockHtml}
+            </div>`;
+        }).join('')}
+      </div>`;
+  }
+
+  async function initFutbolCountdowns(){
+    renderFutbolCountdowns();
+    try{
+      const res = await fetch(`../banners.json?v=${Date.now()}`, { cache: 'no-store' });
+      if(res.ok){
+        const json = await res.json();
+        const list = Array.isArray(json) ? json : (Array.isArray(json.eventos) ? json.eventos : (Array.isArray(json.banners) ? json.banners : []));
+        const parsed = list
+          .filter(c => !c.deporte || String(c.deporte).toUpperCase() === 'FUTBOL')
+          .map(c => ({ ...c, ts: new Date(c.fecha).getTime() }))
+          .filter(c => !isNaN(c.ts));
+        if(parsed.length){
+          futbolBanners = parsed;
+          renderFutbolCountdowns();
+        }
+      }
+    }catch(_e){}
+    setInterval(renderFutbolCountdowns, 1000);
+  }
 
   /* ============ BANNER OFFLINE Y CACHÉ REAL ============ */
   function ensureOfflineBanner(){
@@ -819,6 +918,7 @@
     }
     buildStadiumGrid(1, document.getElementById('btn-g1'));
     iniciarReloj();
+    initFutbolCountdowns();
     cargarAgenda();
     setInterval(checkUpcomingEvents, 60000);
     setInterval(() => { if(!lastSyncOk && navigator.onLine) cargarAgenda(); }, 60000);
