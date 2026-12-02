@@ -1,0 +1,31 @@
+{
+  "eventos": [
+    {
+      "id": "euro-2028-sorteo",
+      "deporte": "FUTBOL",
+      "titulo": "Eurocopa 2028 · Sorteo Clasificación",
+      "subtitulo": "Belfast · 54 selecciones en 12 grupos",
+      "fecha": "2026-12-06T08:00:00-03:00",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9goGGcrq5dkcEj6_3fe_Pe2GVrODNajFCaAFvYJXuGQ&s=10",
+      "url": "/futbol/"
+    },
+    {
+      "id": "fiba-2027-sorteo",
+      "deporte": "NBA",
+      "titulo": "Mundial FIBA 2027 · Sorteo de Grupos",
+      "subtitulo": "Doha · 32 equipos en 8 grupos",
+      "fecha": "2027-03-19T12:00:00-03:00",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsEaU2SweWPH7ZzRPIw14lTPL-znGrAWduM0sVWolGD6T-fJUIeJIFE4A&s=10",
+      "url": "/nba/"
+    },
+    {
+      "id": "copa-america-2028",
+      "deporte": "FUTBOL",
+      "titulo": "Copa América 2028 · Inicio del Torneo",
+      "subtitulo": "Estados Unidos · 16 selecciones (CONMEBOL + Concacaf)",
+      "fecha": "2028-06-09T18:00:00-03:00",
+      "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM2z2a_c4oFXoItPaHm3kh-z4TMSNNhbwjPXrbnIi3Yg&s=10",
+      "url": "/futbol/"
+    }
+  ]
+}
