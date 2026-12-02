@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-import asyncio, base64, json, logging, os, re, sys, unicodedata
+import asyncio, base64, hashlib, json, logging, os, re, sys, unicodedata
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from typing import List, Dict, Tuple, Optional
+from collections import defaultdict
 from bs4 import BeautifulSoup
 from playwright.async_api import async_playwright
 
@@ -40,20 +41,75 @@ sh = logging.StreamHandler()
 sh.setFormatter(logging.Formatter("%(asctime)s [%(levelname)s] %(message)s"))
 LOG.addHandler(sh)
 
+
+# ============================================================
+# UTILIDADES DE NORMALIZACIÓN
+# ============================================================
 def normalizar(texto: str) -> str:
-    if not texto: return ""
+    if not texto:
+        return ""
     return unicodedata.normalize("NFKD", texto).encode("ASCII", "ignore").decode("utf-8").upper().strip()
 
-def clave_dedup(titulo: str, hora: str) -> str:
-    t = re.sub(r"[\-–—_,\.\|]+", " ", normalizar(titulo))
+
+def _normalizar_signos(texto: str) -> str:
+    """Quita signos de puntuación y colapsa espacios. Base para claves canónicas."""
+    t = re.sub(r"[\-–—_,\.\|:;!?¿¡\"'`´]+", " ", texto or "")
     t = re.sub(r"\s+", " ", t).strip()
-    return f"{t}__{(hora or '00:00').zfill(5)}"
+    return t
+
+
+def _dia_de_fecha(fecha_completa: Optional[str]) -> str:
+    """Extrae YYYY-MM-DD de una fecha ISO. Devuelve '' si no se puede."""
+    if not fecha_completa:
+        return ""
+    m = re.match(r"(\d{4}-\d{2}-\d{2})", str(fecha_completa))
+    return m.group(1) if m else ""
+
+
+def _hora_real(fecha_completa: Optional[str]) -> bool:
+    """True si la fecha tiene una hora distinta de 00:00."""
+    if not fecha_completa:
+        return False
+    m = re.search(r"T(\d{2}):(\d{2})", str(fecha_completa))
+    return bool(m and (m.group(1) != "00" or m.group(2) != "00"))
+
+
+def clave_dedup(titulo: str, hora: str, fecha_completa: Optional[str] = None, torneo: str = "") -> str:
+    """
+    Clave canónica robusta para deduplicar eventos entre dominios.
+
+    Cambio clave respecto a la versión anterior:
+      - Usa SOLO la FECHA (YYYY-MM-DD) de fecha_completa, NO la hora.
+        Razón: la hora varía entre dominios (unos traen 11:00, otros vacío → 00:00).
+      - Si no hay fecha_completa, cae a la hora (zfill) como último recurso.
+      - El torneo NO forma parte de la clave (fusionaría de más).
+    """
+    t = _normalizar_signos(normalizar(titulo))
+    dia = _dia_de_fecha(fecha_completa)
+    if not dia:
+        dia = f"hora_{(hora or '00:00').zfill(5)}"
+    return f"{t}__{dia}"
+
+
+def _clave_titulo_solo(ev: Dict) -> str:
+    """Clave para pasada 2 de dedup: solo título normalizado + día (sin hora)."""
+    t = _normalizar_signos(normalizar(ev.get("titulo", "")))
+    dia = _dia_de_fecha(ev.get("fecha_completa"))
+    return f"{t}__{dia}"
+
+
+def _id_estable(ev: Dict) -> str:
+    """Genera un id estable a partir de la clave canónica (no depende del orden de scraping)."""
+    clave = _clave_titulo_solo(ev)
+    return "evt_" + hashlib.sha1(clave.encode("utf-8")).hexdigest()[:12]
+
 
 def _add_flag(evento: Dict, flag: str) -> None:
     """Añade un flag a la lista `flags` sin duplicar."""
     flags = evento.setdefault("flags", [])
     if flag not in flags:
         flags.append(flag)
+
 
 def _normalizar_fecha(raw: Optional[str]) -> Optional[str]:
     """
@@ -87,10 +143,10 @@ def _normalizar_fecha(raw: Optional[str]) -> Optional[str]:
         LOG.warning(f"fecha no normalizable: {raw!r} ({e})")
         return raw
 
+
 # ============================================================
 # KEYWORDS POR DEPORTE
 # ============================================================
-# Identidad fuerte de F1 y categorías asociadas: matchean siempre.
 F1_STRONG_KEYWORDS = [normalizar(k) for k in [
     "F1", "FORMULA 1", "FIA F1", "F1 ACADEMY", "FORMULA 2", "F2", "FORMULA 3", "F3",
     "INDYCAR", "FORMULA E", "MOTOGP", "MOTO GP", "MOTO2", "MOTO3",
@@ -99,7 +155,6 @@ F1_STRONG_KEYWORDS = [normalizar(k) for k in [
     "RED BULL", "FERRARI", "MCLAREN", "FP1", "FP2", "FP3", "COLAPINTO",
 ]]
 
-# Términos de sesión: solo agrupan con contexto (F1_STRONG o torneo F1).
 F1_SESSION_KEYWORDS = [normalizar(k) for k in [
     "PRACTICA", "FREE PRACTICE", "CLASIFICACION", "QUALY", "SPRINT",
 ]]
@@ -115,6 +170,7 @@ TENIS_KEYWORDS = [normalizar(k) for k in ["TENIS", "TENNIS", "ATP", "WTA", "WTP"
 RUGBY_KEYWORDS = [normalizar(k) for k in ["RUGBY", "SIX NATIONS", "SEIS NACIONES", "THE RUGBY CHAMPIONSHIP", "SUPER RUGBY", "PREMIERSHIP RUGBY", "TOP 14", "PRO14", "CURRIE CUP", "MUNDIAL DE RUGBY"]]
 MOTOR_OTROS_KEYWORDS = [normalizar(k) for k in ["WRC", "RALLY", "RALLYCROSS", "WORLD RALLY", "DAKAR", "NASCAR", "SUPERCARS", "DTM", "WTCC", "WEC", "LE MANS", "24 HORAS"]]
 SURF_KEYWORDS = [normalizar(k) for k in ["SURF", "SURFING", "WSL", "WORLD SURF LEAGUE", "CHAMPIONSHIP TOUR", "CHALLENGER SERIES", "BIG WAVE", "PIPE MASTERS", "HEAT"]]
+
 
 # ============================================================
 # EQUIPOS POR DEPORTE (para desambiguar nombres repetidos)
@@ -135,6 +191,7 @@ ONBOARD_RE = re.compile(r"\bON\s*-?\s*BOARD\b", re.IGNORECASE)
 SERVER_URL_RE = re.compile(r"(https?://streamxhd\d*\.[a-z]+/(?:live\d*\.php\?[^\s\"'<>]+))")
 GENERIC_STREAM_RE = re.compile(r"(https?://streamxhd\d*\.[a-z]+/[^\s\"'<>]+\.php\?[^\s\"'<>]+)")
 
+
 def extraer_stream_id(full_url: str) -> str:
     try:
         qs = full_url.split("?")[1] if "?" in full_url else ""
@@ -147,11 +204,13 @@ def extraer_stream_id(full_url: str) -> str:
     except Exception:
         return ""
 
+
 def _match_kw(text: str, keywords: List[str]) -> bool:
     """Busca keywords con límite de palabra (evita PRACTICAMOS vs PRACTICA)."""
     if not text:
         return False
     return any(re.search(rf"\b{re.escape(k)}\b", text) for k in keywords)
+
 
 def _clasificar_por_equipo(t: str, tor_up: str, hint: str) -> Tuple[Optional[str], bool]:
     """
@@ -176,6 +235,7 @@ def _clasificar_por_equipo(t: str, tor_up: str, hint: str) -> Tuple[Optional[str
             return sport, False
     return None, True
 
+
 # ============================================================
 # WSL: SOLO TRANSMISIONES EN VIVO
 # ============================================================
@@ -196,6 +256,7 @@ async def _aceptar_cookies_yt(page) -> None:
         except Exception:
             pass
 
+
 async def obtener_wsl_en_vivo() -> List[Dict]:
     """
     Extrae ÚNICAMENTE las transmisiones actualmente EN VIVO ('Live' / 'En vivo')
@@ -212,9 +273,6 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
             )
             page = await context.new_page()
 
-            # ------------------------------------------------------------
-            # CAPA 1 y 2: /@wsl/streams (ytInitialData + DOM)
-            # ------------------------------------------------------------
             LOG.info(f"Consultando transmisiones en vivo WSL: {WSL_STREAMS_URL}")
             await page.goto(WSL_STREAMS_URL, wait_until="domcontentloaded", timeout=TIMEOUT_MS)
             await page.wait_for_timeout(WAIT_AFTER_LOAD)
@@ -356,9 +414,6 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
                 }
             """)
 
-            # ------------------------------------------------------------
-            # CAPA 3: Respaldo directo en /@wsl/live
-            # ------------------------------------------------------------
             if not raw_live:
                 LOG.info(f"Sin detecciones en /streams; verificando respaldo {WSL_LIVE_URL}")
                 try:
@@ -417,8 +472,9 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
 
     return eventos_wsl
 
+
 # ============================================================
-# SCRAPING STREAMXHD (LÓGICA DESACOPLADA DEL NAVEGADOR)
+# SCRAPING STREAMXHD
 # ============================================================
 async def _scrape_url_logic(url: str, context) -> List[Dict]:
     """Scraping puro sobre un contexto Playwright ya creado. Cierra su propia page."""
@@ -482,9 +538,12 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
             # ==== STATUS ====
             status_elem = art.find(class_="status") or art.find(class_="compact-list-status")
             status_text = status_elem.text.strip().upper() if status_elem else "PRONTO"
-            if "VIVO" in status_text: status_text = "EN VIVO"
-            elif "FINAL" in status_text: status_text = "FINALIZADO"
-            elif "PRONTO" in status_text: status_text = "PRONTO"
+            if "VIVO" in status_text:
+                status_text = "EN VIVO"
+            elif "FINAL" in status_text:
+                status_text = "FINALIZADO"
+            elif "PRONTO" in status_text:
+                status_text = "PRONTO"
 
             # ==== TORNEO ====
             torneo = "DEPORTE"
@@ -494,29 +553,46 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
                     torneo = partes[-1]
             if torneo == "DEPORTE":
                 league_tag = art.find("span", class_="compact-list-league")
-                if league_tag: torneo = league_tag.text.strip()
+                if league_tag:
+                    torneo = league_tag.text.strip()
 
             # ==== SPORT HINT ====
             sport_hint = ""
             for tag in art.find_all("span", class_="tag"):
                 tag_txt = tag.text.strip()
                 tag_up = tag_txt.upper()
-                if "FOOTBALL" in tag_up or "SOCCER" in tag_up or "FUTBOL" in tag_up: sport_hint = "FUTBOL"
-                elif "BASKETBALL" in tag_up: sport_hint = "NBA"
-                elif "HOCKEY" in tag_up: sport_hint = "NHL"
-                elif "BASEBALL" in tag_up or "BEISBOL" in tag_up: sport_hint = "MLB"
-                elif "NFL" in tag_up or "AMERICAN FOOTBALL" in tag_up: sport_hint = "NFL"
-                elif "F2" in tag_up or "FORMULA 2" in tag_up: sport_hint = "F2"
-                elif "MOTOGP" in tag_up or "MOTO GP" in tag_up: sport_hint = "MOTOGP"
-                elif "RACING" in tag_up or "MOTOR" in tag_up or "FORMULA" in tag_up: sport_hint = "F1"
-                elif "WRESTLING" in tag_up: sport_hint = "WRESTLING"
-                elif "MMA" in tag_up: sport_hint = "MMA"
-                elif "UFC" in tag_up: sport_hint = "UFC"
-                elif "BOXING" in tag_up or "BOXEO" in tag_up or "KNOCKOUT" in tag_up: sport_hint = "BOXEO"
-                elif "TENNIS" in tag_up or "TENIS" in tag_up or "ATP" in tag_up or "WTP" in tag_up or "WTA" in tag_up: sport_hint = "TENIS"
-                elif "RUGBY" in tag_up: sport_hint = "RUGBY"
-                elif "SURF" in tag_up or "SURFING" in tag_up: sport_hint = "SURF"
-                elif "RALLY" in tag_up or "WRC" in tag_up or "DAKAR" in tag_up or "NASCAR" in tag_up: sport_hint = "MOTOR_OTROS"
+                if "FOOTBALL" in tag_up or "SOCCER" in tag_up or "FUTBOL" in tag_up:
+                    sport_hint = "FUTBOL"
+                elif "BASKETBALL" in tag_up:
+                    sport_hint = "NBA"
+                elif "HOCKEY" in tag_up:
+                    sport_hint = "NHL"
+                elif "BASEBALL" in tag_up or "BEISBOL" in tag_up:
+                    sport_hint = "MLB"
+                elif "NFL" in tag_up or "AMERICAN FOOTBALL" in tag_up:
+                    sport_hint = "NFL"
+                elif "F2" in tag_up or "FORMULA 2" in tag_up:
+                    sport_hint = "F2"
+                elif "MOTOGP" in tag_up or "MOTO GP" in tag_up:
+                    sport_hint = "MOTOGP"
+                elif "RACING" in tag_up or "MOTOR" in tag_up or "FORMULA" in tag_up:
+                    sport_hint = "F1"
+                elif "WRESTLING" in tag_up:
+                    sport_hint = "WRESTLING"
+                elif "MMA" in tag_up:
+                    sport_hint = "MMA"
+                elif "UFC" in tag_up:
+                    sport_hint = "UFC"
+                elif "BOXING" in tag_up or "BOXEO" in tag_up or "KNOCKOUT" in tag_up:
+                    sport_hint = "BOXEO"
+                elif "TENNIS" in tag_up or "TENIS" in tag_up or "ATP" in tag_up or "WTP" in tag_up or "WTA" in tag_up:
+                    sport_hint = "TENIS"
+                elif "RUGBY" in tag_up:
+                    sport_hint = "RUGBY"
+                elif "SURF" in tag_up or "SURFING" in tag_up:
+                    sport_hint = "SURF"
+                elif "RALLY" in tag_up or "WRC" in tag_up or "DAKAR" in tag_up or "NASCAR" in tag_up:
+                    sport_hint = "MOTOR_OTROS"
 
             # ==== SERVIDORES ====
             servidores = []
@@ -551,7 +627,8 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
                     stream_url = btn.get("data-url") or btn.get("data-copy") or ""
                     if "iframe" in stream_url or "<" in stream_url:
                         m = re.search(r'src=["\']([^"\']+)["\']', stream_url)
-                        if m: stream_url = m.group(1)
+                        if m:
+                            stream_url = m.group(1)
                     if stream_url and "streamxhd" in stream_url:
                         m = SERVER_URL_RE.search(stream_url) or GENERIC_STREAM_RE.search(stream_url)
                         if m:
@@ -579,7 +656,7 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
 
             stats["ok"] += 1
             eventos.append({
-                "id": f"evt_{idx}",
+                "id": f"evt_{idx}",  # se reemplazará por _id_estable tras dedup
                 "titulo": titulo,
                 "hora": time_str,
                 "fecha_completa": fecha_completa,
@@ -648,8 +725,6 @@ async def _scrape_url(url: str) -> List[Dict]:
 
 
 async def obtener_eventos() -> List[Dict]:
-    from collections import defaultdict
-
     pares = await _scrape_varios(BASE_URLS)
     todos: List[Dict] = []
     origenes_por_clave: Dict[str, set] = defaultdict(set)
@@ -660,12 +735,23 @@ async def obtener_eventos() -> List[Dict]:
             dominios_con_eventos += 1
         for e in eventos:
             todos.append(e)
-            origenes_por_clave[clave_dedup(e["titulo"], e["hora"])].add(url)
+            k = clave_dedup(
+                e.get("titulo", ""),
+                e.get("hora", ""),
+                e.get("fecha_completa"),
+                e.get("torneo", ""),
+            )
+            origenes_por_clave[k].add(url)
 
     # Anotar origen y marcar "único origen" SOLO si hay ≥2 dominios con datos
     for e in todos:
-        k = clave_dedup(e["titulo"], e["hora"])
-        origenes = sorted(origenes_por_clave[k])
+        k = clave_dedup(
+            e.get("titulo", ""),
+            e.get("hora", ""),
+            e.get("fecha_completa"),
+            e.get("torneo", ""),
+        )
+        origenes = sorted(origenes_por_clave.get(k, []))
         e["confirmado_en"] = origenes
         if dominios_con_eventos >= 2 and len(origenes) == 1:
             _add_flag(e, "unico_origen")
@@ -684,33 +770,84 @@ async def obtener_eventos() -> List[Dict]:
     return todos
 
 
+# ============================================================
+# DEDUPLICACIÓN EN DOS PASADAS
+# ============================================================
+def _fusionar_evento(destino: Dict, origen: Dict) -> None:
+    """Fusiona `origen` dentro de `destino` preservando el más completo."""
+    # 1) Unir servidores por URL (sin duplicar)
+    urls_vistas = {s.get("url") for s in destino.get("servidores", []) if s.get("url")}
+    for srv in origen.get("servidores", []):
+        if srv.get("url") and srv["url"] not in urls_vistas:
+            destino.setdefault("servidores", []).append(srv)
+            urls_vistas.add(srv["url"])
+
+    # 2) Preferir status EN VIVO > PRONTO > FINALIZADO
+    rank = {"EN VIVO": 3, "PRONTO": 2, "FINALIZADO": 1}
+    if rank.get(origen.get("status"), 0) > rank.get(destino.get("status"), 0):
+        destino["status"] = origen["status"]
+
+    # 3) Preferir fecha_completa con hora real (no "00:00" ni None)
+    if _hora_real(origen.get("fecha_completa")) and not _hora_real(destino.get("fecha_completa")):
+        destino["fecha_completa"] = origen["fecha_completa"]
+        destino["hora"] = origen.get("hora", destino.get("hora"))
+
+    # 4) Preferir torneo que no sea "DEPORTE" ni vacío
+    tor_dest = (destino.get("torneo") or "").strip().upper()
+    tor_orig = (origen.get("torneo") or "").strip().upper()
+    if tor_orig and tor_orig not in ("DEPORTE", "OTROS") and (not tor_dest or tor_dest in ("DEPORTE", "OTROS")):
+        destino["torneo"] = origen["torneo"]
+
+    # 5) Unir confirmado_en
+    conf = destino.get("confirmado_en", [])
+    for c in origen.get("confirmado_en", []):
+        if c not in conf:
+            conf.append(c)
+    if conf:
+        destino["confirmado_en"] = conf
+
+    # 6) Unir flags
+    for f in origen.get("flags", []):
+        _add_flag(destino, f)
+
+
 def deduplicar_eventos(eventos: List[Dict]) -> List[Dict]:
-    dedup: Dict[str, Dict] = {}
+    """
+    Deduplica en DOS pasadas:
+      Pasada 1: por clave canónica (titulo_normalizado + día).
+      Pasada 2: por titulo_normalizado + día (misma que la 1 pero re-aplicada
+                tras fusionar, para capturar variantes que la 1 no unió por
+                diferencias de fecha_completa vs hora).
+    """
+    # ---------- PASADA 1 ----------
+    dedup1: Dict[str, Dict] = {}
     for e in eventos:
-        clave = clave_dedup(e["titulo"], e["hora"])
-        if clave not in dedup:
-            dedup[clave] = e
+        clave = clave_dedup(
+            e.get("titulo", ""),
+            e.get("hora", ""),
+            e.get("fecha_completa"),
+            e.get("torneo", ""),
+        )
+        if clave not in dedup1:
+            copia = dict(e)
+            copia["servidores"] = list(e.get("servidores", []))
+            copia["confirmado_en"] = list(e.get("confirmado_en", []))
+            copia["flags"] = list(e.get("flags", []))
+            dedup1[clave] = copia
         else:
-            existing = dedup[clave]
-            urls_vistas = {s["url"] for s in existing["servidores"]}
-            for srv in e["servidores"]:
-                if srv["url"] not in urls_vistas:
-                    existing["servidores"].append(srv)
-            if e["status"] == "EN VIVO":
-                existing["status"] = "EN VIVO"
-            elif e["status"] == "PRONTO" and existing["status"] == "FINALIZADO":
-                existing["status"] = "PRONTO"
-            # Unir confirmado_en
-            conf = existing.get("confirmado_en", [])
-            for c in e.get("confirmado_en", []):
-                if c not in conf:
-                    conf.append(c)
-            if conf:
-                existing["confirmado_en"] = conf
-            # Unir flags
-            for f in e.get("flags", []):
-                _add_flag(existing, f)
-    return list(dedup.values())
+            _fusionar_evento(dedup1[clave], e)
+
+    # ---------- PASADA 2 ----------
+    dedup2: Dict[str, Dict] = {}
+    for ev in dedup1.values():
+        clave_titulo = _clave_titulo_solo(ev)
+        if clave_titulo not in dedup2:
+            dedup2[clave_titulo] = ev
+        else:
+            _fusionar_evento(dedup2[clave_titulo], ev)
+
+    return list(dedup2.values())
+
 
 # ============================================================
 # AGRUPAR ON BOARD (ESTRICTO)
@@ -720,9 +857,10 @@ def _extraer_base_onboard(titulo: str) -> str:
     base = partes[0].strip(" -|·:→").strip()
     return base
 
+
 def agrupar_onboard(eventos: List[Dict]) -> List[Dict]:
-    bases: List[Dict] = []          # salida final (incluye onboards sueltos)
-    bases_match: List[Dict] = []    # solo candidatos (eventos NO onboard) — no crece con sueltos
+    bases: List[Dict] = []
+    bases_match: List[Dict] = []
     onboards: List[Dict] = []
 
     for e in eventos:
@@ -733,7 +871,17 @@ def agrupar_onboard(eventos: List[Dict]) -> List[Dict]:
             bases_match.append(e)
 
     if not onboards:
-        return eventos
+        # Salvaguarda: deduplicar por si acaso
+        vistos = {}
+        out = []
+        for e in eventos:
+            k = _clave_titulo_solo(e)
+            if k in vistos:
+                _fusionar_evento(vistos[k], e)
+            else:
+                vistos[k] = e
+                out.append(e)
+        return out
 
     STOPWORDS = {"THE", "AND", "DE", "LA", "EL", "LOS", "LAS", "DEL", "POR", "PARA", "Y", "A", "EN"}
 
@@ -772,7 +920,6 @@ def agrupar_onboard(eventos: List[Dict]) -> List[Dict]:
                     score = 2 + int(match_tiempo) + int(match_torneo)
                     candidatos.append((base, score))
             else:
-                # Base genérica ("F1", "NBA", ...): exigir torneo coincidente Y timestamp próximo.
                 if match_torneo and match_tiempo:
                     candidatos.append((base, 1))
 
@@ -794,7 +941,6 @@ def agrupar_onboard(eventos: List[Dict]) -> List[Dict]:
                                        else f"OnBoard - {srv['nombre']}")
                 ganador["servidores"].append(srv_copia)
         else:
-            # Suelto: no se fusiona. Se publica con flag para revisión.
             ob["grupo"] = "onboard_suelto"
             _add_flag(ob, "onboard_sin_base" if not candidatos else "onboard_multiple_candidatos")
             if ob.get("torneo") and not normalizar(ob["torneo"]).startswith("ONBOARD"):
@@ -802,9 +948,19 @@ def agrupar_onboard(eventos: List[Dict]) -> List[Dict]:
             elif not ob.get("torneo"):
                 ob["torneo"] = "OnBoard"
             bases.append(ob)
-            # ⚠️ NO se añade a bases_match → no contamina agrupaciones posteriores
 
-    return bases
+    # Salvaguarda final: fusionar cualquier duplicado residual por título+día
+    vistos = {}
+    out = []
+    for e in bases:
+        k = _clave_titulo_solo(e)
+        if k in vistos:
+            _fusionar_evento(vistos[k], e)
+        else:
+            vistos[k] = e
+            out.append(e)
+    return out
+
 
 # ============================================================
 # CLASIFICACIÓN
@@ -832,7 +988,7 @@ def clasificar_evento(titulo: str, torneo: str, sport_hint: str) -> Tuple[str, s
     if hint == "SURF":        return "otros",  torneo if tor_up and tor_up != "DEPORTE" else "SURF", "SURF"
     if hint == "FUTBOL":      return "futbol", torneo, "FUTBOL"
 
-    # 2) F1 fuerte: identidad inequívoca
+    # 2) F1 fuerte
     if _match_kw(t, F1_STRONG_KEYWORDS) or _match_kw(tor_up, F1_STRONG_KEYWORDS):
         if "FORMULA 2" in t or re.search(r"\bF2\b", t) or re.search(r"\bF2\b", tor_up):
             return "f1", torneo, "F2"
@@ -844,7 +1000,7 @@ def clasificar_evento(titulo: str, torneo: str, sport_hint: str) -> Tuple[str, s
             return "f1", torneo, "MOTOR_OTROS"
         return "f1", torneo, "F1"
 
-    # 3) Deportes de equipo (con desambiguación)
+    # 3) Deportes de equipo
     dep_eq, ambiguo = _clasificar_por_equipo(t, tor_up, hint)
     if ambiguo:
         return "otros", torneo if tor_up and tor_up != "DEPORTE" else "OTROS", "OTROS"
@@ -853,7 +1009,7 @@ def clasificar_evento(titulo: str, torneo: str, sport_hint: str) -> Tuple[str, s
     if dep_eq == "MLB": return "otros", torneo if tor_up and tor_up != "DEPORTE" else "MLB", "MLB"
     if dep_eq == "NHL": return "otros", torneo if tor_up and tor_up != "DEPORTE" else "NHL", "NHL"
 
-    # 4) Keywords genéricas por deporte
+    # 4) Keywords genéricas
     if _match_kw(t, NBA_KEYWORDS) or _match_kw(tor_up, NBA_KEYWORDS):
         return "nba", torneo, "NBA"
     if _match_kw(t, NFL_KEYWORDS) or _match_kw(tor_up, NFL_KEYWORDS):
@@ -877,7 +1033,7 @@ def clasificar_evento(titulo: str, torneo: str, sport_hint: str) -> Tuple[str, s
     if _match_kw(t, MOTOR_OTROS_KEYWORDS) or _match_kw(tor_up, MOTOR_OTROS_KEYWORDS):
         return "f1", torneo, "MOTOR_OTROS"
 
-    # 5) Último recurso: sesión F1 sin contexto fuerte → F1 con flag (revisar luego)
+    # 5) Sesión F1 sin contexto
     if _match_kw(t, F1_SESSION_KEYWORDS) or _match_kw(tor_up, F1_SESSION_KEYWORDS):
         return "f1", torneo, "F1"
 
@@ -894,13 +1050,11 @@ def clasificar_eventos(eventos: List[Dict]) -> Dict[str, List[Dict]]:
 
         deporte, torneo_final, subdeporte = clasificar_evento(e["titulo"], e.get("torneo", ""), hint)
 
-        # Flag: F1 clasificado solo por keyword de sesión, sin identidad fuerte
         if subdeporte == "F1" and hint_up != "F1":
             fuerte = _match_kw(t_up, F1_STRONG_KEYWORDS) or _match_kw(tor_up, F1_STRONG_KEYWORDS)
             if not fuerte:
                 _add_flag(e, "posible_f1_sesion_sin_contexto")
 
-        # Flag: equipo ambiguo que terminó en OTROS
         if deporte == "otros" and subdeporte == "OTROS":
             _, ambiguo = _clasificar_por_equipo(t_up, tor_up, hint_up)
             if ambiguo:
@@ -910,18 +1064,23 @@ def clasificar_eventos(eventos: List[Dict]) -> Dict[str, List[Dict]]:
         e["deporte"] = deporte.upper()
         e["subdeporte"] = subdeporte
         e.pop("sport_hint", None)
+        # Asignar id estable tras dedup
+        e["id"] = _id_estable(e)
         clasificados[deporte].append(e)
     return clasificados
+
 
 # ============================================================
 # SALIDA
 # ============================================================
 def _ts(fecha_iso: str) -> float:
-    if not fecha_iso: return 0
+    if not fecha_iso:
+        return 0
     try:
         return datetime.fromisoformat(fecha_iso.replace("Z", "+00:00")).timestamp()
     except Exception:
         return 0
+
 
 def generar_agenda_all(clasificados: Dict[str, List[Dict]], ahora_iso: str) -> str:
     todos = []
@@ -935,14 +1094,31 @@ def generar_agenda_all(clasificados: Dict[str, List[Dict]], ahora_iso: str) -> s
     return json.dumps(payload, ensure_ascii=False, indent=2)
 
 
+def _diagnostico_duplicados(clasificados: Dict[str, List[Dict]]) -> None:
+    """Log de diagnóstico: verifica si quedan duplicados tras dedup final."""
+    for dep, lista in clasificados.items():
+        claves = [_clave_titulo_solo(e) for e in lista]
+        conteo: Dict[str, int] = {}
+        for k in claves:
+            conteo[k] = conteo.get(k, 0) + 1
+        repetidos = {k: v for k, v in conteo.items() if v > 1}
+        if repetidos:
+            LOG.warning(f"⚠️ {dep}: {len(repetidos)} títulos duplicados tras dedup final")
+            for k, v in list(repetidos.items())[:5]:
+                LOG.warning(f"   {v}x → {k}")
+        else:
+            LOG.info(f"✅ {dep}: sin duplicados ({len(lista)} eventos)")
+
+
 async def main():
     eventos_crudos = await obtener_eventos()
     if not eventos_crudos:
         LOG.error("❌ No se extrajeron eventos válidos.")
         return 1
 
+    LOG.info(f"Eventos crudos: {len(eventos_crudos)}")
     eventos = deduplicar_eventos(eventos_crudos)
-    LOG.info(f"Después de dedup: {len(eventos)} eventos")
+    LOG.info(f"Después de dedup (2 pasadas): {len(eventos)} eventos")
 
     eventos = agrupar_onboard(eventos)
     LOG.info(f"Después de agrupar OnBoard: {len(eventos)} eventos")
@@ -973,6 +1149,9 @@ async def main():
                 flags_count[f] = flags_count.get(f, 0) + 1
     if flags_count:
         LOG.info(f"   Flags detectados (para revisión): {flags_count}")
+
+    # Diagnóstico anti-duplicados final
+    _diagnostico_duplicados(clasificados)
 
     for deporte, lista in clasificados.items():
         payload = {"fecha_actualizacion": ahora, "total": len(lista), "eventos": lista}
