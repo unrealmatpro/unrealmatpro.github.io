@@ -1,95 +1,7 @@
 {
-  "fecha_actualizacion": "2026-12-02T11:21:24Z",
+  "fecha_actualizacion": "2026-12-02T13:00:22Z",
   "total": 9,
   "eventos": [
-    {
-      "id": "evt_38",
-      "titulo": "Montreal Canadiens vs Tampa Bay Lightning",
-      "hora": "16:30",
-      "fecha_completa": "2026-12-02T19:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 3",
-          "url": "https://streamxhd1.com/live1.php?stream=espn3"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_46",
-      "titulo": "St. Louis Blues vs Pittsburgh Penguins",
-      "hora": "17:00",
-      "fecha_completa": "2026-12-02T20:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney12"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_51",
-      "titulo": "Utah Mammoth vs Winnipeg Jets",
-      "hora": "18:30",
-      "fecha_completa": "2026-12-02T21:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney13"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_61",
-      "titulo": "Boston Bruins vs Colorado Avalanche",
-      "hora": "17:00",
-      "fecha_completa": "2026-12-01T20:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 3",
-          "url": "https://streamxhd1.com/live1.php?stream=espn3"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
     {
       "id": "evt_38",
       "titulo": "Montreal Canadiens vs Tampa Bay Lightning",
@@ -105,10 +17,8 @@
       "torneo": "NHL",
       "source": "json",
       "confirmado_en": [
+        "https://streamxhd.com/",
         "https://streamxhd.sbs/"
-      ],
-      "flags": [
-        "unico_origen"
       ],
       "deporte": "OTROS",
       "subdeporte": "NHL"
@@ -128,10 +38,8 @@
       "torneo": "NHL",
       "source": "json",
       "confirmado_en": [
+        "https://streamxhd.com/",
         "https://streamxhd.sbs/"
-      ],
-      "flags": [
-        "unico_origen"
       ],
       "deporte": "OTROS",
       "subdeporte": "NHL"
@@ -151,10 +59,8 @@
       "torneo": "NHL",
       "source": "json",
       "confirmado_en": [
+        "https://streamxhd.com/",
         "https://streamxhd.sbs/"
-      ],
-      "flags": [
-        "unico_origen"
       ],
       "deporte": "OTROS",
       "subdeporte": "NHL"
@@ -174,10 +80,92 @@
       "torneo": "NHL",
       "source": "json",
       "confirmado_en": [
+        "https://streamxhd.com/",
         "https://streamxhd.sbs/"
       ],
-      "flags": [
-        "unico_origen"
+      "deporte": "OTROS",
+      "subdeporte": "NHL"
+    },
+    {
+      "id": "evt_38",
+      "titulo": "Montreal Canadiens vs Tampa Bay Lightning",
+      "hora": "19:30",
+      "fecha_completa": "2026-12-02T19:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 3",
+          "url": "https://streamxhd1.com/live1.php?stream=espn3"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NHL"
+    },
+    {
+      "id": "evt_46",
+      "titulo": "St. Louis Blues vs Pittsburgh Penguins",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-02T20:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney12"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NHL"
+    },
+    {
+      "id": "evt_51",
+      "titulo": "Utah Mammoth vs Winnipeg Jets",
+      "hora": "21:30",
+      "fecha_completa": "2026-12-02T21:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney13"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NHL"
+    },
+    {
+      "id": "evt_61",
+      "titulo": "Boston Bruins vs Colorado Avalanche",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-01T20:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "ESPN 3",
+          "url": "https://streamxhd1.com/live1.php?stream=espn3"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
       "subdeporte": "NHL"
@@ -185,8 +173,8 @@
     {
       "id": "wsl_live_hvT4ZL7jw8s_0",
       "titulo": "RE-AIR Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026",
-      "hora": "11:21",
-      "fecha_completa": "2026-12-02T11:21:24Z",
+      "hora": "13:00",
+      "fecha_completa": "2026-12-02T13:00:22Z",
       "status": "EN VIVO",
       "servidores": [
         {
