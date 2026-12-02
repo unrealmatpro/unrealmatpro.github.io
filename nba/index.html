@@ -12,30 +12,31 @@
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { background: var(--bg-arena); color: var(--text-main); font-family: 'Outfit', sans-serif; overflow: hidden; width: 100vw; height: 100vh; background-image: radial-gradient(circle at 50% -10%, rgba(29, 66, 138, 0.4) 0%, transparent 60%); }
     .stadium-app { width: 100%; height: 100vh; display: flex; flex-direction: column; }
-    header { min-height: 70px; display: flex; align-items: center; justify-content: space-between; padding: 8px 24px; background: rgba(0,0,0,0.95); border-bottom: 2px solid var(--nba-blue); z-index: 100; flex-shrink: 0; gap: 12px; flex-wrap: wrap; }
-    .brand-box { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+    header { height: 70px; display: flex; align-items: center; justify-content: space-between; padding: 0 24px; background: rgba(0,0,0,0.95); border-bottom: 2px solid var(--nba-blue); z-index: 100; flex-shrink: 0; gap: 12px; }
+    .brand-box { display: flex; align-items: center; gap: 16px; flex-shrink: 0; }
     .brand-box h1 { font-family: 'Big Shoulders Display'; font-size: 28px; letter-spacing: 2px; text-transform: uppercase; white-space: nowrap; }
     .brand-box h1 span { color: var(--nba-red); }
-    .btn-return, .btn-refresh { font-family: 'Big Shoulders Display'; font-size: 14px; color: #fff; text-decoration: none; border: 1px solid rgba(255,255,255,0.2); padding: 6px 14px; border-radius: 2px; transition: 0.3s; background: transparent; cursor: pointer; display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+    .btn-return, .btn-refresh { font-family: 'Big Shoulders Display'; font-size: 14px; color: #fff; text-decoration: none; border: 1px solid rgba(255,255,255,0.2); padding: 6px 15px; border-radius: 2px; transition: 0.3s; background: transparent; cursor: pointer; display: flex; align-items: center; gap: 8px; white-space: nowrap; }
     .btn-return:hover, .btn-refresh:hover { background: #fff; color: #000; }
     .btn-refresh i { transition: transform 0.5s ease; }
     .btn-refresh.spinning i { transform: rotate(360deg); }
 
-    /* Conteos compactos en el header de NBA */
-    .header-countdowns { display: flex; align-items: center; gap: 8px; flex: 1; justify-content: center; flex-wrap: wrap; min-width: 0; }
-    .header-cd-pill { display: inline-flex; align-items: center; gap: 7px; background: rgba(17, 26, 46, 0.92); border: 1px solid rgba(253, 185, 39, 0.35); color: #fff; padding: 5px 10px; border-radius: 999px; font-family: 'JetBrains Mono', monospace; font-size: 10px; max-width: 100%; transition: 0.2s ease; }
+    /* Conteos compactos en el espacio superior del header */
+    .header-countdowns { display: flex; align-items: center; gap: 8px; flex: 1; justify-content: center; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; min-width: 0; }
+    .header-countdowns::-webkit-scrollbar { display: none; }
+    .header-cd-pill { display: inline-flex; align-items: center; gap: 6px; background: rgba(17, 26, 46, 0.92); border: 1px solid rgba(253, 185, 39, 0.35); color: #fff; padding: 5px 10px; border-radius: 999px; font-family: 'JetBrains Mono', monospace; font-size: 10px; white-space: nowrap; flex-shrink: 0; transition: 0.2s ease; }
     .header-cd-pill:hover { border-color: var(--nba-gold); }
-    .header-cd-tag { color: var(--nba-gold); font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; white-space: nowrap; }
-    .header-cd-name { color: var(--text-main); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 150px; }
-    .header-cd-time { color: #60a5fa; font-weight: 700; white-space: nowrap; }
+    .header-cd-tag { color: var(--nba-gold); font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
+    .header-cd-name { color: var(--text-main); font-weight: 700; max-width: 150px; overflow: hidden; text-overflow: ellipsis; }
+    .header-cd-time { color: #60a5fa; font-weight: 700; }
     .header-cd-pill.is-live { border-color: var(--nba-red); background: rgba(200, 16, 46, 0.16); }
     .header-cd-pill.is-live .header-cd-time { color: #ff5c7c; }
 
-    .stadium-controls { display: flex; gap: 8px; align-items: center; flex-shrink: 0; }
-    .grid-btn { height: 38px; padding: 0 12px; border: none; background: #111a2e; color: #a0b5a9; font-size: 12px; font-weight: 700; cursor: pointer; border-radius: 4px; display: flex; align-items: center; gap: 6px; font-family: 'Outfit', sans-serif; white-space: nowrap; }
+    .stadium-controls { display: flex; gap: 10px; align-items: center; flex-shrink: 0; }
+    .grid-btn { height: 38px; padding: 0 14px; border: none; background: #111a2e; color: #a0b5a9; font-size: 12px; font-weight: 700; cursor: pointer; border-radius: 4px; display: flex; align-items: center; gap: 8px; font-family: 'Outfit', sans-serif; }
     .active-grid { background: var(--nba-red); color: white; }
     .cinema-btn { background: #2d132c; color: #ff7b89; border: 1px solid #801336; }
-    .stadium-main { flex: 1; display: grid; grid-template-columns: 1fr 420px; overflow: hidden; min-height: 0; }
+    .stadium-main { flex: 1; display: grid; grid-template-columns: 1fr 420px; overflow: hidden; height: calc(100vh - 112px); }
     .stadium-player-zone { display: flex; flex-direction: column; background: #000; height: 100%; width: 100%; min-height: 0; }
     .video-wrapper { width: 100%; flex: 1; min-height: 0; position: relative; }
     #stadium-grid-mesh { width: 100%; height: 100%; display: grid; gap: 10px; }
@@ -85,19 +86,18 @@
     .um-toast-btn.dismiss:hover { color: #fff; border-color: #fff; }
     @keyframes toastSlideIn { from { transform: translateX(120%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
     @keyframes toastSlideOut { from { transform: translateX(0); opacity: 1; } to { transform: translateX(120%); opacity: 0; } }
-    @media(max-width: 1200px) {
-      .header-cd-name { max-width: 110px; }
+    @media(max-width: 1150px) {
+      .header-cd-name { max-width: 105px; }
     }
     @media(max-width: 900px) {
       body { overflow-y: auto; }
       .stadium-app { height: auto; min-height: 100vh; }
       header { flex-direction: column; height: auto; padding: 12px; gap: 10px; }
-      .brand-box { width: 100%; justify-content: center; flex-wrap: wrap; }
-      .header-countdowns { width: 100%; justify-content: center; gap: 6px; }
+      .header-countdowns { width: 100%; justify-content: center; flex-wrap: wrap; overflow-x: visible; gap: 6px; }
       .header-cd-pill { font-size: 9px; padding: 4px 8px; }
-      .header-cd-name { max-width: 95px; }
-      .stadium-controls { width: 100%; justify-content: space-between; flex-wrap: wrap; gap: 6px; }
-      .grid-btn { flex: 1; justify-content: center; padding: 0 6px; min-width: 55px; }
+      .header-cd-name { max-width: 90px; }
+      .stadium-controls { width: 100%; justify-content: space-between; flex-wrap: wrap; }
+      .grid-btn { flex: 1; justify-content: center; padding: 0 5px; min-width: 55px; }
       .stadium-main { grid-template-columns: 1fr; height: auto; overflow: visible; }
       .video-wrapper { aspect-ratio: 16/9; flex: none; height: auto; min-height: auto; }
       .stadium-sidebar { border-left: none; border-top: 2px solid var(--nba-red); height: auto; overflow: visible; }
@@ -290,11 +290,7 @@
   function escapeHTML(str){ if(!str) return ''; return String(str).replace(/[&<>'"]/g, t=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[t])); }
   function jsonAttr(s){ return escapeHTML(JSON.stringify(s==null?'':s)); }
   function normalizar(t){ return (t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase(); }
-  function iniciarReloj(){
-    const el = document.getElementById('current-time-display');
-    if(!el) return;
-    setInterval(()=>{ el.textContent = new Date().toLocaleTimeString('es-ES'); },1000);
-  }
+  function iniciarReloj(){ const el = document.getElementById('current-time-display'); if(!el) return; setInterval(()=>{ el.textContent = new Date().toLocaleTimeString('es-ES'); },1000); }
 
   /* ============ isValidStreamUrl UNIFICADO ============ */
   function isValidStreamUrl(url){
@@ -362,7 +358,7 @@
   }
   function loadInTarget(url){
     if(!url) return;
-    if(!isValidStreamUrl(url)){ console.warn('[NBA] URL bloqueada:', url); return; }
+    if(!isValidStreamUrl(url)){ console.warn('[Fútbol] URL bloqueada:', url); return; }
     if(targetSlotIndex < 0 || targetSlotIndex >= getSlotCount()){ openInNewSlot(url); return; }
     const isMuted=(targetSlotIndex!==activeSlotIndex);
     slotData[targetSlotIndex]={url, blogUrl: location.pathname};
@@ -372,7 +368,7 @@
   }
   function openInNewSlot(url){
     if(!url || isExpandingGrid) return;
-    if(!isValidStreamUrl(url)){ console.warn('[NBA] URL bloqueada:', url); return; }
+    if(!isValidStreamUrl(url)){ console.warn('[Fútbol] URL bloqueada:', url); return; }
     isExpandingGrid = true;
     try{
       let slotCount = getSlotCount();
@@ -498,7 +494,7 @@
     lista.innerHTML = filtered.map(e => {
       const realIndex = allEvents.indexOf(e);
       const safeTitle = escapeHTML(e.summary||e.titulo);
-      const safeLeague = escapeHTML(e.leagueName||e.torneo||"NBA");
+      const safeLeague = escapeHTML(e.leagueName||e.torneo||"FÚTBOL");
       let safeTime = 'Por confirmar';
       if(e.eventDateObj) safeTime = e.eventDateObj.toLocaleTimeString([], { hour:'2-digit', minute:'2-digit' });
       const status = getDynamicStatus(e.eventDateObj, e.status);
@@ -531,7 +527,7 @@
     lista.innerHTML = filtered.map(e => {
       const realIndex = allEvents.indexOf(e);
       const safeTitle = escapeHTML(e.summary||e.titulo);
-      const safeLeague = escapeHTML(e.leagueName||e.torneo||"NBA");
+      const safeLeague = escapeHTML(e.leagueName||e.torneo||"FÚTBOL");
       let safeTime = 'Por confirmar';
       if(e.eventDateObj) safeTime = e.eventDateObj.toLocaleTimeString([], { hour:'2-digit', minute:'2-digit' });
       const status = getDynamicStatus(e.eventDateObj, e.status);
@@ -563,19 +559,21 @@
     if(window.innerWidth<=900) window.scrollTo({top:0,behavior:'smooth'});
   }
   function enableCinemaMode(){
-    document.querySelector('header').style.display='none';
+    document.getElementById('app-header-stadium').style.display='none';
     document.getElementById('app-sidebar-stadium').style.display='none';
+    document.getElementById('app-ticker-stadium').style.display='none';
     document.getElementById('alternative-servers-panel').style.display='none';
     const mainView=document.getElementById('app-body-stadium');
     mainView.style.gridTemplateColumns='1fr'; mainView.style.height='100vh';
     document.getElementById('exit-cinema-btn').style.display='block';
   }
   function disableCinemaMode(){
-    document.querySelector('header').style.display='flex';
+    document.getElementById('app-header-stadium').style.display='flex';
     document.getElementById('app-sidebar-stadium').style.display='flex';
+    document.getElementById('app-ticker-stadium').style.display='flex';
     const mainView=document.getElementById('app-body-stadium');
     mainView.style.gridTemplateColumns=window.innerWidth<=900?'1fr':'1fr 420px';
-    mainView.style.height=window.innerWidth<=900?'auto':'calc(100vh - 70px)';
+    mainView.style.height=window.innerWidth<=900?'auto':'calc(100vh - 114px)';
     document.getElementById('exit-cinema-btn').style.display='none';
   }
   function actualizarTicker(){
@@ -585,7 +583,7 @@
     allEvents.slice(0,10).forEach(e=>{
       let safeTime='Por confirmar';
       if(e.eventDateObj) safeTime=e.eventDateObj.toLocaleTimeString([], { hour:'2-digit', minute:'2-digit' });
-      html+=`<div class="ticker-node"><span style="color:var(--nba-gold);margin-right:8px;"><i class="fas fa-circle"></i></span> ${escapeHTML(e.summary)} <span style="color:var(--text-soft);margin-left:8px;">(${safeTime})</span></div>`;
+      html+=`<div class="ticker-node"><span style="color:var(--gold);margin-right:8px;"><i class="fas fa-circle"></i></span> ${escapeHTML(e.summary)} <span style="color:var(--text-soft);margin-left:8px;">(${safeTime})</span></div>`;
     });
     track.innerHTML=html+html;
   }
@@ -697,4 +695,14 @@
           if(auto){ const url = decodeURIComponent(auto); slotData[0]={url, blogUrl: location.pathname}; renderStream(0,url,false); applyMuteStates(); return; }
           if(eventName){
             const objetivo = normalizar(eventName);
-            const idx = allEvents.findIndex(e => normalizar(
+            const idx = allEvents.findIndex(e => normalizar(e.summary || e.titulo).includes(objetivo));
+            if(idx !== -1) prepararPartido(idx);
+          }
+        }
+        if(intentos > 75) clearInterval(tryLoad);
+      }, 200);
+    })();
+  });
+</script>
+</body>
+</html>
