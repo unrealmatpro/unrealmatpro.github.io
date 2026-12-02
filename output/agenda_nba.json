@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-02T13:00:22Z",
+  "fecha_actualizacion": "2026-12-02T14:53:39Z",
   "total": 38,
   "eventos": [
     {
@@ -21,8 +21,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
@@ -42,8 +44,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
@@ -63,8 +67,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
@@ -84,8 +90,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
@@ -105,8 +113,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
@@ -126,8 +136,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
@@ -147,8 +159,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
@@ -168,8 +182,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
@@ -189,8 +205,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
@@ -210,8 +228,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
@@ -231,8 +251,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
@@ -252,8 +274,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
@@ -273,8 +297,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
@@ -294,8 +320,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
@@ -319,8 +347,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
@@ -340,8 +370,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
@@ -361,8 +393,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
@@ -382,8 +416,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
@@ -407,8 +443,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
@@ -433,6 +471,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -454,6 +493,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -475,6 +515,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -496,6 +537,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -517,6 +559,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -538,6 +581,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -559,6 +603,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -580,6 +625,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -601,6 +647,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -622,6 +669,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -643,6 +691,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -664,6 +713,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -685,6 +735,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -706,6 +757,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -731,6 +783,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -752,6 +805,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -773,6 +827,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -794,6 +849,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -819,6 +875,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",

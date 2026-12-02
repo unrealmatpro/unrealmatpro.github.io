@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-02T13:00:22Z",
+  "fecha_actualizacion": "2026-12-02T14:53:39Z",
   "total": 9,
   "eventos": [
     {
@@ -17,8 +17,10 @@
       "torneo": "NHL",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "OTROS",
       "subdeporte": "NHL"
@@ -38,8 +40,10 @@
       "torneo": "NHL",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "OTROS",
       "subdeporte": "NHL"
@@ -59,8 +63,10 @@
       "torneo": "NHL",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "OTROS",
       "subdeporte": "NHL"
@@ -80,8 +86,10 @@
       "torneo": "NHL",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "OTROS",
       "subdeporte": "NHL"
@@ -102,6 +110,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
@@ -123,6 +132,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
@@ -144,6 +154,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
@@ -165,6 +176,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
@@ -173,8 +185,8 @@
     {
       "id": "wsl_live_hvT4ZL7jw8s_0",
       "titulo": "RE-AIR Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-02T13:00:22Z",
+      "hora": "14:53",
+      "fecha_completa": "2026-12-02T14:53:39Z",
       "status": "EN VIVO",
       "servidores": [
         {
