@@ -1,79 +1,7 @@
 {
-  "fecha_actualizacion": "2026-12-03T01:47:51Z",
-  "total": 8,
+  "fecha_actualizacion": "2026-12-03T16:20:36Z",
+  "total": 6,
   "eventos": [
-    {
-      "id": "evt_9941617d9da6",
-      "titulo": "Montreal Canadiens vs Tampa Bay Lightning",
-      "hora": "00:30",
-      "fecha_completa": "2026-12-02T19:30:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 3",
-          "url": "https://streamxhd1.com/live1.php?stream=espn3"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "flags": [],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_77336df55b35",
-      "titulo": "St. Louis Blues vs Pittsburgh Penguins",
-      "hora": "01:00",
-      "fecha_completa": "2026-12-02T20:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney12"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "flags": [],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_7f6e6c3d1365",
-      "titulo": "Utah Mammoth vs Winnipeg Jets",
-      "hora": "02:30",
-      "fecha_completa": "2026-12-02T21:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney13"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "flags": [],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
     {
       "id": "evt_b5f06921188c",
       "titulo": "Toronto Maple Leafs vs Florida Panthers",
@@ -175,10 +103,32 @@
       "subdeporte": "NHL"
     },
     {
+      "id": "evt_e6c5939269e3",
+      "titulo": "🔴WATCH LIVE - SLO CAL Open Morro Bay 2026 - Day 1",
+      "hora": "16:20",
+      "fecha_completa": "2026-12-03T16:20:36Z",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=6pMpOVGX00I",
+          "tipo": "youtube"
+        }
+      ],
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
+      "confirmado_en": [
+        "youtube_wsl"
+      ],
+      "flags": [],
+      "deporte": "OTROS",
+      "subdeporte": "SURF"
+    },
+    {
       "id": "evt_25dca44d6880",
       "titulo": "RE-AIR Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026 - Day 1",
-      "hora": "01:47",
-      "fecha_completa": "2026-12-03T01:47:51Z",
+      "hora": "16:20",
+      "fecha_completa": "2026-12-03T16:20:36Z",
       "status": "EN VIVO",
       "servidores": [
         {
