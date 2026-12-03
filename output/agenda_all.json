@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-03T19:50:21Z",
-  "total": 22,
+  "fecha_actualizacion": "2026-12-03T22:28:16Z",
+  "total": 23,
   "eventos": [
     {
-      "id": "evt_19",
+      "id": "evt_10",
       "titulo": "Brasil vs Marruecos | Octavos de Final",
-      "hora": "08:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-03T10:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -27,9 +27,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_20",
+      "id": "evt_11",
       "titulo": "España vs Irlanda | Octavos de Final",
-      "hora": "09:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-03T11:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -51,9 +51,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_21",
+      "id": "evt_12",
       "titulo": "Al Hilal vs Al Diriyah",
-      "hora": "10:30",
+      "hora": "17:30",
       "fecha_completa": "2026-12-03T12:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -75,11 +75,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_0",
+      "id": "evt_13",
       "titulo": "Atlético Paso vs Sevilla",
-      "hora": "11:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-03T13:00:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN +",
@@ -99,11 +99,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_1",
+      "id": "evt_14",
       "titulo": "Real Ávila vs Getafe",
-      "hora": "11:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-03T13:00:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN +",
@@ -123,33 +123,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "wsl_live_6pMpOVGX00I_0",
-      "titulo": "🔴WATCH LIVE - SLO CAL Open Morro Bay 2026 - Day 1",
-      "hora": "19:50",
-      "fecha_completa": "2026-12-03T19:50:21Z",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=6pMpOVGX00I",
-          "tipo": "youtube"
-        }
-      ],
-      "torneo": "WSL · World Surf League",
-      "source": "youtube_wsl",
-      "confirmado_en": [
-        "youtube_wsl"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "SURF",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_2",
+      "id": "evt_15",
       "titulo": "Ajax vs Den Bosch",
-      "hora": "13:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSports Plus",
@@ -169,11 +147,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_3",
+      "id": "evt_16",
       "titulo": "Amorebieta vs Osasuna",
-      "hora": "13:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN +",
@@ -193,11 +171,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_4",
+      "id": "evt_17",
       "titulo": "Coria vs Málaga",
-      "hora": "13:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN +",
@@ -217,11 +195,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_5",
+      "id": "evt_18",
       "titulo": "Real Jaén vs Valencia",
-      "hora": "13:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN +",
@@ -241,11 +219,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_6",
+      "id": "evt_19",
       "titulo": "Real Zaragoza vs Burgos",
-      "hora": "13:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN +",
@@ -265,11 +243,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_7",
+      "id": "evt_20",
       "titulo": "Tottenham vs Fulham",
-      "hora": "13:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "Disney +",
@@ -301,11 +279,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_8",
+      "id": "evt_21",
       "titulo": "Juventus vs Sassuolo",
-      "hora": "13:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSports",
@@ -325,11 +303,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_9",
+      "id": "evt_0",
       "titulo": "Coquimbo Unido vs Universidad de Chile | Semifinal Ida",
-      "hora": "14:00",
+      "hora": "21:00",
       "fecha_completa": "2026-12-03T16:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "TNT Sports Chile",
@@ -349,9 +327,53 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_11",
+      "id": "wsl_live_drwdiqg0_Uc_0",
+      "titulo": "🔴 WATCH LIVE - Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026 - Day 2",
+      "hora": "22:28",
+      "fecha_completa": "2026-12-03T22:28:16Z",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=drwdiqg0_Uc",
+          "tipo": "youtube"
+        }
+      ],
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
+      "confirmado_en": [
+        "youtube_wsl"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "SURF",
+      "deporte_upper": "OTROS"
+    },
+    {
+      "id": "wsl_live_6pMpOVGX00I_1",
+      "titulo": "🔴WATCH LIVE - SLO CAL Open Morro Bay 2026 - Day 1",
+      "hora": "22:28",
+      "fecha_completa": "2026-12-03T22:28:16Z",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=6pMpOVGX00I",
+          "tipo": "youtube"
+        }
+      ],
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
+      "confirmado_en": [
+        "youtube_wsl"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "SURF",
+      "deporte_upper": "OTROS"
+    },
+    {
+      "id": "evt_2",
       "titulo": "Toronto Maple Leafs vs Florida Panthers",
-      "hora": "17:00",
+      "hora": "00:00",
       "fecha_completa": "2026-12-03T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -373,9 +395,9 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_12",
+      "id": "evt_3",
       "titulo": "Miami Heat vs Washington Wizards",
-      "hora": "17:30",
+      "hora": "00:30",
       "fecha_completa": "2026-12-03T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -401,9 +423,9 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_13",
+      "id": "evt_4",
       "titulo": "Philadelphia Flyers vs New York Islanders",
-      "hora": "17:30",
+      "hora": "00:30",
       "fecha_completa": "2026-12-03T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -425,9 +447,9 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_14",
+      "id": "evt_5",
       "titulo": "Chicago Bulls vs Cleveland Cavaliers",
-      "hora": "18:00",
+      "hora": "01:00",
       "fecha_completa": "2026-12-03T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -449,9 +471,9 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_15",
+      "id": "evt_6",
       "titulo": "Los Angeles Rams vs Kansas City Chiefs",
-      "hora": "18:15",
+      "hora": "01:15",
       "fecha_completa": "2026-12-03T20:15:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -477,9 +499,9 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_16",
+      "id": "evt_7",
       "titulo": "Monterrey vs Guadalajara | Semifinal Ida",
-      "hora": "20:00",
+      "hora": "03:00",
       "fecha_completa": "2026-12-03T22:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -513,9 +535,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_17",
+      "id": "evt_8",
       "titulo": "Portland Trail Blazers vs Utah Jazz",
-      "hora": "20:00",
+      "hora": "03:00",
       "fecha_completa": "2026-12-03T22:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -537,9 +559,9 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_18",
+      "id": "evt_9",
       "titulo": "Seattle Kraken vs Dallas Stars",
-      "hora": "20:00",
+      "hora": "03:00",
       "fecha_completa": "2026-12-03T22:00:00-05:00",
       "status": "PRONTO",
       "servidores": [

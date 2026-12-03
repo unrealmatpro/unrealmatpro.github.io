@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-03T19:50:21Z",
+  "fecha_actualizacion": "2026-12-03T22:28:16Z",
   "total": 3,
   "eventos": [
     {
-      "id": "evt_12",
+      "id": "evt_3",
       "titulo": "Miami Heat vs Washington Wizards",
-      "hora": "17:30",
+      "hora": "00:30",
       "fecha_completa": "2026-12-03T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -30,9 +30,9 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_14",
+      "id": "evt_5",
       "titulo": "Chicago Bulls vs Cleveland Cavaliers",
-      "hora": "18:00",
+      "hora": "01:00",
       "fecha_completa": "2026-12-03T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -53,9 +53,9 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_17",
+      "id": "evt_8",
       "titulo": "Portland Trail Blazers vs Utah Jazz",
-      "hora": "20:00",
+      "hora": "03:00",
       "fecha_completa": "2026-12-03T22:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
