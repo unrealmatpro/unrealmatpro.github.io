@@ -663,7 +663,7 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
                     if m:
                         full_url = m.group(1)
                         stream_id = extraer_stream_id(full_url)
-                        display_name = name if name else CANALES_NOMBRES.get(stream_id, stream_id.upper())
+                        display_name = CANALES_NOMBRES.get(stream_id, name or stream_id.upper())
                         if full_url not in seen:
                             seen.add(full_url)
                             servidores.append({"nombre": display_name, "url": full_url})
