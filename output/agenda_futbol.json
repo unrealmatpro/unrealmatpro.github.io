@@ -25,6 +25,29 @@
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
+        {
+      "id": "evt_1",
+      "titulo": "Liverpool vs Peñarol | Final",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-03T20:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 2",
+          "url": "https://streamxhd4.lat/live1.php?stream=disney2"
+        }
+      ],
+      "torneo": "LIGA URUGUAY",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
     {
       "id": "evt_7",
       "titulo": "Monterrey vs Guadalajara | Semifinal Ida",
