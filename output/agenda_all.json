@@ -1,13 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-03T16:20:36Z",
-  "total": 23,
+  "fecha_actualizacion": "2026-12-03T19:50:21Z",
+  "total": 22,
   "eventos": [
     {
-      "id": "evt_9c552cb25c5c",
+      "id": "evt_19",
       "titulo": "Brasil vs Marruecos | Octavos de Final",
-      "hora": "15:00",
+      "hora": "08:00",
       "fecha_completa": "2026-12-03T10:00:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSports 2",
@@ -22,17 +22,16 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_7fc08b941ca8",
+      "id": "evt_20",
       "titulo": "España vs Irlanda | Octavos de Final",
-      "hora": "16:00",
+      "hora": "09:00",
       "fecha_completa": "2026-12-03T11:00:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSports Plus",
@@ -47,63 +46,16 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_e6c5939269e3",
-      "titulo": "🔴WATCH LIVE - SLO CAL Open Morro Bay 2026 - Day 1",
-      "hora": "16:20",
-      "fecha_completa": "2026-12-03T16:20:36Z",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=6pMpOVGX00I",
-          "tipo": "youtube"
-        }
-      ],
-      "torneo": "WSL · World Surf League",
-      "source": "youtube_wsl",
-      "confirmado_en": [
-        "youtube_wsl"
-      ],
-      "flags": [],
-      "deporte": "OTROS",
-      "subdeporte": "SURF",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_25dca44d6880",
-      "titulo": "RE-AIR Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026 - Day 1",
-      "hora": "16:20",
-      "fecha_completa": "2026-12-03T16:20:36Z",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=Amzfmqz-pko",
-          "tipo": "youtube"
-        }
-      ],
-      "torneo": "WSL · World Surf League",
-      "source": "youtube_wsl",
-      "confirmado_en": [
-        "youtube_wsl"
-      ],
-      "flags": [],
-      "deporte": "OTROS",
-      "subdeporte": "SURF",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_818e23477b4e",
+      "id": "evt_21",
       "titulo": "Al Hilal vs Al Diriyah",
-      "hora": "17:30",
+      "hora": "10:30",
       "fecha_completa": "2026-12-03T12:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "FOX Deportes USA",
@@ -118,17 +70,16 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_1d0e9c0cee3b",
+      "id": "evt_0",
       "titulo": "Atlético Paso vs Sevilla",
-      "hora": "18:00",
+      "hora": "11:00",
       "fecha_completa": "2026-12-03T13:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN +",
@@ -143,17 +94,16 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_c335eaf86680",
+      "id": "evt_1",
       "titulo": "Real Ávila vs Getafe",
-      "hora": "18:00",
+      "hora": "11:00",
       "fecha_completa": "2026-12-03T13:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN +",
@@ -168,15 +118,36 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_7076038681f2",
+      "id": "wsl_live_6pMpOVGX00I_0",
+      "titulo": "🔴WATCH LIVE - SLO CAL Open Morro Bay 2026 - Day 1",
+      "hora": "19:50",
+      "fecha_completa": "2026-12-03T19:50:21Z",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=6pMpOVGX00I",
+          "tipo": "youtube"
+        }
+      ],
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
+      "confirmado_en": [
+        "youtube_wsl"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "SURF",
+      "deporte_upper": "OTROS"
+    },
+    {
+      "id": "evt_2",
       "titulo": "Ajax vs Den Bosch",
-      "hora": "20:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -193,15 +164,14 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_052d178cda86",
+      "id": "evt_3",
       "titulo": "Amorebieta vs Osasuna",
-      "hora": "20:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -218,15 +188,14 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_9fe5615fd072",
+      "id": "evt_4",
       "titulo": "Coria vs Málaga",
-      "hora": "20:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -243,15 +212,14 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_ca0d4a4eef50",
+      "id": "evt_5",
       "titulo": "Real Jaén vs Valencia",
-      "hora": "20:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -268,15 +236,14 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_4697647a7251",
+      "id": "evt_6",
       "titulo": "Real Zaragoza vs Burgos",
-      "hora": "20:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -293,15 +260,14 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_f8069097dbe1",
+      "id": "evt_7",
       "titulo": "Tottenham vs Fulham",
-      "hora": "20:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -330,15 +296,14 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_d26f96ce23d7",
+      "id": "evt_8",
       "titulo": "Juventus vs Sassuolo",
-      "hora": "20:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -355,15 +320,14 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_9187ca68105f",
+      "id": "evt_9",
       "titulo": "Coquimbo Unido vs Universidad de Chile | Semifinal Ida",
-      "hora": "21:00",
+      "hora": "14:00",
       "fecha_completa": "2026-12-03T16:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -380,15 +344,14 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_b5f06921188c",
+      "id": "evt_11",
       "titulo": "Toronto Maple Leafs vs Florida Panthers",
-      "hora": "00:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-03T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -405,15 +368,14 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "OTROS",
       "subdeporte": "NHL",
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_f26d6659e51d",
+      "id": "evt_12",
       "titulo": "Miami Heat vs Washington Wizards",
-      "hora": "00:30",
+      "hora": "17:30",
       "fecha_completa": "2026-12-03T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -434,15 +396,14 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "NBA",
       "subdeporte": "NBA",
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_aa504f958a7b",
+      "id": "evt_13",
       "titulo": "Philadelphia Flyers vs New York Islanders",
-      "hora": "00:30",
+      "hora": "17:30",
       "fecha_completa": "2026-12-03T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -459,15 +420,14 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "OTROS",
       "subdeporte": "NHL",
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_5d6236b63428",
+      "id": "evt_14",
       "titulo": "Chicago Bulls vs Cleveland Cavaliers",
-      "hora": "01:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-03T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -484,15 +444,14 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "NBA",
       "subdeporte": "NBA",
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_9e383a07f5e8",
+      "id": "evt_15",
       "titulo": "Los Angeles Rams vs Kansas City Chiefs",
-      "hora": "01:15",
+      "hora": "18:15",
       "fecha_completa": "2026-12-03T20:15:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -513,15 +472,14 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "OTROS",
       "subdeporte": "NFL",
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_521a90eae8ab",
+      "id": "evt_16",
       "titulo": "Monterrey vs Guadalajara | Semifinal Ida",
-      "hora": "03:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-03T22:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -550,15 +508,14 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_143f0ae80f61",
+      "id": "evt_17",
       "titulo": "Portland Trail Blazers vs Utah Jazz",
-      "hora": "03:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-03T22:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -575,15 +532,14 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "NBA",
       "subdeporte": "NBA",
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_4b6b06fc234f",
+      "id": "evt_18",
       "titulo": "Seattle Kraken vs Dallas Stars",
-      "hora": "03:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-03T22:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -600,7 +556,6 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "OTROS",
       "subdeporte": "NHL",
       "deporte_upper": "OTROS"

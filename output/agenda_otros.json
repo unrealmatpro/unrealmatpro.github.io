@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-03T16:20:36Z",
-  "total": 6,
+  "fecha_actualizacion": "2026-12-03T19:50:21Z",
+  "total": 5,
   "eventos": [
     {
-      "id": "evt_b5f06921188c",
+      "id": "evt_11",
       "titulo": "Toronto Maple Leafs vs Florida Panthers",
-      "hora": "00:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-03T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -22,14 +22,13 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "OTROS",
       "subdeporte": "NHL"
     },
     {
-      "id": "evt_aa504f958a7b",
+      "id": "evt_13",
       "titulo": "Philadelphia Flyers vs New York Islanders",
-      "hora": "00:30",
+      "hora": "17:30",
       "fecha_completa": "2026-12-03T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -46,14 +45,13 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "OTROS",
       "subdeporte": "NHL"
     },
     {
-      "id": "evt_9e383a07f5e8",
+      "id": "evt_15",
       "titulo": "Los Angeles Rams vs Kansas City Chiefs",
-      "hora": "01:15",
+      "hora": "18:15",
       "fecha_completa": "2026-12-03T20:15:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -74,14 +72,13 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "OTROS",
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_4b6b06fc234f",
+      "id": "evt_18",
       "titulo": "Seattle Kraken vs Dallas Stars",
-      "hora": "03:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-03T22:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -98,15 +95,14 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "OTROS",
       "subdeporte": "NHL"
     },
     {
-      "id": "evt_e6c5939269e3",
+      "id": "wsl_live_6pMpOVGX00I_0",
       "titulo": "🔴WATCH LIVE - SLO CAL Open Morro Bay 2026 - Day 1",
-      "hora": "16:20",
-      "fecha_completa": "2026-12-03T16:20:36Z",
+      "hora": "19:50",
+      "fecha_completa": "2026-12-03T19:50:21Z",
       "status": "EN VIVO",
       "servidores": [
         {
@@ -120,29 +116,6 @@
       "confirmado_en": [
         "youtube_wsl"
       ],
-      "flags": [],
-      "deporte": "OTROS",
-      "subdeporte": "SURF"
-    },
-    {
-      "id": "evt_25dca44d6880",
-      "titulo": "RE-AIR Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026 - Day 1",
-      "hora": "16:20",
-      "fecha_completa": "2026-12-03T16:20:36Z",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=Amzfmqz-pko",
-          "tipo": "youtube"
-        }
-      ],
-      "torneo": "WSL · World Surf League",
-      "source": "youtube_wsl",
-      "confirmado_en": [
-        "youtube_wsl"
-      ],
-      "flags": [],
       "deporte": "OTROS",
       "subdeporte": "SURF"
     }

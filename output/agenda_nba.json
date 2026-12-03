@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-03T16:20:36Z",
+  "fecha_actualizacion": "2026-12-03T19:50:21Z",
   "total": 3,
   "eventos": [
     {
-      "id": "evt_f26d6659e51d",
+      "id": "evt_12",
       "titulo": "Miami Heat vs Washington Wizards",
-      "hora": "00:30",
+      "hora": "17:30",
       "fecha_completa": "2026-12-03T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -26,14 +26,13 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "NBA",
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_5d6236b63428",
+      "id": "evt_14",
       "titulo": "Chicago Bulls vs Cleveland Cavaliers",
-      "hora": "01:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-03T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -50,14 +49,13 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "NBA",
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_143f0ae80f61",
+      "id": "evt_17",
       "titulo": "Portland Trail Blazers vs Utah Jazz",
-      "hora": "03:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-03T22:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -74,7 +72,6 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "NBA",
       "subdeporte": "NBA"
     }

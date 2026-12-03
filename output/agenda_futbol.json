@@ -1,85 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-03T16:20:36Z",
+  "fecha_actualizacion": "2026-12-03T19:50:21Z",
   "total": 14,
   "eventos": [
     {
-      "id": "evt_9c552cb25c5c",
-      "titulo": "Brasil vs Marruecos | Octavos de Final",
-      "hora": "15:00",
-      "fecha_completa": "2026-12-03T10:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
-        }
-      ],
-      "torneo": "Mundial Sub-17",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "flags": [],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_7fc08b941ca8",
-      "titulo": "España vs Irlanda | Octavos de Final",
-      "hora": "16:00",
-      "fecha_completa": "2026-12-03T11:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DSports Plus",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
-        }
-      ],
-      "torneo": "Mundial Sub-17",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "flags": [],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_818e23477b4e",
-      "titulo": "Al Hilal vs Al Diriyah",
-      "hora": "17:30",
-      "fecha_completa": "2026-12-03T12:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "FOX Deportes USA",
-          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
-        }
-      ],
-      "torneo": "Liga Arabia Saudita",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "flags": [],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_1d0e9c0cee3b",
+      "id": "evt_0",
       "titulo": "Atlético Paso vs Sevilla",
-      "hora": "18:00",
+      "hora": "11:00",
       "fecha_completa": "2026-12-03T13:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN +",
@@ -94,16 +22,15 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_c335eaf86680",
+      "id": "evt_1",
       "titulo": "Real Ávila vs Getafe",
-      "hora": "18:00",
+      "hora": "11:00",
       "fecha_completa": "2026-12-03T13:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN +",
@@ -118,14 +45,13 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_7076038681f2",
+      "id": "evt_2",
       "titulo": "Ajax vs Den Bosch",
-      "hora": "20:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -142,14 +68,13 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_052d178cda86",
+      "id": "evt_3",
       "titulo": "Amorebieta vs Osasuna",
-      "hora": "20:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -166,14 +91,13 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_9fe5615fd072",
+      "id": "evt_4",
       "titulo": "Coria vs Málaga",
-      "hora": "20:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -190,14 +114,13 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_ca0d4a4eef50",
+      "id": "evt_5",
       "titulo": "Real Jaén vs Valencia",
-      "hora": "20:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -214,14 +137,13 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_4697647a7251",
+      "id": "evt_6",
       "titulo": "Real Zaragoza vs Burgos",
-      "hora": "20:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -238,14 +160,13 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_f8069097dbe1",
+      "id": "evt_7",
       "titulo": "Tottenham vs Fulham",
-      "hora": "20:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -274,14 +195,13 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_d26f96ce23d7",
+      "id": "evt_8",
       "titulo": "Juventus vs Sassuolo",
-      "hora": "20:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-03T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -298,14 +218,13 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_9187ca68105f",
+      "id": "evt_9",
       "titulo": "Coquimbo Unido vs Universidad de Chile | Semifinal Ida",
-      "hora": "21:00",
+      "hora": "14:00",
       "fecha_completa": "2026-12-03T16:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -322,14 +241,13 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_521a90eae8ab",
+      "id": "evt_16",
       "titulo": "Monterrey vs Guadalajara | Semifinal Ida",
-      "hora": "03:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-03T22:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -358,7 +276,75 @@
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "flags": [],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_19",
+      "titulo": "Brasil vs Marruecos | Octavos de Final",
+      "hora": "08:00",
+      "fecha_completa": "2026-12-03T10:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DSports 2",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
+        }
+      ],
+      "torneo": "Mundial Sub-17",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_20",
+      "titulo": "España vs Irlanda | Octavos de Final",
+      "hora": "09:00",
+      "fecha_completa": "2026-12-03T11:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DSports Plus",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
+        }
+      ],
+      "torneo": "Mundial Sub-17",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_21",
+      "titulo": "Al Hilal vs Al Diriyah",
+      "hora": "10:30",
+      "fecha_completa": "2026-12-03T12:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "FOX Deportes USA",
+          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
+        }
+      ],
+      "torneo": "Liga Arabia Saudita",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     }
