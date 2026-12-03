@@ -1,13 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-02T15:17:26Z",
-  "total": 5,
+  "fecha_actualizacion": "2026-12-03T01:47:51Z",
+  "total": 8,
   "eventos": [
     {
       "id": "evt_9941617d9da6",
       "titulo": "Montreal Canadiens vs Tampa Bay Lightning",
-      "hora": "19:30",
+      "hora": "00:30",
       "fecha_completa": "2026-12-02T19:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 3",
@@ -29,9 +29,9 @@
     {
       "id": "evt_77336df55b35",
       "titulo": "St. Louis Blues vs Pittsburgh Penguins",
-      "hora": "20:00",
+      "hora": "01:00",
       "fecha_completa": "2026-12-02T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "Disney +",
@@ -53,7 +53,7 @@
     {
       "id": "evt_7f6e6c3d1365",
       "titulo": "Utah Mammoth vs Winnipeg Jets",
-      "hora": "21:30",
+      "hora": "02:30",
       "fecha_completa": "2026-12-02T21:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -75,15 +75,15 @@
       "subdeporte": "NHL"
     },
     {
-      "id": "evt_34fffde2e1ad",
-      "titulo": "Boston Bruins vs Colorado Avalanche",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-01T20:00:00-05:00",
-      "status": "FINALIZADO",
+      "id": "evt_b5f06921188c",
+      "titulo": "Toronto Maple Leafs vs Florida Panthers",
+      "hora": "00:00",
+      "fecha_completa": "2026-12-03T19:00:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "ESPN 3",
-          "url": "https://streamxhd1.com/live1.php?stream=espn3"
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney3"
         }
       ],
       "torneo": "NHL",
@@ -99,15 +99,91 @@
       "subdeporte": "NHL"
     },
     {
-      "id": "evt_5caa1232d37a",
-      "titulo": "RE-AIR Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026",
-      "hora": "15:17",
-      "fecha_completa": "2026-12-02T15:17:26Z",
+      "id": "evt_aa504f958a7b",
+      "titulo": "Philadelphia Flyers vs New York Islanders",
+      "hora": "00:30",
+      "fecha_completa": "2026-12-03T19:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney4"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "flags": [],
+      "deporte": "OTROS",
+      "subdeporte": "NHL"
+    },
+    {
+      "id": "evt_9e383a07f5e8",
+      "titulo": "Los Angeles Rams vs Kansas City Chiefs",
+      "hora": "01:15",
+      "fecha_completa": "2026-12-03T20:15:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        },
+        {
+          "nombre": "Prime Video",
+          "url": "https://streamxhd1.com/live1.php?stream=amazon2"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "flags": [],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_4b6b06fc234f",
+      "titulo": "Seattle Kraken vs Dallas Stars",
+      "hora": "03:00",
+      "fecha_completa": "2026-12-03T22:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney5"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "flags": [],
+      "deporte": "OTROS",
+      "subdeporte": "NHL"
+    },
+    {
+      "id": "evt_25dca44d6880",
+      "titulo": "RE-AIR Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026 - Day 1",
+      "hora": "01:47",
+      "fecha_completa": "2026-12-03T01:47:51Z",
       "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=hvT4ZL7jw8s",
+          "url": "https://www.youtube.com/watch?v=Amzfmqz-pko",
           "tipo": "youtube"
         }
       ],
