@@ -216,22 +216,43 @@ def _surf_en_ventana(ev: Dict, ahora: datetime) -> bool:
     return (sched - SURF_VENTANA_ANTES) <= ahora <= (sched + SURF_VENTANA_DESPUES)
 
 
-def _estado_stream_yt(video_id: str) -> Optional[str]:
-    """Consulta el estado actual con yt-dlp. Devuelve live_status o None."""
-    try:
-        out = subprocess.check_output(
-            ["yt-dlp", "--dump-json", "--no-warnings",
-             f"https://www.youtube.com/watch?v={video_id}"],
-            stderr=subprocess.DEVNULL, timeout=60,
-        )
-        data = json.loads(out)
-        return data.get("live_status")
-    except Exception as e:
-        LOG.warning(f"yt-dlp estado falló para {video_id}: {e}")
-        return None
+async def _estado_stream_yt(video_id: str) -> Optional[str]:
+    """Consulta el estado actual con Playwright (evita bloqueos de yt-dlp)."""
+    async with async_playwright() as p:
+        browser = await p.chromium.launch(headless=True, args=["--no-sandbox"])
+        try:
+            context = await browser.new_context(user_agent=UA, locale="en-US")
+            page = await context.new_page()
+            await page.goto(f"https://www.youtube.com/watch?v={video_id}", wait_until="domcontentloaded", timeout=TIMEOUT_MS)
+            await page.wait_for_timeout(3000)
+            
+            # Extraer estado desde ytInitialPlayerResponse
+            status = await page.evaluate("""
+                () => {
+                    try {
+                        const pr = window.ytInitialPlayerResponse;
+                        if (pr && pr.videoDetails) {
+                            if (pr.videoDetails.isLive === true) return "is_live";
+                            if (pr.videoDetails.isLiveContent === false) return "was_live";
+                            if (pr.playabilityStatus && pr.playabilityStatus.status === "LIVE_STREAM_OFFLINE") return "is_upcoming";
+                        }
+                        // Fallback visual
+                        const html = document.body.innerText;
+                        if (html.includes("EN VIVO") || html.includes("LIVE NOW")) return "is_live";
+                        if (html.includes("PRÓXIMAMENTE") || html.includes("UPCOMING")) return "is_upcoming";
+                    } catch (e) {}
+                    return "unknown";
+                }
+            """)
+            return status
+        except Exception as e:
+            LOG.warning(f"Playwright estado falló para {video_id}: {e}")
+            return None
+        finally:
+            await browser.close()
 
 
-def obtener_surf_por_agenda() -> List[Dict]:
+async def obtener_surf_por_agenda() -> List[Dict]:
     """
     Lee la agenda y, para cada evento dentro de la ventana, consulta su estado real.
     Solo devuelve los que estén is_live ahora mismo.
@@ -254,7 +275,7 @@ def obtener_surf_por_agenda() -> List[Dict]:
         if not vid:
             continue
 
-        estado = _estado_stream_yt(vid)
+        estado = await _estado_stream_yt(vid)
         if estado == "is_live":
             eventos_surf.append({
                 "id": f"wsl_live_{vid}",
@@ -785,7 +806,7 @@ async def obtener_eventos() -> List[Dict]:
     # WSL por agenda: publica cuando el evento está dentro de la ventana y ya is_live.
     # Se marca con source='youtube_wsl_agenda' para forzar su clasificación en 'otros'.
     try:
-        surf_agenda = obtener_surf_por_agenda()
+        surf_agenda = await obtener_surf_por_agenda()
         for w in surf_agenda:
             w["confirmado_en"] = ["youtube_wsl_agenda"]
         todos.extend(surf_agenda)
