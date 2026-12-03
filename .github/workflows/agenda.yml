@@ -2,7 +2,7 @@ name: Agenda WSL (surf)
 
 on:
   schedule:
-    - cron: "0 6,12,18,0 * * *"
+    - cron: "0 6,12,18,0 * * *"   # 4×/día en UTC
   workflow_dispatch: {}
 
 permissions:
@@ -11,7 +11,7 @@ permissions:
 jobs:
   agenda:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
 
     steps:
       - name: Checkout repo
@@ -28,7 +28,10 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r requirements.txt
 
-      - name: Generar agenda de surf (yt-dlp)
+      - name: Install Playwright browsers
+        run: python -m playwright install --with-deps chromium
+
+      - name: Generar agenda de surf
         run: python extractor_local_agenda.py
 
       - name: Commit agenda
