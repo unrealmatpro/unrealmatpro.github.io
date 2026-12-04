@@ -1,76 +1,115 @@
 {
-  "fecha_actualizacion": "2026-12-03T22:28:16Z",
-  "total": 3,
+  "fecha_actualizacion": "2026-12-04T09:12:36Z",
+  "total": 5,
   "eventos": [
     {
-      "id": "evt_3",
-      "titulo": "Miami Heat vs Washington Wizards",
-      "hora": "00:30",
-      "fecha_completa": "2026-12-03T19:30:00-05:00",
+      "id": "evt_25",
+      "titulo": "Atlanta Hawks vs Philadelphia 76ers",
+      "hora": "16:00",
+      "fecha_completa": "2026-12-04T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "Prime Video",
+          "nombre": "PRIME VIDEO 1",
           "url": "https://streamxhd1.com/live1.php?stream=amazon1"
         },
         {
-          "nombre": "NBA League Pass 1",
+          "nombre": "NBA LEAGUE PASS 1",
           "url": "https://streamxhd1.com/live1.php?stream=nba1"
         }
       ],
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
+        "https://streamxhd.click/"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_5",
-      "titulo": "Chicago Bulls vs Cleveland Cavaliers",
-      "hora": "01:00",
-      "fecha_completa": "2026-12-03T20:00:00-05:00",
+      "id": "evt_28",
+      "titulo": "Dallas Mavericks vs San Antonio Spurs",
+      "hora": "18:30",
+      "fecha_completa": "2026-12-04T21:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "NBA League Pass 2",
+          "nombre": "PRIME VIDEO 2",
+          "url": "https://streamxhd1.com/live1.php?stream=amazon2"
+        },
+        {
+          "nombre": "NBA LEAGUE PASS 2",
           "url": "https://streamxhd1.com/live1.php?stream=nba2"
         }
       ],
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
+        "https://streamxhd.click/"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_8",
-      "titulo": "Portland Trail Blazers vs Utah Jazz",
-      "hora": "03:00",
-      "fecha_completa": "2026-12-03T22:00:00-05:00",
-      "status": "PRONTO",
+      "id": "evt_31",
+      "titulo": "Miami Heat vs Washington Wizards",
+      "hora": "16:30",
+      "fecha_completa": "2026-12-03T19:30:00-05:00",
+      "status": "FINALIZADO",
       "servidores": [
         {
-          "nombre": "NBA League Pass 3",
+          "nombre": "PRIME VIDEO 1",
+          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
+        },
+        {
+          "nombre": "NBA LEAGUE PASS 1",
+          "url": "https://streamxhd1.com/live1.php?stream=nba1"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_33",
+      "titulo": "Chicago Bulls vs Cleveland Cavaliers",
+      "hora": "17:00",
+      "fecha_completa": "2026-12-03T20:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 2",
+          "url": "https://streamxhd1.com/live1.php?stream=nba2"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_36",
+      "titulo": "Portland Trail Blazers vs Utah Jazz",
+      "hora": "19:00",
+      "fecha_completa": "2026-12-03T22:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 3",
           "url": "https://streamxhd1.com/live1.php?stream=nba3"
         }
       ],
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
+        "https://streamxhd.click/"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
