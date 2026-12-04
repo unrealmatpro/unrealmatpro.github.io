@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-04T09:12:36Z",
-  "total": 5,
+  "fecha_actualizacion": "2026-12-04T18:00:23Z",
+  "total": 4,
   "eventos": [
     {
-      "id": "evt_25",
+      "id": "evt_15",
       "titulo": "Atlanta Hawks vs Philadelphia 76ers",
-      "hora": "16:00",
+      "hora": "00:00",
       "fecha_completa": "2026-12-04T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -21,15 +21,16 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_28",
+      "id": "evt_18",
       "titulo": "Dallas Mavericks vs San Antonio Spurs",
-      "hora": "18:30",
+      "hora": "02:30",
       "fecha_completa": "2026-12-04T21:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -45,17 +46,18 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_31",
-      "titulo": "Miami Heat vs Washington Wizards",
-      "hora": "16:30",
-      "fecha_completa": "2026-12-03T19:30:00-05:00",
-      "status": "FINALIZADO",
+      "id": "evt_15",
+      "titulo": "Atlanta Hawks vs Philadelphia 76ers",
+      "hora": "19:00",
+      "fecha_completa": "2026-12-04T19:00:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
           "nombre": "PRIME VIDEO 1",
@@ -69,18 +71,23 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/"
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_33",
-      "titulo": "Chicago Bulls vs Cleveland Cavaliers",
-      "hora": "17:00",
-      "fecha_completa": "2026-12-03T20:00:00-05:00",
-      "status": "FINALIZADO",
+      "id": "evt_18",
+      "titulo": "Dallas Mavericks vs San Antonio Spurs",
+      "hora": "21:30",
+      "fecha_completa": "2026-12-04T21:30:00-05:00",
+      "status": "PRONTO",
       "servidores": [
+        {
+          "nombre": "PRIME VIDEO 2",
+          "url": "https://streamxhd1.com/live1.php?stream=amazon2"
+        },
         {
           "nombre": "NBA LEAGUE PASS 2",
           "url": "https://streamxhd1.com/live1.php?stream=nba2"
@@ -89,27 +96,8 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_36",
-      "titulo": "Portland Trail Blazers vs Utah Jazz",
-      "hora": "19:00",
-      "fecha_completa": "2026-12-03T22:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 3",
-          "url": "https://streamxhd1.com/live1.php?stream=nba3"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/"
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"

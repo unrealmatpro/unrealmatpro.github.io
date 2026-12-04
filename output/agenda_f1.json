@@ -1,125 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-04T09:12:36Z",
-  "total": 8,
+  "fecha_actualizacion": "2026-12-04T18:00:23Z",
+  "total": 6,
   "eventos": [
     {
-      "id": "evt_0",
-      "titulo": "Práctica Libre",
-      "hora": "23:05",
-      "fecha_completa": "2026-12-04T02:05:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        }
-      ],
-      "torneo": "GP de Abu Dhabi",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/"
-      ],
-      "deporte": "F1",
-      "subdeporte": "F1"
-    },
-    {
-      "id": "evt_1",
-      "titulo": "Práctica Libre 1",
-      "hora": "01:30",
-      "fecha_completa": "2026-12-04T04:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "FOX SPORTS 1 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=fox1ar"
-        },
-        {
-          "nombre": "SPORTV 3",
-          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr3"
-        },
-        {
-          "nombre": "DAZN F1",
-          "url": "https://streamxhd1.com/live1.php?stream=daznf1"
-        },
-        {
-          "nombre": "DISNEY+ 1",
-          "url": "https://streamxhd1.com/live1.php?stream=disney1"
-        }
-      ],
-      "torneo": "GP de Abu Dhabi",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/"
-      ],
-      "deporte": "F1",
-      "subdeporte": "F1"
-    },
-    {
-      "id": "evt_2",
-      "titulo": "Práctica Libre 1 | Cámara Hamilton",
-      "hora": "01:30",
-      "fecha_completa": "2026-12-04T04:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 2",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2"
-        }
-      ],
-      "torneo": "GP de Abu Dhabi",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/"
-      ],
-      "deporte": "F1",
-      "subdeporte": "F1"
-    },
-    {
-      "id": "evt_3",
-      "titulo": "Práctica Libre 1 | Cámara Colapinto",
-      "hora": "01:30",
-      "fecha_completa": "2026-12-04T04:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 3",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
-        }
-      ],
-      "torneo": "GP de Abu Dhabi",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/"
-      ],
-      "deporte": "F1",
-      "subdeporte": "F1"
-    },
-    {
-      "id": "evt_4",
-      "titulo": "Clasificación",
-      "hora": "03:00",
-      "fecha_completa": "2026-12-04T06:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        }
-      ],
-      "torneo": "GP de Abu Dhabi",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/"
-      ],
-      "deporte": "F1",
-      "subdeporte": "F1"
-    },
-    {
-      "id": "evt_6",
+      "id": "evt_20",
       "titulo": "Práctica Libre 2",
-      "hora": "05:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-04T08:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "FOX SPORTS 1 AR",
@@ -141,17 +29,18 @@
       "torneo": "GP de Abu Dhabi",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "F1",
       "subdeporte": "F1"
     },
     {
-      "id": "evt_7",
+      "id": "evt_21",
       "titulo": "Práctica Libre 2 | Cámara Hamilton",
-      "hora": "05:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-04T08:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 5",
@@ -161,17 +50,18 @@
       "torneo": "GP de Abu Dhabi",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "F1",
       "subdeporte": "F1"
     },
     {
-      "id": "evt_8",
+      "id": "evt_22",
       "titulo": "Práctica Libre 2 | Cámara Colapinto",
-      "hora": "05:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-04T08:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 6",
@@ -181,7 +71,83 @@
       "torneo": "GP de Abu Dhabi",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "F1",
+      "subdeporte": "F1"
+    },
+    {
+      "id": "evt_20",
+      "titulo": "Práctica Libre 2",
+      "hora": "08:00",
+      "fecha_completa": "2026-12-04T08:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "FOX SPORTS 1 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=fox1ar"
+        },
+        {
+          "nombre": "SPORTV 3",
+          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr3"
+        },
+        {
+          "nombre": "DAZN F1",
+          "url": "https://streamxhd1.com/live1.php?stream=daznf1"
+        },
+        {
+          "nombre": "DISNEY+ 4",
+          "url": "https://streamxhd1.com/live1.php?stream=disney4"
+        }
+      ],
+      "torneo": "GP de Abu Dhabi",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "F1",
+      "subdeporte": "F1"
+    },
+    {
+      "id": "evt_21",
+      "titulo": "Práctica Libre 2 | Cámara Hamilton",
+      "hora": "08:00",
+      "fecha_completa": "2026-12-04T08:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 5",
+          "url": "https://streamxhd1.com/live1.php?stream=disney5"
+        }
+      ],
+      "torneo": "GP de Abu Dhabi",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "F1",
+      "subdeporte": "F1"
+    },
+    {
+      "id": "evt_22",
+      "titulo": "Práctica Libre 2 | Cámara Colapinto",
+      "hora": "08:00",
+      "fecha_completa": "2026-12-04T08:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 6",
+          "url": "https://streamxhd1.com/live1.php?stream=disney6"
+        }
+      ],
+      "torneo": "GP de Abu Dhabi",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
       ],
       "deporte": "F1",
       "subdeporte": "F1"

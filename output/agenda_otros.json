@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-04T09:12:36Z",
-  "total": 7,
+  "fecha_actualizacion": "2026-12-04T18:00:23Z",
+  "total": 6,
   "eventos": [
     {
-      "id": "evt_23",
+      "id": "evt_13",
       "titulo": "Adam Azim vs Gabriel Gollaz",
-      "hora": "13:00",
+      "hora": "21:00",
       "fecha_completa": "2026-12-04T16:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -17,15 +17,16 @@
       "torneo": "ESPN KnockOut",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "OTROS",
       "subdeporte": "BOXEO"
     },
     {
-      "id": "evt_27",
+      "id": "evt_17",
       "titulo": "Daniel Garrido García vs José García Rodríguez",
-      "hora": "18:00",
+      "hora": "02:00",
       "fecha_completa": "2026-12-04T21:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -37,100 +38,80 @@
       "torneo": "ESPN KnockOut",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "OTROS",
       "subdeporte": "BOXEO"
     },
     {
-      "id": "evt_30",
-      "titulo": "Toronto Maple Leafs vs Florida Panthers",
+      "id": "evt_13",
+      "titulo": "Adam Azim vs Gabriel Gollaz",
       "hora": "16:00",
-      "fecha_completa": "2026-12-03T19:00:00-05:00",
-      "status": "FINALIZADO",
+      "fecha_completa": "2026-12-04T16:00:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 3",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
+          "nombre": "ESPN 4",
+          "url": "https://streamxhd1.com/live1.php?stream=espn4"
         }
       ],
-      "torneo": "NHL",
+      "torneo": "ESPN KnockOut",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/"
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
-      "subdeporte": "NHL"
+      "subdeporte": "BOXEO"
     },
     {
-      "id": "evt_32",
-      "titulo": "Philadelphia Flyers vs New York Islanders",
-      "hora": "16:30",
-      "fecha_completa": "2026-12-03T19:30:00-05:00",
-      "status": "FINALIZADO",
+      "id": "evt_17",
+      "titulo": "Daniel Garrido García vs José García Rodríguez",
+      "hora": "21:00",
+      "fecha_completa": "2026-12-04T21:00:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 4",
-          "url": "https://streamxhd1.com/live1.php?stream=disney4"
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
         }
       ],
-      "torneo": "NHL",
+      "torneo": "ESPN KnockOut",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/"
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
-      "subdeporte": "NHL"
+      "subdeporte": "BOXEO"
     },
     {
-      "id": "evt_34",
-      "titulo": "Los Angeles Rams vs Kansas City Chiefs",
-      "hora": "17:15",
-      "fecha_completa": "2026-12-03T20:15:00-05:00",
-      "status": "FINALIZADO",
+      "id": "wsl_live_idwGoyhTEKQ_0",
+      "titulo": "🔴WATCH LIVE - SLO CAL Open Morro Bay 2026 - Day 2",
+      "hora": "18:00",
+      "fecha_completa": "2026-12-04T18:00:22Z",
+      "status": "EN VIVO",
       "servidores": [
         {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "PRIME VIDEO 2",
-          "url": "https://streamxhd1.com/live1.php?stream=amazon2"
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=idwGoyhTEKQ",
+          "tipo": "youtube"
         }
       ],
-      "torneo": "NFL",
-      "source": "json",
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
       "confirmado_en": [
-        "https://streamxhd.click/"
+        "youtube_wsl"
       ],
       "deporte": "OTROS",
-      "subdeporte": "NFL"
+      "subdeporte": "SURF"
     },
     {
-      "id": "evt_37",
-      "titulo": "Seattle Kraken vs Dallas Stars",
-      "hora": "19:00",
-      "fecha_completa": "2026-12-03T22:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 5",
-          "url": "https://streamxhd1.com/live1.php?stream=disney5"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "wsl_live_m26reArptxQ_0",
+      "id": "wsl_live_m26reArptxQ_1",
       "titulo": "RE-AIR Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026 - Day 2",
-      "hora": "09:12",
-      "fecha_completa": "2026-12-04T09:12:36Z",
+      "hora": "18:00",
+      "fecha_completa": "2026-12-04T18:00:22Z",
       "status": "EN VIVO",
       "servidores": [
         {
