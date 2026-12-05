@@ -1,51 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-05T00:43:32Z",
-  "total": 13,
+  "fecha_actualizacion": "2026-12-05T08:36:53Z",
+  "total": 10,
   "eventos": [
     {
-      "id": "evt_0",
-      "titulo": "Adam Azim vs Gabriel Gollaz",
-      "hora": "21:00",
-      "fecha_completa": "2026-12-04T16:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 4",
-          "url": "https://streamxhd1.com/live1.php?stream=espn4"
-        }
-      ],
-      "torneo": "ESPN KnockOut",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "BOXEO"
-    },
-    {
-      "id": "evt_4",
-      "titulo": "Daniel Garrido García vs José García Rodríguez",
-      "hora": "02:00",
-      "fecha_completa": "2026-12-04T21:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        }
-      ],
-      "torneo": "ESPN KnockOut",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "BOXEO"
-    },
-    {
-      "id": "evt_27",
+      "id": "evt_21",
       "titulo": "Preliminares",
       "hora": "15:00",
       "fecha_completa": "2026-12-05T10:00:00-05:00",
@@ -74,7 +32,7 @@
       "subdeporte": "UFC"
     },
     {
-      "id": "evt_32",
+      "id": "evt_26",
       "titulo": "Semifinales",
       "hora": "16:00",
       "fecha_completa": "2026-12-05T11:00:00-05:00",
@@ -95,7 +53,7 @@
       "subdeporte": "TENIS"
     },
     {
-      "id": "evt_40",
+      "id": "evt_34",
       "titulo": "Adesanya vs Kopylov",
       "hora": "18:00",
       "fecha_completa": "2026-12-05T13:00:00-05:00",
@@ -124,7 +82,7 @@
       "subdeporte": "UFC"
     },
     {
-      "id": "evt_66",
+      "id": "evt_60",
       "titulo": "David Benavidez vs Michal Cieslak",
       "hora": "01:00",
       "fecha_completa": "2026-12-05T20:00:00-05:00",
@@ -149,32 +107,11 @@
       "subdeporte": "BOXEO"
     },
     {
-      "id": "evt_0",
-      "titulo": "Adam Azim vs Gabriel Gollaz",
-      "hora": "16:00",
-      "fecha_completa": "2026-12-04T16:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 4",
-          "url": "https://streamxhd1.com/live1.php?stream=espn4"
-        }
-      ],
-      "torneo": "ESPN KnockOut",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "BOXEO"
-    },
-    {
-      "id": "evt_4",
+      "id": "evt_65",
       "titulo": "Daniel Garrido García vs José García Rodríguez",
-      "hora": "21:00",
+      "hora": "02:00",
       "fecha_completa": "2026-12-04T21:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -184,16 +121,16 @@
       "torneo": "ESPN KnockOut",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "OTROS",
       "subdeporte": "BOXEO"
     },
     {
-      "id": "evt_27",
+      "id": "evt_21",
       "titulo": "Preliminares",
-      "hora": "10:00",
+      "hora": "09:00",
       "fecha_completa": "2026-12-05T10:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -220,9 +157,9 @@
       "subdeporte": "UFC"
     },
     {
-      "id": "evt_32",
+      "id": "evt_26",
       "titulo": "Semifinales",
-      "hora": "11:00",
+      "hora": "10:00",
       "fecha_completa": "2026-12-05T11:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -241,9 +178,9 @@
       "subdeporte": "TENIS"
     },
     {
-      "id": "evt_40",
+      "id": "evt_34",
       "titulo": "Adesanya vs Kopylov",
-      "hora": "13:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-05T13:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -270,9 +207,9 @@
       "subdeporte": "UFC"
     },
     {
-      "id": "evt_66",
+      "id": "evt_60",
       "titulo": "David Benavidez vs Michal Cieslak",
-      "hora": "20:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-05T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -295,25 +232,25 @@
       "subdeporte": "BOXEO"
     },
     {
-      "id": "wsl_live_nQctbIWGhAI_0",
-      "titulo": "🔴 WATCH LIVE - Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026 - Day 3",
-      "hora": "00:43",
-      "fecha_completa": "2026-12-05T00:43:32Z",
-      "status": "EN VIVO",
+      "id": "evt_65",
+      "titulo": "Daniel Garrido García vs José García Rodríguez",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-04T21:00:00-05:00",
+      "status": "FINALIZADO",
       "servidores": [
         {
-          "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=nQctbIWGhAI",
-          "tipo": "youtube"
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
         }
       ],
-      "torneo": "WSL · World Surf League",
-      "source": "youtube_wsl",
+      "torneo": "ESPN KnockOut",
+      "source": "json",
       "confirmado_en": [
-        "youtube_wsl"
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
-      "subdeporte": "SURF"
+      "subdeporte": "BOXEO"
     }
   ]
 }

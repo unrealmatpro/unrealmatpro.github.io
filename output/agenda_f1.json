@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-05T00:43:32Z",
+  "fecha_actualizacion": "2026-12-05T08:36:53Z",
   "total": 14,
   "eventos": [
     {
-      "id": "evt_6",
+      "id": "evt_0",
       "titulo": "Práctica Libre 3",
       "hora": "10:30",
       "fecha_completa": "2026-12-05T05:30:00-05:00",
@@ -36,7 +36,7 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_7",
+      "id": "evt_1",
       "titulo": "Práctica Libre 3 | Cámara Hamilton",
       "hora": "10:30",
       "fecha_completa": "2026-12-05T05:30:00-05:00",
@@ -57,7 +57,7 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_8",
+      "id": "evt_2",
       "titulo": "Práctica Libre 3 | Cámara Colapinto",
       "hora": "10:30",
       "fecha_completa": "2026-12-05T05:30:00-05:00",
@@ -78,7 +78,7 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_9",
+      "id": "evt_3",
       "titulo": "Carrera Sprint",
       "hora": "12:15",
       "fecha_completa": "2026-12-05T07:15:00-05:00",
@@ -99,7 +99,7 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_14",
+      "id": "evt_8",
       "titulo": "Clasificación",
       "hora": "14:00",
       "fecha_completa": "2026-12-05T09:00:00-05:00",
@@ -132,7 +132,7 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_15",
+      "id": "evt_9",
       "titulo": "Clasificación | Cámara Hamilton",
       "hora": "14:00",
       "fecha_completa": "2026-12-05T09:00:00-05:00",
@@ -153,7 +153,7 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_16",
+      "id": "evt_10",
       "titulo": "Clasificación | Cámara Colapinto",
       "hora": "14:00",
       "fecha_completa": "2026-12-05T09:00:00-05:00",
@@ -174,9 +174,9 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_6",
+      "id": "evt_0",
       "titulo": "Práctica Libre 3",
-      "hora": "05:30",
+      "hora": "04:30",
       "fecha_completa": "2026-12-05T05:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -207,9 +207,9 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_7",
+      "id": "evt_1",
       "titulo": "Práctica Libre 3 | Cámara Hamilton",
-      "hora": "05:30",
+      "hora": "04:30",
       "fecha_completa": "2026-12-05T05:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -228,9 +228,9 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_8",
+      "id": "evt_2",
       "titulo": "Práctica Libre 3 | Cámara Colapinto",
-      "hora": "05:30",
+      "hora": "04:30",
       "fecha_completa": "2026-12-05T05:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -249,9 +249,9 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_9",
+      "id": "evt_3",
       "titulo": "Carrera Sprint",
-      "hora": "07:15",
+      "hora": "06:15",
       "fecha_completa": "2026-12-05T07:15:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -270,9 +270,9 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_14",
+      "id": "evt_8",
       "titulo": "Clasificación",
-      "hora": "09:00",
+      "hora": "08:00",
       "fecha_completa": "2026-12-05T09:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -303,9 +303,9 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_15",
+      "id": "evt_9",
       "titulo": "Clasificación | Cámara Hamilton",
-      "hora": "09:00",
+      "hora": "08:00",
       "fecha_completa": "2026-12-05T09:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -324,9 +324,9 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_16",
+      "id": "evt_10",
       "titulo": "Clasificación | Cámara Colapinto",
-      "hora": "09:00",
+      "hora": "08:00",
       "fecha_completa": "2026-12-05T09:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
