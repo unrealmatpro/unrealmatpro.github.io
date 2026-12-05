@@ -1,88 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-05T08:36:53Z",
-  "total": 14,
+  "fecha_actualizacion": "2026-12-05T17:28:42Z",
+  "total": 8,
   "eventos": [
     {
-      "id": "evt_0",
-      "titulo": "Práctica Libre 3",
-      "hora": "10:30",
-      "fecha_completa": "2026-12-05T05:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 1",
-          "url": "https://streamxhd1.com/live1.php?stream=disney1"
-        },
-        {
-          "nombre": "FOX SPORTS 1 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=fox1ar"
-        },
-        {
-          "nombre": "SPORTV 3",
-          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr3"
-        },
-        {
-          "nombre": "DAZN F1",
-          "url": "https://streamxhd1.com/live1.php?stream=daznf1"
-        }
-      ],
-      "torneo": "GP de Abu Dhabi",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "F1",
-      "subdeporte": "F1"
-    },
-    {
-      "id": "evt_1",
-      "titulo": "Práctica Libre 3 | Cámara Hamilton",
-      "hora": "10:30",
-      "fecha_completa": "2026-12-05T05:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 2",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2"
-        }
-      ],
-      "torneo": "GP de Abu Dhabi",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "F1",
-      "subdeporte": "F1"
-    },
-    {
-      "id": "evt_2",
-      "titulo": "Práctica Libre 3 | Cámara Colapinto",
-      "hora": "10:30",
-      "fecha_completa": "2026-12-05T05:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 3",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
-        }
-      ],
-      "torneo": "GP de Abu Dhabi",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "F1",
-      "subdeporte": "F1"
-    },
-    {
-      "id": "evt_3",
+      "id": "evt_41",
       "titulo": "Carrera Sprint",
       "hora": "12:15",
       "fecha_completa": "2026-12-05T07:15:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -99,11 +24,11 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_8",
+      "id": "evt_46",
       "titulo": "Clasificación",
       "hora": "14:00",
       "fecha_completa": "2026-12-05T09:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 6",
@@ -132,11 +57,11 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_9",
+      "id": "evt_47",
       "titulo": "Clasificación | Cámara Hamilton",
       "hora": "14:00",
       "fecha_completa": "2026-12-05T09:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 7",
@@ -153,11 +78,11 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_10",
+      "id": "evt_48",
       "titulo": "Clasificación | Cámara Colapinto",
       "hora": "14:00",
       "fecha_completa": "2026-12-05T09:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 8",
@@ -174,86 +99,11 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_0",
-      "titulo": "Práctica Libre 3",
-      "hora": "04:30",
-      "fecha_completa": "2026-12-05T05:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 1",
-          "url": "https://streamxhd1.com/live1.php?stream=disney1"
-        },
-        {
-          "nombre": "FOX SPORTS 1 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=fox1ar"
-        },
-        {
-          "nombre": "SPORTV 3",
-          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr3"
-        },
-        {
-          "nombre": "DAZN F1",
-          "url": "https://streamxhd1.com/live1.php?stream=daznf1"
-        }
-      ],
-      "torneo": "GP de Abu Dhabi",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "F1",
-      "subdeporte": "F1"
-    },
-    {
-      "id": "evt_1",
-      "titulo": "Práctica Libre 3 | Cámara Hamilton",
-      "hora": "04:30",
-      "fecha_completa": "2026-12-05T05:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 2",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2"
-        }
-      ],
-      "torneo": "GP de Abu Dhabi",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "F1",
-      "subdeporte": "F1"
-    },
-    {
-      "id": "evt_2",
-      "titulo": "Práctica Libre 3 | Cámara Colapinto",
-      "hora": "04:30",
-      "fecha_completa": "2026-12-05T05:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 3",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
-        }
-      ],
-      "torneo": "GP de Abu Dhabi",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "F1",
-      "subdeporte": "F1"
-    },
-    {
-      "id": "evt_3",
+      "id": "evt_41",
       "titulo": "Carrera Sprint",
-      "hora": "06:15",
+      "hora": "07:15",
       "fecha_completa": "2026-12-05T07:15:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -270,11 +120,11 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_8",
+      "id": "evt_46",
       "titulo": "Clasificación",
-      "hora": "08:00",
+      "hora": "09:00",
       "fecha_completa": "2026-12-05T09:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 6",
@@ -303,11 +153,11 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_9",
+      "id": "evt_47",
       "titulo": "Clasificación | Cámara Hamilton",
-      "hora": "08:00",
+      "hora": "09:00",
       "fecha_completa": "2026-12-05T09:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 7",
@@ -324,11 +174,11 @@
       "subdeporte": "F1"
     },
     {
-      "id": "evt_10",
+      "id": "evt_48",
       "titulo": "Clasificación | Cámara Colapinto",
-      "hora": "08:00",
+      "hora": "09:00",
       "fecha_completa": "2026-12-05T09:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 8",

@@ -1,368 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-05T08:36:53Z",
-  "total": 102,
+  "fecha_actualizacion": "2026-12-05T17:28:42Z",
+  "total": 100,
   "eventos": [
     {
-      "id": "evt_4",
-      "titulo": "Bolton vs Blackburn Rovers",
-      "hora": "12:30",
-      "fecha_completa": "2026-12-05T07:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 5",
-          "url": "https://streamxhd1.com/live1.php?stream=disney5"
-        },
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "Championship",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_5",
-      "titulo": "Chelsea vs Liverpool",
-      "hora": "12:30",
-      "fecha_completa": "2026-12-05T07:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 4",
-          "url": "https://streamxhd1.com/live1.php?stream=disney4"
-        },
-        {
-          "nombre": "ESPN",
-          "url": "https://streamxhd1.com/live1.php?stream=espn"
-        },
-        {
-          "nombre": "ESPN AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espnar"
-        }
-      ],
-      "torneo": "Premier League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_6",
-      "titulo": "Racing Santander vs Deportivo La Coruña",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-05T08:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSPORTS",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports"
-        },
-        {
-          "nombre": "ESPN DEPORTES",
-          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
-        }
-      ],
-      "torneo": "LaLiga",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_7",
-      "titulo": "Monza vs Como",
-      "hora": "14:00",
-      "fecha_completa": "2026-12-05T09:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 9",
-          "url": "https://streamxhd1.com/live1.php?stream=disney9"
-        },
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        },
-        {
-          "nombre": "ESPN 2 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
-        }
-      ],
-      "torneo": "Serie A",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_11",
-      "titulo": "Bayer Leverkusen vs Borussia Mönchengladbach",
-      "hora": "14:30",
-      "fecha_completa": "2026-12-05T09:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 10",
-          "url": "https://streamxhd1.com/live1.php?stream=disney10"
-        }
-      ],
-      "torneo": "Bundesliga",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_12",
-      "titulo": "Hamburgo vs Union Berlin",
-      "hora": "14:30",
-      "fecha_completa": "2026-12-05T09:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 11",
-          "url": "https://streamxhd1.com/live1.php?stream=disney11"
-        }
-      ],
-      "torneo": "Bundesliga",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_13",
-      "titulo": "Köln vs Augsburg",
-      "hora": "14:30",
-      "fecha_completa": "2026-12-05T09:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 12",
-          "url": "https://streamxhd1.com/live1.php?stream=disney12"
-        }
-      ],
-      "torneo": "Bundesliga",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_14",
-      "titulo": "RB Leipzig vs Mainz 05",
-      "hora": "14:30",
-      "fecha_completa": "2026-12-05T09:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 13",
-          "url": "https://streamxhd1.com/live1.php?stream=disney13"
-        }
-      ],
-      "torneo": "Bundesliga",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_15",
-      "titulo": "Hoffenheim vs Freiburg",
-      "hora": "14:30",
-      "fecha_completa": "2026-12-05T09:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 14",
-          "url": "https://streamxhd1.com/live1.php?stream=disney14"
-        }
-      ],
-      "torneo": "Bundesliga",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_16",
-      "titulo": "Stoke City vs Queens Park Rangers",
-      "hora": "15:00",
-      "fecha_completa": "2026-12-05T10:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "FOX SPORTS 2 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=fox2ar"
-        }
-      ],
-      "torneo": "Championship",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_17",
-      "titulo": "Manchester United vs Coventry City",
-      "hora": "15:00",
-      "fecha_completa": "2026-12-05T10:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 15",
-          "url": "https://streamxhd1.com/live1.php?stream=disney15"
-        },
-        {
-          "nombre": "ESPN",
-          "url": "https://streamxhd1.com/live1.php?stream=espn"
-        }
-      ],
-      "torneo": "Premier League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_18",
-      "titulo": "Bournemouth vs Hull City",
-      "hora": "15:00",
-      "fecha_completa": "2026-12-05T10:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 16",
-          "url": "https://streamxhd1.com/live1.php?stream=disney16"
-        },
-        {
-          "nombre": "UNIVERSO",
-          "url": "https://streamxhd1.com/live1.php?stream=universo"
-        }
-      ],
-      "torneo": "Premier League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_19",
-      "titulo": "Aston Villa vs Crystal Palace",
-      "hora": "15:00",
-      "fecha_completa": "2026-12-05T10:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney17"
-        }
-      ],
-      "torneo": "Premier League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_20",
-      "titulo": "Leeds United vs Ipswich Town",
-      "hora": "15:00",
-      "fecha_completa": "2026-12-05T10:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney18"
-        }
-      ],
-      "torneo": "Premier League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_22",
-      "titulo": "Rayo Vallecano vs Levante",
-      "hora": "15:15",
-      "fecha_completa": "2026-12-05T10:15:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney19"
-        },
-        {
-          "nombre": "ESPN 3",
-          "url": "https://streamxhd1.com/live1.php?stream=espn3"
-        },
-        {
-          "nombre": "ESPN DEPORTES",
-          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
-        }
-      ],
-      "torneo": "LaLiga",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_23",
+      "id": "evt_1",
       "titulo": "Nacional vs Benfica",
       "hora": "15:30",
       "fecha_completa": "2026-12-05T10:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DSPORTS",
@@ -379,11 +24,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_24",
+      "id": "evt_2",
       "titulo": "Willem II vs Feyenoord",
       "hora": "15:30",
       "fecha_completa": "2026-12-05T10:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "Disney +",
@@ -404,11 +49,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_25",
+      "id": "evt_3",
       "titulo": "Istanbul Basaksehir vs Fenerbahçe",
       "hora": "16:00",
       "fecha_completa": "2026-12-05T11:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "Disney +",
@@ -425,11 +70,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_27",
+      "id": "evt_5",
       "titulo": "Lille vs Auxerre",
       "hora": "16:15",
       "fecha_completa": "2026-12-05T11:15:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "Disney +",
@@ -446,11 +91,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_28",
+      "id": "evt_6",
       "titulo": "Frosinone vs Inter de Milán",
       "hora": "17:00",
       "fecha_completa": "2026-12-05T12:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "Disney +",
@@ -475,11 +120,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_29",
+      "id": "evt_7",
       "titulo": "Dover Athletic vs Leicester City",
       "hora": "17:15",
       "fecha_completa": "2026-12-05T12:15:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "Disney +",
@@ -496,7 +141,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_30",
+      "id": "evt_8",
       "titulo": "Eintracht Frankfurt vs Werder Bremen",
       "hora": "17:30",
       "fecha_completa": "2026-12-05T12:30:00-05:00",
@@ -517,7 +162,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_31",
+      "id": "evt_9",
       "titulo": "Villarreal vs Real Sociedad",
       "hora": "17:30",
       "fecha_completa": "2026-12-05T12:30:00-05:00",
@@ -546,7 +191,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_32",
+      "id": "evt_10",
       "titulo": "Nottingham Forest vs Brighton",
       "hora": "17:30",
       "fecha_completa": "2026-12-05T12:30:00-05:00",
@@ -579,7 +224,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_33",
+      "id": "evt_11",
       "titulo": "Santa Clara vs Porto",
       "hora": "18:00",
       "fecha_completa": "2026-12-05T13:00:00-05:00",
@@ -600,7 +245,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_35",
+      "id": "evt_13",
       "titulo": "AZ Alkmaar vs PSV Eindhoven",
       "hora": "19:00",
       "fecha_completa": "2026-12-05T14:00:00-05:00",
@@ -621,7 +266,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_36",
+      "id": "evt_14",
       "titulo": "Manta vs Mushuc Runa",
       "hora": "19:00",
       "fecha_completa": "2026-12-05T14:00:00-05:00",
@@ -642,7 +287,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_37",
+      "id": "evt_15",
       "titulo": "Hannover 96 vs Hertha Berlin",
       "hora": "19:30",
       "fecha_completa": "2026-12-05T14:30:00-05:00",
@@ -663,7 +308,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_38",
+      "id": "evt_16",
       "titulo": "Atenas vs Colón | Final Ascenso Vuelta",
       "hora": "19:30",
       "fecha_completa": "2026-12-05T14:30:00-05:00",
@@ -684,7 +329,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_39",
+      "id": "evt_17",
       "titulo": "Monaco vs Angers",
       "hora": "19:45",
       "fecha_completa": "2026-12-05T14:45:00-05:00",
@@ -705,7 +350,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_40",
+      "id": "evt_18",
       "titulo": "Lens vs Le Havre",
       "hora": "19:45",
       "fecha_completa": "2026-12-05T14:45:00-05:00",
@@ -726,7 +371,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_41",
+      "id": "evt_19",
       "titulo": "Paris FC vs Le Mans",
       "hora": "19:45",
       "fecha_completa": "2026-12-05T14:45:00-05:00",
@@ -747,7 +392,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_42",
+      "id": "evt_20",
       "titulo": "Strasbourg vs Lorient",
       "hora": "19:45",
       "fecha_completa": "2026-12-05T14:45:00-05:00",
@@ -768,7 +413,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_43",
+      "id": "evt_21",
       "titulo": "Napoli vs Lecce",
       "hora": "19:45",
       "fecha_completa": "2026-12-05T14:45:00-05:00",
@@ -801,7 +446,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_44",
+      "id": "evt_22",
       "titulo": "Barcelona vs Celta Vigo",
       "hora": "20:00",
       "fecha_completa": "2026-12-05T15:00:00-05:00",
@@ -838,7 +483,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_45",
+      "id": "evt_23",
       "titulo": "Brentford vs Manchester City",
       "hora": "20:00",
       "fecha_completa": "2026-12-05T15:00:00-05:00",
@@ -859,7 +504,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_46",
+      "id": "evt_24",
       "titulo": "Barrow vs Kidderminster",
       "hora": "20:00",
       "fecha_completa": "2026-12-05T15:00:00-05:00",
@@ -880,7 +525,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_47",
+      "id": "evt_25",
       "titulo": "2 de Mayo vs Nacional",
       "hora": "21:00",
       "fecha_completa": "2026-12-05T16:00:00-05:00",
@@ -901,7 +546,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_48",
+      "id": "evt_26",
       "titulo": "Sportivo Ameliano vs Libertad",
       "hora": "21:00",
       "fecha_completa": "2026-12-05T16:00:00-05:00",
@@ -922,7 +567,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_49",
+      "id": "evt_27",
       "titulo": "Deportes La Serena vs Audax Italiano",
       "hora": "21:00",
       "fecha_completa": "2026-12-05T16:00:00-05:00",
@@ -943,7 +588,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_50",
+      "id": "evt_28",
       "titulo": "Deportes Limache vs Deportes Concepción",
       "hora": "21:00",
       "fecha_completa": "2026-12-05T16:00:00-05:00",
@@ -964,7 +609,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_51",
+      "id": "evt_29",
       "titulo": "Palestino vs Everton",
       "hora": "21:00",
       "fecha_completa": "2026-12-05T16:00:00-05:00",
@@ -985,7 +630,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_52",
+      "id": "evt_30",
       "titulo": "Huachipato vs Ñublense",
       "hora": "21:00",
       "fecha_completa": "2026-12-05T16:00:00-05:00",
@@ -1006,7 +651,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_53",
+      "id": "evt_31",
       "titulo": "LDU Quito vs Independiente del Valle",
       "hora": "21:30",
       "fecha_completa": "2026-12-05T16:30:00-05:00",
@@ -1027,7 +672,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_54",
+      "id": "evt_32",
       "titulo": "Aucas vs Universidad Católica",
       "hora": "21:30",
       "fecha_completa": "2026-12-05T16:30:00-05:00",
@@ -1048,7 +693,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_55",
+      "id": "evt_33",
       "titulo": "Deportivo Cali vs América de Cali",
       "hora": "00:00",
       "fecha_completa": "2026-12-05T19:00:00-05:00",
@@ -1069,7 +714,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_56",
+      "id": "evt_34",
       "titulo": "Atlético Bucaramanga vs Millonarios",
       "hora": "00:00",
       "fecha_completa": "2026-12-05T19:00:00-05:00",
@@ -1090,7 +735,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_57",
+      "id": "evt_35",
       "titulo": "Nacional vs Juventud | Final",
       "hora": "00:00",
       "fecha_completa": "2026-12-05T19:00:00-05:00",
@@ -1111,7 +756,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_58",
+      "id": "evt_36",
       "titulo": "New England Revolution vs Columbus Crew",
       "hora": "00:30",
       "fecha_completa": "2026-12-05T19:30:00-05:00",
@@ -1132,7 +777,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_61",
+      "id": "evt_39",
       "titulo": "Cruz Azul vs Toluca",
       "hora": "03:00",
       "fecha_completa": "2026-12-05T22:00:00-05:00",
@@ -1161,32 +806,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_64",
-      "titulo": "Universitario vs Sport Huancayo | Semifinal Vuelta",
-      "hora": "01:30",
-      "fecha_completa": "2026-12-04T20:30:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "LIGA 1 MAX",
-          "url": "https://streamxhd1.com/live1.php?stream=l1max"
-        }
-      ],
-      "torneo": "Liga 1",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_4",
+      "id": "evt_42",
       "titulo": "Bolton vs Blackburn Rovers",
-      "hora": "06:30",
+      "hora": "12:30",
       "fecha_completa": "2026-12-05T07:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 5",
@@ -1200,18 +824,18 @@
       "torneo": "Championship",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_5",
+      "id": "evt_43",
       "titulo": "Chelsea vs Liverpool",
-      "hora": "06:30",
+      "hora": "12:30",
       "fecha_completa": "2026-12-05T07:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 4",
@@ -1229,18 +853,18 @@
       "torneo": "Premier League",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_6",
+      "id": "evt_44",
       "titulo": "Racing Santander vs Deportivo La Coruña",
-      "hora": "07:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-05T08:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSPORTS",
@@ -1254,18 +878,18 @@
       "torneo": "LaLiga",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_7",
+      "id": "evt_45",
       "titulo": "Monza vs Como",
-      "hora": "08:00",
+      "hora": "14:00",
       "fecha_completa": "2026-12-05T09:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 9",
@@ -1283,18 +907,18 @@
       "torneo": "Serie A",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_11",
+      "id": "evt_49",
       "titulo": "Bayer Leverkusen vs Borussia Mönchengladbach",
-      "hora": "08:30",
+      "hora": "14:30",
       "fecha_completa": "2026-12-05T09:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 10",
@@ -1304,18 +928,18 @@
       "torneo": "Bundesliga",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_12",
+      "id": "evt_50",
       "titulo": "Hamburgo vs Union Berlin",
-      "hora": "08:30",
+      "hora": "14:30",
       "fecha_completa": "2026-12-05T09:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 11",
@@ -1325,18 +949,18 @@
       "torneo": "Bundesliga",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_13",
+      "id": "evt_51",
       "titulo": "Köln vs Augsburg",
-      "hora": "08:30",
+      "hora": "14:30",
       "fecha_completa": "2026-12-05T09:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 12",
@@ -1346,18 +970,18 @@
       "torneo": "Bundesliga",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_14",
+      "id": "evt_52",
       "titulo": "RB Leipzig vs Mainz 05",
-      "hora": "08:30",
+      "hora": "14:30",
       "fecha_completa": "2026-12-05T09:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 13",
@@ -1367,18 +991,18 @@
       "torneo": "Bundesliga",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_15",
+      "id": "evt_53",
       "titulo": "Hoffenheim vs Freiburg",
-      "hora": "08:30",
+      "hora": "14:30",
       "fecha_completa": "2026-12-05T09:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 14",
@@ -1388,18 +1012,18 @@
       "torneo": "Bundesliga",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_16",
+      "id": "evt_54",
       "titulo": "Stoke City vs Queens Park Rangers",
-      "hora": "09:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-05T10:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "FOX SPORTS 2 AR",
@@ -1409,18 +1033,18 @@
       "torneo": "Championship",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_17",
+      "id": "evt_55",
       "titulo": "Manchester United vs Coventry City",
-      "hora": "09:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-05T10:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 15",
@@ -1434,18 +1058,18 @@
       "torneo": "Premier League",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_18",
+      "id": "evt_56",
       "titulo": "Bournemouth vs Hull City",
-      "hora": "09:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-05T10:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 16",
@@ -1459,18 +1083,18 @@
       "torneo": "Premier League",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_19",
+      "id": "evt_57",
       "titulo": "Aston Villa vs Crystal Palace",
-      "hora": "09:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-05T10:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "Disney +",
@@ -1480,18 +1104,18 @@
       "torneo": "Premier League",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_20",
+      "id": "evt_58",
       "titulo": "Leeds United vs Ipswich Town",
-      "hora": "09:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-05T10:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "Disney +",
@@ -1501,18 +1125,18 @@
       "torneo": "Premier League",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_22",
+      "id": "evt_59",
       "titulo": "Rayo Vallecano vs Levante",
-      "hora": "09:15",
+      "hora": "15:15",
       "fecha_completa": "2026-12-05T10:15:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "Disney +",
@@ -1530,18 +1154,18 @@
       "torneo": "LaLiga",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_23",
+      "id": "evt_1",
       "titulo": "Nacional vs Benfica",
-      "hora": "09:30",
+      "hora": "10:30",
       "fecha_completa": "2026-12-05T10:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DSPORTS",
@@ -1558,11 +1182,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_24",
+      "id": "evt_2",
       "titulo": "Willem II vs Feyenoord",
-      "hora": "09:30",
+      "hora": "10:30",
       "fecha_completa": "2026-12-05T10:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "Disney +",
@@ -1583,11 +1207,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_25",
+      "id": "evt_3",
       "titulo": "Istanbul Basaksehir vs Fenerbahçe",
-      "hora": "10:00",
+      "hora": "11:00",
       "fecha_completa": "2026-12-05T11:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "Disney +",
@@ -1604,11 +1228,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_27",
+      "id": "evt_5",
       "titulo": "Lille vs Auxerre",
-      "hora": "10:15",
+      "hora": "11:15",
       "fecha_completa": "2026-12-05T11:15:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "Disney +",
@@ -1625,11 +1249,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_28",
+      "id": "evt_6",
       "titulo": "Frosinone vs Inter de Milán",
-      "hora": "11:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-05T12:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "Disney +",
@@ -1654,11 +1278,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_29",
+      "id": "evt_7",
       "titulo": "Dover Athletic vs Leicester City",
-      "hora": "11:15",
+      "hora": "12:15",
       "fecha_completa": "2026-12-05T12:15:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "Disney +",
@@ -1675,9 +1299,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_30",
+      "id": "evt_8",
       "titulo": "Eintracht Frankfurt vs Werder Bremen",
-      "hora": "11:30",
+      "hora": "12:30",
       "fecha_completa": "2026-12-05T12:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1696,9 +1320,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_31",
+      "id": "evt_9",
       "titulo": "Villarreal vs Real Sociedad",
-      "hora": "11:30",
+      "hora": "12:30",
       "fecha_completa": "2026-12-05T12:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1725,9 +1349,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_32",
+      "id": "evt_10",
       "titulo": "Nottingham Forest vs Brighton",
-      "hora": "11:30",
+      "hora": "12:30",
       "fecha_completa": "2026-12-05T12:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1758,9 +1382,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_33",
+      "id": "evt_11",
       "titulo": "Santa Clara vs Porto",
-      "hora": "12:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-05T13:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1779,9 +1403,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_35",
+      "id": "evt_13",
       "titulo": "AZ Alkmaar vs PSV Eindhoven",
-      "hora": "13:00",
+      "hora": "14:00",
       "fecha_completa": "2026-12-05T14:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1800,9 +1424,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_36",
+      "id": "evt_14",
       "titulo": "Manta vs Mushuc Runa",
-      "hora": "13:00",
+      "hora": "14:00",
       "fecha_completa": "2026-12-05T14:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1821,9 +1445,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_37",
+      "id": "evt_15",
       "titulo": "Hannover 96 vs Hertha Berlin",
-      "hora": "13:30",
+      "hora": "14:30",
       "fecha_completa": "2026-12-05T14:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1842,9 +1466,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_38",
+      "id": "evt_16",
       "titulo": "Atenas vs Colón | Final Ascenso Vuelta",
-      "hora": "13:30",
+      "hora": "14:30",
       "fecha_completa": "2026-12-05T14:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1863,9 +1487,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_39",
+      "id": "evt_17",
       "titulo": "Monaco vs Angers",
-      "hora": "13:45",
+      "hora": "14:45",
       "fecha_completa": "2026-12-05T14:45:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1884,9 +1508,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_40",
+      "id": "evt_18",
       "titulo": "Lens vs Le Havre",
-      "hora": "13:45",
+      "hora": "14:45",
       "fecha_completa": "2026-12-05T14:45:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1905,9 +1529,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_41",
+      "id": "evt_19",
       "titulo": "Paris FC vs Le Mans",
-      "hora": "13:45",
+      "hora": "14:45",
       "fecha_completa": "2026-12-05T14:45:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1926,9 +1550,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_42",
+      "id": "evt_20",
       "titulo": "Strasbourg vs Lorient",
-      "hora": "13:45",
+      "hora": "14:45",
       "fecha_completa": "2026-12-05T14:45:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1947,9 +1571,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_43",
+      "id": "evt_21",
       "titulo": "Napoli vs Lecce",
-      "hora": "13:45",
+      "hora": "14:45",
       "fecha_completa": "2026-12-05T14:45:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1980,9 +1604,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_44",
+      "id": "evt_22",
       "titulo": "Barcelona vs Celta Vigo",
-      "hora": "14:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-05T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -2017,9 +1641,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_45",
+      "id": "evt_23",
       "titulo": "Brentford vs Manchester City",
-      "hora": "14:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-05T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -2038,9 +1662,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_46",
+      "id": "evt_24",
       "titulo": "Barrow vs Kidderminster",
-      "hora": "14:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-05T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -2059,9 +1683,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_47",
+      "id": "evt_25",
       "titulo": "2 de Mayo vs Nacional",
-      "hora": "15:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-05T16:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -2080,9 +1704,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_48",
+      "id": "evt_26",
       "titulo": "Sportivo Ameliano vs Libertad",
-      "hora": "15:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-05T16:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -2101,9 +1725,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_49",
+      "id": "evt_27",
       "titulo": "Deportes La Serena vs Audax Italiano",
-      "hora": "15:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-05T16:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -2122,9 +1746,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_50",
+      "id": "evt_28",
       "titulo": "Deportes Limache vs Deportes Concepción",
-      "hora": "15:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-05T16:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -2143,9 +1767,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_51",
+      "id": "evt_29",
       "titulo": "Palestino vs Everton",
-      "hora": "15:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-05T16:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -2164,9 +1788,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_52",
+      "id": "evt_30",
       "titulo": "Huachipato vs Ñublense",
-      "hora": "15:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-05T16:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -2185,9 +1809,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_53",
+      "id": "evt_31",
       "titulo": "LDU Quito vs Independiente del Valle",
-      "hora": "15:30",
+      "hora": "16:30",
       "fecha_completa": "2026-12-05T16:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -2206,9 +1830,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_54",
+      "id": "evt_32",
       "titulo": "Aucas vs Universidad Católica",
-      "hora": "15:30",
+      "hora": "16:30",
       "fecha_completa": "2026-12-05T16:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -2227,9 +1851,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_55",
+      "id": "evt_33",
       "titulo": "Deportivo Cali vs América de Cali",
-      "hora": "18:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-05T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -2248,9 +1872,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_56",
+      "id": "evt_34",
       "titulo": "Atlético Bucaramanga vs Millonarios",
-      "hora": "18:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-05T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -2269,9 +1893,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_57",
+      "id": "evt_35",
       "titulo": "Nacional vs Juventud | Final",
-      "hora": "18:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-05T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -2290,9 +1914,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_58",
+      "id": "evt_36",
       "titulo": "New England Revolution vs Columbus Crew",
-      "hora": "18:30",
+      "hora": "19:30",
       "fecha_completa": "2026-12-05T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -2311,9 +1935,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_61",
+      "id": "evt_39",
       "titulo": "Cruz Azul vs Toluca",
-      "hora": "21:00",
+      "hora": "22:00",
       "fecha_completa": "2026-12-05T22:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -2340,18 +1964,352 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_64",
-      "titulo": "Universitario vs Sport Huancayo | Semifinal Vuelta",
-      "hora": "19:30",
-      "fecha_completa": "2026-12-04T20:30:00-05:00",
+      "id": "evt_42",
+      "titulo": "Bolton vs Blackburn Rovers",
+      "hora": "07:30",
+      "fecha_completa": "2026-12-05T07:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
         {
-          "nombre": "LIGA 1 MAX",
-          "url": "https://streamxhd1.com/live1.php?stream=l1max"
+          "nombre": "DISNEY+ 5",
+          "url": "https://streamxhd1.com/live1.php?stream=disney5"
+        },
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
         }
       ],
-      "torneo": "Liga 1",
+      "torneo": "Championship",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_43",
+      "titulo": "Chelsea vs Liverpool",
+      "hora": "07:30",
+      "fecha_completa": "2026-12-05T07:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 4",
+          "url": "https://streamxhd1.com/live1.php?stream=disney4"
+        },
+        {
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
+        },
+        {
+          "nombre": "ESPN AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espnar"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_44",
+      "titulo": "Racing Santander vs Deportivo La Coruña",
+      "hora": "08:00",
+      "fecha_completa": "2026-12-05T08:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DSPORTS",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports"
+        },
+        {
+          "nombre": "ESPN DEPORTES",
+          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
+        }
+      ],
+      "torneo": "LaLiga",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_45",
+      "titulo": "Monza vs Como",
+      "hora": "09:00",
+      "fecha_completa": "2026-12-05T09:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 9",
+          "url": "https://streamxhd1.com/live1.php?stream=disney9"
+        },
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
+        }
+      ],
+      "torneo": "Serie A",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_49",
+      "titulo": "Bayer Leverkusen vs Borussia Mönchengladbach",
+      "hora": "09:30",
+      "fecha_completa": "2026-12-05T09:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 10",
+          "url": "https://streamxhd1.com/live1.php?stream=disney10"
+        }
+      ],
+      "torneo": "Bundesliga",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_50",
+      "titulo": "Hamburgo vs Union Berlin",
+      "hora": "09:30",
+      "fecha_completa": "2026-12-05T09:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 11",
+          "url": "https://streamxhd1.com/live1.php?stream=disney11"
+        }
+      ],
+      "torneo": "Bundesliga",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_51",
+      "titulo": "Köln vs Augsburg",
+      "hora": "09:30",
+      "fecha_completa": "2026-12-05T09:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 12",
+          "url": "https://streamxhd1.com/live1.php?stream=disney12"
+        }
+      ],
+      "torneo": "Bundesliga",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_52",
+      "titulo": "RB Leipzig vs Mainz 05",
+      "hora": "09:30",
+      "fecha_completa": "2026-12-05T09:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 13",
+          "url": "https://streamxhd1.com/live1.php?stream=disney13"
+        }
+      ],
+      "torneo": "Bundesliga",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_53",
+      "titulo": "Hoffenheim vs Freiburg",
+      "hora": "09:30",
+      "fecha_completa": "2026-12-05T09:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 14",
+          "url": "https://streamxhd1.com/live1.php?stream=disney14"
+        }
+      ],
+      "torneo": "Bundesliga",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_54",
+      "titulo": "Stoke City vs Queens Park Rangers",
+      "hora": "10:00",
+      "fecha_completa": "2026-12-05T10:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "FOX SPORTS 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=fox2ar"
+        }
+      ],
+      "torneo": "Championship",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_55",
+      "titulo": "Manchester United vs Coventry City",
+      "hora": "10:00",
+      "fecha_completa": "2026-12-05T10:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 15",
+          "url": "https://streamxhd1.com/live1.php?stream=disney15"
+        },
+        {
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_56",
+      "titulo": "Bournemouth vs Hull City",
+      "hora": "10:00",
+      "fecha_completa": "2026-12-05T10:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 16",
+          "url": "https://streamxhd1.com/live1.php?stream=disney16"
+        },
+        {
+          "nombre": "UNIVERSO",
+          "url": "https://streamxhd1.com/live1.php?stream=universo"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_57",
+      "titulo": "Aston Villa vs Crystal Palace",
+      "hora": "10:00",
+      "fecha_completa": "2026-12-05T10:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney17"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_58",
+      "titulo": "Leeds United vs Ipswich Town",
+      "hora": "10:00",
+      "fecha_completa": "2026-12-05T10:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney18"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_59",
+      "titulo": "Rayo Vallecano vs Levante",
+      "hora": "10:15",
+      "fecha_completa": "2026-12-05T10:15:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://streamxhd1.com/live1.php?stream=disney19"
+        },
+        {
+          "nombre": "ESPN 3",
+          "url": "https://streamxhd1.com/live1.php?stream=espn3"
+        },
+        {
+          "nombre": "ESPN DEPORTES",
+          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
+        }
+      ],
+      "torneo": "LaLiga",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",

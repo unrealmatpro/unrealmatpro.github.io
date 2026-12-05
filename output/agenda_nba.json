@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-05T08:36:53Z",
-  "total": 8,
+  "fecha_actualizacion": "2026-12-05T17:28:42Z",
+  "total": 4,
   "eventos": [
     {
-      "id": "evt_59",
+      "id": "evt_37",
       "titulo": "Boston Celtics vs Detroit Pistons",
       "hora": "00:30",
       "fecha_completa": "2026-12-05T19:30:00-05:00",
@@ -28,7 +28,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_62",
+      "id": "evt_40",
       "titulo": "Memphis Grizzlies vs Portland Trail Blazers",
       "hora": "03:00",
       "fecha_completa": "2026-12-05T22:00:00-05:00",
@@ -53,59 +53,9 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_63",
-      "titulo": "Atlanta Hawks vs Philadelphia 76ers",
-      "hora": "00:00",
-      "fecha_completa": "2026-12-04T19:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "PRIME VIDEO 1",
-          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
-        },
-        {
-          "nombre": "NBA LEAGUE PASS 1",
-          "url": "https://streamxhd1.com/live1.php?stream=nba1"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_66",
-      "titulo": "Dallas Mavericks vs San Antonio Spurs",
-      "hora": "02:30",
-      "fecha_completa": "2026-12-04T21:30:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "PRIME VIDEO 2",
-          "url": "https://streamxhd1.com/live1.php?stream=amazon2"
-        },
-        {
-          "nombre": "NBA LEAGUE PASS 2",
-          "url": "https://streamxhd1.com/live1.php?stream=nba2"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_59",
+      "id": "evt_37",
       "titulo": "Boston Celtics vs Detroit Pistons",
-      "hora": "18:30",
+      "hora": "19:30",
       "fecha_completa": "2026-12-05T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -128,9 +78,9 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_62",
+      "id": "evt_40",
       "titulo": "Memphis Grizzlies vs Portland Trail Blazers",
-      "hora": "21:00",
+      "hora": "22:00",
       "fecha_completa": "2026-12-05T22:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -144,56 +94,6 @@
         }
       ],
       "torneo": "NBA Cup",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_63",
-      "titulo": "Atlanta Hawks vs Philadelphia 76ers",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-04T19:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "PRIME VIDEO 1",
-          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
-        },
-        {
-          "nombre": "NBA LEAGUE PASS 1",
-          "url": "https://streamxhd1.com/live1.php?stream=nba1"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_66",
-      "titulo": "Dallas Mavericks vs San Antonio Spurs",
-      "hora": "20:30",
-      "fecha_completa": "2026-12-04T21:30:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "PRIME VIDEO 2",
-          "url": "https://streamxhd1.com/live1.php?stream=amazon2"
-        },
-        {
-          "nombre": "NBA LEAGUE PASS 2",
-          "url": "https://streamxhd1.com/live1.php?stream=nba2"
-        }
-      ],
-      "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",

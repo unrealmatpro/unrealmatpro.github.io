@@ -1,23 +1,7 @@
 {
   "fecha_actualizacion": "2026-12-05T14:56:17Z",
-  "total": 12,
+  "total": 10,
   "eventos": [
-    {
-      "videoId": "RnghSX30F9M",
-      "title": "🔴 WATCH LIVE - Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026 - Finals Day",
-      "live_status": "is_upcoming",
-      "scheduledStart": "2026-12-05T00:30:00Z",
-      "actualStart": null,
-      "url": "https://www.youtube.com/watch?v=RnghSX30F9M"
-    },
-    {
-      "videoId": "oeiXm491yjo",
-      "title": "🔴WATCH LIVE - SLO CAL Open Morro Bay 2026 - Day 3",
-      "live_status": "is_upcoming",
-      "scheduledStart": "2026-12-05T07:15:00Z",
-      "actualStart": null,
-      "url": "https://www.youtube.com/watch?v=oeiXm491yjo"
-    },
     {
       "videoId": "KOuQUc_cmKE",
       "title": "🔴 WATCH LIVE - Lexus Pipe Masters 2026 - Day 1",
