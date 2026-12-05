@@ -1,88 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-05T17:28:42Z",
-  "total": 9,
+  "fecha_actualizacion": "2026-12-05T23:27:16Z",
+  "total": 3,
   "eventos": [
     {
-      "id": "evt_0",
-      "titulo": "Preliminares",
-      "hora": "15:00",
-      "fecha_completa": "2026-12-05T10:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "Paramount Español",
-          "url": "https://streamxhd1.com/live1.php?stream=paramount1"
-        },
-        {
-          "nombre": "Paramount Inglés",
-          "url": "https://streamxhd1.com/live1.php?stream=paramount2"
-        },
-        {
-          "nombre": "Paramount Portugués",
-          "url": "https://streamxhd1.com/live1.php?stream=paramount3"
-        }
-      ],
-      "torneo": "UFC",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "UFC"
-    },
-    {
-      "id": "evt_4",
-      "titulo": "Semifinales",
-      "hora": "16:00",
-      "fecha_completa": "2026-12-05T11:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "ATP Challenger Temuco",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "TENIS"
-    },
-    {
-      "id": "evt_12",
-      "titulo": "Adesanya vs Kopylov",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-05T13:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Paramount Español",
-          "url": "https://streamxhd1.com/live1.php?stream=paramount1"
-        },
-        {
-          "nombre": "Paramount Inglés",
-          "url": "https://streamxhd1.com/live1.php?stream=paramount2"
-        },
-        {
-          "nombre": "Paramount Portugués",
-          "url": "https://streamxhd1.com/live1.php?stream=paramount3"
-        }
-      ],
-      "torneo": "UFC",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "UFC"
-    },
-    {
-      "id": "evt_38",
+      "id": "evt_7",
       "titulo": "David Benavidez vs Michal Cieslak",
       "hora": "01:00",
       "fecha_completa": "2026-12-05T20:00:00-05:00",
@@ -107,88 +28,9 @@
       "subdeporte": "BOXEO"
     },
     {
-      "id": "evt_0",
-      "titulo": "Preliminares",
-      "hora": "10:00",
-      "fecha_completa": "2026-12-05T10:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "Paramount Español",
-          "url": "https://streamxhd1.com/live1.php?stream=paramount1"
-        },
-        {
-          "nombre": "Paramount Inglés",
-          "url": "https://streamxhd1.com/live1.php?stream=paramount2"
-        },
-        {
-          "nombre": "Paramount Portugués",
-          "url": "https://streamxhd1.com/live1.php?stream=paramount3"
-        }
-      ],
-      "torneo": "UFC",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "UFC"
-    },
-    {
-      "id": "evt_4",
-      "titulo": "Semifinales",
-      "hora": "11:00",
-      "fecha_completa": "2026-12-05T11:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "ATP Challenger Temuco",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "TENIS"
-    },
-    {
-      "id": "evt_12",
-      "titulo": "Adesanya vs Kopylov",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-05T13:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Paramount Español",
-          "url": "https://streamxhd1.com/live1.php?stream=paramount1"
-        },
-        {
-          "nombre": "Paramount Inglés",
-          "url": "https://streamxhd1.com/live1.php?stream=paramount2"
-        },
-        {
-          "nombre": "Paramount Portugués",
-          "url": "https://streamxhd1.com/live1.php?stream=paramount3"
-        }
-      ],
-      "torneo": "UFC",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "UFC"
-    },
-    {
-      "id": "evt_38",
+      "id": "evt_7",
       "titulo": "David Benavidez vs Michal Cieslak",
-      "hora": "20:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-05T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -211,15 +53,15 @@
       "subdeporte": "BOXEO"
     },
     {
-      "id": "wsl_live_oeiXm491yjo_0",
-      "titulo": "🔴WATCH LIVE - SLO CAL Open Morro Bay 2026 - Day 3",
-      "hora": "17:28",
-      "fecha_completa": "2026-12-05T17:28:42Z",
+      "id": "wsl_live_RnghSX30F9M_0",
+      "titulo": "🔴 WATCH LIVE - Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026 - Finals Day",
+      "hora": "23:27",
+      "fecha_completa": "2026-12-05T23:27:16Z",
       "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=oeiXm491yjo",
+          "url": "https://www.youtube.com/watch?v=RnghSX30F9M",
           "tipo": "youtube"
         }
       ],

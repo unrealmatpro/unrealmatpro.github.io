@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-05T17:28:42Z",
+  "fecha_actualizacion": "2026-12-05T23:27:16Z",
   "total": 4,
   "eventos": [
     {
-      "id": "evt_37",
+      "id": "evt_6",
       "titulo": "Boston Celtics vs Detroit Pistons",
       "hora": "00:30",
       "fecha_completa": "2026-12-05T19:30:00-05:00",
@@ -28,7 +28,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_40",
+      "id": "evt_9",
       "titulo": "Memphis Grizzlies vs Portland Trail Blazers",
       "hora": "03:00",
       "fecha_completa": "2026-12-05T22:00:00-05:00",
@@ -53,9 +53,9 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_37",
+      "id": "evt_6",
       "titulo": "Boston Celtics vs Detroit Pistons",
-      "hora": "19:30",
+      "hora": "18:30",
       "fecha_completa": "2026-12-05T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -78,9 +78,9 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_40",
+      "id": "evt_9",
       "titulo": "Memphis Grizzlies vs Portland Trail Blazers",
-      "hora": "22:00",
+      "hora": "21:00",
       "fecha_completa": "2026-12-05T22:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
