@@ -1,13 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-04T18:00:23Z",
-  "total": 6,
+  "fecha_actualizacion": "2026-12-05T00:43:32Z",
+  "total": 13,
   "eventos": [
     {
-      "id": "evt_13",
+      "id": "evt_0",
       "titulo": "Adam Azim vs Gabriel Gollaz",
       "hora": "21:00",
       "fecha_completa": "2026-12-04T16:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 4",
@@ -24,7 +24,7 @@
       "subdeporte": "BOXEO"
     },
     {
-      "id": "evt_17",
+      "id": "evt_4",
       "titulo": "Daniel Garrido García vs José García Rodríguez",
       "hora": "02:00",
       "fecha_completa": "2026-12-04T21:00:00-05:00",
@@ -45,11 +45,115 @@
       "subdeporte": "BOXEO"
     },
     {
-      "id": "evt_13",
+      "id": "evt_27",
+      "titulo": "Preliminares",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-05T10:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Paramount Español",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount1"
+        },
+        {
+          "nombre": "Paramount Inglés",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount2"
+        },
+        {
+          "nombre": "Paramount Portugués",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount3"
+        }
+      ],
+      "torneo": "UFC",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "UFC"
+    },
+    {
+      "id": "evt_32",
+      "titulo": "Semifinales",
+      "hora": "16:00",
+      "fecha_completa": "2026-12-05T11:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        }
+      ],
+      "torneo": "ATP Challenger Temuco",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "TENIS"
+    },
+    {
+      "id": "evt_40",
+      "titulo": "Adesanya vs Kopylov",
+      "hora": "18:00",
+      "fecha_completa": "2026-12-05T13:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Paramount Español",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount1"
+        },
+        {
+          "nombre": "Paramount Inglés",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount2"
+        },
+        {
+          "nombre": "Paramount Portugués",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount3"
+        }
+      ],
+      "torneo": "UFC",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "UFC"
+    },
+    {
+      "id": "evt_66",
+      "titulo": "David Benavidez vs Michal Cieslak",
+      "hora": "01:00",
+      "fecha_completa": "2026-12-05T20:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 9",
+          "url": "https://streamxhd1.com/live1.php?stream=disney9"
+        },
+        {
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
+        }
+      ],
+      "torneo": "Boxeo",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "BOXEO"
+    },
+    {
+      "id": "evt_0",
       "titulo": "Adam Azim vs Gabriel Gollaz",
       "hora": "16:00",
       "fecha_completa": "2026-12-04T16:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 4",
@@ -66,7 +170,7 @@
       "subdeporte": "BOXEO"
     },
     {
-      "id": "evt_17",
+      "id": "evt_4",
       "titulo": "Daniel Garrido García vs José García Rodríguez",
       "hora": "21:00",
       "fecha_completa": "2026-12-04T21:00:00-05:00",
@@ -87,36 +191,119 @@
       "subdeporte": "BOXEO"
     },
     {
-      "id": "wsl_live_idwGoyhTEKQ_0",
-      "titulo": "🔴WATCH LIVE - SLO CAL Open Morro Bay 2026 - Day 2",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-04T18:00:22Z",
-      "status": "EN VIVO",
+      "id": "evt_27",
+      "titulo": "Preliminares",
+      "hora": "10:00",
+      "fecha_completa": "2026-12-05T10:00:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=idwGoyhTEKQ",
-          "tipo": "youtube"
+          "nombre": "Paramount Español",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount1"
+        },
+        {
+          "nombre": "Paramount Inglés",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount2"
+        },
+        {
+          "nombre": "Paramount Portugués",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount3"
         }
       ],
-      "torneo": "WSL · World Surf League",
-      "source": "youtube_wsl",
+      "torneo": "UFC",
+      "source": "json",
       "confirmado_en": [
-        "youtube_wsl"
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
-      "subdeporte": "SURF"
+      "subdeporte": "UFC"
     },
     {
-      "id": "wsl_live_m26reArptxQ_1",
-      "titulo": "RE-AIR Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026 - Day 2",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-04T18:00:22Z",
+      "id": "evt_32",
+      "titulo": "Semifinales",
+      "hora": "11:00",
+      "fecha_completa": "2026-12-05T11:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        }
+      ],
+      "torneo": "ATP Challenger Temuco",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "TENIS"
+    },
+    {
+      "id": "evt_40",
+      "titulo": "Adesanya vs Kopylov",
+      "hora": "13:00",
+      "fecha_completa": "2026-12-05T13:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Paramount Español",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount1"
+        },
+        {
+          "nombre": "Paramount Inglés",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount2"
+        },
+        {
+          "nombre": "Paramount Portugués",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount3"
+        }
+      ],
+      "torneo": "UFC",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "UFC"
+    },
+    {
+      "id": "evt_66",
+      "titulo": "David Benavidez vs Michal Cieslak",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-05T20:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 9",
+          "url": "https://streamxhd1.com/live1.php?stream=disney9"
+        },
+        {
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
+        }
+      ],
+      "torneo": "Boxeo",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "BOXEO"
+    },
+    {
+      "id": "wsl_live_nQctbIWGhAI_0",
+      "titulo": "🔴 WATCH LIVE - Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026 - Day 3",
+      "hora": "00:43",
+      "fecha_completa": "2026-12-05T00:43:32Z",
       "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=m26reArptxQ",
+          "url": "https://www.youtube.com/watch?v=nQctbIWGhAI",
           "tipo": "youtube"
         }
       ],
