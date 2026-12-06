@@ -1,34 +1,163 @@
 {
-  "fecha_actualizacion": "2026-12-06T04:16:13Z",
-  "total": 18,
+  "fecha_actualizacion": "2026-12-06T13:32:10Z",
+  "total": 14,
   "eventos": [
     {
-      "id": "evt_2",
-      "titulo": "Memphis Grizzlies vs Portland Trail Blazers",
-      "hora": "03:00",
-      "fecha_completa": "2026-12-05T22:00:00-05:00",
-      "status": "EN VIVO",
+      "id": "evt_44",
+      "titulo": "Phoenix Suns vs Houston Rockets",
+      "hora": "12:30",
+      "fecha_completa": "2026-12-06T15:30:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "PRIME VIDEO 2",
-          "url": "https://streamxhd1.com/live1.php?stream=amazon2"
-        },
-        {
-          "nombre": "NBA LEAGUE PASS 2",
-          "url": "https://streamxhd1.com/live1.php?stream=nba2"
+          "nombre": "NBA LEAGUE PASS 1",
+          "url": "https://streamxhd1.com/live1.php?stream=nba1"
         }
       ],
-      "torneo": "NBA Cup",
+      "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
+        "https://streamxhd.click/",
         "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.st/"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_48",
+      "id": "evt_54",
+      "titulo": "Milwaukee Bucks vs Utah Jazz",
+      "hora": "14:00",
+      "fecha_completa": "2026-12-06T17:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 2",
+          "url": "https://streamxhd1.com/live1.php?stream=nba2"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_55",
+      "titulo": "Orlando Magic vs Cleveland Cavaliers",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-06T18:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 3",
+          "url": "https://streamxhd1.com/live1.php?stream=nba3"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_56",
+      "titulo": "Washington Wizards vs New York Knicks",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-06T18:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 4",
+          "url": "https://streamxhd1.com/live1.php?stream=nba4"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_63",
+      "titulo": "Los Angeles Clippers vs Minnesota Timberwolves",
+      "hora": "16:00",
+      "fecha_completa": "2026-12-06T19:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 5",
+          "url": "https://streamxhd1.com/live1.php?stream=nba5"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_64",
+      "titulo": "Los Angeles Lakers vs Oklahoma City Thunder",
+      "hora": "16:00",
+      "fecha_completa": "2026-12-06T19:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 6",
+          "url": "https://streamxhd1.com/live1.php?stream=nba6"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_67",
+      "titulo": "Sacramento Kings vs Denver Nuggets",
+      "hora": "18:00",
+      "fecha_completa": "2026-12-06T21:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 7",
+          "url": "https://streamxhd1.com/live1.php?stream=nba7"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_44",
       "titulo": "Phoenix Suns vs Houston Rockets",
       "hora": "20:30",
       "fecha_completa": "2026-12-06T15:30:00-05:00",
@@ -42,14 +171,16 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
         "https://streamxhd.sbs/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_58",
+      "id": "evt_54",
       "titulo": "Milwaukee Bucks vs Utah Jazz",
       "hora": "22:00",
       "fecha_completa": "2026-12-06T17:00:00-05:00",
@@ -63,14 +194,16 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
         "https://streamxhd.sbs/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_59",
+      "id": "evt_55",
       "titulo": "Orlando Magic vs Cleveland Cavaliers",
       "hora": "23:00",
       "fecha_completa": "2026-12-06T18:00:00-05:00",
@@ -84,14 +217,16 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
         "https://streamxhd.sbs/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_60",
+      "id": "evt_56",
       "titulo": "Washington Wizards vs New York Knicks",
       "hora": "23:00",
       "fecha_completa": "2026-12-06T18:00:00-05:00",
@@ -105,14 +240,16 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
         "https://streamxhd.sbs/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_67",
+      "id": "evt_63",
       "titulo": "Los Angeles Clippers vs Minnesota Timberwolves",
       "hora": "00:00",
       "fecha_completa": "2026-12-06T19:00:00-05:00",
@@ -126,14 +263,16 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
         "https://streamxhd.sbs/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_68",
+      "id": "evt_64",
       "titulo": "Los Angeles Lakers vs Oklahoma City Thunder",
       "hora": "00:00",
       "fecha_completa": "2026-12-06T19:00:00-05:00",
@@ -147,14 +286,16 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
         "https://streamxhd.sbs/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_71",
+      "id": "evt_67",
       "titulo": "Sacramento Kings vs Denver Nuggets",
       "hora": "02:00",
       "fecha_completa": "2026-12-06T21:00:00-05:00",
@@ -168,230 +309,10 @@
       "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
         "https://streamxhd.sbs/"
       ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_77",
-      "titulo": "Boston Celtics vs Detroit Pistons",
-      "hora": "00:30",
-      "fecha_completa": "2026-12-05T19:30:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "PRIME VIDEO 1",
-          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
-        },
-        {
-          "nombre": "NBA LEAGUE PASS 1",
-          "url": "https://streamxhd1.com/live1.php?stream=nba1"
-        }
-      ],
-      "torneo": "NBA Cup",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_2",
-      "titulo": "Memphis Grizzlies vs Portland Trail Blazers",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-05T22:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "PRIME VIDEO 2",
-          "url": "https://streamxhd1.com/live1.php?stream=amazon2"
-        },
-        {
-          "nombre": "NBA LEAGUE PASS 2",
-          "url": "https://streamxhd1.com/live1.php?stream=nba2"
-        }
-      ],
-      "torneo": "NBA Cup",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_48",
-      "titulo": "Phoenix Suns vs Houston Rockets",
-      "hora": "13:30",
-      "fecha_completa": "2026-12-06T15:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 1",
-          "url": "https://streamxhd1.com/live1.php?stream=nba1"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_58",
-      "titulo": "Milwaukee Bucks vs Utah Jazz",
-      "hora": "15:00",
-      "fecha_completa": "2026-12-06T17:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 2",
-          "url": "https://streamxhd1.com/live1.php?stream=nba2"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_59",
-      "titulo": "Orlando Magic vs Cleveland Cavaliers",
-      "hora": "16:00",
-      "fecha_completa": "2026-12-06T18:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 3",
-          "url": "https://streamxhd1.com/live1.php?stream=nba3"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_60",
-      "titulo": "Washington Wizards vs New York Knicks",
-      "hora": "16:00",
-      "fecha_completa": "2026-12-06T18:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 4",
-          "url": "https://streamxhd1.com/live1.php?stream=nba4"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_67",
-      "titulo": "Los Angeles Clippers vs Minnesota Timberwolves",
-      "hora": "17:00",
-      "fecha_completa": "2026-12-06T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 5",
-          "url": "https://streamxhd1.com/live1.php?stream=nba5"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_68",
-      "titulo": "Los Angeles Lakers vs Oklahoma City Thunder",
-      "hora": "17:00",
-      "fecha_completa": "2026-12-06T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 6",
-          "url": "https://streamxhd1.com/live1.php?stream=nba6"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_71",
-      "titulo": "Sacramento Kings vs Denver Nuggets",
-      "hora": "19:00",
-      "fecha_completa": "2026-12-06T21:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 7",
-          "url": "https://streamxhd1.com/live1.php?stream=nba7"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_77",
-      "titulo": "Boston Celtics vs Detroit Pistons",
-      "hora": "17:30",
-      "fecha_completa": "2026-12-05T19:30:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "PRIME VIDEO 1",
-          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
-        },
-        {
-          "nombre": "NBA LEAGUE PASS 1",
-          "url": "https://streamxhd1.com/live1.php?stream=nba1"
-        }
-      ],
-      "torneo": "NBA Cup",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
