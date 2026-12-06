@@ -1,7 +1,15 @@
 {
-  "fecha_actualizacion": "2026-12-05T23:38:24Z",
-  "total": 10,
+  "fecha_actualizacion": "2026-12-06T04:56:33Z",
+  "total": 11,
   "eventos": [
+    {
+      "videoId": "_5pSsVzxfCc",
+      "title": "🔴WATCH LIVE - SLO CAL Open Morro Bay 2026 - Finals Day",
+      "live_status": "is_upcoming",
+      "scheduledStart": "2026-12-06T07:15:00Z",
+      "actualStart": null,
+      "url": "https://www.youtube.com/watch?v=_5pSsVzxfCc"
+    },
     {
       "videoId": "KOuQUc_cmKE",
       "title": "🔴 WATCH LIVE - Lexus Pipe Masters 2026 - Day 1",
