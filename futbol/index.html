@@ -834,7 +834,7 @@
     setInterval(checkUpcomingEvents, 60000);
     setInterval(() => { if(!lastSyncOk && navigator.onLine) cargarAgenda(); }, 60000);
     
-    // Refresco automático local para actualizar estados (Próximo -> En Vivo -> Finalizado) sin recargar página
+    // Refresco automático local
     setInterval(() => {
       if (allEvents.length > 0) {
         renderSidebarFeed();
