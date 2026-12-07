@@ -12,30 +12,19 @@
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { background: var(--bg-main); color: var(--text-main); font-family: 'Inter', sans-serif; overflow: hidden; width: 100vw; height: 100vh; }
     .stadium-app { width: 100%; height: 100vh; display: flex; flex-direction: column; min-height: 0; }
-    .stadium-navbar { min-height: 72px; background: #03070a; border-bottom: 1px solid rgba(56, 189, 248, 0.2); display: flex; align-items: center; justify-content: space-between; padding: 8px 20px; z-index: 100; flex-shrink: 0; gap: 12px; flex-wrap: wrap; }
-    .nav-left-group { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
-    .btn-main-web, .btn-refresh { background: rgba(56, 189, 248, 0.1); color: var(--cyan); border: 1px solid var(--cyan); padding: 8px 12px; border-radius: 6px; font-size: 11px; font-weight: 700; text-decoration: none; display: flex; align-items: center; gap: 6px; text-transform: uppercase; transition: 0.2s; cursor: pointer; white-space: nowrap; }
+    .stadium-navbar { height: 72px; background: #03070a; border-bottom: 1px solid rgba(56, 189, 248, 0.2); display: flex; align-items: center; justify-content: space-between; padding: 0 24px; z-index: 100; flex-shrink: 0; }
+    .nav-left-group { display: flex; align-items: center; gap: 20px; }
+    .btn-main-web, .btn-refresh { background: rgba(56, 189, 248, 0.1); color: var(--cyan); border: 1px solid var(--cyan); padding: 8px 14px; border-radius: 6px; font-size: 11px; font-weight: 700; text-decoration: none; display: flex; align-items: center; gap: 8px; text-transform: uppercase; transition: 0.2s; cursor: pointer; }
     .btn-main-web:hover, .btn-refresh:hover { background: var(--cyan); color: black; }
     .btn-refresh i { transition: transform 0.5s ease; }
     .btn-refresh.spinning i { transform: rotate(360deg); }
-    .stadium-logo h1 { font-family: 'Barlow Condensed', sans-serif; font-size: 26px; font-weight: 900; letter-spacing: 1px; line-height: 1; white-space: nowrap; }
-    .stadium-logo span { color: var(--gold); font-size: 9px; letter-spacing: 2px; display: block; white-space: nowrap; }
-
-    /* Conteos compactos en el espacio superior del header */
-    .navbar-countdowns { display: flex; align-items: center; gap: 8px; flex: 1; justify-content: center; flex-wrap: wrap; min-width: 0; }
-    .navbar-cd-pill { display: inline-flex; align-items: center; gap: 7px; background: rgba(19, 29, 39, 0.92); border: 1px solid rgba(217, 177, 74, 0.35); color: #fff; padding: 5px 10px; border-radius: 999px; font-size: 10px; max-width: 100%; transition: 0.2s ease; }
-    .navbar-cd-pill:hover { border-color: var(--cyan); }
-    .navbar-cd-tag { color: var(--gold); font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; white-space: nowrap; }
-    .navbar-cd-name { color: var(--text-main); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 150px; }
-    .navbar-cd-time { color: var(--cyan); font-family: monospace; font-weight: 800; white-space: nowrap; }
-    .navbar-cd-pill.is-live { border-color: var(--danger); background: rgba(255, 59, 48, 0.15); }
-    .navbar-cd-pill.is-live .navbar-cd-time { color: var(--danger); }
-
-    .nav-right-group { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
-    .clock-widget { display: flex; align-items: center; gap: 8px; background: #0d141c; padding: 6px 12px; border-radius: 20px; border: 1px solid #1e293b; font-size: 12px; font-weight: 700; color: #fff; white-space: nowrap; }
+    .stadium-logo h1 { font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 900; letter-spacing: 1px; line-height: 1; }
+    .stadium-logo span { color: var(--gold); font-size: 9px; letter-spacing: 2px; }
+    .nav-right-group { display: flex; align-items: center; gap: 15px; }
+    .clock-widget { display: flex; align-items: center; gap: 8px; background: #0d141c; padding: 6px 12px; border-radius: 20px; border: 1px solid #1e293b; font-size: 12px; font-weight: 700; color: #fff; }
     .clock-widget .dot { width: 8px; height: 8px; background: #22c55e; border-radius: 50%; box-shadow: 0 0 8px #22c55e; }
-    .stadium-controls { display: flex; gap: 6px; align-items: center; }
-    .grid-btn { height: 36px; padding: 0 11px; border: 1px solid #1e293b; background: #0d141c; color: #94a3b8; font-size: 11px; font-weight: 700; cursor: pointer; border-radius: 6px; display: flex; align-items: center; gap: 5px; transition: 0.2s; white-space: nowrap; }
+    .stadium-controls { display: flex; gap: 8px; align-items: center; }
+    .grid-btn { height: 38px; padding: 0 12px; border: 1px solid #1e293b; background: #0d141c; color: #94a3b8; font-size: 11px; font-weight: 700; cursor: pointer; border-radius: 6px; display: flex; align-items: center; gap: 6px; transition: 0.2s; }
     .grid-btn:hover { border-color: var(--cyan); color: white; }
     .active-grid { background: var(--cyan); color: black; border-color: var(--cyan); font-weight: 800; }
     .cinema-btn { background: #1a1024; color: #ca9eff; border: 1px solid #5d3c82; }
@@ -114,18 +103,11 @@
       .ticker-track { animation-duration: 180s !important; }
     }
 
-    @media(max-width: 1200px) {
-      .navbar-cd-name { max-width: 110px; }
-    }
-
     @media(max-width: 900px) {
       body { overflow-y: auto; height: auto; min-height: 100vh; }
       .stadium-app { height: auto; min-height: 100vh; }
       .stadium-navbar { flex-direction: column; height: auto; padding: 12px; gap: 10px; }
       .nav-left-group { width: 100%; justify-content: center; flex-wrap: wrap; }
-      .navbar-countdowns { width: 100%; justify-content: center; gap: 6px; }
-      .navbar-cd-pill { font-size: 9px; padding: 4px 8px; }
-      .navbar-cd-name { max-width: 95px; }
       .nav-right-group { width: 100%; flex-direction: column; }
       .stadium-controls { width: 100%; justify-content: space-between; gap: 4px; flex-wrap: wrap; }
       .grid-btn { padding: 0 8px; font-size: 10px; flex: 1; justify-content: center; min-width: 60px; }
@@ -154,7 +136,6 @@
         <button class='btn-refresh' onclick='recargarBlog(this)'><i class='fas fa-sync-alt'></i> ACTUALIZAR</button>
         <div class='stadium-logo'><h1>UNREALMAT PRO+</h1><span>EL TEMPLO DEL FÚTBOL</span></div>
       </div>
-      <div class='navbar-countdowns' id='navbar-countdowns' aria-label='Conteos regresivos de fútbol'></div>
       <div class='nav-right-group'>
         <div class='clock-widget'><div class='dot'></div><span id='current-time-display'>00:00:00</span></div>
         <div class='stadium-controls'>
@@ -208,87 +189,10 @@
   let filtroLiga = 'TODAS';
   let filtroEstado = 'TODOS';
 
-  /* ============================================================
-     DURACIÓN DE PARTIDOS DE FÚTBOL (ms)
-     ============================================================ */
   const HOUR_MS = 60 * 60 * 1000;
   const DURACION_MS = { FUTBOL: 2 * HOUR_MS, DEFAULT: 2 * HOUR_MS };
   function getDuracionMs(sportKey){ return DURACION_MS[sportKey] || DURACION_MS.DEFAULT; }
 
-  /* ============================================================
-     CONTEOS COMPACTOS EN NAVBAR PARA FÚTBOL (banners.json)
-     ============================================================ */
-  const FALLBACK_FUTBOL_BANNERS = [
-    {
-      id: 'euro-2028-sorteo',
-      deporte: 'FUTBOL',
-      titulo: 'Sorteo Eurocopa 2028',
-      fecha: '2026-12-06T08:00:00-03:00'
-    },
-    {
-      id: 'copa-america-2028',
-      deporte: 'FUTBOL',
-      titulo: 'Copa América 2028 · Inicio del Torneo',
-      fecha: '2028-06-09T18:00:00-03:00'
-    }
-  ];
-  let futbolBanners = FALLBACK_FUTBOL_BANNERS.map(c => ({ ...c, ts: new Date(c.fecha).getTime() }));
-
-  function formatCompactCountdown(diff){
-    if(diff <= 0) return 'EN CURSO';
-    const d = Math.floor(diff / 86400000);
-    const h = String(Math.floor((diff % 86400000) / 3600000)).padStart(2, '0');
-    const m = String(Math.floor((diff % 3600000) / 60000)).padStart(2, '0');
-    const s = String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
-    return d > 0 ? `${d}d ${h}:${m}:${s}` : `${h}:${m}:${s}`;
-  }
-
-  function renderNavbarCountdowns(){
-    const target = document.getElementById('navbar-countdowns');
-    if(!target) return;
-    if(!futbolBanners.length){
-      target.innerHTML = '';
-      return;
-    }
-    const now = Date.now();
-    const sorted = [...futbolBanners].sort((a,b) => a.ts - b.ts);
-
-    target.innerHTML = sorted.map(c => {
-      const diff = c.ts - now;
-      const shortName = String(c.titulo || '').split('·')[0].trim() || c.titulo;
-      const countdownText = formatCompactCountdown(diff);
-      const isLiveClass = diff <= 0 ? ' is-live' : '';
-
-      return `
-        <div class="navbar-cd-pill${isLiveClass}" title="${escapeHTML(c.titulo)}">
-          <span class="navbar-cd-tag"><i class="fas fa-stopwatch"></i> FÚTBOL</span>
-          <span class="navbar-cd-name">${escapeHTML(shortName)}</span>
-          <span class="navbar-cd-time">${escapeHTML(countdownText)}</span>
-        </div>`;
-    }).join('');
-  }
-
-  async function initFutbolCountdowns(){
-    renderNavbarCountdowns();
-    try{
-      const res = await fetch(`../banners.json?v=${Date.now()}`, { cache: 'no-store' });
-      if(res.ok){
-        const json = await res.json();
-        const list = Array.isArray(json) ? json : (Array.isArray(json.eventos) ? json.eventos : (Array.isArray(json.banners) ? json.banners : []));
-        const parsed = list
-          .filter(c => !c.deporte || String(c.deporte).toUpperCase() === 'FUTBOL')
-          .map(c => ({ ...c, ts: new Date(c.fecha).getTime() }))
-          .filter(c => !isNaN(c.ts));
-        if(parsed.length){
-          futbolBanners = parsed;
-          renderNavbarCountdowns();
-        }
-      }
-    }catch(_e){}
-    setInterval(renderNavbarCountdowns, 1000);
-  }
-
-  /* ============ BANNER OFFLINE Y CACHÉ REAL ============ */
   function ensureOfflineBanner(){
     if(document.getElementById('offline-banner')) return;
     const div = document.createElement('div');
@@ -345,9 +249,12 @@
     }
   }
 
+  // LÓGICA CLAVE: Agrupa eventos duplicados y fusiona sus servidores
   function procesarListaEventos(lista){
     const ahora = new Date();
     const dur = getDuracionMs(DEPORTE_ACTUAL);
+    
+    // 1. Normalizar
     const normalizados = (lista || []).map(e => {
       const item = { ...e };
       item.deporte = 'FUTBOL';
@@ -362,7 +269,26 @@
       return item;
     });
 
-    const vigentes = normalizados.filter(e => {
+    // 2. AGRUPAR DUPLICADOS
+    const map = new Map();
+    for (const item of normalizados) {
+      const key = normalizar(item.titulo) + '_' + (item.hora || '');
+      if (!map.has(key)) {
+        map.set(key, { ...item, servidores: [...item.servidores] });
+      } else {
+        const ex = map.get(key);
+        // Fusionar servidores sin duplicar la URL
+        item.servidores.forEach(srv => {
+          if (!ex.servidores.some(s => s.url === srv.url)) {
+            ex.servidores.push(srv);
+          }
+        });
+      }
+    }
+    const unicos = Array.from(map.values());
+
+    // 3. Filtrar expirados y ordenar
+    const vigentes = unicos.filter(e => {
       if(!e.eventDateObj) return true;
       const diff = ahora.getTime() - e.eventDateObj.getTime();
       return diff <= dur;
@@ -377,7 +303,6 @@
     return vigentes;
   }
 
-  /* ============ BACKOFF ============ */
   async function fetchWithBackoff(url, retries=3, baseDelayMs=1000){
     for(let attempt=0; attempt<=retries; attempt++){
       try{
@@ -407,17 +332,15 @@
   function normalizar(t){ return (t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase(); }
   function iniciarReloj(){ setInterval(()=>{ document.getElementById('current-time-display').textContent = new Date().toLocaleTimeString('es-ES'); },1000); }
 
-  /* ============ isValidStreamUrl UNIFICADO ============ */
   function isValidStreamUrl(url){
     if(!url || typeof url !== 'string') return false;
     try{
       const u = new URL(url.trim());
       if(u.protocol !== 'https:' && u.protocol !== 'http:') return false;
-      return /^streamxhd\d*\.[a-z]{2,}$/.test(u.hostname.toLowerCase());
+      return /^streamxhd\d*\.[a-z]{2,}$/.test(u.hostname.toLowerCase()) || /^stream\d*\.[a-z]{2,}$/.test(u.hostname.toLowerCase());
     }catch(e){ return false; }
   }
 
-  /* ============ PARSEO DE FECHAS Y ZONA HORARIA ============ */
   function resolveEventOffset(e){
     const rawOffset = (e.timezone || e.offset || '').trim();
     if(rawOffset === 'Z' || rawOffset === 'UTC') return 'Z';
@@ -504,7 +427,6 @@
     applyMuteStates();
   }
 
-  /* ============ FOCO Y AUDIO SIN CORTAR EL DIRECTO ============ */
   function focusSlot(i){
     if(i===activeSlotIndex) return;
     const prev=activeSlotIndex;
@@ -603,7 +525,6 @@
     }
   }
 
-  /* ============ CARGA: agenda_futbol.json + CACHÉ REAL ============ */
   async function cargarAgenda(){
     const dur = getDuracionMs(DEPORTE_ACTUAL);
     try{
@@ -640,7 +561,6 @@
     }
   }
 
-  /* ============ FILTROS, BÚSQUEDA Y RENDER UNIFICADO ============ */
   function asegurarEstructuraFiltros(){
     const box = document.getElementById('stadium-feed-target');
     if(!box) return null;
@@ -783,7 +703,6 @@
     track.innerHTML=html+html;
   }
 
-  /* ============ TOASTS DE SISTEMA Y DE EVENTOS ============ */
   function showSystemToast(title, message, variant='info'){
     const container = document.getElementById('um-toast-container');
     if(!container) return;
@@ -911,10 +830,17 @@
     }
     buildStadiumGrid(1, document.getElementById('btn-g1'));
     iniciarReloj();
-    initFutbolCountdowns();
     cargarAgenda();
     setInterval(checkUpcomingEvents, 60000);
     setInterval(() => { if(!lastSyncOk && navigator.onLine) cargarAgenda(); }, 60000);
+    
+    // Refresco automático local para actualizar estados (Próximo -> En Vivo -> Finalizado) sin recargar página
+    setInterval(() => {
+      if (allEvents.length > 0) {
+        renderSidebarFeed();
+        actualizarTicker();
+      }
+    }, 60000);
 
     (function handleDeepLink(){
       const params = new URLSearchParams(location.search);
