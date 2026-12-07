@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-07T12:19:33Z",
+  "fecha_actualizacion": "2026-12-07T13:05:26Z",
   "total": 10,
   "eventos": [
     {
@@ -110,7 +110,7 @@
     {
       "id": "evt_10",
       "titulo": "Miami Heat vs Indiana Pacers",
-      "hora": "19:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-07T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -131,7 +131,7 @@
     {
       "id": "evt_13",
       "titulo": "Charlotte Hornets vs Toronto Raptors",
-      "hora": "19:30",
+      "hora": "18:30",
       "fecha_completa": "2026-12-07T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -152,7 +152,7 @@
     {
       "id": "evt_14",
       "titulo": "Brooklyn Nets vs Chicago Bulls",
-      "hora": "20:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-07T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -173,7 +173,7 @@
     {
       "id": "evt_15",
       "titulo": "Golden State Warriors vs New Orleans Pelicans",
-      "hora": "20:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-07T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -194,7 +194,7 @@
     {
       "id": "evt_19",
       "titulo": "Sacramento Kings vs Denver Nuggets",
-      "hora": "21:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-06T21:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [

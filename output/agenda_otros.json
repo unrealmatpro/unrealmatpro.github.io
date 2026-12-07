@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-07T12:19:33Z",
+  "fecha_actualizacion": "2026-12-07T13:05:26Z",
   "total": 13,
   "eventos": [
     {
@@ -131,7 +131,7 @@
     {
       "id": "evt_7",
       "titulo": "Colorado Avalanche vs New York Islanders",
-      "hora": "13:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-07T13:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -152,7 +152,7 @@
     {
       "id": "evt_11",
       "titulo": "Columbus Blue Jackets vs Tampa Bay Lightning",
-      "hora": "19:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-07T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -173,7 +173,7 @@
     {
       "id": "evt_12",
       "titulo": "New Jersey Devils vs New York Rangers",
-      "hora": "19:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-07T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -194,7 +194,7 @@
     {
       "id": "evt_16",
       "titulo": "Dallas Cowboys vs Seattle Seahawks",
-      "hora": "20:15",
+      "hora": "19:15",
       "fecha_completa": "2026-12-07T20:15:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -215,7 +215,7 @@
     {
       "id": "evt_17",
       "titulo": "Washington Capitals vs Vancouver Canucks",
-      "hora": "21:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-07T21:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -236,7 +236,7 @@
     {
       "id": "evt_18",
       "titulo": "Houston Texans vs Pittsburgh Steelers",
-      "hora": "20:20",
+      "hora": "19:20",
       "fecha_completa": "2026-12-06T20:20:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -257,8 +257,8 @@
     {
       "id": "wsl_live_9AgV5LtsTFs_0",
       "titulo": "RE-AIR Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026 - FINALS DAY",
-      "hora": "12:19",
-      "fecha_completa": "2026-12-07T12:19:33Z",
+      "hora": "13:05",
+      "fecha_completa": "2026-12-07T13:05:26Z",
       "status": "EN VIVO",
       "servidores": [
         {

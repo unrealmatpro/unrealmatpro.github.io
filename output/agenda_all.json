@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-07T12:19:33Z",
+  "fecha_actualizacion": "2026-12-07T13:05:26Z",
   "total": 43,
   "eventos": [
     {
@@ -27,7 +27,7 @@
     {
       "id": "evt_18",
       "titulo": "Houston Texans vs Pittsburgh Steelers",
-      "hora": "20:20",
+      "hora": "19:20",
       "fecha_completa": "2026-12-06T20:20:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -71,7 +71,7 @@
     {
       "id": "evt_19",
       "titulo": "Sacramento Kings vs Denver Nuggets",
-      "hora": "21:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-06T21:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -123,7 +123,7 @@
     {
       "id": "evt_20",
       "titulo": "Guadalajara vs Monterrey | Semifinal Vuelta",
-      "hora": "21:07",
+      "hora": "20:07",
       "fecha_completa": "2026-12-06T21:07:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -151,33 +151,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "wsl_live_9AgV5LtsTFs_0",
-      "titulo": "RE-AIR Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026 - FINALS DAY",
-      "hora": "12:19",
-      "fecha_completa": "2026-12-07T12:19:33Z",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=9AgV5LtsTFs",
-          "tipo": "youtube"
-        }
-      ],
-      "torneo": "WSL · World Surf League",
-      "source": "youtube_wsl",
-      "confirmado_en": [
-        "youtube_wsl"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "SURF",
-      "deporte_upper": "OTROS"
-    },
-    {
       "id": "evt_0",
       "titulo": "Japón vs Francia",
       "hora": "13:00",
       "fecha_completa": "2026-12-07T08:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DSports 2",
@@ -197,9 +175,9 @@
     {
       "id": "evt_0",
       "titulo": "Japón vs Francia",
-      "hora": "08:00",
+      "hora": "07:00",
       "fecha_completa": "2026-12-07T08:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DSports 2",
@@ -215,6 +193,28 @@
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "wsl_live_9AgV5LtsTFs_0",
+      "titulo": "RE-AIR Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026 - FINALS DAY",
+      "hora": "13:05",
+      "fecha_completa": "2026-12-07T13:05:26Z",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=9AgV5LtsTFs",
+          "tipo": "youtube"
+        }
+      ],
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
+      "confirmado_en": [
+        "youtube_wsl"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "SURF",
+      "deporte_upper": "OTROS"
     },
     {
       "id": "evt_1",
@@ -241,7 +241,7 @@
     {
       "id": "evt_1",
       "titulo": "Italia vs Brasil",
-      "hora": "09:00",
+      "hora": "08:00",
       "fecha_completa": "2026-12-07T09:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -285,7 +285,7 @@
     {
       "id": "evt_2",
       "titulo": "Burgos vs Cádiz",
-      "hora": "10:15",
+      "hora": "09:15",
       "fecha_completa": "2026-12-07T10:15:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -359,7 +359,7 @@
     {
       "id": "evt_3",
       "titulo": "España vs Argentina",
-      "hora": "11:00",
+      "hora": "10:00",
       "fecha_completa": "2026-12-07T11:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -385,7 +385,7 @@
     {
       "id": "evt_4",
       "titulo": "Al Qadsiah vs Al Shamal",
-      "hora": "11:00",
+      "hora": "10:00",
       "fecha_completa": "2026-12-07T11:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -463,7 +463,7 @@
     {
       "id": "evt_5",
       "titulo": "Córdoba vs Las Palmas",
-      "hora": "12:30",
+      "hora": "11:30",
       "fecha_completa": "2026-12-07T12:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -485,7 +485,7 @@
     {
       "id": "evt_6",
       "titulo": "Venezia vs Sassuolo",
-      "hora": "12:30",
+      "hora": "11:30",
       "fecha_completa": "2026-12-07T12:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -537,7 +537,7 @@
     {
       "id": "evt_7",
       "titulo": "Colorado Avalanche vs New York Islanders",
-      "hora": "13:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-07T13:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -589,7 +589,7 @@
     {
       "id": "evt_8",
       "titulo": "Fiorentina vs Cagliari",
-      "hora": "14:45",
+      "hora": "13:45",
       "fecha_completa": "2026-12-07T14:45:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -653,7 +653,7 @@
     {
       "id": "evt_9",
       "titulo": "Sevilla vs Málaga",
-      "hora": "15:00",
+      "hora": "14:00",
       "fecha_completa": "2026-12-07T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -709,7 +709,7 @@
     {
       "id": "evt_10",
       "titulo": "Miami Heat vs Indiana Pacers",
-      "hora": "19:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-07T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -775,7 +775,7 @@
     {
       "id": "evt_11",
       "titulo": "Columbus Blue Jackets vs Tampa Bay Lightning",
-      "hora": "19:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-07T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -797,7 +797,7 @@
     {
       "id": "evt_12",
       "titulo": "New Jersey Devils vs New York Rangers",
-      "hora": "19:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-07T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -841,7 +841,7 @@
     {
       "id": "evt_13",
       "titulo": "Charlotte Hornets vs Toronto Raptors",
-      "hora": "19:30",
+      "hora": "18:30",
       "fecha_completa": "2026-12-07T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -907,7 +907,7 @@
     {
       "id": "evt_14",
       "titulo": "Brooklyn Nets vs Chicago Bulls",
-      "hora": "20:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-07T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -929,7 +929,7 @@
     {
       "id": "evt_15",
       "titulo": "Golden State Warriors vs New Orleans Pelicans",
-      "hora": "20:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-07T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -973,7 +973,7 @@
     {
       "id": "evt_16",
       "titulo": "Dallas Cowboys vs Seattle Seahawks",
-      "hora": "20:15",
+      "hora": "19:15",
       "fecha_completa": "2026-12-07T20:15:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1017,7 +1017,7 @@
     {
       "id": "evt_17",
       "titulo": "Washington Capitals vs Vancouver Canucks",
-      "hora": "21:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-07T21:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
