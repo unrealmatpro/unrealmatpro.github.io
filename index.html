@@ -24,7 +24,7 @@
     .header-row { display: flex; align-items: center; justify-content: space-between; max-width: 1400px; margin: 0 auto; gap: 15px; flex-wrap: wrap; }
     .site-title { font-size: 22px; font-weight: 900; letter-spacing: 3px; color: #fff; text-shadow: 0 0 15px rgba(0,255,136,0.3); }
     
-    /* CONTENEDOR DE BANNERS (NUEVO) */
+    /* CONTENEDOR DE BANNERS */
     .top-banners { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; max-width: 1400px; margin: 0 auto 10px auto; }
     .banner-badge { display: flex; align-items: center; gap: 8px; background: rgba(5, 44, 26, 0.8); border: 1px solid var(--accent); padding: 6px 12px; border-radius: 20px; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; box-shadow: 0 0 10px rgba(0,255,136,0.1); transition: 0.3s; }
     .banner-badge:hover { box-shadow: 0 0 15px rgba(0,255,136,0.3); transform: translateY(-1px); }
@@ -102,7 +102,6 @@
   </div>
 
   <header class='site-header'>
-    <!-- NUEVO: Contenedor de Banners Dinámicos -->
     <div class='top-banners' id='banner-container'></div>
     
     <div class='header-row'>
@@ -175,12 +174,6 @@
     </div>
     <button class='ticker-pause' id='ticker-pause' type='button' aria-label='Pausar ticker'>⏸</button>
   </footer>
-
-  <noscript>
-    <div style='padding:20px;text-align:center;color:#ff004c;font-family:monospace;'>
-      ⚠️ Necesitas JavaScript activado para ver la agenda en vivo.
-    </div>
-  </noscript>
 
   <script>
     const APP_CONFIG = {
@@ -276,16 +269,15 @@
       return Array.from(map.values()); 
     }
 
-    /* ============ LÓGICA DE BANNERS (NUEVA) ============ */
+    /* ============ LÓGICA DE BANNERS ============ */
     async function fetchBanners() {
       try {
-        // Asumimos que el archivo está en ./output/banners.json
+        // Intentar leer la ruta donde se genera el json
         const res = await fetch('./output/banners.json?t=' + Date.now());
         if(!res.ok) throw new Error('Banners no encontrados');
         const data = await res.json();
         const ahora = Date.now();
         
-        // Filtrar solo eventos futuros
         window.upcomingBanners = (data.eventos || []).filter(e => {
           const t = new Date(e.fecha).getTime();
           return t > ahora; 
@@ -294,6 +286,7 @@
         renderBanners();
       } catch (err) {
         console.warn("Error cargando banners:", err);
+        // Fallback de seguridad con datos locales si falla la carga (opcional)
         window.upcomingBanners = [];
         renderBanners();
       }
@@ -309,7 +302,6 @@
         return;
       }
 
-      // Mostrar los 3 primeros eventos próximos
       const displayBanners = window.upcomingBanners.slice(0, 3);
       
       container.innerHTML = displayBanners.map(e => {
@@ -335,7 +327,7 @@
         const diff = target - ahora;
         
         if (diff <= 0) {
-          needRender = true; // El contador llegó a 0, requiere volver a renderizar
+          needRender = true; 
         } else if (timerSpan) {
           const d = Math.floor(diff / (1000 * 60 * 60 * 24));
           const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
@@ -350,7 +342,6 @@
       });
       
       if (needRender) {
-        // Eliminar el banner que ya expiró y pasar al siguiente
         window.upcomingBanners = window.upcomingBanners.filter(e => new Date(e.fecha).getTime() > ahora);
         renderBanners();
       }
@@ -611,7 +602,7 @@
     document.addEventListener('DOMContentLoaded', ()=>{
       if(!navigator.onLine) showOfflineBanner('Sin conexión. Mostrando datos en caché.');
       
-      fetchBanners(); // <--- NUEVO
+      fetchBanners(); 
       syncEvents();
       
       setInterval(syncEvents, 5*60*1000);
