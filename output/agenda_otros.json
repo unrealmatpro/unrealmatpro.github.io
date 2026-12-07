@@ -1,55 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-06T21:28:39Z",
-  "total": 11,
+  "fecha_actualizacion": "2026-12-07T02:51:23Z",
+  "total": 3,
   "eventos": [
     {
-      "id": "evt_9",
-      "titulo": "Miami Dolphins vs Denver Broncos",
-      "hora": "21:05",
-      "fecha_completa": "2026-12-06T16:05:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 7",
-          "url": "https://streamxhd1.com/live1.php?stream=espn7"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_10",
-      "titulo": "Buffalo Bills vs New England Patriots",
-      "hora": "21:25",
-      "fecha_completa": "2026-12-06T16:25:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_27",
+      "id": "evt_3",
       "titulo": "Houston Texans vs Pittsburgh Steelers",
       "hora": "01:20",
       "fecha_completa": "2026-12-06T20:20:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -66,95 +24,11 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_30",
-      "titulo": "San Francisco 49ers vs New York Giants",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-06T13:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_31",
-      "titulo": "Cincinnati Bengals vs Cleveland Browns",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-06T13:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 7",
-          "url": "https://streamxhd1.com/live1.php?stream=espn7"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_9",
-      "titulo": "Miami Dolphins vs Denver Broncos",
-      "hora": "15:05",
-      "fecha_completa": "2026-12-06T16:05:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 7",
-          "url": "https://streamxhd1.com/live1.php?stream=espn7"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_10",
-      "titulo": "Buffalo Bills vs New England Patriots",
-      "hora": "15:25",
-      "fecha_completa": "2026-12-06T16:25:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_27",
+      "id": "evt_3",
       "titulo": "Houston Texans vs Pittsburgh Steelers",
-      "hora": "19:20",
+      "hora": "17:20",
       "fecha_completa": "2026-12-06T20:20:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -171,57 +45,15 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_30",
-      "titulo": "San Francisco 49ers vs New York Giants",
-      "hora": "12:00",
-      "fecha_completa": "2026-12-06T13:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_31",
-      "titulo": "Cincinnati Bengals vs Cleveland Browns",
-      "hora": "12:00",
-      "fecha_completa": "2026-12-06T13:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 7",
-          "url": "https://streamxhd1.com/live1.php?stream=espn7"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "wsl_live__5pSsVzxfCc_0",
-      "titulo": "🔴WATCH LIVE - SLO CAL Open Morro Bay 2026 - Finals Day",
-      "hora": "21:28",
-      "fecha_completa": "2026-12-06T21:28:39Z",
+      "id": "wsl_live_9AgV5LtsTFs_0",
+      "titulo": "RE-AIR Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026 - FINALS DAY",
+      "hora": "02:51",
+      "fecha_completa": "2026-12-07T02:51:23Z",
       "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=_5pSsVzxfCc",
+          "url": "https://www.youtube.com/watch?v=9AgV5LtsTFs",
           "tipo": "youtube"
         }
       ],
