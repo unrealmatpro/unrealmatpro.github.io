@@ -19,33 +19,29 @@
     .offline-banner.visible { display: flex; }
     .offline-banner .retry-btn { background: #000; color: #fff; border: none; padding: 4px 12px; border-radius: 4px; font-size: 11px; font-weight: 800; cursor: pointer; margin-left: 8px; }
     .offline-banner .retry-btn:hover { background: #333; }
-    .site-header { background: rgba(2,13,8,0.95); border-bottom: 1px solid var(--border); padding: 10px 4%; position: sticky; top: 0; z-index: 999; backdrop-filter: blur(10px); }
-    .header-row { display: flex; align-items: center; justify-content: space-between; max-width: 1400px; margin: 0 auto; gap: 12px; flex-wrap: wrap; }
-    .site-title { font-size: 20px; font-weight: 900; letter-spacing: 3px; color: #fff; text-shadow: 0 0 15px rgba(0,255,136,0.3); flex-shrink: 0; }
+    
+    .site-header { background: rgba(2,13,8,0.95); border-bottom: 1px solid var(--border); padding: 15px 4%; position: sticky; top: 0; z-index: 999; backdrop-filter: blur(10px); }
+    .header-row { display: flex; align-items: center; justify-content: space-between; max-width: 1400px; margin: 0 auto; gap: 15px; flex-wrap: wrap; }
+    .site-title { font-size: 22px; font-weight: 900; letter-spacing: 3px; color: #fff; text-shadow: 0 0 15px rgba(0,255,136,0.3); }
+    
+    /* CONTENEDOR DE BANNERS (NUEVO) */
+    .top-banners { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; max-width: 1400px; margin: 0 auto 10px auto; }
+    .banner-badge { display: flex; align-items: center; gap: 8px; background: rgba(5, 44, 26, 0.8); border: 1px solid var(--accent); padding: 6px 12px; border-radius: 20px; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; box-shadow: 0 0 10px rgba(0,255,136,0.1); transition: 0.3s; }
+    .banner-badge:hover { box-shadow: 0 0 15px rgba(0,255,136,0.3); transform: translateY(-1px); }
+    .banner-sport { color: var(--accent); text-transform: uppercase; }
+    .banner-title { color: #fff; }
+    .banner-timer { color: var(--gold); border-left: 1px solid rgba(255,255,255,0.2); padding-left: 8px; margin-left: 4px; }
 
-    /* Conteos compactos en el espacio del header */
-    .header-countdowns { display: flex; align-items: center; gap: 8px; flex: 1; justify-content: center; flex-wrap: wrap; min-width: 0; }
-    .header-cd-pill { display: inline-flex; align-items: center; gap: 7px; background: rgba(5,44,26,0.85); border: 1px solid rgba(0,255,136,0.25); color: #fff; text-decoration: none; padding: 5px 10px; border-radius: 999px; font-family: 'JetBrains Mono', monospace; font-size: 10px; transition: 0.2s ease; max-width: 100%; }
-    .header-cd-pill:hover { border-color: var(--accent); background: rgba(0,255,136,0.12); transform: translateY(-1px); }
-    .header-cd-tag { color: var(--gold); font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; white-space: nowrap; }
-    .header-cd-name { color: var(--text-main); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 130px; }
-    .header-cd-time { color: var(--accent); font-weight: 800; white-space: nowrap; }
-    .header-cd-pill.is-live { border-color: var(--live); background: rgba(255,0,76,0.14); }
-    .header-cd-pill.is-live .header-cd-time { color: var(--live); }
-
-    .header-right-group { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
     .live-counter { display: none; align-items: center; gap: 8px; background: rgba(255,0,76,0.15); border: 1px solid var(--live); color: var(--live); font-size: 11px; font-weight: 900; padding: 5px 12px; border-radius: 20px; letter-spacing: 1px; font-family: 'JetBrains Mono', monospace; }
     .live-counter.visible { display: flex; }
     .live-counter .live-dot { width: 8px; height: 8px; background: var(--live); border-radius: 50%; animation: pulse 1.2s infinite; box-shadow: 0 0 8px var(--live); }
-
-    .hero-header-v2 { position: relative; margin: 16px 4% 0 4%; border-radius: 16px; overflow: hidden; border: 1px solid rgba(0,255,136,0.2); background: linear-gradient(135deg, rgba(5,44,26,1) 0%, rgba(2,13,8,1) 100%); box-shadow: 0 0 30px rgba(0,255,136,0.1); padding: 28px 20px; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 140px; }
-    .hero-badge { background: rgba(0,255,136,0.15); border: 1px solid var(--accent); color: var(--accent); font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 800; padding: 4px 12px; border-radius: 20px; letter-spacing: 2px; margin-bottom: 10px; display: inline-flex; align-items: center; gap: 8px; text-transform: uppercase; }
-    .hero-title { font-size: clamp(22px, 3.6vw, 34px); font-weight: 900; text-transform: uppercase; letter-spacing: 1px; line-height: 1.1; margin-bottom: 8px; color: #fff; text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
+    .hero-header-v2 { position: relative; margin: 20px 4% 0 4%; border-radius: 16px; overflow: hidden; border: 1px solid rgba(0,255,136,0.2); background: linear-gradient(135deg, rgba(5,44,26,1) 0%, rgba(2,13,8,1) 100%); box-shadow: 0 0 30px rgba(0,255,136,0.1); padding: 40px 20px; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 180px; }
+    .hero-badge { background: rgba(0,255,136,0.15); border: 1px solid var(--accent); color: var(--accent); font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 800; padding: 4px 12px; border-radius: 20px; letter-spacing: 2px; margin-bottom: 15px; display: inline-flex; align-items: center; gap: 8px; text-transform: uppercase; }
+    .hero-title { font-size: clamp(24px, 4vw, 36px); font-weight: 900; text-transform: uppercase; letter-spacing: 1px; line-height: 1.1; margin-bottom: 10px; color: #fff; text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
     .hero-title span { color: var(--accent); }
-    .hero-subtitle { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--text-dim); letter-spacing: 2px; text-transform: uppercase; }
-
-    .live-section { padding: 20px 4% 0 4%; max-width: 1400px; margin: 0 auto; display: none; }
-    .live-section-header { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+    .hero-subtitle { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--text-dim); letter-spacing: 2px; text-transform: uppercase; }
+    .live-section { padding: 24px 4% 0 4%; max-width: 1400px; margin: 0 auto; display: none; }
+    .live-section-header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
     .live-section-header h2 { font-size: 16px; font-weight: 900; letter-spacing: 2px; color: #fff; text-transform: uppercase; }
     .live-section-header .live-dot { width: 12px; height: 12px; background: var(--live); border-radius: 50%; animation: pulse 1.2s infinite; box-shadow: 0 0 12px var(--live); }
     .live-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 15px; }
@@ -59,7 +55,7 @@
     .live-card-actions { display: flex; gap: 8px; margin-top: 6px; padding-top: 12px; border-top: 1px solid var(--border); }
     .live-card-cta { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 12px; border-radius: 6px; font-weight: 800; font-size: 12px; text-decoration: none; transition: 0.2s; border: none; cursor: pointer; background: var(--accent); color: #000; }
     .live-card-cta:hover { background: #7dd3fc; transform: translateY(-1px); }
-    .grid-v4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; padding: 24px 4%; max-width: 1400px; margin: 0 auto; }
+    .grid-v4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; padding: 30px 4%; max-width: 1400px; margin: 0 auto; }
     .card-v4 { background: var(--surface-card); border-radius: 12px; border: 1px solid var(--border); text-decoration: none; transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1); overflow: hidden; display: block; position: relative; color: var(--text-main); }
     .card-v4.has-live { border-color: var(--live); box-shadow: 0 0 20px rgba(255,0,76,0.15); }
     .card-media-v4 { aspect-ratio: 16 / 9; overflow: hidden; background: #000; position: relative; }
@@ -93,9 +89,8 @@
     .t-clock-icon { color: var(--text-dim); font-size: 10px; flex-shrink: 0; }
     @keyframes ticker-run { from { transform: translateX(0); } to { transform: translateX(-50%); } }
     @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
-    @media (max-width: 1100px) { .header-cd-name { max-width: 95px; } }
-    @media (max-width: 900px) { .grid-v4 { grid-template-columns: repeat(2, 1fr); padding: 20px 4%; gap: 15px; } .live-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); } .offline-banner { font-size: 11px; padding: 6px 10px; } .header-countdowns { justify-content: flex-start; gap: 6px; } .header-cd-pill { font-size: 9px; padding: 4px 8px; } }
-    @media (max-width: 550px) { .site-title { font-size: 16px; letter-spacing: 2px; } .header-row { justify-content: center; text-align: center; } .grid-v4 { grid-template-columns: 1fr; } .live-grid { grid-template-columns: 1fr; } .ticker-label { padding: 0 8px; font-size: 8px; } .hero-header-v2 { padding: 22px 15px; min-height: 125px; } .header-cd-name { max-width: 80px; } }
+    @media (max-width: 900px) { .grid-v4 { grid-template-columns: repeat(2, 1fr); padding: 20px 4%; gap: 15px; } .live-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); } .offline-banner { font-size: 11px; padding: 6px 10px; } .top-banners { justify-content: flex-start; overflow-x: auto; flex-wrap: nowrap; padding-bottom: 5px;} }
+    @media (max-width: 550px) { .site-title { font-size: 16px; letter-spacing: 2px; } .header-row { justify-content: center; text-align: center; } .grid-v4 { grid-template-columns: 1fr; } .live-grid { grid-template-columns: 1fr; } .ticker-label { padding: 0 8px; font-size: 8px; } .hero-header-v2 { padding: 30px 15px; min-height: 150px; } }
     @media (prefers-reduced-motion: reduce) { .live-counter .live-dot, .live-section-header .live-dot, .live-card-badge .dot, .card-live-badge .dot, .t-live-dot { animation: none; } .ticker-canvas { animation-duration: 120s !important; } }
   </style>
 </head>
@@ -107,14 +102,14 @@
   </div>
 
   <header class='site-header'>
+    <!-- NUEVO: Contenedor de Banners Dinámicos -->
+    <div class='top-banners' id='banner-container'></div>
+    
     <div class='header-row'>
       <div class='site-title'>UNREALMAT PRO+</div>
-      <div class='header-countdowns' id='header-countdowns' aria-label='Conteos regresivos de competencias'></div>
-      <div class='header-right-group'>
-        <div class='live-counter' id='live-counter'>
-          <span class='live-dot'></span>
-          <span><span id='live-count'>0</span> EN VIVO</span>
-        </div>
+      <div class='live-counter' id='live-counter'>
+        <span class='live-dot'></span>
+        <span><span id='live-count'>0</span> EN VIVO</span>
       </div>
     </div>
   </header>
@@ -206,103 +201,11 @@
     };
     const SPORT_LABELS = { FUTBOL: 'Fútbol', NBA: 'NBA', F1: 'F1', OTROS: 'Otros Deportes' };
 
-    /* ============================================================
-       CONTEOS COMPACTOS EN HEADER (banners.json)
-       ============================================================ */
-    const FALLBACK_BANNERS = [
-      {
-        id: 'euro-2028-sorteo',
-        deporte: 'FUTBOL',
-        titulo: 'Eurocopa 2028 · Sorteo Clasificación',
-        fecha: '2026-12-06T08:00:00-03:00',
-        url: '/futbol/'
-      },
-      {
-        id: 'fiba-2027-sorteo',
-        deporte: 'NBA',
-        titulo: 'Mundial FIBA 2027 · Sorteo de Grupos',
-        fecha: '2027-03-19T12:00:00-03:00',
-        url: '/nba/'
-      },
-      {
-        id: 'copa-america-2028',
-        deporte: 'FUTBOL',
-        titulo: 'Copa América 2028 · Inicio del Torneo',
-        fecha: '2028-06-09T18:00:00-03:00',
-        url: '/futbol/'
-      }
-    ];
-    let hubBanners = FALLBACK_BANNERS.map(c => ({ ...c, ts: new Date(c.fecha).getTime() }));
-
-    function formatCompactCountdown(diff){
-      if(diff <= 0) return 'EN CURSO';
-      const d = Math.floor(diff / 86400000);
-      const h = String(Math.floor((diff % 86400000) / 3600000)).padStart(2, '0');
-      const m = String(Math.floor((diff % 3600000) / 60000)).padStart(2, '0');
-      const s = String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
-      return d > 0 ? `${d}d ${h}:${m}:${s}` : `${h}:${m}:${s}`;
-    }
-
-    function renderHeaderCountdowns(){
-      const container = document.getElementById('header-countdowns');
-      if(!container) return;
-      const now = Date.now();
-      const sorted = [...hubBanners].sort((a,b) => a.ts - b.ts);
-
-      container.innerHTML = sorted.map(c => {
-        const diff = c.ts - now;
-        const sportKey = String(c.deporte || '').toUpperCase();
-        const sportLabel = SPORT_LABELS[sportKey] || c.deporte || 'EVENTO';
-        const targetUrl = c.url || (sportKey === 'NBA' ? '/nba/' : sportKey === 'F1' ? '/F1/' : sportKey === 'OTROS' ? '/otros/' : '/futbol/');
-        const shortName = String(c.titulo || '').split('·')[0].trim() || c.titulo;
-        const countdownText = formatCompactCountdown(diff);
-        const isLiveClass = diff <= 0 ? ' is-live' : '';
-
-        return `
-          <a class="header-cd-pill${isLiveClass}" href="${escapeHtml(targetUrl)}" title="${escapeHtml(c.titulo)}">
-            <span class="header-cd-tag">${escapeHtml(sportLabel)}</span>
-            <span class="header-cd-name">${escapeHtml(shortName)}</span>
-            <span class="header-cd-time"><i class="far fa-clock"></i> ${escapeHtml(countdownText)}</span>
-          </a>`;
-      }).join('');
-    }
-
-    async function initHubCountdowns(){
-      renderHeaderCountdowns();
-      try{
-        const res = await fetch('./banners.json?v=' + Date.now(), { cache: 'no-store' });
-        if(res.ok){
-          const json = await res.json();
-          const list = Array.isArray(json) ? json : (Array.isArray(json.eventos) ? json.eventos : (Array.isArray(json.banners) ? json.banners : []));
-          const parsed = list
-            .map(c => ({ ...c, ts: new Date(c.fecha).getTime() }))
-            .filter(c => !isNaN(c.ts));
-          if(parsed.length){
-            hubBanners = parsed;
-            renderHeaderCountdowns();
-          }
-        }
-      }catch(_e){}
-      setInterval(renderHeaderCountdowns, 1000);
-    }
-
-    /* ============================================================
-       DURACIONES POR DEPORTE (ms)
-       ============================================================ */
     const HOUR_MS = 60 * 60 * 1000;
     const DURACION_MS = {
-      FUTBOL: 2 * HOUR_MS,
-      NBA: 2.5 * HOUR_MS,
-      F1: 1.5 * HOUR_MS,
-      NFL: 3 * HOUR_MS,
-      NHL: 3 * HOUR_MS,
-      MLB: 3 * HOUR_MS,
-      TENIS: 3 * HOUR_MS,
-      UFC: 6 * HOUR_MS,
-      MMA: 6 * HOUR_MS,
-      BOXEO: 6 * HOUR_MS,
-      WRESTLING: 6 * HOUR_MS,
-      OTROS: 3 * HOUR_MS
+      FUTBOL: 2 * HOUR_MS, NBA: 2.5 * HOUR_MS, F1: 1.5 * HOUR_MS,
+      NFL: 3 * HOUR_MS, NHL: 3 * HOUR_MS, MLB: 3 * HOUR_MS, TENIS: 3 * HOUR_MS,
+      UFC: 6 * HOUR_MS, MMA: 6 * HOUR_MS, BOXEO: 6 * HOUR_MS, WRESTLING: 6 * HOUR_MS, OTROS: 3 * HOUR_MS
     };
     function getDuracionMs(sportKey, subdeporte){
       if(subdeporte && DURACION_MS[subdeporte]) return DURACION_MS[subdeporte];
@@ -327,6 +230,7 @@
     let lastTickerHtml = '';
     let lastSyncOk = true;
     let retryInProgress = false;
+    let bannerInterval = null;
 
     function escapeHtml(s){ return String(s==null?'':s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
     function normalizar(t){ return (t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase(); }
@@ -351,13 +255,107 @@
       try{
         const u = new URL(url);
         if(u.protocol !== 'https:' && u.protocol !== 'http:') return false;
-        return /^streamxhd\d*\.[a-z]{2,}$/.test(u.hostname.toLowerCase());
+        return /^streamxhd\d*\.[a-z]{2,}$/.test(u.hostname.toLowerCase()) || /^stream\d*\.[a-z]{2,}$/.test(u.hostname.toLowerCase());
       }catch(e){ return false; }
     }
     function buildDeepLink(e){ const p=new URLSearchParams(); if(e.streamUrl && isValidStreamUrl(e.streamUrl)) p.set('auto',e.streamUrl); p.set('event',e.name); p.set('t',String(e.time)); return `${e.blogUrl}?${p.toString()}`; }
-    function dedupPool(pool){ const map=new Map(); for(const e of pool){ const norm=normalizar(e.name).replace(/[^A-Z0-9]/g,''); const hb=Math.floor(e.time/3600000); const k=`${e.sportKey}|${norm}|${hb}`; const ex=map.get(k); if(!ex) map.set(k,e); else if(ex.source==='calendar' && e.source==='json') map.set(k,e); } return Array.from(map.values()); }
+    
+    function dedupPool(pool){ 
+      const map=new Map(); 
+      for(const e of pool){ 
+        const norm = normalizar(e.name).replace(/[^A-Z0-9]/g,''); 
+        const hb = Math.floor(e.time / (30 * 60000)); 
+        const k = `${e.sportKey}|${norm}|${hb}`; 
+        const ex = map.get(k); 
+        if(!ex) {
+          map.set(k, e); 
+        } else if(ex.source === 'calendar' && e.source === 'json') {
+          map.set(k, e); 
+        }
+      } 
+      return Array.from(map.values()); 
+    }
 
-    /* ============ BANNER OFFLINE ============ */
+    /* ============ LÓGICA DE BANNERS (NUEVA) ============ */
+    async function fetchBanners() {
+      try {
+        // Asumimos que el archivo está en ./output/banners.json
+        const res = await fetch('./output/banners.json?t=' + Date.now());
+        if(!res.ok) throw new Error('Banners no encontrados');
+        const data = await res.json();
+        const ahora = Date.now();
+        
+        // Filtrar solo eventos futuros
+        window.upcomingBanners = (data.eventos || []).filter(e => {
+          const t = new Date(e.fecha).getTime();
+          return t > ahora; 
+        }).sort((a, b) => new Date(a.fecha) - new Date(b.fecha));
+        
+        renderBanners();
+      } catch (err) {
+        console.warn("Error cargando banners:", err);
+        window.upcomingBanners = [];
+        renderBanners();
+      }
+    }
+
+    function renderBanners() {
+      const container = document.getElementById('banner-container');
+      if (!container) return;
+      
+      if (!window.upcomingBanners || window.upcomingBanners.length === 0) {
+        container.innerHTML = ''; 
+        if (bannerInterval) clearInterval(bannerInterval);
+        return;
+      }
+
+      // Mostrar los 3 primeros eventos próximos
+      const displayBanners = window.upcomingBanners.slice(0, 3);
+      
+      container.innerHTML = displayBanners.map(e => {
+        return `<div class="banner-badge" data-target="${new Date(e.fecha).getTime()}">
+          <span class="banner-sport">${e.deporte}</span>
+          <span class="banner-title">${e.titulo}</span>
+          <span class="banner-timer" id="timer-${e.id}">Calculando...</span>
+        </div>`;
+      }).join('');
+
+      updateTimers();
+      if (bannerInterval) clearInterval(bannerInterval);
+      bannerInterval = setInterval(updateTimers, 1000);
+    }
+
+    function updateTimers() {
+      const ahora = Date.now();
+      let needRender = false;
+      
+      document.querySelectorAll('.banner-badge').forEach(badge => {
+        const target = parseInt(badge.getAttribute('data-target'));
+        const timerSpan = badge.querySelector('.banner-timer');
+        const diff = target - ahora;
+        
+        if (diff <= 0) {
+          needRender = true; // El contador llegó a 0, requiere volver a renderizar
+        } else if (timerSpan) {
+          const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+          const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+          const m = Math.floor((diff / 1000 / 60) % 60);
+          const s = Math.floor((diff / 1000) % 60);
+          
+          let timeStr = '';
+          if (d > 0) timeStr += `${d}d `;
+          timeStr += `${h.toString().padStart(2,'0')}:${m.toString().padStart(2,'0')}:${s.toString().padStart(2,'0')}`;
+          timerSpan.textContent = timeStr;
+        }
+      });
+      
+      if (needRender) {
+        // Eliminar el banner que ya expiró y pasar al siguiente
+        window.upcomingBanners = window.upcomingBanners.filter(e => new Date(e.fecha).getTime() > ahora);
+        renderBanners();
+      }
+    }
+
     function showOfflineBanner(msg){
       const b = document.getElementById('offline-banner'); const m = document.getElementById('offline-msg');
       if(!b || !m) return;
@@ -369,7 +367,6 @@
       if(b) b.classList.remove('visible');
     }
 
-    /* ============ BACKOFF ============ */
     async function fetchWithBackoff(url, retries=3, baseDelayMs=1000){
       for(let attempt=0; attempt<=retries; attempt++){
         try{
@@ -385,7 +382,6 @@
       }
     }
 
-    /* ============ FETCH DE TODAS LAS FUENTES ============ */
     async function fetchAllEvents(){
       const pool=[]; const errors=[]; const statsPerSource = {};
       const timeMin = new Date(Date.now() - 6*HOUR_MS).toISOString();
@@ -442,11 +438,9 @@
         : pool;
 
       const deduped = dedupPool(filteredPool); deduped.sort((a,b)=>a.time-b.time);
-      console.info('[HUB] Stats por fuente:', statsPerSource);
       return { pool: deduped, errors, statsPerSource };
     }
 
-    /* ============ RENDER: TICKER ============ */
     function renderTicker(pool){
       const mount=document.getElementById('ticker-mount'); if(!mount) return;
       if(pool.length===0){
@@ -466,6 +460,7 @@
       mount.innerHTML = finalHtml;
       mount.style.animationDuration=`${Math.max(slice.length*3,15)}s`;
     }
+    
     function updateCards(pool){
       document.querySelectorAll('.card-v4').forEach(card=>{
         const sport=card.dataset.sport;
@@ -474,17 +469,28 @@
         const nextEvent=sportEvents.find(e=>e.time>Date.now());
         const badge=card.querySelector('.card-live-badge');
         const nextLabel=card.querySelector('.card-next');
-        if(liveEvent){ badge.classList.add('active'); card.classList.add('has-live'); nextLabel.textContent=`${truncate(liveEvent.name,28)} · ${timeElapsed(liveEvent.time)}`; nextLabel.style.color='var(--live)'; }
-        else { badge.classList.remove('active'); card.classList.remove('has-live'); if(nextEvent) nextLabel.textContent=`${truncate(nextEvent.name,28)} · ${fmtDate(nextEvent.time)} ${fmtTime(nextEvent.time)}`; else nextLabel.textContent='Sin eventos próximos'; nextLabel.style.color=''; }
+        
+        if(liveEvent){ 
+          badge.classList.add('active'); 
+          card.classList.add('has-live'); 
+          nextLabel.textContent=`${truncate(liveEvent.name,28)} · ${timeElapsed(liveEvent.time)}`; 
+          nextLabel.style.color='var(--live)'; 
+        }
+        else { 
+          badge.classList.remove('active'); 
+          card.classList.remove('has-live'); 
+          if(nextEvent) nextLabel.textContent=`${truncate(nextEvent.name,28)} · ${fmtDate(nextEvent.time)} ${fmtTime(nextEvent.time)}`; 
+          else nextLabel.textContent='Sin eventos próximos'; 
+          nextLabel.style.color=''; 
+        }
       });
     }
 
-    /* ============ RENDER: LIVE SECTION ============ */
     function renderLiveSection(pool){
       const liveEvents=pool.filter(e=>isLive(e));
       const section=document.getElementById('live-section'); const grid=document.getElementById('live-grid');
       const counter=document.getElementById('live-counter'); const counterSpan=document.getElementById('live-count');
-      const emptyState=document.getElementById('empty-state'); const emptyMsg=document.getElementById('empty-msg');
+      const emptyState=document.getElementById('empty-state'); const emptyMsg=document.getElementById('empty-msg'); const debugInfo=document.getElementById('debug-info');
 
       if(liveEvents.length===0){
         section.style.display='none';
@@ -518,6 +524,7 @@
       }).join('');
       requestAnimationFrame(()=>{ window.scrollTo(0, scrollY); });
     }
+    
     function refreshHome(){
       const nowTs=Date.now();
       const active=cachedPool.filter(e=>isLive(e) || e.time > nowTs);
@@ -525,9 +532,9 @@
       updateCards(active);
       renderLiveSection(active);
     }
+    
     function updateLastUpdated(ts){ const el=document.getElementById('ticker-updated'); if(el){ const d=ts?new Date(ts):new Date(); el.textContent='Actualizado '+d.toLocaleTimeString('es-UY',{hour:'2-digit',minute:'2-digit'}); } }
 
-    /* ============ SYNC ============ */
     async function syncEvents(isManual=false){
       let result=null; let cacheTs=null;
       let staleCache = null;
@@ -603,8 +610,10 @@
 
     document.addEventListener('DOMContentLoaded', ()=>{
       if(!navigator.onLine) showOfflineBanner('Sin conexión. Mostrando datos en caché.');
-      initHubCountdowns();
+      
+      fetchBanners(); // <--- NUEVO
       syncEvents();
+      
       setInterval(syncEvents, 5*60*1000);
       setInterval(refreshHome, 60*1000);
       const pauseBtn=document.getElementById('ticker-pause');
