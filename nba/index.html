@@ -2,107 +2,126 @@
 <html lang="es">
 <head>
   <meta charset='UTF-8'/>
-  <meta content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no' name='viewport'/>
-  <title>NBA LIVE | UNREALMAT PRO+</title>
+  <meta content='width=device-width, initial-scale=1.0' name='viewport'/>
+  <title>UNREALMAT PRO+ | NBA EN VIVO</title>
   <link href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css' rel='stylesheet'/>
-  <link href='https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&family=Outfit:wght@400;700&family=JetBrains+Mono:wght@700&display=swap' rel='stylesheet'/>
+  <link href='https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800;900&family=Inter:wght@400;500;600;700&display=swap' rel='stylesheet'/>
 
   <style>
-    :root { --nba-blue:#1d428a; --nba-red:#c8102e; --nba-gold:#fdb927; --bg-arena:#02040a; --text-main:#ffffff; --text-soft:#8892b0; --toast-accent:#ff5c7c; }
+    :root { --bg-main:#060b11; --bg-panel:#0d141c; --bg-card:#131d27; --gold:#d9b14a; --cyan:#38bdf8; --text-main:#ffffff; --text-soft:#8ba3b5; --danger:#ff3b30; --toast-accent:#38bdf8; }
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    body { background: var(--bg-arena); color: var(--text-main); font-family: 'Outfit', sans-serif; overflow: hidden; width: 100vw; height: 100vh; background-image: radial-gradient(circle at 50% -10%, rgba(29, 66, 138, 0.4) 0%, transparent 60%); }
-    .stadium-app { width: 100%; height: 100vh; display: flex; flex-direction: column; }
-    header { height: 70px; display: flex; align-items: center; justify-content: space-between; padding: 0 24px; background: rgba(0,0,0,0.95); border-bottom: 2px solid var(--nba-blue); z-index: 100; flex-shrink: 0; gap: 12px; }
-    .brand-box { display: flex; align-items: center; gap: 16px; flex-shrink: 0; }
-    .brand-box h1 { font-family: 'Big Shoulders Display'; font-size: 28px; letter-spacing: 2px; text-transform: uppercase; white-space: nowrap; }
-    .brand-box h1 span { color: var(--nba-red); }
-    .btn-return, .btn-refresh { font-family: 'Big Shoulders Display'; font-size: 14px; color: #fff; text-decoration: none; border: 1px solid rgba(255,255,255,0.2); padding: 6px 15px; border-radius: 2px; transition: 0.3s; background: transparent; cursor: pointer; display: flex; align-items: center; gap: 8px; white-space: nowrap; }
-    .btn-return:hover, .btn-refresh:hover { background: #fff; color: #000; }
+    body { background: var(--bg-main); color: var(--text-main); font-family: 'Inter', sans-serif; overflow: hidden; width: 100vw; height: 100vh; }
+    .stadium-app { width: 100%; height: 100vh; display: flex; flex-direction: column; min-height: 0; }
+    .stadium-navbar { height: 72px; background: #03070a; border-bottom: 1px solid rgba(56, 189, 248, 0.2); display: flex; align-items: center; justify-content: space-between; padding: 0 24px; z-index: 100; flex-shrink: 0; }
+    .nav-left-group { display: flex; align-items: center; gap: 20px; }
+    .btn-main-web, .btn-refresh { background: rgba(56, 189, 248, 0.1); color: var(--cyan); border: 1px solid var(--cyan); padding: 8px 14px; border-radius: 6px; font-size: 11px; font-weight: 700; text-decoration: none; display: flex; align-items: center; gap: 8px; text-transform: uppercase; transition: 0.2s; cursor: pointer; }
+    .btn-main-web:hover, .btn-refresh:hover { background: var(--cyan); color: black; }
     .btn-refresh i { transition: transform 0.5s ease; }
     .btn-refresh.spinning i { transform: rotate(360deg); }
-
-    /* Conteos compactos en el espacio superior del header */
-    .header-countdowns { display: flex; align-items: center; gap: 8px; flex: 1; justify-content: center; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; min-width: 0; }
-    .header-countdowns::-webkit-scrollbar { display: none; }
-    .header-cd-pill { display: inline-flex; align-items: center; gap: 6px; background: rgba(17, 26, 46, 0.92); border: 1px solid rgba(253, 185, 39, 0.35); color: #fff; padding: 5px 10px; border-radius: 999px; font-family: 'JetBrains Mono', monospace; font-size: 10px; white-space: nowrap; flex-shrink: 0; transition: 0.2s ease; }
-    .header-cd-pill:hover { border-color: var(--nba-gold); }
-    .header-cd-tag { color: var(--nba-gold); font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
-    .header-cd-name { color: var(--text-main); font-weight: 700; max-width: 150px; overflow: hidden; text-overflow: ellipsis; }
-    .header-cd-time { color: #60a5fa; font-weight: 700; }
-    .header-cd-pill.is-live { border-color: var(--nba-red); background: rgba(200, 16, 46, 0.16); }
-    .header-cd-pill.is-live .header-cd-time { color: #ff5c7c; }
-
-    .stadium-controls { display: flex; gap: 10px; align-items: center; flex-shrink: 0; }
-    .grid-btn { height: 38px; padding: 0 14px; border: none; background: #111a2e; color: #a0b5a9; font-size: 12px; font-weight: 700; cursor: pointer; border-radius: 4px; display: flex; align-items: center; gap: 8px; font-family: 'Outfit', sans-serif; }
-    .active-grid { background: var(--nba-red); color: white; }
-    .cinema-btn { background: #2d132c; color: #ff7b89; border: 1px solid #801336; }
-    .stadium-main { flex: 1; display: grid; grid-template-columns: 1fr 420px; overflow: hidden; height: calc(100vh - 112px); }
-    .stadium-player-zone { display: flex; flex-direction: column; background: #000; height: 100%; width: 100%; min-height: 0; }
-    .video-wrapper { width: 100%; flex: 1; min-height: 0; position: relative; }
-    #stadium-grid-mesh { width: 100%; height: 100%; display: grid; gap: 10px; }
-    .stadium-monitor { background: #000; overflow: hidden; position: relative; border: 2px solid rgba(255,255,255,0.02); display: flex; align-items: center; justify-content: center; }
-    .stadium-monitor.focus-pitch { border-color: var(--nba-red); box-shadow: inset 0 0 20px rgba(200,16,46,0.15); }
-    .monitor-tag { position: absolute; top: 12px; left: 12px; background: rgba(0,0,0,0.85); padding: 5px 12px; border-radius: 4px; font-size: 10px; font-weight: 700; color: #fff; border-left: 3px solid var(--nba-blue); z-index: 10; cursor: pointer; }
-    .stadium-core { width: 100%; height: 100%; background: #000; display: flex; align-items: center; justify-content: center; flex-direction: column; color: #555; }
-    .mute-badge { position: absolute; top: 42px; right: 8px; background: rgba(200,16,46,0.92); color: #fff; padding: 5px 10px; border-radius: 4px; font-size: 10px; font-weight: 700; z-index: 50; display: none; align-items: center; gap: 5px; cursor: pointer; border: 1px solid rgba(255,255,255,0.3); }
+    .stadium-logo h1 { font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 900; letter-spacing: 1px; line-height: 1; }
+    .stadium-logo span { color: var(--gold); font-size: 9px; letter-spacing: 2px; }
+    .nav-right-group { display: flex; align-items: center; gap: 15px; }
+    .clock-widget { display: flex; align-items: center; gap: 8px; background: #0d141c; padding: 6px 12px; border-radius: 20px; border: 1px solid #1e293b; font-size: 12px; font-weight: 700; color: #fff; }
+    .clock-widget .dot { width: 8px; height: 8px; background: #22c55e; border-radius: 50%; box-shadow: 0 0 8px #22c55e; }
+    .stadium-controls { display: flex; gap: 8px; align-items: center; }
+    .grid-btn { height: 38px; padding: 0 12px; border: 1px solid #1e293b; background: #0d141c; color: #94a3b8; font-size: 11px; font-weight: 700; cursor: pointer; border-radius: 6px; display: flex; align-items: center; gap: 6px; transition: 0.2s; }
+    .grid-btn:hover { border-color: var(--cyan); color: white; }
+    .active-grid { background: var(--cyan); color: black; border-color: var(--cyan); font-weight: 800; }
+    .cinema-btn { background: #1a1024; color: #ca9eff; border: 1px solid #5d3c82; }
+    .cinema-btn:hover { background: #5d3c82; color: white; }
+    .stadium-main { flex: 1; display: grid; grid-template-columns: 1fr 420px; overflow: hidden; min-height: 0; width: 100%; }
+    .stadium-player-zone { display: flex; flex-direction: column; background: #020405; height: 100%; width: 100%; min-height: 0; overflow: hidden; }
+    .video-wrapper { width: 100%; flex: 1; min-height: 140px; background: #000; position: relative; overflow: hidden; }
+    #stadium-grid-mesh { width: 100%; height: 100%; display: grid; gap: 8px; }
+    .stadium-monitor { background: #000; overflow: hidden; position: relative; border: 2px solid rgba(255,255,255,0.03); display: flex; align-items: center; justify-content: center; min-height: 0; }
+    .stadium-monitor.focus-pitch { border-color: var(--cyan); box-shadow: inset 0 0 20px rgba(56, 189, 248, 0.1); }
+    .monitor-tag { position: absolute; top: 10px; left: 10px; background: rgba(3, 7, 10, 0.85); padding: 4px 10px; border-radius: 4px; font-size: 10px; font-weight: 700; color: #fff; border-left: 3px solid var(--cyan); z-index: 10; cursor: pointer; }
+    .stadium-core { width: 100%; height: 100%; background: #020405; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 8px; color: var(--text-soft); padding: 16px; }
+    .mute-badge { position: absolute; top: 40px; right: 8px; background: rgba(56,189,248,0.92); color: #000; padding: 5px 10px; border-radius: 4px; font-size: 10px; font-weight: 800; z-index: 50; display: none; align-items: center; gap: 5px; cursor: pointer; border: 1px solid rgba(255,255,255,0.3); }
     .mute-badge.visible { display: flex; }
-    .mute-badge:hover { background: rgba(255,50,0,0.98); }
-    #alternative-servers-panel { display: none; padding: 15px; background: #05050a; border-bottom: 2px solid rgba(255,255,255,0.05); flex-shrink: 0; max-height: 120px; overflow-y: auto; }
-    .alt-servers-title { color: var(--nba-gold); font-size: 12px; font-weight: 700; margin-bottom: 10px; text-transform: uppercase; font-family: 'JetBrains Mono'; }
-    .alt-servers-list { display: flex; flex-wrap: wrap; gap: 8px; }
-    .alt-btn { background: rgba(255,255,255,0.05); color: #fff; border: 1px solid rgba(255,255,255,0.1); padding: 8px 16px; border-radius: 4px; cursor: pointer; font-size: 12px; font-weight: 700; transition: 0.2s; }
-    .alt-btn:hover { background: var(--nba-red); border-color: var(--nba-red); }
-    .stadium-sidebar { background: #05050a; border-left: 1px solid rgba(255,255,255,0.05); display: flex; flex-direction: column; height: 100%; overflow: hidden; }
-    .tab-navigation { display: flex; background: rgba(0, 0, 0, 0.4); border-bottom: 1px solid rgba(255, 255, 255, 0.05); flex-shrink: 0; }
-    .tab-link { flex: 1; padding: 14px; background: transparent; border: none; color: var(--text-soft); font-weight: 700; font-size: 12px; text-align: center; text-transform: uppercase; }
-    .search-container { padding: 12px; background: #02040a; border-bottom: 1px solid rgba(255,255,255,0.05); position: relative; flex-shrink: 0; }
-    .search-input { width: 100%; background: #111a2e; border: 1px solid rgba(255,255,255,0.1); color: #fff; padding: 10px 10px 10px 35px; border-radius: 4px; font-family: 'Outfit', sans-serif; font-size: 13px; outline: none; transition: border 0.2s; }
-    .search-input:focus { border-color: var(--nba-red); }
-    .search-icon { position: absolute; left: 22px; top: 50%; transform: translateY(-50%); color: var(--text-soft); }
+    .mute-badge:hover { background: #7dd3fc; }
+    #alternative-servers-panel { display: none; padding: 9px 14px; background: var(--bg-panel); border-top: 1px solid #1e293b; border-bottom: 1px solid #1e293b; flex-shrink: 0; max-height: 76px; overflow-y: auto; }
+    .alt-servers-title { color: var(--cyan); font-size: 10px; font-weight: 800; margin-bottom: 6px; text-transform: uppercase; display: flex; align-items: center; gap: 6px; }
+    .alt-servers-list { display: flex; flex-wrap: wrap; gap: 6px; }
+    .alt-btn { background: #0f172a; color: #cbd5e1; border: 1px solid #334155; padding: 5px 10px; border-radius: 4px; cursor: pointer; font-size: 11px; font-weight: 700; transition: 0.2s; display: flex; align-items: center; gap: 6px; }
+    .alt-btn:hover { background: var(--cyan); color: black; border-color: var(--cyan); }
+    .stadium-sidebar { background: var(--bg-panel); border-left: 1px solid #1e293b; display: flex; flex-direction: column; height: 100%; min-height: 0; overflow: hidden; }
+    .tab-navigation { display: flex; background: #03070a; border-bottom: 1px solid #1e293b; flex-shrink: 0; }
+    .tab-link { flex: 1; padding: 11px 12px; background: transparent; border: none; color: var(--text-soft); font-weight: 800; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .tab-link.active-tab { color: var(--cyan); border-bottom: 2px solid var(--cyan); background: rgba(56, 189, 248, 0.05); }
+    .search-container { padding: 10px 12px; background: var(--bg-panel); border-bottom: 1px solid #1e293b; position: relative; flex-shrink: 0; }
+    .search-input { width: 100%; background: #03070a; border: 1px solid #1e293b; color: #fff; padding: 9px 10px 9px 32px; border-radius: 6px; font-family: 'Inter', sans-serif; font-size: 12px; outline: none; transition: 0.2s; }
+    .search-input:focus { border-color: var(--cyan); box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.1); }
+    .search-icon { position: absolute; left: 22px; top: 50%; transform: translateY(-50%); color: var(--text-soft); font-size: 13px; }
     .tab-content { flex: 1; overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 8px; min-height: 0; }
-    .tab-content::-webkit-scrollbar { width: 6px; }
-    .tab-content::-webkit-scrollbar-track { background: #02040a; }
-    .tab-content::-webkit-scrollbar-thumb { background: var(--nba-blue); border-radius: 3px; }
-    .tab-content::-webkit-scrollbar-thumb:hover { background: var(--nba-red); }
-    .stadium-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.05); border-radius: 4px; padding: 12px; cursor: pointer; transition: 0.2s; position: relative; border-left: 3px solid var(--nba-blue); flex-shrink: 0; }
-    .stadium-card:hover { background: rgba(255,255,255,0.07); border-left-color: var(--nba-red); }
-    .card-top { display: flex; justify-content: space-between; margin-bottom: 6px; align-items: center; }
-    .card-league { color: var(--nba-gold); font-size: 10px; font-family: 'JetBrains Mono'; text-transform: uppercase; display: flex; align-items: center; flex-wrap: wrap; }
-    .card-live { font-size: 9px; font-family: 'JetBrains Mono'; font-weight: bold; padding: 2px 6px; border-radius: 2px; }
-    .card-title { font-size: 15px; font-family: 'Big Shoulders Display'; font-weight: bold; margin-bottom: 8px; }
-    .card-bottom { display: flex; justify-content: space-between; color: var(--text-soft); font-size: 11px; }
-    #exit-cinema-btn { position: fixed; bottom: 24px; right: 24px; background: var(--nba-red); color: white; border: none; padding: 14px 22px; border-radius: 50px; font-size: 12px; font-weight: 800; cursor: pointer; z-index: 99999; display: none; box-shadow: 0 6px 20px rgba(0,0,0,0.7); }
-    .um-toast-container { position: fixed; bottom: 20px; right: 20px; z-index: 99998; display: flex; flex-direction: column; gap: 10px; max-width: 340px; }
-    .um-toast { background: linear-gradient(135deg, #1a0a0e 0%, #050208 100%); border: 1px solid var(--toast-accent); border-left: 4px solid var(--toast-accent); border-radius: 8px; padding: 14px 16px; box-shadow: 0 8px 32px rgba(0,0,0,0.6); display: flex; flex-direction: column; gap: 10px; animation: toastSlideIn 0.3s ease; }
+    .tab-content::-webkit-scrollbar { width: 5px; }
+    .tab-content::-webkit-scrollbar-track { background: transparent; }
+    .tab-content::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
+    .tab-content::-webkit-scrollbar-thumb:hover { background: var(--cyan); }
+    .filters-row { display: flex; gap: 6px; margin-bottom: 10px; flex-wrap: wrap; }
+    .filter-select { flex: 1; min-width: 120px; background: #03070a; color: #fff; border: 1px solid #1e293b; padding: 6px 8px; border-radius: 4px; font-size: 11px; font-weight: 600; outline: none; }
+    .filter-select:focus { border-color: var(--cyan); }
+    .stadium-card { background: var(--bg-card); border-radius: 8px; padding: 12px; cursor: pointer; border: 1px solid #1e293b; transition: all 0.2s; flex-shrink: 0; display: flex; flex-direction: column; gap: 8px; }
+    .stadium-card:hover { border-color: var(--cyan); transform: translateY(-1px); box-shadow: 0 4px 12px rgba(0,0,0,0.5); }
+    .card-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+    .card-league { color: var(--cyan); font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; display: flex; align-items: center; flex-wrap: wrap; }
+    .card-live { font-size: 9px; font-weight: 800; padding: 2px 6px; border-radius: 3px; flex-shrink: 0; }
+    .card-title { font-size: 14px; font-weight: 800; line-height: 1.3; color: #fff; }
+    .card-bottom { display: flex; justify-content: space-between; color: var(--text-soft); font-size: 11px; font-weight: 600; border-top: 1px solid #1e293b; padding-top: 8px; margin-top: 2px; }
+    .stadium-ticker { height: 42px; background: #03070a; display: flex; overflow: hidden; border-top: 1px solid #1e293b; flex-shrink: 0; }
+    .ticker-label { background: var(--cyan); color: black; display: flex; align-items: center; padding: 0 16px; font-size: 11px; font-weight: 900; z-index: 2; }
+    .ticker-wrap { flex: 1; overflow: hidden; display: flex; align-items: center; }
+    .ticker-track { display: flex; white-space: nowrap; animation: tickerMove 60s linear infinite; }
+    .ticker-node { padding: 0 20px; display: flex; align-items: center; font-size: 12px; color: #cbd5e1; font-weight: 500; }
+    @keyframes tickerMove { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    #exit-cinema-btn { position: fixed; bottom: 24px; right: 24px; background: #7928ca; color: white; border: none; padding: 14px 22px; border-radius: 50px; font-size: 12px; font-weight: 800; cursor: pointer; z-index: 99999; display: none; box-shadow: 0 6px 20px rgba(0,0,0,0.7); transition: 0.2s; }
+    #exit-cinema-btn:hover { background: #5d3c82; }
+    .um-toast-container { position: fixed; bottom: 80px; right: 20px; z-index: 99998; display: flex; flex-direction: column; gap: 10px; max-width: 340px; }
+    .um-toast { background: linear-gradient(135deg, #0a1f2e 0%, #050810 100%); border: 1px solid var(--toast-accent); border-left: 4px solid var(--toast-accent); border-radius: 8px; padding: 14px 16px; box-shadow: 0 8px 32px rgba(0,0,0,0.6); display: flex; flex-direction: column; gap: 10px; animation: toastSlideIn 0.3s ease; }
+    .um-toast.toast-warning { --toast-accent: #d9b14a; }
     .um-toast-header { display: flex; align-items: center; gap: 8px; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: var(--toast-accent); }
     .um-toast-icon { font-size: 16px; }
     .um-toast-title { font-size: 14px; font-weight: 800; color: #fff; line-height: 1.3; }
-    .um-toast-meta { font-size: 11px; color: #8892b0; font-family: 'JetBrains Mono', monospace; }
+    .um-toast-meta { font-size: 11px; color: #8ba3b5; font-family: 'Inter', sans-serif; }
     .um-toast-actions { display: flex; gap: 8px; margin-top: 4px; }
-    .um-toast-btn { flex: 1; padding: 8px 10px; border-radius: 5px; font-size: 11px; font-weight: 800; cursor: pointer; border: none; transition: 0.2s; display: flex; align-items: center; justify-content: center; gap: 5px; font-family: 'Outfit', sans-serif; }
+    .um-toast-btn { flex: 1; padding: 8px 10px; border-radius: 5px; font-size: 11px; font-weight: 800; cursor: pointer; border: none; transition: 0.2s; display: flex; align-items: center; justify-content: center; gap: 5px; font-family: 'Inter', sans-serif; }
     .um-toast-btn.watch { background: var(--toast-accent); color: #000; }
     .um-toast-btn.watch:hover { opacity: 0.85; }
-    .um-toast-btn.dismiss { background: transparent; color: #8892b0; border: 1px solid rgba(255,255,255,0.2); flex: 0 0 auto; padding: 8px 12px; }
+    .um-toast-btn.dismiss { background: transparent; color: #8ba3b5; border: 1px solid rgba(255,255,255,0.2); flex: 0 0 auto; padding: 8px 12px; }
     .um-toast-btn.dismiss:hover { color: #fff; border-color: #fff; }
     @keyframes toastSlideIn { from { transform: translateX(120%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
     @keyframes toastSlideOut { from { transform: translateX(0); opacity: 1; } to { transform: translateX(120%); opacity: 0; } }
-    @media(max-width: 1150px) {
-      .header-cd-name { max-width: 105px; }
+
+    .offline-banner { position: fixed; top: 0; left: 0; right: 0; z-index: 99999; background: linear-gradient(90deg, #ff9500, #ffcc00); color: #000; padding: 8px 16px; font-size: 12px; font-weight: 800; text-align: center; display: none; align-items: center; justify-content: center; gap: 8px; box-shadow: 0 2px 12px rgba(0,0,0,0.4); }
+    .offline-banner.visible { display: flex; }
+    .offline-banner .retry-btn { background: #000; color: #fff; border: none; padding: 4px 12px; border-radius: 4px; font-size: 11px; font-weight: 800; cursor: pointer; margin-left: 8px; }
+    .offline-banner .retry-btn:hover { background: #333; }
+    .offline-banner .retry-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .um-toast { animation: none !important; }
+      .ticker-track { animation-duration: 180s !important; }
     }
+
     @media(max-width: 900px) {
-      body { overflow-y: auto; }
+      body { overflow-y: auto; height: auto; min-height: 100vh; }
       .stadium-app { height: auto; min-height: 100vh; }
-      header { flex-direction: column; height: auto; padding: 12px; gap: 10px; }
-      .header-countdowns { width: 100%; justify-content: center; flex-wrap: wrap; overflow-x: visible; gap: 6px; }
-      .header-cd-pill { font-size: 9px; padding: 4px 8px; }
-      .header-cd-name { max-width: 90px; }
-      .stadium-controls { width: 100%; justify-content: space-between; flex-wrap: wrap; }
-      .grid-btn { flex: 1; justify-content: center; padding: 0 5px; min-width: 55px; }
-      .stadium-main { grid-template-columns: 1fr; height: auto; overflow: visible; }
-      .video-wrapper { aspect-ratio: 16/9; flex: none; height: auto; min-height: auto; }
-      .stadium-sidebar { border-left: none; border-top: 2px solid var(--nba-red); height: auto; overflow: visible; }
-      .tab-content { overflow-y: visible; height: auto; max-height: none; }
-      .um-toast-container { bottom: 10px; right: 10px; left: 10px; max-width: none; }
+      .stadium-navbar { flex-direction: column; height: auto; padding: 12px; gap: 10px; }
+      .nav-left-group { width: 100%; justify-content: center; flex-wrap: wrap; }
+      .nav-right-group { width: 100%; flex-direction: column; }
+      .stadium-controls { width: 100%; justify-content: space-between; gap: 4px; flex-wrap: wrap; }
+      .grid-btn { padding: 0 8px; font-size: 10px; flex: 1; justify-content: center; min-width: 60px; }
+      .cinema-btn { flex: none; }
+      .stadium-main { grid-template-columns: 1fr; height: auto; flex: none; overflow: visible; }
+      .stadium-player-zone { height: auto; overflow: visible; }
+      .video-wrapper { aspect-ratio: 16/9; flex: none; height: auto; min-height: 180px; }
+      #alternative-servers-panel { max-height: 120px; }
+      .stadium-sidebar { border-left: none; border-top: 2px solid var(--cyan); height: auto; overflow: visible; }
+      .tab-content { overflow-y: visible; height: auto; min-height: auto; max-height: none; }
+      .stadium-ticker { display: none; }
+      #exit-cinema-btn { bottom: 16px; right: 16px; padding: 10px 16px; font-size: 10px; }
+      .um-toast-container { bottom: 60px; right: 10px; left: 10px; max-width: none; }
+      .offline-banner { font-size: 11px; padding: 6px 10px; }
     }
   </style>
 </head>
@@ -111,19 +130,21 @@
   <div class='um-toast-container' id='um-toast-container'></div>
 
   <div class='stadium-app' id='stadium-app-wrapper'>
-    <header>
-      <div class='brand-box'>
-        <h1>UNREALMAT<span>NBA</span></h1>
-        <a class='btn-return' href='/'>WEB PRINCIPAL</a>
+    <header class='stadium-navbar' id='app-header-stadium'>
+      <div class='nav-left-group'>
+        <a class='btn-main-web' href='/'><i class='fas fa-home'></i> INICIO</a>
         <button class='btn-refresh' onclick='recargarBlog(this)'><i class='fas fa-sync-alt'></i> ACTUALIZAR</button>
+        <div class='stadium-logo'><h1>UNREALMAT PRO+</h1><span>NBA EN VIVO</span></div>
       </div>
-      <div class='header-countdowns' id='header-countdowns' aria-label='Conteos regresivos de NBA y Basketball'></div>
-      <div class='stadium-controls'>
-        <button class='grid-btn active-grid' id='btn-g1' onclick='buildStadiumGrid(1,this)'><i class='fas fa-tv'></i> 1 TV</button>
-        <button class='grid-btn' id='btn-g2' onclick='buildStadiumGrid(2,this)'><i class='fas fa-columns'></i> 2 TV</button>
-        <button class='grid-btn' id='btn-g3' onclick='buildStadiumGrid(3,this)'><i class='fas fa-square'></i> 3 TV</button>
-        <button class='grid-btn' id='btn-g4' onclick='buildStadiumGrid(4,this)'><i class='fas fa-th-large'></i> 4 TV</button>
-        <button class='grid-btn cinema-btn' onclick='enableCinemaMode()'><i class='fas fa-film'></i> CINE</button>
+      <div class='nav-right-group'>
+        <div class='clock-widget'><div class='dot'></div><span id='current-time-display'>00:00:00</span></div>
+        <div class='stadium-controls'>
+          <button class='grid-btn active-grid' id='btn-g1' onclick='buildStadiumGrid(1,this)'><i class='fas fa-tv'></i> 1 TV</button>
+          <button class='grid-btn' id='btn-g2' onclick='buildStadiumGrid(2,this)'><i class='fas fa-columns'></i> 2 TV</button>
+          <button class='grid-btn' id='btn-g3' onclick='buildStadiumGrid(3,this)'><i class='fas fa-square'></i> 3 TV</button>
+          <button class='grid-btn' id='btn-g4' onclick='buildStadiumGrid(4,this)'><i class='fas fa-th-large'></i> 4 TV</button>
+          <button class='grid-btn cinema-btn' onclick='enableCinemaMode()'><i class='fas fa-film'></i> CINE</button>
+        </div>
       </div>
     </header>
 
@@ -131,168 +152,157 @@
       <section class='stadium-player-zone'>
         <div class='video-wrapper'><div id='stadium-grid-mesh'></div></div>
         <div id='alternative-servers-panel'>
-            <div class='alt-servers-title'><i class='fas fa-satellite-dish'></i> Canales Disponibles</div>
-            <div class='alt-servers-list' id='alt-servers-list'></div>
+          <div class='alt-servers-title'><i class='fas fa-satellite-dish'></i> Canales Disponibles</div>
+          <div class='alt-servers-list' id='alt-servers-list'></div>
         </div>
       </section>
 
       <aside class='stadium-sidebar' id='app-sidebar-stadium'>
-        <nav class='tab-navigation'><button class='tab-link active-tab'>Agenda de Partidos</button></nav>
+        <nav class='tab-navigation'><button class='tab-link active-tab'>Agenda NBA</button></nav>
         <div class='search-container'>
-            <i class='fas fa-search search-icon'></i>
-            <input class='search-input' id='search-input' onkeyup='filtrarBusqueda()' placeholder='Buscar equipo NBA...' type='text'/>
+          <i class='fas fa-search search-icon'></i>
+          <input class='search-input' id='search-input' oninput='filtrarBusqueda()' placeholder='Buscar equipo NBA...' type='text'/>
         </div>
         <div class='tab-content' id='panel-agenda-content'>
-          <div id='stadium-feed-target'><div style='padding:20px; text-align:center; opacity:0.6;'><i class='fas fa-circle-notch fa-spin'></i> Buscando partidos...</div></div>
+          <div id='stadium-feed-target'><div style='padding:20px; text-align:center; opacity:0.6;'><i class='fas fa-circle-notch fa-spin'></i> Cargando partidos...</div></div>
         </div>
       </aside>
     </main>
+    <footer class='stadium-ticker' id='app-ticker-stadium'>
+      <div class='ticker-label'>RESULTADOS</div>
+      <div class='ticker-wrap'><div class='ticker-track' id='stadium-ticker-track'><div class='ticker-node'>Sincronizando resultados...</div></div></div>
+    </footer>
   </div>
 
 <script>
-  let allEvents = []; let filteredEvents = [];
+  let allEvents = [];
   let slotData = []; let activeSlotIndex = 0; let targetSlotIndex = 0;
-  const DEPORTE_ACTUAL = 'NBA/FIBA';
-  const DEPORTES_BANNER = ['NBA', 'NBA/FIBA', 'BASKETBALL'];
+  const DEPORTE_ACTUAL = 'NBA';
+  const CACHE_KEY = 'unrealmat_nba_cache_v1';
+  const MAX_VISIBLE_TOASTS = 3;
+  const DEFAULT_TZ_OFFSET = '-05:00';
   const notifiedEventKeys = new Map();
-  const _notificationData = {};
+  const notificationUrlById = new Map();
   let isExpandingGrid = false;
   let lastSyncOk = true;
   let retryInProgress = false;
   let filtroLiga = 'TODAS';
   let filtroEstado = 'TODOS';
 
-  /* ============================================================
-     CONTEOS COMPACTOS EN HEADER PARA NBA (banners.json)
-     ============================================================ */
-  const FALLBACK_NBA_BANNERS = [
-    { id: 'fiba-2027-sorteo', deporte: 'NBA', titulo: 'Mundial FIBA 2027 · Sorteo de Grupos', fecha: '2027-03-19T12:00:00-03:00' }
-  ];
-  let nbaBanners = FALLBACK_NBA_BANNERS.map(c => ({ ...c, ts: new Date(c.fecha).getTime() }));
-
-  function formatCompactCountdown(diff){
-    if(diff <= 0) return 'EN CURSO';
-    const d = Math.floor(diff / 86400000);
-    const h = String(Math.floor((diff % 86400000) / 3600000)).padStart(2, '0');
-    const m = String(Math.floor((diff % 3600000) / 60000)).padStart(2, '0');
-    const s = String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
-    return d > 0 ? `${d}d ${h}:${m}:${s}` : `${h}:${m}:${s}`;
-  }
-
-  function bannerColorForSport(dep){
-    const d = String(dep || '').toUpperCase();
-    if(d === 'FUTBOL') return { accent: '#10b981', border: 'rgba(16,185,129,0.35)' };
-    if(d === 'NBA' || d === 'NBA/FIBA' || d === 'BASKETBALL') return { accent: '#38bdf8', border: 'rgba(56,189,248,0.35)' };
-    return { accent: 'var(--nba-gold)', border: 'rgba(253,185,39,0.35)' };
-  }
-
-  function renderHeaderCountdowns(){
-    const target = document.getElementById('header-countdowns');
-    if(!target) return;
-    if(!nbaBanners.length){ target.innerHTML = ''; return; }
-    const now = Date.now();
-    const sorted = [...nbaBanners].sort((a,b) => a.ts - b.ts);
-
-    target.innerHTML = sorted.map(c => {
-      const diff = c.ts - now;
-      const shortName = String(c.titulo || '').split('·')[0].trim() || c.titulo;
-      const countdownText = formatCompactCountdown(diff);
-      const isLiveClass = diff <= 0 ? ' is-live' : '';
-      const color = bannerColorForSport(c.deporte);
-      const tag = String(c.deporte || '').toUpperCase().includes('NBA') || String(c.deporte || '').toUpperCase() === 'BASKETBALL' ? 'NBA' : 'FÚTBOL';
-
-      return `
-        <div class="header-cd-pill${isLiveClass}" style="border-color:${color.border};" title="${escapeHTML(c.titulo)}">
-          <span class="header-cd-tag" style="color:${color.accent};">
-            <i class="fas ${tag==='NBA'?'fa-basketball-ball':'fa-futbol'}"></i> ${tag}
-          </span>
-          <span class="header-cd-name">${escapeHTML(shortName)}</span>
-          <span class="header-cd-time">${diff<=0?'<i class="fas fa-circle" style="color:#ff3b30;font-size:7px;margin-right:4px;"></i>':''}${escapeHTML(countdownText)}</span>
-        </div>`;
-    }).join('');
-  }
-
-  function resolveBannersUrl(){
-    const path = location.pathname.replace(/\/+$/, '');
-    if(path === '' || path === '/') return 'banners.json';
-    if(path.endsWith('/nba')) return '../banners.json';
-    if(path.endsWith('/futbol')) return '../banners.json';
-    return '../banners.json';
-  }
-
-  async function initNbaCountdowns(){
-    renderHeaderCountdowns();
-    try{
-      const res = await fetch(resolveBannersUrl() + `?v=${Date.now()}`, { cache: 'no-store' });
-      if(res.ok){
-        const json = await res.json();
-        const list = Array.isArray(json) ? json : (Array.isArray(json.eventos) ? json.eventos : (Array.isArray(json.banners) ? json.banners : []));
-        const parsed = list
-          .filter(c => DEPORTES_BANNER.includes(String(c.deporte || '').toUpperCase()))
-          .map(c => ({ ...c, ts: new Date(c.fecha).getTime() }))
-          .filter(c => !isNaN(c.ts));
-        if(parsed.length){
-          nbaBanners = parsed;
-          renderHeaderCountdowns();
-          console.info('[NBA] Banners cargados:', parsed.map(b => b.titulo));
-        } else {
-          console.warn('[NBA] banners.json no contiene eventos NBA válidos. Usando fallback.');
-        }
-      } else {
-        console.warn('[NBA] banners.json HTTP', res.status, '- usando fallback');
-      }
-    }catch(_e){
-      console.warn('[NBA] No se pudo cargar banners.json:', _e.message, '- usando fallback');
-    }
-    setInterval(renderHeaderCountdowns, 1000);
-    setInterval(initNbaBannersOnly, 60000);
-  }
-
-  async function initNbaBannersOnly(){
-    try{
-      const res = await fetch(resolveBannersUrl() + `?v=${Date.now()}`, { cache: 'no-store' });
-      if(!res.ok) return;
-      const json = await res.json();
-      const list = Array.isArray(json) ? json : (Array.isArray(json.eventos) ? json.eventos : (Array.isArray(json.banners) ? json.banners : []));
-      const parsed = list
-        .filter(c => DEPORTES_BANNER.includes(String(c.deporte || '').toUpperCase()))
-        .map(c => ({ ...c, ts: new Date(c.fecha).getTime() }))
-        .filter(c => !isNaN(c.ts));
-      if(parsed.length) nbaBanners = parsed;
-    }catch(_e){}
-  }
-
-  /* ============================================================
-     DURACIONES POR DEPORTE (ms)
-     ============================================================ */
   const HOUR_MS = 60 * 60 * 1000;
-  const DURACION_MS = { FUTBOL: 2*HOUR_MS, NBA: 2.5*HOUR_MS, F1: 1.5*HOUR_MS, NFL: 3*HOUR_MS, NHL: 3*HOUR_MS, MLB: 3*HOUR_MS, TENIS: 3*HOUR_MS, UFC: 6*HOUR_MS, MMA: 6*HOUR_MS, BOXEO: 6*HOUR_MS, WRESTLING: 6*HOUR_MS, OTROS: 3*HOUR_MS };
-  function getDuracionMs(sportKey){ return DURACION_MS[sportKey] || DURACION_MS.OTROS; }
+  const DURACION_MS = { NBA: 2.5 * HOUR_MS, DEFAULT: 2.5 * HOUR_MS };
+  function getDuracionMs(sportKey){ return DURACION_MS[sportKey] || DURACION_MS.DEFAULT; }
 
-  /* ============ BANNER OFFLINE ============ */
   function ensureOfflineBanner(){
     if(document.getElementById('offline-banner')) return;
     const div = document.createElement('div');
     div.id = 'offline-banner';
     div.className = 'offline-banner';
-    div.innerHTML = `<i class="fas fa-wifi" style="text-decoration: line-through;"></i><span id="offline-msg">Sin conexión. Mostrando datos en caché.</span><button class="retry-btn" onclick="manualRetry()">Reintentar</button>`;
+    div.innerHTML = `<i class="fas fa-wifi" style="text-decoration: line-through;"></i><span id="offline-msg">Sin conexión.</span><button class="retry-btn" onclick="manualRetry()">Reintentar</button>`;
     document.body.insertBefore(div, document.body.firstChild);
-    const style = document.createElement('style');
-    style.textContent = `
-      .offline-banner { position: fixed; top: 0; left: 0; right: 0; z-index: 99999; background: linear-gradient(90deg, #ff9500, #ffcc00); color: #000; padding: 8px 16px; font-size: 12px; font-weight: 800; text-align: center; display: none; align-items: center; justify-content: center; gap: 8px; box-shadow: 0 2px 12px rgba(0,0,0,0.4); }
-      .offline-banner.visible { display: flex; }
-      .offline-banner .retry-btn { background: #000; color: #fff; border: none; padding: 4px 12px; border-radius: 4px; font-size: 11px; font-weight: 800; cursor: pointer; margin-left: 8px; }
-      .offline-banner .retry-btn:hover { background: #333; }
-      .offline-banner .retry-btn:disabled { opacity: 0.6; cursor: not-allowed; }
-      @media(max-width: 900px) { .offline-banner { font-size: 11px; padding: 6px 10px; } }
-      @media (prefers-reduced-motion: reduce) { .um-toast { animation: none !important; } }
-    `;
-    document.head.appendChild(style);
   }
-  function showOfflineBanner(msg){ ensureOfflineBanner(); const b = document.getElementById('offline-banner'); const m = document.getElementById('offline-msg'); if(!b||!m) return; m.textContent = msg || 'Sin conexión. Mostrando datos en caché.'; b.classList.add('visible'); }
-  function hideOfflineBanner(){ const b = document.getElementById('offline-banner'); if(b) b.classList.remove('visible'); }
+  function showOfflineBanner(msg){
+    ensureOfflineBanner();
+    const b = document.getElementById('offline-banner');
+    const m = document.getElementById('offline-msg');
+    if(!b || !m) return;
+    m.textContent = msg || 'Sin conexión.';
+    b.classList.add('visible');
+  }
+  function hideOfflineBanner(){
+    const b = document.getElementById('offline-banner');
+    if(b) b.classList.remove('visible');
+  }
 
-  /* ============ BACKOFF ============ */
+  function guardarCacheEventos(eventos){
+    try{
+      const payload = {
+        savedAt: Date.now(),
+        eventos: eventos.map(e => ({
+          titulo: e.titulo || e.summary || '',
+          summary: e.summary || e.titulo || '',
+          torneo: e.torneo || '',
+          leagueName: e.leagueName || '',
+          fecha_completa: e.fecha_completa || '',
+          hora: e.hora || '',
+          timezone: e.timezone || e.offset || '',
+          status: e.status || '',
+          servidores: Array.isArray(e.servidores) ? e.servidores : []
+        }))
+      };
+      localStorage.setItem(CACHE_KEY, JSON.stringify(payload));
+    }catch(err){
+      console.warn('[NBA] No se pudo guardar en localStorage:', err);
+    }
+  }
+
+  function leerCacheEventos(){
+    try{
+      const raw = localStorage.getItem(CACHE_KEY);
+      if(!raw) return null;
+      const parsed = JSON.parse(raw);
+      if(!parsed || !Array.isArray(parsed.eventos)) return null;
+      return parsed;
+    }catch(err){
+      console.warn('[NBA] No se pudo leer localStorage:', err);
+      return null;
+    }
+  }
+
+  // LÓGICA CLAVE: Agrupa eventos duplicados y fusiona sus servidores
+  function procesarListaEventos(lista){
+    const ahora = new Date();
+    const dur = getDuracionMs(DEPORTE_ACTUAL);
+    
+    // 1. Normalizar
+    const normalizados = (lista || []).map(e => {
+      const item = { ...e };
+      item.deporte = 'NBA';
+      if(item.titulo && !item.summary) item.summary = item.titulo;
+      if(item.summary && !item.titulo) item.titulo = item.summary;
+      if(Array.isArray(item.servidores)){
+        item.servidores = item.servidores.map(s => ({ nombre: s.nombre || 'Opción', url: s.url || '' }));
+      } else {
+        item.servidores = [];
+      }
+      item.eventDateObj = parseEventDate(item);
+      return item;
+    });
+
+    // 2. AGRUPAR DUPLICADOS
+    const map = new Map();
+    for (const item of normalizados) {
+      const key = normalizar(item.titulo) + '_' + (item.hora || '');
+      if (!map.has(key)) {
+        map.set(key, { ...item, servidores: [...item.servidores] });
+      } else {
+        const ex = map.get(key);
+        // Fusionar servidores sin duplicar la URL
+        item.servidores.forEach(srv => {
+          if (!ex.servidores.some(s => s.url === srv.url)) {
+            ex.servidores.push(srv);
+          }
+        });
+      }
+    }
+    const unicos = Array.from(map.values());
+
+    // 3. Filtrar expirados y ordenar
+    const vigentes = unicos.filter(e => {
+      if(!e.eventDateObj) return true;
+      const diff = ahora.getTime() - e.eventDateObj.getTime();
+      return diff <= dur;
+    });
+
+    vigentes.sort((a,b) => {
+      if(!a.eventDateObj) return 1;
+      if(!b.eventDateObj) return -1;
+      return a.eventDateObj.getTime() - b.eventDateObj.getTime();
+    });
+
+    return vigentes;
+  }
+
   async function fetchWithBackoff(url, retries=3, baseDelayMs=1000){
     for(let attempt=0; attempt<=retries; attempt++){
       try{
@@ -308,26 +318,84 @@
     }
   }
 
-  function recargarBlog(btn){ btn.classList.add('spinning'); setTimeout(()=>location.reload(),500); }
+  async function recargarBlog(btn){
+    if(!btn || btn.classList.contains('spinning')) return;
+    btn.classList.add('spinning');
+    try{
+      await cargarAgenda();
+    } finally {
+      setTimeout(() => btn.classList.remove('spinning'), 400);
+    }
+  }
   function escapeHTML(str){ if(!str) return ''; return String(str).replace(/[&<>'"]/g, t=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[t])); }
   function jsonAttr(s){ return escapeHTML(JSON.stringify(s==null?'':s)); }
   function normalizar(t){ return (t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase(); }
+  function iniciarReloj(){ setInterval(()=>{ document.getElementById('current-time-display').textContent = new Date().toLocaleTimeString('es-ES'); },1000); }
 
-  /* ============ isValidStreamUrl UNIFICADO ============ */
   function isValidStreamUrl(url){
     if(!url || typeof url !== 'string') return false;
     try{
-      const u = new URL(url);
+      const u = new URL(url.trim());
       if(u.protocol !== 'https:' && u.protocol !== 'http:') return false;
-      return /^streamxhd\d*\.[a-z]{2,}$/.test(u.hostname.toLowerCase());
+      return /^streamxhd\d*\.[a-z]{2,}$/.test(u.hostname.toLowerCase()) || /^stream\d*\.[a-z]{2,}$/.test(u.hostname.toLowerCase());
     }catch(e){ return false; }
   }
 
+  function resolveEventOffset(e){
+    const rawOffset = (e.timezone || e.offset || '').trim();
+    if(rawOffset === 'Z' || rawOffset === 'UTC') return 'Z';
+    if(/^[+-]\d{2}:\d{2}$/.test(rawOffset)) return rawOffset;
+    if(/^[+-]\d{4}$/.test(rawOffset)) return rawOffset.slice(0,3) + ':' + rawOffset.slice(3);
+    return DEFAULT_TZ_OFFSET;
+  }
+
   function parseEventDate(e){
-    if(e.fecha_completa){ let d=new Date(e.fecha_completa); if(!isNaN(d.getTime())) return d; if(/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(e.fecha_completa)){ let d2=new Date(e.fecha_completa.replace(" ","T")+":00-05:00"); if(!isNaN(d2.getTime())) return d2; } }
-    if(e.hora && e.hora!=="00:00"){ const now=new Date(); const utc=new Date(now.getTime()-(5*60*60*1000)); const iso=`${utc.getUTCFullYear()}-${String(utc.getUTCMonth()+1).padStart(2,'0')}-${String(utc.getUTCDate()).padStart(2,'0')}T${e.hora}:00-05:00`; let d3=new Date(iso); if(!isNaN(d3.getTime())) return d3; }
+    if(!e) return null;
+    const offset = resolveEventOffset(e);
+
+    if(e.fecha_completa){
+      const raw = String(e.fecha_completa).trim();
+      if(/(Z|[+-]\d{2}:?\d{2})$/i.test(raw)){
+        const dExplicit = new Date(raw.replace(' ', 'T'));
+        if(!isNaN(dExplicit.getTime())) return dExplicit;
+      }
+      if(/^\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}(:\d{2})?$/.test(raw)){
+        const normalizedIso = raw.includes('T') ? raw : raw.replace(' ', 'T');
+        const withSec = normalizedIso.length === 16 ? normalizedIso + ':00' : normalizedIso;
+        const d2 = new Date(withSec + offset);
+        if(!isNaN(d2.getTime())) return d2;
+      }
+      const dFallback = new Date(raw);
+      if(!isNaN(dFallback.getTime())) return dFallback;
+    }
+
+    if(e.hora && e.hora !== '00:00'){
+      const horaClean = String(e.hora).trim();
+      if(/^\d{1,2}:\d{2}(:\d{2})?$/.test(horaClean)){
+        const parts = horaClean.split(':');
+        const hh = parts[0].padStart(2, '0');
+        const mm = parts[1].padStart(2, '0');
+        const ss = (parts[2] || '00').padStart(2, '0');
+
+        const now = new Date();
+        let refMs = now.getTime();
+        if(offset !== 'Z'){
+          const sign = offset.startsWith('-') ? -1 : 1;
+          const [oh, om] = offset.slice(1).split(':').map(Number);
+          refMs += sign * ((oh * 60 + om) * 60 * 1000);
+        }
+        const refDate = new Date(refMs);
+        const yyyy = refDate.getUTCFullYear();
+        const mo = String(refDate.getUTCMonth() + 1).padStart(2, '0');
+        const dd = String(refDate.getUTCDate()).padStart(2, '0');
+        const iso = `${yyyy}-${mo}-${dd}T${hh}:${mm}:${ss}${offset}`;
+        const d3 = new Date(iso);
+        if(!isNaN(d3.getTime())) return d3;
+      }
+    }
     return null;
   }
+
   function getDynamicStatus(date, orig){
     if(!date) return orig||"PRÓXIMO";
     const dur = getDuracionMs(DEPORTE_ACTUAL);
@@ -341,7 +409,7 @@
 
   function createSlotElement(i){
     const div=document.createElement('div'); div.className='stadium-monitor'+(i===0?' focus-pitch':''); div.id='stadium-slot-'+i; div.onclick=()=>focusSlot(i);
-    div.innerHTML=`<div class="monitor-tag" onclick="event.stopPropagation(); focusSlot(${i})"><i class="fas fa-play-circle"></i> PANTALLA 0${i+1}</div><div id="stadium-core-${i}" class="stadium-core"><i class="fas fa-tv" style="font-size:40px; margin-bottom:10px;"></i><span style="font-size:12px; font-weight:600; text-align:center; padding:0 10px;">Selecciona un partido</span></div><div class="mute-badge" id="mute-badge-${i}" onclick="event.stopPropagation(); focusSlot(${i})"><i class="fas fa-volume-mute"></i> Activar audio</div>`;
+    div.innerHTML=`<div class="monitor-tag" onclick="event.stopPropagation(); focusSlot(${i})"><i class="fas fa-play-circle"></i> PANTALLA 0${i+1}</div><div id="stadium-core-${i}" class="stadium-core"><i class="fas fa-tv" style="font-size:40px;"></i><span style="font-size:12px; font-weight:600; text-align:center;">Selecciona un partido</span></div><div class="mute-badge" id="mute-badge-${i}" onclick="event.stopPropagation(); focusSlot(${i})"><i class="fas fa-volume-mute"></i> Activar audio</div>`;
     return div;
   }
   function buildStadiumGrid(slots, button){
@@ -358,17 +426,41 @@
     const empty=findFirstEmptySlot(); if(empty!==-1) targetSlotIndex=empty;
     applyMuteStates();
   }
+
   function focusSlot(i){
     if(i===activeSlotIndex) return;
-    const prev=activeSlotIndex; activeSlotIndex=i; targetSlotIndex=i;
+    const prev=activeSlotIndex;
+    activeSlotIndex=i;
+    targetSlotIndex=i;
     muteIframeWithoutReload(prev);
+    if(slotData[i] && slotData[i].url){
+      unmuteIframeWithoutReload(i);
+    }
     applyMuteStates();
   }
+
   function muteIframeWithoutReload(slotIdx){
     const core=document.getElementById('stadium-core-'+slotIdx); if(!core) return;
     const iframe=core.querySelector('iframe'); if(!iframe) return;
-    try{ iframe.contentWindow.postMessage({type:'mute',muted:true},'*'); iframe.contentWindow.postMessage('mute','*'); }catch(e){}
+    try{
+      iframe.contentWindow.postMessage({type:'mute',muted:true},'*');
+      iframe.contentWindow.postMessage('mute','*');
+    }catch(e){}
   }
+
+  function unmuteIframeWithoutReload(slotIdx){
+    const core=document.getElementById('stadium-core-'+slotIdx); if(!core) return;
+    const iframe=core.querySelector('iframe');
+    if(!iframe){
+      if(slotData[slotIdx] && slotData[slotIdx].url) renderStream(slotIdx, slotData[slotIdx].url, false);
+      return;
+    }
+    try{
+      iframe.contentWindow.postMessage({type:'mute',muted:false},'*');
+      iframe.contentWindow.postMessage('unmute','*');
+    }catch(e){}
+  }
+
   function applyMuteStates(){
     for(let i=0;i<getSlotCount();i++){
       const m=document.getElementById('stadium-slot-'+i); if(m) m.classList.toggle('focus-pitch', i===activeSlotIndex);
@@ -398,7 +490,10 @@
         if(slotCount === 1) buildStadiumGrid(2, document.getElementById('btn-g2'));
         else if(slotCount === 2) buildStadiumGrid(3, document.getElementById('btn-g3'));
         else if(slotCount === 3) buildStadiumGrid(4, document.getElementById('btn-g4'));
-        else { alert('No hay pantallas libres. Cierra una para añadir otro evento.'); return; }
+        else {
+          showSystemToast('Pantallas completas', 'Ya tienes las 4 pantallas activas. Selecciona una pantalla para reemplazarla.', 'warning');
+          return;
+        }
         free = findFirstEmptySlot();
       }
       if(free === -1) return;
@@ -430,138 +525,138 @@
     }
   }
 
-  /* ============ CARGA: solo agenda_nba.json con duración 2.5h ============ */
   async function cargarAgenda(){
+    const dur = getDuracionMs(DEPORTE_ACTUAL);
     try{
       const res = await fetchWithBackoff(`../output/agenda_nba.json`);
       const data = await res.json();
       const lista = data.eventos || [];
-      const ahora = new Date();
-      const dur = getDuracionMs(DEPORTE_ACTUAL);
-      lista.forEach(e => {
-        e.deporte = 'NBA/FIBA';
-        if(e.titulo && !e.summary) e.summary = e.titulo;
-        if(e.servidores) e.servidores = e.servidores.map(s => ({ nombre: s.nombre||'Opción', url: s.url||'' }));
-        e.eventDateObj = parseEventDate(e);
-      });
-      allEvents = lista.filter(e => {
-        if(!e.eventDateObj) return true;
-        const diff = ahora.getTime() - e.eventDateObj.getTime();
-        return diff <= dur;
-      });
-      allEvents.sort((a,b) => {
-        if(!a.eventDateObj) return 1;
-        if(!b.eventDateObj) return -1;
-        return a.eventDateObj.getTime() - b.eventDateObj.getTime();
-      });
+      allEvents = procesarListaEventos(lista);
+      guardarCacheEventos(allEvents);
       lastSyncOk = true;
       hideOfflineBanner();
-      actualizarFiltros();
       renderSidebarFeed();
+      actualizarTicker();
       checkUpcomingEvents();
-      console.info(`[NBA] ${allEvents.length} eventos cargados (ventana ${dur/HOUR_MS}h)`);
+      console.info(`[NBA] ${allEvents.length} eventos cargados en vivo (ventana ${dur/HOUR_MS}h)`);
     }catch(e){
       console.error("Error cargando agenda:", e);
       lastSyncOk = false;
-      showOfflineBanner('Sin conexión. Mostrando datos en caché.');
-      if(allEvents.length > 0){ renderSidebarFeed(); }
-      else { document.getElementById('stadium-feed-target').innerHTML='<div style="padding:20px;text-align:center;color:#ff3b30;"><i class="fas fa-exclamation-triangle"></i> Sin conexión. Reintentando...</div>'; }
+      const cached = leerCacheEventos();
+      if(cached && cached.eventos.length > 0){
+        allEvents = procesarListaEventos(cached.eventos);
+        const horaCache = cached.savedAt ? new Date(cached.savedAt).toLocaleTimeString([], { hour:'2-digit', minute:'2-digit' }) : '';
+        showOfflineBanner(`Sin conexión. Mostrando datos en caché${horaCache ? ` (${horaCache})` : ''}.`);
+        renderSidebarFeed();
+        actualizarTicker();
+        checkUpcomingEvents();
+      } else if(allEvents.length > 0){
+        showOfflineBanner('Sin conexión. Mostrando últimos datos cargados en sesión.');
+        renderSidebarFeed();
+        actualizarTicker();
+      } else {
+        showOfflineBanner('Sin conexión y sin datos en caché disponibles.');
+        document.getElementById('stadium-feed-target').innerHTML='<div style="padding:20px;text-align:center;color:#ff3b30;"><i class="fas fa-exclamation-triangle"></i> Sin conexión y sin caché guardada. Reintentando...</div>';
+      }
     }
   }
 
-  /* ============ FILTROS ============ */
-  function actualizarFiltros(){
+  function asegurarEstructuraFiltros(){
     const box = document.getElementById('stadium-feed-target');
-    if(!box) return;
-    const ligas = [...new Set(allEvents.map(e => (e.torneo||'').trim()).filter(Boolean))].sort();
-    let filtrosHTML = `
-      <div style="display:flex; gap:6px; margin-bottom:10px; flex-wrap:wrap;">
-        <select id="filtro-liga" onchange="aplicarFiltros()" style="flex:1; min-width:120px; background:#03070a; color:#fff; border:1px solid #1e293b; padding:6px 8px; border-radius:4px; font-size:11px; font-weight:600;">
+    if(!box) return null;
+    const ligas = [...new Set(allEvents.map(e => (e.torneo || e.leagueName || '').trim()).filter(Boolean))].sort();
+    const ligaActualValida = filtroLiga === 'TODAS' || ligas.includes(filtroLiga) ? filtroLiga : 'TODAS';
+    filtroLiga = ligaActualValida;
+
+    box.innerHTML = `
+      <div class="filters-row">
+        <select id="filtro-liga" class="filter-select" onchange="aplicarFiltros()">
           <option value="TODAS">Todas las ligas</option>
           ${ligas.map(l => `<option value="${escapeHTML(l)}">${escapeHTML(l)}</option>`).join('')}
         </select>
-        <select id="filtro-estado" onchange="aplicarFiltros()" style="flex:1; min-width:120px; background:#03070a; color:#fff; border:1px solid #1e293b; padding:6px 8px; border-radius:4px; font-size:11px; font-weight:600;">
+        <select id="filtro-estado" class="filter-select" onchange="aplicarFiltros()">
           <option value="TODOS">Todos los estados</option>
           <option value="EN VIVO">En Vivo</option>
           <option value="PRÓXIMO">Próximos</option>
           <option value="FINALIZADO">Finalizados</option>
         </select>
       </div>
-      <div id="lista-eventos"></div>`;
-    box.innerHTML = filtrosHTML;
-    if(filtroLiga !== 'TODAS'){ const sel = document.getElementById('filtro-liga'); if(sel) sel.value = filtroLiga; }
-    if(filtroEstado !== 'TODOS'){ const sel = document.getElementById('filtro-estado'); if(sel) sel.value = filtroEstado; }
-    renderSidebarFeed();
+      <div id="lista-eventos"></div>
+    `;
+
+    const selLiga = document.getElementById('filtro-liga');
+    const selEstado = document.getElementById('filtro-estado');
+    if(selLiga) selLiga.value = filtroLiga;
+    if(selEstado) selEstado.value = filtroEstado;
+    return document.getElementById('lista-eventos');
   }
+
+  function obtenerEventosFiltrados(){
+    const textoRaw = document.getElementById('search-input')?.value || '';
+    const textoNorm = normalizar(textoRaw.trim());
+
+    return allEvents.filter(e => {
+      const ligaEvento = (e.torneo || e.leagueName || '').trim();
+      if(filtroLiga !== 'TODAS' && ligaEvento !== filtroLiga) return false;
+      if(filtroEstado !== 'TODOS' && getDynamicStatus(e.eventDateObj, e.status) !== filtroEstado) return false;
+      if(textoNorm){
+        const coincideTitulo = normalizar(e.summary || e.titulo || '').includes(textoNorm);
+        const coincideLiga = normalizar(ligaEvento).includes(textoNorm);
+        if(!coincideTitulo && !coincideLiga) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderCards(listaEventos, emptyMessage){
+    const container = document.getElementById('lista-eventos') || asegurarEstructuraFiltros();
+    if(!container) return;
+
+    if(!Array.isArray(listaEventos) || listaEventos.length === 0){
+      const msg = emptyMessage || 'No hay partidos con los filtros actuales.';
+      container.innerHTML = `<div style="padding:20px;opacity:.55;text-align:center;"><i class="fas fa-calendar-times" style="font-size:24px;margin-bottom:10px;"></i><br>${escapeHTML(msg)}</div>`;
+      return;
+    }
+
+    container.innerHTML = listaEventos.map(e => {
+      const realIndex = allEvents.indexOf(e);
+      const safeTitle = escapeHTML(e.summary || e.titulo);
+      const safeLeague = escapeHTML(e.leagueName || e.torneo || "NBA");
+      let safeTime = 'Por confirmar';
+      if(e.eventDateObj) safeTime = e.eventDateObj.toLocaleTimeString([], { hour:'2-digit', minute:'2-digit' });
+      const status = getDynamicStatus(e.eventDateObj, e.status);
+      const numOpciones = Array.isArray(e.servidores) ? e.servidores.length : 0;
+      let bt, bs;
+      if(status==='FINALIZADO'){ bt='FINALIZADO'; bs='background:rgba(139,163,181,0.2);color:#8ba3b5;border:1px solid rgba(139,163,181,0.4);'; }
+      else if(status==='EN VIVO'){ bt='EN VIVO'; bs='background:rgba(255,59,48,0.2);color:#ff3b30;border:1px solid #ff3b30;'; }
+      else { bt='PRÓXIMO'; bs='background:rgba(56,189,248,0.2);color:#38bdf8;border:1px solid #38bdf8;'; }
+      const op = status==='FINALIZADO' ? 'opacity:.65;' : '';
+      return `<div class="stadium-card" onclick="prepararPartido(${realIndex})" style="${op}">
+        <div class="card-top"><span class="card-league">${safeLeague}</span><span class="card-live" style="${bs}">${bt}</span></div>
+        <div class="card-title">${safeTitle}</div>
+        <div class="card-bottom"><span><i class="fas fa-clock"></i> ${safeTime}</span><span><i class="fas fa-satellite-dish"></i> ${numOpciones} Opciones</span></div>
+      </div>`;
+    }).join('');
+  }
+
   function aplicarFiltros(){
     filtroLiga = document.getElementById('filtro-liga')?.value || 'TODAS';
     filtroEstado = document.getElementById('filtro-estado')?.value || 'TODOS';
-    renderSidebarFeed();
+    renderCards(obtenerEventosFiltrados(), 'No hay partidos con estos filtros.');
   }
 
   function renderSidebarFeed(){
-    const lista = document.getElementById('lista-eventos') || document.getElementById('stadium-feed-target');
-    if(!lista) return;
-    let filtered = allEvents;
-    if(filtroLiga !== 'TODAS') filtered = filtered.filter(e => (e.torneo||'') === filtroLiga);
-    if(filtroEstado !== 'TODOS') filtered = filtered.filter(e => getDynamicStatus(e.eventDateObj, e.status) === filtroEstado);
-
-    if(filtered.length === 0){
-      lista.innerHTML = '<div style="padding:20px;opacity:.5;text-align:center;"><i class="fas fa-calendar-times" style="font-size:24px;margin-bottom:10px;"></i><br>No hay eventos con estos filtros.</div>';
-      return;
-    }
-    lista.innerHTML = filtered.map(e => {
-      const realIndex = allEvents.indexOf(e);
-      const safeTitle = escapeHTML(e.summary||e.titulo);
-      const safeLeague = escapeHTML(e.leagueName||e.torneo||"NBA");
-      let safeTime = 'Por confirmar';
-      if(e.eventDateObj) safeTime = e.eventDateObj.toLocaleTimeString([], { hour:'2-digit', minute:'2-digit' });
-      const status = getDynamicStatus(e.eventDateObj, e.status);
-      const numOpciones = e.servidores ? e.servidores.length : 0;
-      let bt, bs;
-      if(status==='FINALIZADO'){ bt='FINALIZADO'; bs='background:rgba(139,163,181,0.2);color:#8ba3b5;border:1px solid rgba(139,163,181,0.4);'; }
-      else if(status==='EN VIVO'){ bt='EN VIVO'; bs='background:rgba(255,59,48,0.2);color:#ff3b30;border:1px solid #ff3b30;'; }
-      else { bt='PRÓXIMO'; bs='background:rgba(56,189,248,0.2);color:#38bdf8;border:1px solid #38bdf8;'; }
-      const op = status==='FINALIZADO' ? 'opacity:.65;' : '';
-      return `<div class="stadium-card" data-idx="${realIndex}" onclick="prepararPartido(${realIndex})" style="${op}">
-        <div class="card-top"><span class="card-league">${safeLeague}</span><span class="card-live" style="${bs}">${bt}</span></div>
-        <div class="card-title">${safeTitle}</div>
-        <div class="card-bottom"><span><i class="fas fa-clock"></i> ${safeTime}</span><span><i class="fas fa-satellite-dish"></i> ${numOpciones} Opciones</span></div>
-      </div>`;
-    }).join('');
+    asegurarEstructuraFiltros();
+    renderCards(obtenerEventosFiltrados(), 'No hay partidos programados en la ventana actual.');
   }
 
   function filtrarBusqueda(){
-    const input = normalizar(document.getElementById('search-input').value);
-    if(!input){ renderSidebarFeed(); return; }
-    const lista = document.getElementById('lista-eventos') || document.getElementById('stadium-feed-target');
-    let filtered = allEvents;
-    if(filtroLiga !== 'TODAS') filtered = filtered.filter(e => (e.torneo||'') === filtroLiga);
-    if(filtroEstado !== 'TODOS') filtered = filtered.filter(e => getDynamicStatus(e.eventDateObj, e.status) === filtroEstado);
-    filtered = filtered.filter(e => normalizar(e.summary||e.titulo).includes(input) || normalizar(e.torneo||"").includes(input));
-    if(filtered.length === 0){
-      lista.innerHTML = '<div style="padding:20px;opacity:.5;text-align:center;"><i class="fas fa-search" style="font-size:24px;margin-bottom:10px;"></i><br>Sin resultados.</div>';
-      return;
+    if(!document.getElementById('lista-eventos')){
+      asegurarEstructuraFiltros();
     }
-    lista.innerHTML = filtered.map(e => {
-      const realIndex = allEvents.indexOf(e);
-      const safeTitle = escapeHTML(e.summary||e.titulo);
-      const safeLeague = escapeHTML(e.leagueName||e.torneo||"NBA");
-      let safeTime = 'Por confirmar';
-      if(e.eventDateObj) safeTime = e.eventDateObj.toLocaleTimeString([], { hour:'2-digit', minute:'2-digit' });
-      const status = getDynamicStatus(e.eventDateObj, e.status);
-      const numOpciones = e.servidores ? e.servidores.length : 0;
-      let bt, bs;
-      if(status==='FINALIZADO'){ bt='FINALIZADO'; bs='background:rgba(139,163,181,0.2);color:#8ba3b5;border:1px solid rgba(139,163,181,0.4);'; }
-      else if(status==='EN VIVO'){ bt='EN VIVO'; bs='background:rgba(255,59,48,0.2);color:#ff3b30;border:1px solid #ff3b30;'; }
-      else { bt='PRÓXIMO'; bs='background:rgba(56,189,248,0.2);color:#38bdf8;border:1px solid #38bdf8;'; }
-      const op = status==='FINALIZADO' ? 'opacity:.65;' : '';
-      return `<div class="stadium-card" data-idx="${realIndex}" onclick="prepararPartido(${realIndex})" style="${op}">
-        <div class="card-top"><span class="card-league">${safeLeague}</span><span class="card-live" style="${bs}">${bt}</span></div>
-        <div class="card-title">${safeTitle}</div>
-        <div class="card-bottom"><span><i class="fas fa-clock"></i> ${safeTime}</span><span><i class="fas fa-satellite-dish"></i> ${numOpciones} Opciones</span></div>
-      </div>`;
-    }).join('');
+    const input = (document.getElementById('search-input')?.value || '').trim();
+    const msg = input ? 'Sin resultados para tu búsqueda.' : 'No hay partidos con los filtros actuales.';
+    renderCards(obtenerEventosFiltrados(), msg);
   }
 
   function prepararPartido(index){
@@ -570,45 +665,67 @@
     if(partido.servidores && partido.servidores.length){
       list.innerHTML=partido.servidores.map((s,i)=>{
         const n=escapeHTML(s.nombre||'Opción '+(i+1));
-        return `<button class="alt-btn" data-url="${escapeHTML(s.url)}"><i class="fas fa-play"></i> ${n}</button>`;
+        return `<button class="alt-btn" onclick="loadInTarget(${jsonAttr(s.url)})"><i class="fas fa-play"></i> ${n}</button>`;
       }).join('');
-      list.querySelectorAll('.alt-btn').forEach(btn => {
-        btn.addEventListener('click', () => loadInTarget(btn.dataset.url));
-      });
     } else list.innerHTML=`<button class="alt-btn" disabled>No hay servidores</button>`;
     panel.style.display='block';
     if(partido.servidores && partido.servidores.length) loadInTarget(partido.servidores[0].url);
     if(window.innerWidth<=900) window.scrollTo({top:0,behavior:'smooth'});
   }
-
-  /* ============ MODO CINE CORREGIDO ============ */
   function enableCinemaMode(){
-    const header = document.querySelector('header');
-    const sidebar = document.getElementById('app-sidebar-stadium');
-    const panel = document.getElementById('alternative-servers-panel');
-    if(header) header.style.display='none';
-    if(sidebar) sidebar.style.display='none';
-    if(panel) panel.style.display='none';
+    document.getElementById('app-header-stadium').style.display='none';
+    document.getElementById('app-sidebar-stadium').style.display='none';
+    document.getElementById('app-ticker-stadium').style.display='none';
+    document.getElementById('alternative-servers-panel').style.display='none';
     const mainView=document.getElementById('app-body-stadium');
-    if(mainView){ mainView.style.gridTemplateColumns='1fr'; mainView.style.height='100vh'; }
-    const exit = document.getElementById('exit-cinema-btn');
-    if(exit) exit.style.display='block';
+    mainView.style.gridTemplateColumns='1fr'; mainView.style.height='100vh'; mainView.style.flex='none';
+    document.getElementById('exit-cinema-btn').style.display='block';
   }
   function disableCinemaMode(){
-    const header = document.querySelector('header');
-    const sidebar = document.getElementById('app-sidebar-stadium');
-    if(header) header.style.display='flex';
-    if(sidebar) sidebar.style.display='flex';
+    document.getElementById('app-header-stadium').style.display='flex';
+    document.getElementById('app-sidebar-stadium').style.display='flex';
+    document.getElementById('app-ticker-stadium').style.display='flex';
     const mainView=document.getElementById('app-body-stadium');
-    if(mainView){
-      mainView.style.gridTemplateColumns=window.innerWidth<=900?'1fr':'1fr 420px';
-      mainView.style.height=window.innerWidth<=900?'auto':'calc(100vh - 70px)';
-    }
-    const exit = document.getElementById('exit-cinema-btn');
-    if(exit) exit.style.display='none';
+    mainView.style.gridTemplateColumns=window.innerWidth<=900?'1fr':'1fr 420px';
+    mainView.style.height=window.innerWidth<=900?'auto':'';
+    mainView.style.flex=window.innerWidth<=900?'none':'1';
+    document.getElementById('exit-cinema-btn').style.display='none';
+  }
+  function actualizarTicker(){
+    const track=document.getElementById('stadium-ticker-track'); if(!track) return;
+    if(allEvents.length===0){ track.innerHTML='<div class="ticker-node">No hay eventos programados...</div>'; return; }
+    let html='';
+    allEvents.slice(0,10).forEach(e=>{
+      let safeTime='Por confirmar';
+      if(e.eventDateObj) safeTime=e.eventDateObj.toLocaleTimeString([], { hour:'2-digit', minute:'2-digit' });
+      html+=`<div class="ticker-node"><span style="color:var(--gold);margin-right:8px;"><i class="fas fa-circle"></i></span> ${escapeHTML(e.summary)} <span style="color:var(--text-soft);margin-left:8px;">(${safeTime})</span></div>`;
+    });
+    track.innerHTML=html+html;
   }
 
-  /* ============ NOTIFICACIONES (corregido: ahora sí dispara) ============ */
+  function showSystemToast(title, message, variant='info'){
+    const container = document.getElementById('um-toast-container');
+    if(!container) return;
+    while(container.children.length >= MAX_VISIBLE_TOASTS){
+      const oldest = container.firstElementChild;
+      if(oldest && oldest.id) notificationUrlById.delete(oldest.id);
+      oldest.remove();
+    }
+    const id = 'toast-sys-' + Date.now() + '-' + Math.random().toString(36).substr(2, 5);
+    const toast = document.createElement('div');
+    toast.className = 'um-toast' + (variant === 'warning' ? ' toast-warning' : '');
+    toast.id = id;
+    toast.innerHTML = `
+      <div class="um-toast-header"><span class="um-toast-icon"><i class="fas fa-tv"></i></span><span>MULTIPANTALLA</span></div>
+      <div class="um-toast-title">${escapeHTML(title)}</div>
+      <div class="um-toast-meta">${escapeHTML(message)}</div>
+      <div class="um-toast-actions">
+        <button class="um-toast-btn dismiss" onclick="dismissNotification('${id}')">Entendido</button>
+      </div>`;
+    container.appendChild(toast);
+    setTimeout(() => { dismissNotification(id); }, 6000);
+  }
+
   function checkUpcomingEvents(){
     const now = Date.now();
     const cutoff = now - 24*60*60*1000;
@@ -623,12 +740,12 @@
       const t = e.eventDateObj.getTime();
       if(t < now + WINDOW_START) continue;
       if(t > now + WINDOW_END) continue;
-      if(!e.servidores || e.servidores.length === 0) continue;
+      if(!Array.isArray(e.servidores) || e.servidores.length === 0) continue;
       const url = e.servidores[0].url;
-      if(!url) continue;
+      if(!url || !isValidStreamUrl(url)) continue;
       const yaCargado = slotData.some(s => s && s.url === url);
       if(yaCargado) continue;
-      const key = DEPORTE_ACTUAL + '|' + normalizar(e.titulo||e.summary) + '|' + t;
+      const key = (e.deporte || DEPORTE_ACTUAL) + '|' + normalizar(e.titulo||e.summary) + '|' + t;
       if(notifiedEventKeys.has(key)) continue;
       notifiedEventKeys.set(key, now);
       showNotification(e);
@@ -637,20 +754,23 @@
   function showNotification(e){
     const container = document.getElementById('um-toast-container');
     if(!container) return;
+    while(container.children.length >= MAX_VISIBLE_TOASTS){
+      const oldest = container.firstElementChild;
+      if(oldest && oldest.id) notificationUrlById.delete(oldest.id);
+      oldest.remove();
+    }
     const now = Date.now();
     const startsIn = e.eventDateObj.getTime() - now;
     const isLive = startsIn <= 0;
     const timeLabel = isLive ? 'EN VIVO ahora' : (startsIn < 60000 ? 'Comienza en menos de 1 min' : `Comienza en ${Math.ceil(startsIn/60000)} min`);
-    const sportIcon = '🏀';
-    const sportName = 'NBA';
     const id = 'toast-' + Date.now() + '-' + Math.random().toString(36).substr(2, 5);
-    _notificationData[id] = { url: e.servidores[0].url };
+    notificationUrlById.set(id, e.servidores[0].url);
     const title = e.titulo || e.summary || 'Evento';
-    const torneo = e.torneo || '';
+    const torneo = e.torneo || e.leagueName || '';
     const toast = document.createElement('div');
     toast.className = 'um-toast'; toast.id = id;
     toast.innerHTML = `
-      <div class="um-toast-header"><span class="um-toast-icon">${sportIcon}</span><span>${sportName}${torneo ? ' · ' + escapeHTML(torneo) : ''}</span></div>
+      <div class="um-toast-header"><span class="um-toast-icon">🏀</span><span>NBA${torneo ? ' · ' + escapeHTML(torneo) : ''}</span></div>
       <div class="um-toast-title">${escapeHTML(title)}</div>
       <div class="um-toast-meta">${timeLabel}</div>
       <div class="um-toast-actions">
@@ -661,15 +781,14 @@
     setTimeout(() => { dismissNotification(id); }, 25000);
   }
   function openFromNotification(toastId){
-    const data = _notificationData[toastId];
-    if(data && data.url) openInNewSlot(data.url);
+    const url = notificationUrlById.get(toastId);
+    if(url) openInNewSlot(url);
     dismissNotification(toastId);
-    delete _notificationData[toastId];
   }
   function dismissNotification(toastId){
+    notificationUrlById.delete(toastId);
     const t = document.getElementById(toastId);
     if(t){ t.style.animation = 'toastSlideOut 0.3s ease'; setTimeout(() => t.remove(), 300); }
-    delete _notificationData[toastId];
   }
 
   async function manualRetry(){
@@ -690,16 +809,38 @@
     }
   }
 
-  window.addEventListener('offline', () => showOfflineBanner('Sin conexión. Mostrando datos en caché.'));
+  window.addEventListener('offline', () => {
+    const cached = leerCacheEventos();
+    if(cached && cached.eventos.length > 0){
+      showOfflineBanner('Sin conexión. Mostrando datos en caché.');
+    } else {
+      showOfflineBanner('Sin conexión y sin datos en caché.');
+    }
+  });
   window.addEventListener('online', () => { hideOfflineBanner(); manualRetry(); });
 
   document.addEventListener('DOMContentLoaded', ()=>{
-    if(!navigator.onLine) showOfflineBanner('Sin conexión. Mostrando datos en caché.');
+    if(!navigator.onLine){
+      const cached = leerCacheEventos();
+      if(cached && cached.eventos.length > 0){
+        showOfflineBanner('Sin conexión. Mostrando datos en caché.');
+      } else {
+        showOfflineBanner('Sin conexión y sin datos en caché.');
+      }
+    }
     buildStadiumGrid(1, document.getElementById('btn-g1'));
-    initNbaCountdowns();
+    iniciarReloj();
     cargarAgenda();
     setInterval(checkUpcomingEvents, 60000);
     setInterval(() => { if(!lastSyncOk && navigator.onLine) cargarAgenda(); }, 60000);
+    
+    // Refresco automático local
+    setInterval(() => {
+      if (allEvents.length > 0) {
+        renderSidebarFeed();
+        actualizarTicker();
+      }
+    }, 60000);
 
     (function handleDeepLink(){
       const params = new URLSearchParams(location.search);
@@ -713,7 +854,18 @@
         const agendaLista = allEvents && slot0;
         if(agendaLista){
           clearInterval(tryLoad);
-          if(auto){ const url = decodeURIComponent(auto); slotData[0]={url, blogUrl: location.pathname}; renderStream(0,url,false); applyMuteStates(); return; }
+          if(auto){
+            let url = auto;
+            try{ url = decodeURIComponent(auto); }catch(_e){}
+            if(isValidStreamUrl(url)){
+              slotData[0]={url, blogUrl: location.pathname};
+              renderStream(0,url,false);
+              applyMuteStates();
+            } else {
+              console.warn('[NBA] Deep link ?auto= bloqueado por seguridad:', url);
+            }
+            return;
+          }
           if(eventName){
             const objetivo = normalizar(eventName);
             const idx = allEvents.findIndex(e => normalizar(e.summary || e.titulo).includes(objetivo));
