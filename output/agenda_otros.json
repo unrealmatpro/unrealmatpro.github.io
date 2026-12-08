@@ -1,279 +1,174 @@
 {
-  "fecha_actualizacion": "2026-12-07T13:05:26Z",
-  "total": 13,
+  "fecha_actualizacion": "2026-12-08T02:17:08Z",
+  "total": 8,
   "eventos": [
     {
-      "id": "evt_7",
-      "titulo": "Colorado Avalanche vs New York Islanders",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-07T13:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 3",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_11",
+      "id": "evt_1",
       "titulo": "Columbus Blue Jackets vs Tampa Bay Lightning",
       "hora": "00:00",
       "fecha_completa": "2026-12-07T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 5",
-          "url": "https://streamxhd1.com/live1.php?stream=disney5"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_12",
-      "titulo": "New Jersey Devils vs New York Rangers",
-      "hora": "00:00",
-      "fecha_completa": "2026-12-07T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 6",
-          "url": "https://streamxhd1.com/live1.php?stream=disney6"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_16",
-      "titulo": "Dallas Cowboys vs Seattle Seahawks",
-      "hora": "01:15",
-      "fecha_completa": "2026-12-07T20:15:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_17",
-      "titulo": "Washington Capitals vs Vancouver Canucks",
-      "hora": "02:00",
-      "fecha_completa": "2026-12-07T21:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 7",
-          "url": "https://streamxhd1.com/live1.php?stream=disney7"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_18",
-      "titulo": "Houston Texans vs Pittsburgh Steelers",
-      "hora": "01:20",
-      "fecha_completa": "2026-12-06T20:20:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_7",
-      "titulo": "Colorado Avalanche vs New York Islanders",
-      "hora": "12:00",
-      "fecha_completa": "2026-12-07T13:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 3",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_11",
-      "titulo": "Columbus Blue Jackets vs Tampa Bay Lightning",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-07T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 5",
-          "url": "https://streamxhd1.com/live1.php?stream=disney5"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_12",
-      "titulo": "New Jersey Devils vs New York Rangers",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-07T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 6",
-          "url": "https://streamxhd1.com/live1.php?stream=disney6"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_16",
-      "titulo": "Dallas Cowboys vs Seattle Seahawks",
-      "hora": "19:15",
-      "fecha_completa": "2026-12-07T20:15:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_17",
-      "titulo": "Washington Capitals vs Vancouver Canucks",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-07T21:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 7",
-          "url": "https://streamxhd1.com/live1.php?stream=disney7"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_18",
-      "titulo": "Houston Texans vs Pittsburgh Steelers",
-      "hora": "19:20",
-      "fecha_completa": "2026-12-06T20:20:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "wsl_live_9AgV5LtsTFs_0",
-      "titulo": "RE-AIR Bioglan Bells Beach Longboard Classic presented by Bonsoy 2026 - FINALS DAY",
-      "hora": "13:05",
-      "fecha_completa": "2026-12-07T13:05:26Z",
       "status": "EN VIVO",
       "servidores": [
         {
-          "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=9AgV5LtsTFs",
-          "tipo": "youtube"
+          "nombre": "DISNEY+ 5",
+          "url": "https://streamxhd1.com/live1.php?stream=disney5"
         }
       ],
-      "torneo": "WSL · World Surf League",
-      "source": "youtube_wsl",
+      "torneo": "NHL",
+      "source": "json",
       "confirmado_en": [
-        "youtube_wsl"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "OTROS",
-      "subdeporte": "SURF"
+      "subdeporte": "NHL"
+    },
+    {
+      "id": "evt_2",
+      "titulo": "New Jersey Devils vs New York Rangers",
+      "hora": "00:00",
+      "fecha_completa": "2026-12-07T19:00:00-05:00",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 6",
+          "url": "https://streamxhd1.com/live1.php?stream=disney6"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NHL"
+    },
+    {
+      "id": "evt_6",
+      "titulo": "Dallas Cowboys vs Seattle Seahawks",
+      "hora": "01:15",
+      "fecha_completa": "2026-12-07T20:15:00-05:00",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_7",
+      "titulo": "Washington Capitals vs Vancouver Canucks",
+      "hora": "02:00",
+      "fecha_completa": "2026-12-07T21:00:00-05:00",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 7",
+          "url": "https://streamxhd1.com/live1.php?stream=disney7"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NHL"
+    },
+    {
+      "id": "evt_1",
+      "titulo": "Columbus Blue Jackets vs Tampa Bay Lightning",
+      "hora": "16:00",
+      "fecha_completa": "2026-12-07T19:00:00-05:00",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 5",
+          "url": "https://streamxhd1.com/live1.php?stream=disney5"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NHL"
+    },
+    {
+      "id": "evt_2",
+      "titulo": "New Jersey Devils vs New York Rangers",
+      "hora": "16:00",
+      "fecha_completa": "2026-12-07T19:00:00-05:00",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 6",
+          "url": "https://streamxhd1.com/live1.php?stream=disney6"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NHL"
+    },
+    {
+      "id": "evt_6",
+      "titulo": "Dallas Cowboys vs Seattle Seahawks",
+      "hora": "17:15",
+      "fecha_completa": "2026-12-07T20:15:00-05:00",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_7",
+      "titulo": "Washington Capitals vs Vancouver Canucks",
+      "hora": "18:00",
+      "fecha_completa": "2026-12-07T21:00:00-05:00",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 7",
+          "url": "https://streamxhd1.com/live1.php?stream=disney7"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NHL"
     }
   ]
 }

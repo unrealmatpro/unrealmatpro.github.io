@@ -1,13 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-07T13:05:26Z",
-  "total": 10,
+  "fecha_actualizacion": "2026-12-08T02:17:08Z",
+  "total": 12,
   "eventos": [
     {
-      "id": "evt_10",
+      "id": "evt_0",
       "titulo": "Miami Heat vs Indiana Pacers",
       "hora": "00:00",
       "fecha_completa": "2026-12-07T19:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 1",
@@ -24,11 +24,11 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_13",
+      "id": "evt_3",
       "titulo": "Charlotte Hornets vs Toronto Raptors",
       "hora": "00:30",
       "fecha_completa": "2026-12-07T19:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 2",
@@ -45,11 +45,11 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_14",
+      "id": "evt_4",
       "titulo": "Brooklyn Nets vs Chicago Bulls",
       "hora": "01:00",
       "fecha_completa": "2026-12-07T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 3",
@@ -66,11 +66,11 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_15",
+      "id": "evt_5",
       "titulo": "Golden State Warriors vs New Orleans Pelicans",
       "hora": "01:00",
       "fecha_completa": "2026-12-07T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 4",
@@ -88,17 +88,21 @@
     },
     {
       "id": "evt_19",
-      "titulo": "Sacramento Kings vs Denver Nuggets",
-      "hora": "02:00",
-      "fecha_completa": "2026-12-06T21:00:00-05:00",
-      "status": "FINALIZADO",
+      "titulo": "Boston Celtics vs Atlanta Hawks",
+      "hora": "00:00",
+      "fecha_completa": "2026-12-08T19:00:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "NBA LEAGUE PASS 7",
-          "url": "https://streamxhd1.com/live1.php?stream=nba7"
+          "nombre": "PRIME VIDEO 1",
+          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
+        },
+        {
+          "nombre": "NBA LEAGUE PASS 1",
+          "url": "https://streamxhd1.com/live1.php?stream=nba1"
         }
       ],
-      "torneo": "NBA",
+      "torneo": "NBA Cup",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.com/",
@@ -108,11 +112,36 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_10",
-      "titulo": "Miami Heat vs Indiana Pacers",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-07T19:00:00-05:00",
+      "id": "evt_22",
+      "titulo": "San Antonio Spurs vs Memphis Grizzlies",
+      "hora": "02:30",
+      "fecha_completa": "2026-12-08T21:30:00-05:00",
       "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "PRIME VIDEO 2",
+          "url": "https://streamxhd1.com/live1.php?stream=amazon2"
+        },
+        {
+          "nombre": "NBA LEAGUE PASS 2",
+          "url": "https://streamxhd1.com/live1.php?stream=nba2"
+        }
+      ],
+      "torneo": "NBA Cup",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_0",
+      "titulo": "Miami Heat vs Indiana Pacers",
+      "hora": "16:00",
+      "fecha_completa": "2026-12-07T19:00:00-05:00",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 1",
@@ -129,11 +158,11 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_13",
+      "id": "evt_3",
       "titulo": "Charlotte Hornets vs Toronto Raptors",
-      "hora": "18:30",
+      "hora": "16:30",
       "fecha_completa": "2026-12-07T19:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 2",
@@ -150,11 +179,11 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_14",
+      "id": "evt_4",
       "titulo": "Brooklyn Nets vs Chicago Bulls",
-      "hora": "19:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-07T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 3",
@@ -171,11 +200,11 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_15",
+      "id": "evt_5",
       "titulo": "Golden State Warriors vs New Orleans Pelicans",
-      "hora": "19:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-07T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 4",
@@ -193,17 +222,46 @@
     },
     {
       "id": "evt_19",
-      "titulo": "Sacramento Kings vs Denver Nuggets",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-06T21:00:00-05:00",
-      "status": "FINALIZADO",
+      "titulo": "Boston Celtics vs Atlanta Hawks",
+      "hora": "16:00",
+      "fecha_completa": "2026-12-08T19:00:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "NBA LEAGUE PASS 7",
-          "url": "https://streamxhd1.com/live1.php?stream=nba7"
+          "nombre": "PRIME VIDEO 1",
+          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
+        },
+        {
+          "nombre": "NBA LEAGUE PASS 1",
+          "url": "https://streamxhd1.com/live1.php?stream=nba1"
         }
       ],
-      "torneo": "NBA",
+      "torneo": "NBA Cup",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_22",
+      "titulo": "San Antonio Spurs vs Memphis Grizzlies",
+      "hora": "18:30",
+      "fecha_completa": "2026-12-08T21:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "PRIME VIDEO 2",
+          "url": "https://streamxhd1.com/live1.php?stream=amazon2"
+        },
+        {
+          "nombre": "NBA LEAGUE PASS 2",
+          "url": "https://streamxhd1.com/live1.php?stream=nba2"
+        }
+      ],
+      "torneo": "NBA Cup",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
