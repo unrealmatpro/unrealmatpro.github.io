@@ -1,377 +1,10 @@
 {
-  "fecha_actualizacion": "2026-12-08T13:18:16Z",
-  "total": 26,
+  "fecha_actualizacion": "2026-12-08T16:15:29Z",
+  "total": 13,
   "eventos": [
     {
       "id": "evt_0",
       "titulo": "Villarreal vs Sabah",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-08T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 1",
-          "url": "https://streamxhd1.com/live1.php?stream=disney1"
-        },
-        {
-          "nombre": "ESPN",
-          "url": "https://streamxhd1.com/live1.php?stream=espn"
-        },
-        {
-          "nombre": "FOX SPORTS 1 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=fox1ar"
-        },
-        {
-          "nombre": "TUDN USA",
-          "url": "https://streamxhd1.com/live1.php?stream=tudn_usa"
-        }
-      ],
-      "torneo": "UEFA Champions League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_1",
-      "titulo": "Viking vs Feyenoord",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-08T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 2",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2"
-        },
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        },
-        {
-          "nombre": "ESPN 2 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
-        }
-      ],
-      "torneo": "UEFA Champions League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_2",
-      "titulo": "Barcelona vs Manchester City",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-08T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 3",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
-        },
-        {
-          "nombre": "ESPN",
-          "url": "https://streamxhd1.com/live1.php?stream=espn"
-        },
-        {
-          "nombre": "ESPN AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espnar"
-        },
-        {
-          "nombre": "TUDN USA",
-          "url": "https://streamxhd1.com/live1.php?stream=tudn_usa"
-        }
-      ],
-      "torneo": "UEFA Champions League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_3",
-      "titulo": "Manchester United vs RB Leipzig",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-08T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 4",
-          "url": "https://streamxhd1.com/live1.php?stream=disney4"
-        },
-        {
-          "nombre": "ESPN 7",
-          "url": "https://streamxhd1.com/live1.php?stream=espn7"
-        },
-        {
-          "nombre": "ESPN 2 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
-        }
-      ],
-      "torneo": "UEFA Champions League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_4",
-      "titulo": "Bayern Munich vs Slavia Praga",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-08T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 5",
-          "url": "https://streamxhd1.com/live1.php?stream=disney5"
-        },
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        },
-        {
-          "nombre": "FOX SPORTS 2 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=fox2ar"
-        }
-      ],
-      "torneo": "UEFA Champions League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_5",
-      "titulo": "Aston Villa vs PSG",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-08T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 6",
-          "url": "https://streamxhd1.com/live1.php?stream=disney6"
-        },
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "FOX SPORTS 1 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=fox1ar"
-        }
-      ],
-      "torneo": "UEFA Champions League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_6",
-      "titulo": "Roma vs Sporting Lisboa",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-08T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 8",
-          "url": "https://streamxhd1.com/live1.php?stream=disney8"
-        },
-        {
-          "nombre": "ESPN 3",
-          "url": "https://streamxhd1.com/live1.php?stream=espn3"
-        }
-      ],
-      "torneo": "UEFA Champions League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_7",
-      "titulo": "AEK Atenas vs Galatasaray",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-08T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 9",
-          "url": "https://streamxhd1.com/live1.php?stream=disney9"
-        },
-        {
-          "nombre": "ESPN 6",
-          "url": "https://streamxhd1.com/live1.php?stream=espn6"
-        }
-      ],
-      "torneo": "UEFA Champions League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_8",
-      "titulo": "West Ham vs Middlesbrough",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-08T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 10",
-          "url": "https://streamxhd1.com/live1.php?stream=disney10"
-        }
-      ],
-      "torneo": "Championship",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_9",
-      "titulo": "Real Cartagena vs Envigado",
-      "hora": "22:45",
-      "fecha_completa": "2026-12-08T17:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "WIN SPORTS +",
-          "url": "https://streamxhd1.com/live1.php?stream=winplus"
-        },
-        {
-          "nombre": "WIN SPORTS",
-          "url": "https://streamxhd1.com/live1.php?stream=winsports"
-        }
-      ],
-      "torneo": "Torneo BetPlay",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_10",
-      "titulo": "Universitario vs Alianza Lima",
-      "hora": "23:00",
-      "fecha_completa": "2026-12-08T18:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "LIGA 1 MAX",
-          "url": "https://streamxhd1.com/live1.php?stream=l1max"
-        }
-      ],
-      "torneo": "Liga 1",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_12",
-      "titulo": "Millonarios vs Deportivo Cali",
-      "hora": "01:15",
-      "fecha_completa": "2026-12-08T20:15:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "WIN SPORTS +",
-          "url": "https://streamxhd1.com/live1.php?stream=winplus"
-        }
-      ],
-      "torneo": "Liga Colombia",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_13",
-      "titulo": "América de Cali vs Atlético Bucaramanga",
-      "hora": "01:15",
-      "fecha_completa": "2026-12-08T20:15:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "WIN SPORTS",
-          "url": "https://streamxhd1.com/live1.php?stream=winsports"
-        }
-      ],
-      "torneo": "Liga Colombia",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_0",
-      "titulo": "Villarreal vs Sabah",
       "hora": "11:45",
       "fecha_completa": "2026-12-08T12:45:00-05:00",
       "status": "PRONTO",
@@ -397,6 +30,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.com/",
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
@@ -427,6 +61,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.com/",
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
@@ -461,6 +96,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.com/",
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
@@ -491,6 +127,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.com/",
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
@@ -521,6 +158,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.com/",
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
@@ -551,6 +189,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.com/",
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
@@ -577,6 +216,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.com/",
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
@@ -603,6 +243,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.com/",
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
@@ -625,6 +266,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.com/",
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
@@ -651,6 +293,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.com/",
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
@@ -673,6 +316,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.com/",
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
@@ -695,6 +339,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.com/",
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
@@ -717,6 +362,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.com/",
         "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
