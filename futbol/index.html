@@ -249,7 +249,7 @@
     }
   }
 
-  // LÓGICA CLAVE: Agrupa eventos duplicados y fusiona sus servidores
+  // LÓGICA CLAVE: Agrupa eventos duplicados usando la fecha completa (no la hora local)
   function procesarListaEventos(lista){
     const ahora = new Date();
     const dur = getDuracionMs(DEPORTE_ACTUAL);
@@ -269,15 +269,22 @@
       return item;
     });
 
-    // 2. AGRUPAR DUPLICADOS (Limpiando texto y forzando hora)
+    // 2. AGRUPAR DUPLICADOS USANDO LA FECHA COMPLETA
     const map = new Map();
     for (const item of normalizados) {
-      // Limpiamos el título: sin espacios extra, en mayúsculas y quitando caracteres raros de separación
+      // Limpiamos el título
       const titleClean = normalizar(item.titulo || item.summary).replace(/[^A-Z0-9]/g, '');
-      // Usamos la hora tal cual (14:00)
-      const hourClean = (item.hora || '00:00').trim();
       
-      const key = titleClean + '_' + hourClean;
+      // En lugar de usar 'item.hora' (que varía), usamos la fecha completa en UTC
+      // Si no hay fecha completa válida, caemos de vuelta al título solo
+      let dateKey = 'nodate';
+      if(item.eventDateObj) {
+        dateKey = item.eventDateObj.toISOString().split('.')[0]; // Ej: "2026-12-09T17:00:00"
+      } else {
+        dateKey = (item.hora || '00:00').trim();
+      }
+      
+      const key = titleClean + '_' + dateKey;
       
       if (!map.has(key)) {
         map.set(key, { ...item, servidores: [...item.servidores] });
@@ -698,7 +705,6 @@
     document.getElementById('exit-cinema-btn').style.display='none';
   }
   
-  // TICKER CORREGIDO: Ahora usa 'allEvents' (que ya está agrupado y sin duplicados)
   function actualizarTicker(){
     const track=document.getElementById('stadium-ticker-track'); if(!track) return;
     if(allEvents.length===0){ track.innerHTML='<div class="ticker-node">No hay eventos programados...</div>'; return; }
@@ -842,7 +848,6 @@
     setInterval(checkUpcomingEvents, 60000);
     setInterval(() => { if(!lastSyncOk && navigator.onLine) cargarAgenda(); }, 60000);
     
-    // Refresco automático local cada minuto para actualizar estados (Próximo -> En Vivo) sin recargar
     setInterval(() => {
       if (allEvents.length > 0) {
         renderSidebarFeed();
