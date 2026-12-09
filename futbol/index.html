@@ -269,10 +269,16 @@
       return item;
     });
 
-    // 2. AGRUPAR DUPLICADOS
+    // 2. AGRUPAR DUPLICADOS (Limpiando texto y forzando hora)
     const map = new Map();
     for (const item of normalizados) {
-      const key = normalizar(item.titulo) + '_' + (item.hora || '');
+      // Limpiamos el título: sin espacios extra, en mayúsculas y quitando caracteres raros de separación
+      const titleClean = normalizar(item.titulo || item.summary).replace(/[^A-Z0-9]/g, '');
+      // Usamos la hora tal cual (14:00)
+      const hourClean = (item.hora || '00:00').trim();
+      
+      const key = titleClean + '_' + hourClean;
+      
       if (!map.has(key)) {
         map.set(key, { ...item, servidores: [...item.servidores] });
       } else {
@@ -691,6 +697,8 @@
     mainView.style.flex=window.innerWidth<=900?'none':'1';
     document.getElementById('exit-cinema-btn').style.display='none';
   }
+  
+  // TICKER CORREGIDO: Ahora usa 'allEvents' (que ya está agrupado y sin duplicados)
   function actualizarTicker(){
     const track=document.getElementById('stadium-ticker-track'); if(!track) return;
     if(allEvents.length===0){ track.innerHTML='<div class="ticker-node">No hay eventos programados...</div>'; return; }
