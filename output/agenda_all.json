@@ -1,13 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-09T00:10:03Z",
-  "total": 55,
+  "fecha_actualizacion": "2026-12-09T11:26:23Z",
+  "total": 54,
   "eventos": [
     {
-      "id": "evt_0",
+      "id": "evt_21",
       "titulo": "Real Cartagena vs Envigado",
       "hora": "22:45",
       "fecha_completa": "2026-12-08T17:45:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "WIN SPORTS +",
@@ -29,11 +29,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_0",
+      "id": "evt_21",
       "titulo": "Real Cartagena vs Envigado",
-      "hora": "14:45",
+      "hora": "17:45",
       "fecha_completa": "2026-12-08T17:45:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "WIN SPORTS +",
@@ -55,11 +55,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_1",
+      "id": "evt_22",
       "titulo": "Universitario vs Alianza Lima",
       "hora": "23:00",
       "fecha_completa": "2026-12-08T18:00:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "LIGA 1 MAX",
@@ -77,11 +77,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_1",
+      "id": "evt_22",
       "titulo": "Universitario vs Alianza Lima",
-      "hora": "15:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-08T18:00:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "LIGA 1 MAX",
@@ -99,11 +99,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_2",
+      "id": "evt_23",
       "titulo": "Boston Celtics vs Atlanta Hawks",
       "hora": "00:00",
       "fecha_completa": "2026-12-08T19:00:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "PRIME VIDEO 1",
@@ -125,11 +125,11 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_2",
+      "id": "evt_23",
       "titulo": "Boston Celtics vs Atlanta Hawks",
-      "hora": "16:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-08T19:00:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "PRIME VIDEO 1",
@@ -151,33 +151,11 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "wsl_live_Kt0zOtFJTXY_0",
-      "titulo": "RE-AIR 2024 Lexus Pipe Pro - Women Change History + North  Shore Heavies Throw Down",
-      "hora": "00:10",
-      "fecha_completa": "2026-12-09T00:10:03Z",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=Kt0zOtFJTXY",
-          "tipo": "youtube"
-        }
-      ],
-      "torneo": "WSL · World Surf League",
-      "source": "youtube_wsl",
-      "confirmado_en": [
-        "youtube_wsl"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "SURF",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_3",
+      "id": "evt_24",
       "titulo": "Millonarios vs Deportivo Cali",
       "hora": "01:15",
       "fecha_completa": "2026-12-08T20:15:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "WIN SPORTS +",
@@ -195,11 +173,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_4",
+      "id": "evt_25",
       "titulo": "América de Cali vs Atlético Bucaramanga",
       "hora": "01:15",
       "fecha_completa": "2026-12-08T20:15:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "WIN SPORTS",
@@ -217,11 +195,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_3",
+      "id": "evt_24",
       "titulo": "Millonarios vs Deportivo Cali",
-      "hora": "17:15",
+      "hora": "20:15",
       "fecha_completa": "2026-12-08T20:15:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "WIN SPORTS +",
@@ -239,11 +217,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_4",
+      "id": "evt_25",
       "titulo": "América de Cali vs Atlético Bucaramanga",
-      "hora": "17:15",
+      "hora": "20:15",
       "fecha_completa": "2026-12-08T20:15:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "WIN SPORTS",
@@ -261,11 +239,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_5",
+      "id": "evt_26",
       "titulo": "San Antonio Spurs vs Memphis Grizzlies",
       "hora": "02:30",
       "fecha_completa": "2026-12-08T21:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "PRIME VIDEO 2",
@@ -287,11 +265,11 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_5",
+      "id": "evt_26",
       "titulo": "San Antonio Spurs vs Memphis Grizzlies",
-      "hora": "18:30",
+      "hora": "21:30",
       "fecha_completa": "2026-12-08T21:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "PRIME VIDEO 2",
@@ -313,7 +291,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_6",
+      "id": "evt_0",
       "titulo": "VakifBank vs Al Ahly",
       "hora": "13:00",
       "fecha_completa": "2026-12-09T08:00:00-05:00",
@@ -335,9 +313,9 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_6",
+      "id": "evt_0",
       "titulo": "VakifBank vs Al Ahly",
-      "hora": "05:00",
+      "hora": "08:00",
       "fecha_completa": "2026-12-09T08:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -357,7 +335,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_7",
+      "id": "evt_1",
       "titulo": "NEC Red Rockets vs Alianza Lima",
       "hora": "16:30",
       "fecha_completa": "2026-12-09T11:30:00-05:00",
@@ -383,9 +361,9 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_7",
+      "id": "evt_1",
       "titulo": "NEC Red Rockets vs Alianza Lima",
-      "hora": "08:30",
+      "hora": "11:30",
       "fecha_completa": "2026-12-09T11:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -409,7 +387,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_8",
+      "id": "evt_2",
       "titulo": "Palmeiras vs Toluca",
       "hora": "17:00",
       "fecha_completa": "2026-12-09T12:00:00-05:00",
@@ -435,9 +413,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_8",
+      "id": "evt_2",
       "titulo": "Palmeiras vs Toluca",
-      "hora": "09:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-09T12:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -461,7 +439,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_9",
+      "id": "evt_3",
       "titulo": "Real Betis vs Como",
       "hora": "17:45",
       "fecha_completa": "2026-12-09T12:45:00-05:00",
@@ -495,7 +473,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_10",
+      "id": "evt_4",
       "titulo": "Slovan Bratislava vs Shakhtar Donetsk",
       "hora": "17:45",
       "fecha_completa": "2026-12-09T12:45:00-05:00",
@@ -525,9 +503,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_9",
+      "id": "evt_3",
       "titulo": "Real Betis vs Como",
-      "hora": "09:45",
+      "hora": "12:45",
       "fecha_completa": "2026-12-09T12:45:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -559,9 +537,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_10",
+      "id": "evt_4",
       "titulo": "Slovan Bratislava vs Shakhtar Donetsk",
-      "hora": "09:45",
+      "hora": "12:45",
       "fecha_completa": "2026-12-09T12:45:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -589,7 +567,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_11",
+      "id": "evt_5",
       "titulo": "Rayo Vallecano vs Athletic Club",
       "hora": "19:00",
       "fecha_completa": "2026-12-09T14:00:00-05:00",
@@ -615,9 +593,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_11",
+      "id": "evt_5",
       "titulo": "Rayo Vallecano vs Athletic Club",
-      "hora": "11:00",
+      "hora": "14:00",
       "fecha_completa": "2026-12-09T14:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -641,7 +619,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_12",
+      "id": "evt_6",
       "titulo": "Southampton vs Burnley",
       "hora": "20:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
@@ -663,7 +641,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_13",
+      "id": "evt_7",
       "titulo": "Arsenal vs Real Madrid",
       "hora": "20:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
@@ -693,7 +671,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_14",
+      "id": "evt_8",
       "titulo": "Borussia Dortmund vs Inter de Milán",
       "hora": "20:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
@@ -723,7 +701,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_15",
+      "id": "evt_9",
       "titulo": "Liverpool vs Porto",
       "hora": "20:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
@@ -757,7 +735,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_16",
+      "id": "evt_10",
       "titulo": "PSV Eindhoven vs Atlético Madrid",
       "hora": "20:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
@@ -787,7 +765,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_17",
+      "id": "evt_11",
       "titulo": "LASK vs Fenerbahçe",
       "hora": "20:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
@@ -813,7 +791,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_18",
+      "id": "evt_12",
       "titulo": "Stuttgart vs Lille",
       "hora": "20:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
@@ -839,7 +817,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_19",
+      "id": "evt_13",
       "titulo": "Lens vs Bodø/Glimt",
       "hora": "20:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
@@ -865,7 +843,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_20",
+      "id": "evt_14",
       "titulo": "FC Andorra vs Mallorca",
       "hora": "20:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
@@ -887,7 +865,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_21",
+      "id": "evt_15",
       "titulo": "Castellón vs Eibar",
       "hora": "20:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
@@ -909,7 +887,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_22",
+      "id": "evt_16",
       "titulo": "Granada vs Tenerife",
       "hora": "20:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
@@ -931,9 +909,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_12",
+      "id": "evt_6",
       "titulo": "Southampton vs Burnley",
-      "hora": "12:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -953,9 +931,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_13",
+      "id": "evt_7",
       "titulo": "Arsenal vs Real Madrid",
-      "hora": "12:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -983,9 +961,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_14",
+      "id": "evt_8",
       "titulo": "Borussia Dortmund vs Inter de Milán",
-      "hora": "12:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1013,9 +991,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_15",
+      "id": "evt_9",
       "titulo": "Liverpool vs Porto",
-      "hora": "12:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1047,9 +1025,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_16",
+      "id": "evt_10",
       "titulo": "PSV Eindhoven vs Atlético Madrid",
-      "hora": "12:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1077,9 +1055,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_17",
+      "id": "evt_11",
       "titulo": "LASK vs Fenerbahçe",
-      "hora": "12:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1103,9 +1081,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_18",
+      "id": "evt_12",
       "titulo": "Stuttgart vs Lille",
-      "hora": "12:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1129,9 +1107,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_19",
+      "id": "evt_13",
       "titulo": "Lens vs Bodø/Glimt",
-      "hora": "12:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1155,9 +1133,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_20",
+      "id": "evt_14",
       "titulo": "FC Andorra vs Mallorca",
-      "hora": "12:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1177,9 +1155,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_21",
+      "id": "evt_15",
       "titulo": "Castellón vs Eibar",
-      "hora": "12:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1199,9 +1177,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_22",
+      "id": "evt_16",
       "titulo": "Granada vs Tenerife",
-      "hora": "12:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-09T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1221,7 +1199,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_23",
+      "id": "evt_17",
       "titulo": "Perú vs Panamá",
       "hora": "23:00",
       "fecha_completa": "2026-12-09T18:00:00-05:00",
@@ -1243,9 +1221,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_23",
+      "id": "evt_17",
       "titulo": "Perú vs Panamá",
-      "hora": "15:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-09T18:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1265,7 +1243,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_24",
+      "id": "evt_18",
       "titulo": "Atlético Nacional vs Once Caldas",
       "hora": "00:30",
       "fecha_completa": "2026-12-09T19:30:00-05:00",
@@ -1287,7 +1265,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_25",
+      "id": "evt_19",
       "titulo": "Independiente Santa Fe vs Independiente Medellín",
       "hora": "00:30",
       "fecha_completa": "2026-12-09T19:30:00-05:00",
@@ -1309,9 +1287,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_24",
+      "id": "evt_18",
       "titulo": "Atlético Nacional vs Once Caldas",
-      "hora": "16:30",
+      "hora": "19:30",
       "fecha_completa": "2026-12-09T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1331,9 +1309,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_25",
+      "id": "evt_19",
       "titulo": "Independiente Santa Fe vs Independiente Medellín",
-      "hora": "16:30",
+      "hora": "19:30",
       "fecha_completa": "2026-12-09T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1353,7 +1331,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_26",
+      "id": "evt_20",
       "titulo": "Guadalajara vs Monterrey",
       "hora": "02:07",
       "fecha_completa": "2026-12-09T21:07:00-05:00",
@@ -1383,9 +1361,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_26",
+      "id": "evt_20",
       "titulo": "Guadalajara vs Monterrey",
-      "hora": "18:07",
+      "hora": "21:07",
       "fecha_completa": "2026-12-09T21:07:00-05:00",
       "status": "PRONTO",
       "servidores": [

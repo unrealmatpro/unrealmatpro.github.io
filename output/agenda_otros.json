@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-09T00:10:03Z",
-  "total": 3,
+  "fecha_actualizacion": "2026-12-09T11:26:23Z",
+  "total": 2,
   "eventos": [
     {
-      "id": "evt_6",
+      "id": "evt_0",
       "titulo": "VakifBank vs Al Ahly",
       "hora": "13:00",
       "fecha_completa": "2026-12-09T08:00:00-05:00",
@@ -24,9 +24,9 @@
       "subdeporte": "OTROS"
     },
     {
-      "id": "evt_6",
+      "id": "evt_0",
       "titulo": "VakifBank vs Al Ahly",
-      "hora": "05:00",
+      "hora": "08:00",
       "fecha_completa": "2026-12-09T08:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -43,27 +43,6 @@
       ],
       "deporte": "OTROS",
       "subdeporte": "OTROS"
-    },
-    {
-      "id": "wsl_live_Kt0zOtFJTXY_0",
-      "titulo": "RE-AIR 2024 Lexus Pipe Pro - Women Change History + North  Shore Heavies Throw Down",
-      "hora": "00:10",
-      "fecha_completa": "2026-12-09T00:10:03Z",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=Kt0zOtFJTXY",
-          "tipo": "youtube"
-        }
-      ],
-      "torneo": "WSL · World Surf League",
-      "source": "youtube_wsl",
-      "confirmado_en": [
-        "youtube_wsl"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "SURF"
     }
   ]
 }
