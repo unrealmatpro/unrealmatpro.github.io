@@ -1,5 +1,69 @@
 {
-  "fecha_actualizacion": "2026-12-08T16:15:29Z",
-  "total": 0,
-  "eventos": []
+  "fecha_actualizacion": "2026-12-09T00:10:03Z",
+  "total": 3,
+  "eventos": [
+    {
+      "id": "evt_6",
+      "titulo": "VakifBank vs Al Ahly",
+      "hora": "13:00",
+      "fecha_completa": "2026-12-09T08:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Sportv 2 BR",
+          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr2"
+        }
+      ],
+      "torneo": "Mundial de Clubes Femenino",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "OTROS"
+    },
+    {
+      "id": "evt_6",
+      "titulo": "VakifBank vs Al Ahly",
+      "hora": "05:00",
+      "fecha_completa": "2026-12-09T08:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Sportv 2 BR",
+          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr2"
+        }
+      ],
+      "torneo": "Mundial de Clubes Femenino",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "OTROS"
+    },
+    {
+      "id": "wsl_live_Kt0zOtFJTXY_0",
+      "titulo": "RE-AIR 2024 Lexus Pipe Pro - Women Change History + North  Shore Heavies Throw Down",
+      "hora": "00:10",
+      "fecha_completa": "2026-12-09T00:10:03Z",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=Kt0zOtFJTXY",
+          "tipo": "youtube"
+        }
+      ],
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
+      "confirmado_en": [
+        "youtube_wsl"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "SURF"
+    }
+  ]
 }

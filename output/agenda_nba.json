@@ -1,13 +1,88 @@
 {
-  "fecha_actualizacion": "2026-12-08T16:15:29Z",
-  "total": 2,
+  "fecha_actualizacion": "2026-12-09T00:10:03Z",
+  "total": 6,
   "eventos": [
     {
-      "id": "evt_11",
+      "id": "evt_2",
       "titulo": "Boston Celtics vs Atlanta Hawks",
-      "hora": "18:00",
+      "hora": "00:00",
       "fecha_completa": "2026-12-08T19:00:00-05:00",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "PRIME VIDEO 1",
+          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
+        },
+        {
+          "nombre": "NBA LEAGUE PASS 1",
+          "url": "https://streamxhd1.com/live1.php?stream=nba1"
+        }
+      ],
+      "torneo": "NBA Cup",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_5",
+      "titulo": "San Antonio Spurs vs Memphis Grizzlies",
+      "hora": "02:30",
+      "fecha_completa": "2026-12-08T21:30:00-05:00",
       "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "PRIME VIDEO 2",
+          "url": "https://streamxhd1.com/live1.php?stream=amazon2"
+        },
+        {
+          "nombre": "NBA LEAGUE PASS 2",
+          "url": "https://streamxhd1.com/live1.php?stream=nba2"
+        }
+      ],
+      "torneo": "NBA Cup",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_7",
+      "titulo": "NEC Red Rockets vs Alianza Lima",
+      "hora": "16:30",
+      "fecha_completa": "2026-12-09T11:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSports 2",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
+        },
+        {
+          "nombre": "Sportv 2 BR",
+          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr2"
+        }
+      ],
+      "torneo": "Mundial de Clubes Femenino",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_2",
+      "titulo": "Boston Celtics vs Atlanta Hawks",
+      "hora": "16:00",
+      "fecha_completa": "2026-12-08T19:00:00-05:00",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "PRIME VIDEO 1",
@@ -22,17 +97,15 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_14",
+      "id": "evt_5",
       "titulo": "San Antonio Spurs vs Memphis Grizzlies",
-      "hora": "20:30",
+      "hora": "18:30",
       "fecha_completa": "2026-12-08T21:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -49,8 +122,31 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_7",
+      "titulo": "NEC Red Rockets vs Alianza Lima",
+      "hora": "08:30",
+      "fecha_completa": "2026-12-09T11:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSports 2",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
+        },
+        {
+          "nombre": "Sportv 2 BR",
+          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr2"
+        }
+      ],
+      "torneo": "Mundial de Clubes Femenino",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
