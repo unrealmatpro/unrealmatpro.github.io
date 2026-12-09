@@ -21,17 +21,17 @@
     .offline-banner .retry-btn:hover { background: #333; }
     
     .site-header { background: rgba(2,13,8,0.95); border-bottom: 1px solid var(--border); padding: 15px 4%; position: sticky; top: 0; z-index: 999; backdrop-filter: blur(10px); }
-    .header-row { display: flex; align-items: center; justify-content: space-between; max-width: 1400px; margin: 0 auto; gap: 15px; flex-wrap: wrap; }
-    .site-title { font-size: 22px; font-weight: 900; letter-spacing: 3px; color: #fff; text-shadow: 0 0 15px rgba(0,255,136,0.3); }
     
-    /* CONTENEDOR DE BANNERS */
-    .top-banners { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; max-width: 1400px; margin: 0 auto 10px auto; }
+    /* CSS DE LOS BANNERS (Añadido) */
+    .top-banners { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; max-width: 1400px; margin: 0 auto 15px auto; }
     .banner-badge { display: flex; align-items: center; gap: 8px; background: rgba(5, 44, 26, 0.8); border: 1px solid var(--accent); padding: 6px 12px; border-radius: 20px; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; box-shadow: 0 0 10px rgba(0,255,136,0.1); transition: 0.3s; }
     .banner-badge:hover { box-shadow: 0 0 15px rgba(0,255,136,0.3); transform: translateY(-1px); }
     .banner-sport { color: var(--accent); text-transform: uppercase; }
     .banner-title { color: #fff; }
     .banner-timer { color: var(--gold); border-left: 1px solid rgba(255,255,255,0.2); padding-left: 8px; margin-left: 4px; }
-
+    
+    .header-row { display: flex; align-items: center; justify-content: space-between; max-width: 1400px; margin: 0 auto; gap: 15px; flex-wrap: wrap; }
+    .site-title { font-size: 22px; font-weight: 900; letter-spacing: 3px; color: #fff; text-shadow: 0 0 15px rgba(0,255,136,0.3); }
     .live-counter { display: none; align-items: center; gap: 8px; background: rgba(255,0,76,0.15); border: 1px solid var(--live); color: var(--live); font-size: 11px; font-weight: 900; padding: 5px 12px; border-radius: 20px; letter-spacing: 1px; font-family: 'JetBrains Mono', monospace; }
     .live-counter.visible { display: flex; }
     .live-counter .live-dot { width: 8px; height: 8px; background: var(--live); border-radius: 50%; animation: pulse 1.2s infinite; box-shadow: 0 0 8px var(--live); }
@@ -102,6 +102,7 @@
   </div>
 
   <header class='site-header'>
+    <!-- CONTENEDOR DE BANNERS -->
     <div class='top-banners' id='banner-container'></div>
     
     <div class='header-row'>
@@ -175,6 +176,12 @@
     <button class='ticker-pause' id='ticker-pause' type='button' aria-label='Pausar ticker'>⏸</button>
   </footer>
 
+  <noscript>
+    <div style='padding:20px;text-align:center;color:#ff004c;font-family:monospace;'>
+      ⚠️ Necesitas JavaScript activado para ver la agenda en vivo.
+    </div>
+  </noscript>
+
   <script>
     const APP_CONFIG = {
       apiKey: 'AIzaSyAX5ciAJoCdwnz4PGrvVXG2KlKJlrACVgM',
@@ -224,6 +231,7 @@
     let lastSyncOk = true;
     let retryInProgress = false;
     let bannerInterval = null;
+    let upcomingBanners = [];
 
     function escapeHtml(s){ return String(s==null?'':s).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
     function normalizar(t){ return (t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase(); }
@@ -248,37 +256,39 @@
       try{
         const u = new URL(url);
         if(u.protocol !== 'https:' && u.protocol !== 'http:') return false;
-        return /^streamxhd\d*\.[a-z]{2,}$/.test(u.hostname.toLowerCase()) || /^stream\d*\.[a-z]{2,}$/.test(u.hostname.toLowerCase());
+        return /^streamxhd\d*\.[a-z]{2,}$/.test(u.hostname.toLowerCase());
       }catch(e){ return false; }
     }
     function buildDeepLink(e){ const p=new URLSearchParams(); if(e.streamUrl && isValidStreamUrl(e.streamUrl)) p.set('auto',e.streamUrl); p.set('event',e.name); p.set('t',String(e.time)); return `${e.blogUrl}?${p.toString()}`; }
     
+    // LÓGICA DE DEDUPLICACIÓN MEJORADA (Evita duplicados exactos sin importar la hora exacta al minuto)
     function dedupPool(pool){ 
-      const map=new Map(); 
+      const map = new Map(); 
       for(const e of pool){ 
         const norm = normalizar(e.name).replace(/[^A-Z0-9]/g,''); 
-        const hb = Math.floor(e.time / (30 * 60000)); 
-        const k = `${e.sportKey}|${norm}|${hb}`; 
+        const dateStr = new Date(e.time).toISOString().split('T')[0]; // YYYY-MM-DD
+        const k = `${e.sportKey}|${norm}|${dateStr}`; 
         const ex = map.get(k); 
         if(!ex) {
           map.set(k, e); 
-        } else if(ex.source === 'calendar' && e.source === 'json') {
-          map.set(k, e); 
+        } else {
+          if(ex.source === 'calendar' && e.source === 'json') {
+            map.set(k, e);
+          }
         }
       } 
       return Array.from(map.values()); 
     }
 
-    /* ============ LÓGICA DE BANNERS ============ */
+    /* ============ BANNERS ============ */
     async function fetchBanners() {
       try {
-        // Intentar leer la ruta donde se genera el json
-        const res = await fetch('./output/banners.json?t=' + Date.now());
+        const res = await fetch('./banners.json?t=' + Date.now());
         if(!res.ok) throw new Error('Banners no encontrados');
         const data = await res.json();
         const ahora = Date.now();
         
-        window.upcomingBanners = (data.eventos || []).filter(e => {
+        upcomingBanners = (data.eventos || []).filter(e => {
           const t = new Date(e.fecha).getTime();
           return t > ahora; 
         }).sort((a, b) => new Date(a.fecha) - new Date(b.fecha));
@@ -286,8 +296,7 @@
         renderBanners();
       } catch (err) {
         console.warn("Error cargando banners:", err);
-        // Fallback de seguridad con datos locales si falla la carga (opcional)
-        window.upcomingBanners = [];
+        upcomingBanners = [];
         renderBanners();
       }
     }
@@ -296,19 +305,19 @@
       const container = document.getElementById('banner-container');
       if (!container) return;
       
-      if (!window.upcomingBanners || window.upcomingBanners.length === 0) {
+      if (!upcomingBanners || upcomingBanners.length === 0) {
         container.innerHTML = ''; 
         if (bannerInterval) clearInterval(bannerInterval);
         return;
       }
 
-      const displayBanners = window.upcomingBanners.slice(0, 3);
+      const displayBanners = upcomingBanners.slice(0, 3);
       
       container.innerHTML = displayBanners.map(e => {
         return `<div class="banner-badge" data-target="${new Date(e.fecha).getTime()}">
           <span class="banner-sport">${e.deporte}</span>
           <span class="banner-title">${e.titulo}</span>
-          <span class="banner-timer" id="timer-${e.id}">Calculando...</span>
+          <span class="banner-timer">Calculando...</span>
         </div>`;
       }).join('');
 
@@ -342,11 +351,12 @@
       });
       
       if (needRender) {
-        window.upcomingBanners = window.upcomingBanners.filter(e => new Date(e.fecha).getTime() > ahora);
+        upcomingBanners = upcomingBanners.filter(e => new Date(e.fecha).getTime() > ahora);
         renderBanners();
       }
     }
 
+    /* ============ BANNER OFFLINE ============ */
     function showOfflineBanner(msg){
       const b = document.getElementById('offline-banner'); const m = document.getElementById('offline-msg');
       if(!b || !m) return;
@@ -358,6 +368,7 @@
       if(b) b.classList.remove('visible');
     }
 
+    /* ============ BACKOFF ============ */
     async function fetchWithBackoff(url, retries=3, baseDelayMs=1000){
       for(let attempt=0; attempt<=retries; attempt++){
         try{
@@ -373,6 +384,7 @@
       }
     }
 
+    /* ============ FETCH DE TODAS LAS FUENTES ============ */
     async function fetchAllEvents(){
       const pool=[]; const errors=[]; const statsPerSource = {};
       const timeMin = new Date(Date.now() - 6*HOUR_MS).toISOString();
@@ -429,9 +441,11 @@
         : pool;
 
       const deduped = dedupPool(filteredPool); deduped.sort((a,b)=>a.time-b.time);
+      console.info('[HUB] Stats por fuente:', statsPerSource);
       return { pool: deduped, errors, statsPerSource };
     }
 
+    /* ============ RENDER: TICKER ============ */
     function renderTicker(pool){
       const mount=document.getElementById('ticker-mount'); if(!mount) return;
       if(pool.length===0){
@@ -477,6 +491,7 @@
       });
     }
 
+    /* ============ RENDER: LIVE SECTION ============ */
     function renderLiveSection(pool){
       const liveEvents=pool.filter(e=>isLive(e));
       const section=document.getElementById('live-section'); const grid=document.getElementById('live-grid');
@@ -602,11 +617,12 @@
     document.addEventListener('DOMContentLoaded', ()=>{
       if(!navigator.onLine) showOfflineBanner('Sin conexión. Mostrando datos en caché.');
       
-      fetchBanners(); 
+      fetchBanners(); // Inicia la carga de banners
       syncEvents();
       
       setInterval(syncEvents, 5*60*1000);
       setInterval(refreshHome, 60*1000);
+      
       const pauseBtn=document.getElementById('ticker-pause');
       if(pauseBtn){ pauseBtn.addEventListener('click', ()=>{ const canvas=document.getElementById('ticker-mount'); const paused=canvas.classList.toggle('paused'); pauseBtn.textContent=paused?'▶':'⏸'; }); }
     });
