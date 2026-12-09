@@ -1,14 +1,22 @@
 {
-  "fecha_actualizacion": "2026-12-08T17:36:30Z",
-  "total": 9,
+  "fecha_actualizacion": "2026-12-09T03:05:13Z",
+  "total": 3,
   "eventos": [
     {
-      "videoId": "FshkUhsvfZs",
-      "title": "🔴 WATCH LIVE: Day 1 of the WSL Hainan Pro",
+      "videoId": "uc2P3Ww0Ckk",
+      "title": "🔴 WATCH LIVE Lexus Pipe Masters 2026 - Day 1",
       "live_status": "is_upcoming",
-      "scheduledStart": "2026-12-10T12:00:00Z",
+      "scheduledStart": "2026-12-09T07:30:00Z",
       "actualStart": null,
-      "url": "https://www.youtube.com/watch?v=FshkUhsvfZs"
+      "url": "https://www.youtube.com/watch?v=uc2P3Ww0Ckk"
+    },
+    {
+      "videoId": "rXZeN_GvdAY",
+      "title": "🔴 AO VIVO Lexus Pipe Masters 2026- Dia 1",
+      "live_status": "is_upcoming",
+      "scheduledStart": "2026-12-09T07:30:00Z",
+      "actualStart": null,
+      "url": "https://www.youtube.com/watch?v=rXZeN_GvdAY"
     },
     {
       "videoId": "VMze2nvl4Zs",
@@ -17,62 +25,6 @@
       "scheduledStart": "2026-12-11T12:00:00Z",
       "actualStart": null,
       "url": "https://www.youtube.com/watch?v=VMze2nvl4Zs"
-    },
-    {
-      "videoId": "3XCtw92NILQ",
-      "title": "🔴 WATCH LIVE: Day 3 of the WSL Hainan Pro",
-      "live_status": "is_upcoming",
-      "scheduledStart": "2026-12-12T12:00:00Z",
-      "actualStart": null,
-      "url": "https://www.youtube.com/watch?v=3XCtw92NILQ"
-    },
-    {
-      "videoId": "6CoRXy2qnuM",
-      "title": "🔴 WATCH LIVE: Day 4 of the WSL Hainan Pro",
-      "live_status": "is_upcoming",
-      "scheduledStart": "2026-12-13T12:00:00Z",
-      "actualStart": null,
-      "url": "https://www.youtube.com/watch?v=6CoRXy2qnuM"
-    },
-    {
-      "videoId": "cxDu4safKt0",
-      "title": "🔴 WATCH LIVE: Day 5 of the WSL Hainan Pro",
-      "live_status": "is_upcoming",
-      "scheduledStart": "2026-12-14T12:00:00Z",
-      "actualStart": null,
-      "url": "https://www.youtube.com/watch?v=cxDu4safKt0"
-    },
-    {
-      "videoId": "zaIm8PtIDdM",
-      "title": "🔴 WATCH LIVE: Day 6 of the WSL Hainan Pro",
-      "live_status": "is_upcoming",
-      "scheduledStart": "2026-12-15T12:00:00Z",
-      "actualStart": null,
-      "url": "https://www.youtube.com/watch?v=zaIm8PtIDdM"
-    },
-    {
-      "videoId": "aUbe-vxuK9Y",
-      "title": "🔴 WATCH LIVE: Day 7 of the WSL Hainan Pro",
-      "live_status": "is_upcoming",
-      "scheduledStart": "2026-12-16T12:00:00Z",
-      "actualStart": null,
-      "url": "https://www.youtube.com/watch?v=aUbe-vxuK9Y"
-    },
-    {
-      "videoId": "vAZ0GV_V0Yk",
-      "title": "🔴 WATCH LIVE: Day 8 of the WSL Hainan Pro",
-      "live_status": "is_upcoming",
-      "scheduledStart": "2026-12-17T12:00:00Z",
-      "actualStart": null,
-      "url": "https://www.youtube.com/watch?v=vAZ0GV_V0Yk"
-    },
-    {
-      "videoId": "i84jk5edMI0",
-      "title": "🔴 WATCH LIVE: Finals Day of the WSL Hainan Pro",
-      "live_status": "is_upcoming",
-      "scheduledStart": "2026-12-18T12:00:00Z",
-      "actualStart": null,
-      "url": "https://www.youtube.com/watch?v=i84jk5edMI0"
     }
   ]
 }
