@@ -1,61 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-10T13:39:01Z",
+  "fecha_actualizacion": "2026-12-10T16:05:57Z",
   "total": 5,
   "eventos": [
     {
-      "id": "evt_45",
-      "titulo": "Pittsburgh Penguins vs Florida Panthers",
-      "hora": "16:00",
-      "fecha_completa": "2026-12-10T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 4",
-          "url": "https://streamxhd1.com/live1.php?stream=espn4"
-        },
-        {
-          "nombre": "DISNEY+ 9",
-          "url": "https://streamxhd1.com/live1.php?stream=disney9"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_50",
-      "titulo": "Minnesota Vikings vs New England Patriots",
-      "hora": "17:15",
-      "fecha_completa": "2026-12-10T20:15:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "DISNEY+ 10",
-          "url": "https://streamxhd1.com/live1.php?stream=disney10"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_45",
+      "id": "evt_44",
       "titulo": "Pittsburgh Penguins vs Florida Panthers",
       "hora": "00:00",
       "fecha_completa": "2026-12-10T19:00:00-05:00",
@@ -73,7 +21,7 @@
       "torneo": "NHL",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
       ],
       "flags": [
         "unico_origen"
@@ -82,7 +30,7 @@
       "subdeporte": "NHL"
     },
     {
-      "id": "evt_50",
+      "id": "evt_49",
       "titulo": "Minnesota Vikings vs New England Patriots",
       "hora": "01:15",
       "fecha_completa": "2026-12-10T20:15:00-05:00",
@@ -100,7 +48,7 @@
       "torneo": "NFL",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
       ],
       "flags": [
         "unico_origen"
@@ -109,10 +57,62 @@
       "subdeporte": "NFL"
     },
     {
+      "id": "evt_44",
+      "titulo": "Pittsburgh Penguins vs Florida Panthers",
+      "hora": "17:00",
+      "fecha_completa": "2026-12-10T19:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 4",
+          "url": "https://streamxhd1.com/live1.php?stream=espn4"
+        },
+        {
+          "nombre": "DISNEY+ 9",
+          "url": "https://streamxhd1.com/live1.php?stream=disney9"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NHL"
+    },
+    {
+      "id": "evt_49",
+      "titulo": "Minnesota Vikings vs New England Patriots",
+      "hora": "18:15",
+      "fecha_completa": "2026-12-10T20:15:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        },
+        {
+          "nombre": "DISNEY+ 10",
+          "url": "https://streamxhd1.com/live1.php?stream=disney10"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
       "id": "wsl_live_QAP1K9KbQSs_0",
       "titulo": "RE-AIR Lexus Pipe Masters 2026 - Day 1",
-      "hora": "13:39",
-      "fecha_completa": "2026-12-10T13:39:01Z",
+      "hora": "16:05",
+      "fecha_completa": "2026-12-10T16:05:57Z",
       "status": "EN VIVO",
       "servidores": [
         {
