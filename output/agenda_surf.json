@@ -1,31 +1,7 @@
 {
   "fecha_actualizacion": "2026-12-09T19:44:57Z",
-  "total": 4,
+  "total": 1,
   "eventos": [
-    {
-      "videoId": "uc2P3Ww0Ckk",
-      "title": "🔴 WATCH LIVE Lexus Pipe Masters 2026 - Day 1",
-      "live_status": "is_upcoming",
-      "scheduledStart": "2026-12-09T10:00:00Z",
-      "actualStart": null,
-      "url": "https://www.youtube.com/watch?v=uc2P3Ww0Ckk"
-    },
-    {
-      "videoId": "rXZeN_GvdAY",
-      "title": "🔴 AO VIVO Lexus Pipe Masters 2026- Dia 1",
-      "live_status": "is_upcoming",
-      "scheduledStart": "2026-12-09T10:00:00Z",
-      "actualStart": null,
-      "url": "https://www.youtube.com/watch?v=rXZeN_GvdAY"
-    },
-    {
-      "videoId": "W8xBf9R75og",
-      "title": "PIPE MASTERS LIVE WITH JAMIE O'BRIEN",
-      "live_status": "is_upcoming",
-      "scheduledStart": "2026-12-09T10:30:00Z",
-      "actualStart": null,
-      "url": "https://www.youtube.com/watch?v=W8xBf9R75og"
-    },
     {
       "videoId": "VMze2nvl4Zs",
       "title": "🔴 WATCH LIVE: Day 2 of the WSL Hainan Pro",

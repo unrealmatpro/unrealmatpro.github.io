@@ -1,48 +1,48 @@
 {
-  "fecha_actualizacion": "2026-12-09T11:26:23Z",
+  "fecha_actualizacion": "2026-12-10T01:43:57Z",
   "total": 2,
   "eventos": [
     {
-      "id": "evt_0",
-      "titulo": "VakifBank vs Al Ahly",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-09T08:00:00-05:00",
-      "status": "PRONTO",
+      "id": "wsl_live_rXZeN_GvdAY_0",
+      "titulo": "🔴 AO VIVO Lexus Pipe Masters 2026- Dia 1",
+      "hora": "01:43",
+      "fecha_completa": "2026-12-10T01:43:57Z",
+      "status": "EN VIVO",
       "servidores": [
         {
-          "nombre": "Sportv 2 BR",
-          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr2"
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=rXZeN_GvdAY",
+          "tipo": "youtube"
         }
       ],
-      "torneo": "Mundial de Clubes Femenino",
-      "source": "json",
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "youtube_wsl"
       ],
       "deporte": "OTROS",
-      "subdeporte": "OTROS"
+      "subdeporte": "SURF"
     },
     {
-      "id": "evt_0",
-      "titulo": "VakifBank vs Al Ahly",
-      "hora": "08:00",
-      "fecha_completa": "2026-12-09T08:00:00-05:00",
-      "status": "PRONTO",
+      "id": "wsl_live_uc2P3Ww0Ckk_1",
+      "titulo": "🔴 WATCH LIVE Lexus Pipe Masters 2026 - Day 1",
+      "hora": "01:43",
+      "fecha_completa": "2026-12-10T01:43:57Z",
+      "status": "EN VIVO",
       "servidores": [
         {
-          "nombre": "Sportv 2 BR",
-          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr2"
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=uc2P3Ww0Ckk",
+          "tipo": "youtube"
         }
       ],
-      "torneo": "Mundial de Clubes Femenino",
-      "source": "json",
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
+        "youtube_wsl"
       ],
       "deporte": "OTROS",
-      "subdeporte": "OTROS"
+      "subdeporte": "SURF"
     }
   ]
 }
