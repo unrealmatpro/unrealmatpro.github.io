@@ -1,48 +1,45 @@
 {
-  "fecha_actualizacion": "2026-12-10T16:05:57Z",
-  "total": 115,
+  "fecha_actualizacion": "2026-12-11T08:05:46Z",
+  "total": 67,
   "eventos": [
     {
-      "id": "evt_56",
-      "titulo": "España vs Senegal",
-      "hora": "13:30",
-      "fecha_completa": "2026-12-10T08:30:00-05:00",
+      "id": "evt_16",
+      "titulo": "Independiente del Valle vs Universidad Católica",
+      "hora": "00:00",
+      "fecha_completa": "2026-12-10T19:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
         {
-          "nombre": "DSPORTS",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports"
+          "nombre": "ZAPPING EC",
+          "url": "https://streamxhd1.com/live1.php?stream=zapping_ec"
         }
       ],
-      "torneo": "Mundial Sub-17",
+      "torneo": "Copa Ecuador",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_56",
-      "titulo": "España vs Senegal",
-      "hora": "06:30",
-      "fecha_completa": "2026-12-10T08:30:00-05:00",
+      "id": "evt_16",
+      "titulo": "Independiente del Valle vs Universidad Católica",
+      "hora": "19:00",
+      "fecha_completa": "2026-12-10T19:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
         {
-          "nombre": "DSPORTS",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports"
+          "nombre": "ZAPPING EC",
+          "url": "https://streamxhd1.com/live1.php?stream=zapping_ec"
         }
       ],
-      "torneo": "Mundial Sub-17",
+      "torneo": "Copa Ecuador",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -50,46 +47,523 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_0",
-      "titulo": "Kairat Almaty vs Universitatea Craiova",
-      "hora": "15:30",
-      "fecha_completa": "2026-12-10T10:30:00-05:00",
-      "status": "EN VIVO",
+      "id": "evt_17",
+      "titulo": "Chicago Bulls vs Orlando Magic",
+      "hora": "00:00",
+      "fecha_completa": "2026-12-10T19:00:00-05:00",
+      "status": "FINALIZADO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 2",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2"
+          "nombre": "NBA LEAGUE PASS 1",
+          "url": "https://streamxhd1.com/live1.php?stream=nba1"
         }
       ],
-      "torneo": "Conference League",
+      "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
-      "flags": [
-        "unico_origen"
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_18",
+      "titulo": "Detroit Pistons vs Philadelphia 76ers",
+      "hora": "00:00",
+      "fecha_completa": "2026-12-10T19:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 2",
+          "url": "https://streamxhd1.com/live1.php?stream=nba2"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_19",
+      "titulo": "New York Knicks vs Charlotte Hornets",
+      "hora": "00:00",
+      "fecha_completa": "2026-12-10T19:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 3",
+          "url": "https://streamxhd1.com/live1.php?stream=nba3"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_20",
+      "titulo": "Indiana Pacers vs Washington Wizards",
+      "hora": "00:00",
+      "fecha_completa": "2026-12-10T19:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 4",
+          "url": "https://streamxhd1.com/live1.php?stream=nba4"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_17",
+      "titulo": "Chicago Bulls vs Orlando Magic",
+      "hora": "19:00",
+      "fecha_completa": "2026-12-10T19:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 1",
+          "url": "https://streamxhd1.com/live1.php?stream=nba1"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_18",
+      "titulo": "Detroit Pistons vs Philadelphia 76ers",
+      "hora": "19:00",
+      "fecha_completa": "2026-12-10T19:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 2",
+          "url": "https://streamxhd1.com/live1.php?stream=nba2"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_19",
+      "titulo": "New York Knicks vs Charlotte Hornets",
+      "hora": "19:00",
+      "fecha_completa": "2026-12-10T19:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 3",
+          "url": "https://streamxhd1.com/live1.php?stream=nba3"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_20",
+      "titulo": "Indiana Pacers vs Washington Wizards",
+      "hora": "19:00",
+      "fecha_completa": "2026-12-10T19:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 4",
+          "url": "https://streamxhd1.com/live1.php?stream=nba4"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_21",
+      "titulo": "Pittsburgh Penguins vs Florida Panthers",
+      "hora": "00:00",
+      "fecha_completa": "2026-12-10T19:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "ESPN 4",
+          "url": "https://streamxhd1.com/live1.php?stream=espn4"
+        },
+        {
+          "nombre": "DISNEY+ 9",
+          "url": "https://streamxhd1.com/live1.php?stream=disney9"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NHL",
+      "deporte_upper": "OTROS"
+    },
+    {
+      "id": "evt_21",
+      "titulo": "Pittsburgh Penguins vs Florida Panthers",
+      "hora": "19:00",
+      "fecha_completa": "2026-12-10T19:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "ESPN 4",
+          "url": "https://streamxhd1.com/live1.php?stream=espn4"
+        },
+        {
+          "nombre": "DISNEY+ 9",
+          "url": "https://streamxhd1.com/live1.php?stream=disney9"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NHL",
+      "deporte_upper": "OTROS"
+    },
+    {
+      "id": "evt_22",
+      "titulo": "Cleveland Cavaliers vs Miami Heat",
+      "hora": "00:30",
+      "fecha_completa": "2026-12-10T19:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 5",
+          "url": "https://streamxhd1.com/live1.php?stream=nba5"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_23",
+      "titulo": "New Orleans Pelicans vs Brooklyn Nets",
+      "hora": "00:30",
+      "fecha_completa": "2026-12-10T19:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 6",
+          "url": "https://streamxhd1.com/live1.php?stream=nba6"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_22",
+      "titulo": "Cleveland Cavaliers vs Miami Heat",
+      "hora": "19:30",
+      "fecha_completa": "2026-12-10T19:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 5",
+          "url": "https://streamxhd1.com/live1.php?stream=nba5"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_23",
+      "titulo": "New Orleans Pelicans vs Brooklyn Nets",
+      "hora": "19:30",
+      "fecha_completa": "2026-12-10T19:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 6",
+          "url": "https://streamxhd1.com/live1.php?stream=nba6"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_24",
+      "titulo": "Toronto Raptors vs Milwaukee Bucks",
+      "hora": "01:00",
+      "fecha_completa": "2026-12-10T20:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 7",
+          "url": "https://streamxhd1.com/live1.php?stream=nba7"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_25",
+      "titulo": "Portland Trail Blazers vs Dallas Mavericks",
+      "hora": "01:00",
+      "fecha_completa": "2026-12-10T20:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 8",
+          "url": "https://streamxhd1.com/live1.php?stream=nba8"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_24",
+      "titulo": "Toronto Raptors vs Milwaukee Bucks",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-10T20:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 7",
+          "url": "https://streamxhd1.com/live1.php?stream=nba7"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_25",
+      "titulo": "Portland Trail Blazers vs Dallas Mavericks",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-10T20:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 8",
+          "url": "https://streamxhd1.com/live1.php?stream=nba8"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_26",
+      "titulo": "Minnesota Vikings vs New England Patriots",
+      "hora": "01:15",
+      "fecha_completa": "2026-12-10T20:15:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        },
+        {
+          "nombre": "DISNEY+ 10",
+          "url": "https://streamxhd1.com/live1.php?stream=disney10"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL",
+      "deporte_upper": "OTROS"
+    },
+    {
+      "id": "evt_26",
+      "titulo": "Minnesota Vikings vs New England Patriots",
+      "hora": "20:15",
+      "fecha_completa": "2026-12-10T20:15:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        },
+        {
+          "nombre": "DISNEY+ 10",
+          "url": "https://streamxhd1.com/live1.php?stream=disney10"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL",
+      "deporte_upper": "OTROS"
+    },
+    {
+      "id": "evt_27",
+      "titulo": "Cruz Azul vs Guadalajara",
+      "hora": "02:00",
+      "fecha_completa": "2026-12-10T21:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "Canal 5 MX",
+          "url": "https://streamxhd1.com/live1.php?stream=canal5mx"
+        },
+        {
+          "nombre": "TUDN MX",
+          "url": "https://streamxhd1.com/live1.php?stream=tudnmx"
+        },
+        {
+          "nombre": "Azteca 7",
+          "url": "https://streamxhd1.com/live1.php?stream=azteca7"
+        },
+        {
+          "nombre": "TUDN USA",
+          "url": "https://streamxhd1.com/live1.php?stream=tudn_usa"
+        }
+      ],
+      "torneo": "Liga MX",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_0",
-      "titulo": "Kairat Almaty vs Universitatea Craiova",
-      "hora": "08:30",
-      "fecha_completa": "2026-12-10T10:30:00-05:00",
-      "status": "EN VIVO",
+      "id": "evt_27",
+      "titulo": "Cruz Azul vs Guadalajara",
+      "hora": "21:00",
+      "fecha_completa": "2026-12-10T21:00:00-05:00",
+      "status": "FINALIZADO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 2",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2"
+          "nombre": "Canal 5 MX",
+          "url": "https://streamxhd1.com/live1.php?stream=canal5mx"
+        },
+        {
+          "nombre": "TUDN MX",
+          "url": "https://streamxhd1.com/live1.php?stream=tudnmx"
+        },
+        {
+          "nombre": "Azteca 7",
+          "url": "https://streamxhd1.com/live1.php?stream=azteca7"
+        },
+        {
+          "nombre": "TUDN USA",
+          "url": "https://streamxhd1.com/live1.php?stream=tudn_usa"
         }
       ],
-      "torneo": "Conference League",
+      "torneo": "Liga MX",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -97,62 +571,235 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_1",
-      "titulo": "Francia vs Italia | Semifinal",
-      "hora": "16:00",
-      "fecha_completa": "2026-12-10T11:00:00-05:00",
-      "status": "EN VIVO",
+      "id": "evt_28",
+      "titulo": "Oklahoma City Thunder vs Phoenix Suns",
+      "hora": "02:00",
+      "fecha_completa": "2026-12-10T21:00:00-05:00",
+      "status": "FINALIZADO",
       "servidores": [
         {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
+          "nombre": "NBA LEAGUE PASS 9",
+          "url": "https://streamxhd1.com/live1.php?stream=nba9"
         }
       ],
-      "torneo": "Mundial Sub-17",
+      "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
     },
     {
-      "id": "evt_1",
-      "titulo": "Francia vs Italia | Semifinal",
-      "hora": "09:00",
-      "fecha_completa": "2026-12-10T11:00:00-05:00",
-      "status": "EN VIVO",
+      "id": "evt_28",
+      "titulo": "Oklahoma City Thunder vs Phoenix Suns",
+      "hora": "21:00",
+      "fecha_completa": "2026-12-10T21:00:00-05:00",
+      "status": "FINALIZADO",
       "servidores": [
         {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
+          "nombre": "NBA LEAGUE PASS 9",
+          "url": "https://streamxhd1.com/live1.php?stream=nba9"
         }
       ],
-      "torneo": "Mundial Sub-17",
+      "torneo": "NBA",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
     },
     {
-      "id": "wsl_live_QAP1K9KbQSs_0",
+      "id": "evt_29",
+      "titulo": "Minnesota Timberwolves vs Sacramento Kings",
+      "hora": "03:00",
+      "fecha_completa": "2026-12-10T22:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA League Pass 10",
+          "url": "https://streamxhd1.com/live1.php?stream=nba10"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_30",
+      "titulo": "Denver Nuggets vs Golden State Warriors",
+      "hora": "03:00",
+      "fecha_completa": "2026-12-10T22:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA League Pass 11",
+          "url": "https://streamxhd1.com/live1.php?stream=nba11"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_31",
+      "titulo": "Utah Jazz vs Los Angeles Lakers",
+      "hora": "03:00",
+      "fecha_completa": "2026-12-10T22:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA League Pass 12",
+          "url": "https://streamxhd1.com/live1.php?stream=nba12"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_29",
+      "titulo": "Minnesota Timberwolves vs Sacramento Kings",
+      "hora": "22:00",
+      "fecha_completa": "2026-12-10T22:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA League Pass 10",
+          "url": "https://streamxhd1.com/live1.php?stream=nba10"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_30",
+      "titulo": "Denver Nuggets vs Golden State Warriors",
+      "hora": "22:00",
+      "fecha_completa": "2026-12-10T22:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA League Pass 11",
+          "url": "https://streamxhd1.com/live1.php?stream=nba11"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_31",
+      "titulo": "Utah Jazz vs Los Angeles Lakers",
+      "hora": "22:00",
+      "fecha_completa": "2026-12-10T22:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA League Pass 12",
+          "url": "https://streamxhd1.com/live1.php?stream=nba12"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_32",
+      "titulo": "Houston Rockets vs Los Angeles Clippers",
+      "hora": "03:30",
+      "fecha_completa": "2026-12-10T22:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 1",
+          "url": "https://streamxhd1.com/live1.php?stream=nba1"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_32",
+      "titulo": "Houston Rockets vs Los Angeles Clippers",
+      "hora": "22:30",
+      "fecha_completa": "2026-12-10T22:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 1",
+          "url": "https://streamxhd1.com/live1.php?stream=nba1"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "wsl_live_9RQHHky8ZiI_0",
       "titulo": "RE-AIR Lexus Pipe Masters 2026 - Day 1",
-      "hora": "16:05",
-      "fecha_completa": "2026-12-10T16:05:57Z",
+      "hora": "08:05",
+      "fecha_completa": "2026-12-11T08:05:46Z",
       "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=QAP1K9KbQSs",
+          "url": "https://www.youtube.com/watch?v=9RQHHky8ZiI",
           "tipo": "youtube"
         }
       ],
@@ -166,478 +813,131 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_2",
-      "titulo": "Riga vs Atalanta",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
+      "id": "evt_0",
+      "titulo": "Al Qadisiya vs Al Fateh",
+      "hora": "11:40",
+      "fecha_completa": "2026-12-11T06:40:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 12",
-          "url": "https://streamxhd1.com/live1.php?stream=disney12"
+          "nombre": "FOX DEPORTES USA",
+          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
         }
       ],
-      "torneo": "Conference League",
+      "torneo": "Liga Arabia Saudita",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_3",
-      "titulo": "Getafe vs Inter Escaldes",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
+      "id": "evt_0",
+      "titulo": "Al Qadisiya vs Al Fateh",
+      "hora": "06:40",
+      "fecha_completa": "2026-12-11T06:40:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 13",
-          "url": "https://streamxhd1.com/live1.php?stream=disney13"
+          "nombre": "FOX DEPORTES USA",
+          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
         }
       ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_4",
-      "titulo": "Freiburg vs Panathinaikos",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 14",
-          "url": "https://streamxhd1.com/live1.php?stream=disney14"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_5",
-      "titulo": "Copenhague vs Lugano",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 15",
-          "url": "https://streamxhd1.com/live1.php?stream=disney15"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_6",
-      "titulo": "Trabzonspor vs Jablonec",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 16",
-          "url": "https://streamxhd1.com/live1.php?stream=disney16"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_7",
-      "titulo": "Brann vs Sporting Braga",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney17"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_8",
-      "titulo": "Iberia 1999 vs Estrella Roja",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney18"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_9",
-      "titulo": "Lincoln Red Imps vs Midtjylland",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney19"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_10",
-      "titulo": "KuPS vs CSKA Sofia",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney20"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_11",
-      "titulo": "Hapoel Beer Sheva vs Juventus",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN",
-          "url": "https://streamxhd1.com/live1.php?stream=espn"
-        },
-        {
-          "nombre": "DISNEY+ 3",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_12",
-      "titulo": "Olympique Marsella vs Celta de Vigo",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        },
-        {
-          "nombre": "DISNEY+ 4",
-          "url": "https://streamxhd1.com/live1.php?stream=disney4"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_13",
-      "titulo": "Jagiellonia vs Crystal Palace",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "DISNEY+ 5",
-          "url": "https://streamxhd1.com/live1.php?stream=disney5"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_14",
-      "titulo": "Omonia vs Celtic",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 6",
-          "url": "https://streamxhd1.com/live1.php?stream=disney6"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_15",
-      "titulo": "Anderlecht vs Hoffenheim",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 7",
-          "url": "https://streamxhd1.com/live1.php?stream=espn7"
-        },
-        {
-          "nombre": "DISNEY+ 7",
-          "url": "https://streamxhd1.com/live1.php?stream=disney7"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_16",
-      "titulo": "Rennes vs Dinamo Zagreb",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 3",
-          "url": "https://streamxhd1.com/live1.php?stream=espn3"
-        },
-        {
-          "nombre": "DISNEY+ 8",
-          "url": "https://streamxhd1.com/live1.php?stream=disney8"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_17",
-      "titulo": "AZ Alkmaar vs Sturm Graz",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 4",
-          "url": "https://streamxhd1.com/live1.php?stream=espn4"
-        },
-        {
-          "nombre": "DISNEY+ 9",
-          "url": "https://streamxhd1.com/live1.php?stream=disney9"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_18",
-      "titulo": "Celje vs Olympiacos",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 10",
-          "url": "https://streamxhd1.com/live1.php?stream=disney10"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_19",
-      "titulo": "Ararat-Armenia vs NEC Nijmegen",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 11",
-          "url": "https://streamxhd1.com/live1.php?stream=disney11"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_2",
-      "titulo": "Riga vs Atalanta",
-      "hora": "10:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 12",
-          "url": "https://streamxhd1.com/live1.php?stream=disney12"
-        }
-      ],
-      "torneo": "Conference League",
+      "torneo": "Liga Arabia Saudita",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL",
+      "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "evt_1",
+      "titulo": "Al Kholood vs Al Hilal",
+      "hora": "14:50",
+      "fecha_completa": "2026-12-11T09:50:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "FOX DEPORTES USA",
+          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
+        }
+      ],
+      "torneo": "Liga Arabia Saudita",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL",
+      "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "evt_1",
+      "titulo": "Al Kholood vs Al Hilal",
+      "hora": "09:50",
+      "fecha_completa": "2026-12-11T09:50:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "FOX DEPORTES USA",
+          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
+        }
+      ],
+      "torneo": "Liga Arabia Saudita",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL",
+      "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "evt_2",
+      "titulo": "Sorteo Final",
+      "hora": "16:30",
+      "fecha_completa": "2026-12-11T11:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSports PE",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportspe"
+        }
+      ],
+      "torneo": "Mundial Femenino 2027",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL",
+      "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "evt_2",
+      "titulo": "Sorteo Final",
+      "hora": "11:30",
+      "fecha_completa": "2026-12-11T11:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSports PE",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportspe"
+        }
+      ],
+      "torneo": "Mundial Femenino 2027",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -646,21 +946,42 @@
     },
     {
       "id": "evt_3",
-      "titulo": "Getafe vs Inter Escaldes",
-      "hora": "10:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
+      "titulo": "Çorum FK vs Amedspor",
+      "hora": "17:00",
+      "fecha_completa": "2026-12-11T12:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 13",
-          "url": "https://streamxhd1.com/live1.php?stream=disney13"
+          "nombre": "DISNEY+ 1",
+          "url": "https://streamxhd1.com/live1.php?stream=disney1"
         }
       ],
-      "torneo": "Conference League",
+      "torneo": "Superliga Turquía",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL",
+      "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "evt_3",
+      "titulo": "Çorum FK vs Amedspor",
+      "hora": "12:00",
+      "fecha_completa": "2026-12-11T12:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 1",
+          "url": "https://streamxhd1.com/live1.php?stream=disney1"
+        }
+      ],
+      "torneo": "Superliga Turquía",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -669,21 +990,64 @@
     },
     {
       "id": "evt_4",
-      "titulo": "Freiburg vs Panathinaikos",
-      "hora": "10:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
+      "titulo": "Magdeburgo vs Núremberg",
+      "hora": "17:30",
+      "fecha_completa": "2026-12-11T12:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 14",
-          "url": "https://streamxhd1.com/live1.php?stream=disney14"
+          "nombre": "FOX SPORTS 3 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=fox3ar"
         }
       ],
-      "torneo": "Conference League",
+      "torneo": "2. Bundesliga",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL",
+      "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "evt_5",
+      "titulo": "Arminia Bielefeld vs Kaiserslautern",
+      "hora": "17:30",
+      "fecha_completa": "2026-12-11T12:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 2",
+          "url": "https://streamxhd1.com/live1.php?stream=disney2"
+        }
+      ],
+      "torneo": "2. Bundesliga",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL",
+      "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "evt_4",
+      "titulo": "Magdeburgo vs Núremberg",
+      "hora": "12:30",
+      "fecha_completa": "2026-12-11T12:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "FOX SPORTS 3 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=fox3ar"
+        }
+      ],
+      "torneo": "2. Bundesliga",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -692,21 +1056,20 @@
     },
     {
       "id": "evt_5",
-      "titulo": "Copenhague vs Lugano",
-      "hora": "10:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
+      "titulo": "Arminia Bielefeld vs Kaiserslautern",
+      "hora": "12:30",
+      "fecha_completa": "2026-12-11T12:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 15",
-          "url": "https://streamxhd1.com/live1.php?stream=disney15"
+          "nombre": "DISNEY+ 2",
+          "url": "https://streamxhd1.com/live1.php?stream=disney2"
         }
       ],
-      "torneo": "Conference League",
+      "torneo": "2. Bundesliga",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -715,22 +1078,99 @@
     },
     {
       "id": "evt_6",
-      "titulo": "Trabzonspor vs Jablonec",
-      "hora": "10:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
+      "titulo": "Round Robin - Día 3",
+      "hora": "18:30",
+      "fecha_completa": "2026-12-11T13:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 16",
-          "url": "https://streamxhd1.com/live1.php?stream=disney16"
+          "nombre": "DISNEY+ 3",
+          "url": "https://streamxhd1.com/live1.php?stream=disney3"
+        },
+        {
+          "nombre": "ESPN 4",
+          "url": "https://streamxhd1.com/live1.php?stream=espn4"
         }
       ],
-      "torneo": "Conference League",
+      "torneo": "Next Gen ATP Finals",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "TENIS",
+      "deporte_upper": "OTROS"
+    },
+    {
+      "id": "evt_6",
+      "titulo": "Round Robin - Día 3",
+      "hora": "13:30",
+      "fecha_completa": "2026-12-11T13:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 3",
+          "url": "https://streamxhd1.com/live1.php?stream=disney3"
+        },
+        {
+          "nombre": "ESPN 4",
+          "url": "https://streamxhd1.com/live1.php?stream=espn4"
+        }
+      ],
+      "torneo": "Next Gen ATP Finals",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "TENIS",
+      "deporte_upper": "OTROS"
+    },
+    {
+      "id": "evt_7",
+      "titulo": "Hamburgo vs Schalke 04",
+      "hora": "19:30",
+      "fecha_completa": "2026-12-11T14:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 4",
+          "url": "https://streamxhd1.com/live1.php?stream=disney4"
+        },
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        }
+      ],
+      "torneo": "Bundesliga",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL",
+      "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "evt_8",
+      "titulo": "Almería vs Albacete",
+      "hora": "19:30",
+      "fecha_completa": "2026-12-11T14:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "LALIGA HYPERMOTION",
+          "url": "https://streamxhd1.com/live1.php?stream=laligahypermotion"
+        }
+      ],
+      "torneo": "LaLiga Hypermotion",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
@@ -738,21 +1178,24 @@
     },
     {
       "id": "evt_7",
-      "titulo": "Brann vs Sporting Braga",
-      "hora": "10:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
+      "titulo": "Hamburgo vs Schalke 04",
+      "hora": "14:30",
+      "fecha_completa": "2026-12-11T14:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney17"
+          "nombre": "DISNEY+ 4",
+          "url": "https://streamxhd1.com/live1.php?stream=disney4"
+        },
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
         }
       ],
-      "torneo": "Conference League",
+      "torneo": "Bundesliga",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -761,21 +1204,20 @@
     },
     {
       "id": "evt_8",
-      "titulo": "Iberia 1999 vs Estrella Roja",
-      "hora": "10:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
+      "titulo": "Almería vs Albacete",
+      "hora": "14:30",
+      "fecha_completa": "2026-12-11T14:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney18"
+          "nombre": "LALIGA HYPERMOTION",
+          "url": "https://streamxhd1.com/live1.php?stream=laligahypermotion"
         }
       ],
-      "torneo": "Conference League",
+      "torneo": "LaLiga Hypermotion",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -784,21 +1226,72 @@
     },
     {
       "id": "evt_9",
-      "titulo": "Lincoln Red Imps vs Midtjylland",
-      "hora": "10:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
+      "titulo": "Udinese vs Frosinone",
+      "hora": "19:45",
+      "fecha_completa": "2026-12-11T14:45:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney19"
+          "nombre": "DISNEY+ 5",
+          "url": "https://streamxhd1.com/live1.php?stream=disney5"
+        },
+        {
+          "nombre": "UNIVERSO",
+          "url": "https://streamxhd1.com/live1.php?stream=universo"
         }
       ],
-      "torneo": "Conference League",
+      "torneo": "Serie A",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL",
+      "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "evt_10",
+      "titulo": "Auxerre vs Toulouse",
+      "hora": "19:45",
+      "fecha_completa": "2026-12-11T14:45:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 6",
+          "url": "https://streamxhd1.com/live1.php?stream=disney6"
+        }
+      ],
+      "torneo": "Ligue 1",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL",
+      "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "evt_9",
+      "titulo": "Udinese vs Frosinone",
+      "hora": "14:45",
+      "fecha_completa": "2026-12-11T14:45:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 5",
+          "url": "https://streamxhd1.com/live1.php?stream=disney5"
+        },
+        {
+          "nombre": "UNIVERSO",
+          "url": "https://streamxhd1.com/live1.php?stream=universo"
+        }
+      ],
+      "torneo": "Serie A",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -807,21 +1300,20 @@
     },
     {
       "id": "evt_10",
-      "titulo": "KuPS vs CSKA Sofia",
-      "hora": "10:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
+      "titulo": "Auxerre vs Toulouse",
+      "hora": "14:45",
+      "fecha_completa": "2026-12-11T14:45:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney20"
+          "nombre": "DISNEY+ 6",
+          "url": "https://streamxhd1.com/live1.php?stream=disney6"
         }
       ],
-      "torneo": "Conference League",
+      "torneo": "Ligue 1",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -830,25 +1322,88 @@
     },
     {
       "id": "evt_11",
-      "titulo": "Hapoel Beer Sheva vs Juventus",
-      "hora": "10:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
+      "titulo": "Elche vs Sevilla",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-11T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "ESPN",
-          "url": "https://streamxhd1.com/live1.php?stream=espn"
+          "nombre": "DISNEY+ 7",
+          "url": "https://streamxhd1.com/live1.php?stream=disney7"
         },
         {
-          "nombre": "DISNEY+ 3",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
+        },
+        {
+          "nombre": "ESPN DEPORTES",
+          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
         }
       ],
-      "torneo": "Europa League",
+      "torneo": "LaLiga",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL",
+      "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "evt_12",
+      "titulo": "Bolton Wanderers vs Wrexham",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-11T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 7",
+          "url": "https://streamxhd1.com/live1.php?stream=espn7"
+        }
+      ],
+      "torneo": "Championship",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL",
+      "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "evt_11",
+      "titulo": "Elche vs Sevilla",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-11T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 7",
+          "url": "https://streamxhd1.com/live1.php?stream=disney7"
+        },
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
+        },
+        {
+          "nombre": "ESPN DEPORTES",
+          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
+        }
+      ],
+      "torneo": "LaLiga",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -857,25 +1412,20 @@
     },
     {
       "id": "evt_12",
-      "titulo": "Olympique Marsella vs Celta de Vigo",
-      "hora": "10:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
+      "titulo": "Bolton Wanderers vs Wrexham",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-11T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        },
-        {
-          "nombre": "DISNEY+ 4",
-          "url": "https://streamxhd1.com/live1.php?stream=disney4"
+          "nombre": "ESPN 7",
+          "url": "https://streamxhd1.com/live1.php?stream=espn7"
         }
       ],
-      "torneo": "Europa League",
+      "torneo": "Championship",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -884,1960 +1434,143 @@
     },
     {
       "id": "evt_13",
-      "titulo": "Jagiellonia vs Crystal Palace",
-      "hora": "10:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "DISNEY+ 5",
-          "url": "https://streamxhd1.com/live1.php?stream=disney5"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_14",
-      "titulo": "Omonia vs Celtic",
-      "hora": "10:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 6",
-          "url": "https://streamxhd1.com/live1.php?stream=disney6"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_15",
-      "titulo": "Anderlecht vs Hoffenheim",
-      "hora": "10:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 7",
-          "url": "https://streamxhd1.com/live1.php?stream=espn7"
-        },
-        {
-          "nombre": "DISNEY+ 7",
-          "url": "https://streamxhd1.com/live1.php?stream=disney7"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_16",
-      "titulo": "Rennes vs Dinamo Zagreb",
-      "hora": "10:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 3",
-          "url": "https://streamxhd1.com/live1.php?stream=espn3"
-        },
-        {
-          "nombre": "DISNEY+ 8",
-          "url": "https://streamxhd1.com/live1.php?stream=disney8"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_17",
-      "titulo": "AZ Alkmaar vs Sturm Graz",
-      "hora": "10:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 4",
-          "url": "https://streamxhd1.com/live1.php?stream=espn4"
-        },
-        {
-          "nombre": "DISNEY+ 9",
-          "url": "https://streamxhd1.com/live1.php?stream=disney9"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_18",
-      "titulo": "Celje vs Olympiacos",
-      "hora": "10:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 10",
-          "url": "https://streamxhd1.com/live1.php?stream=disney10"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_19",
-      "titulo": "Ararat-Armenia vs NEC Nijmegen",
-      "hora": "10:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 11",
-          "url": "https://streamxhd1.com/live1.php?stream=disney11"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_20",
-      "titulo": "Fenerbahçe vs Anadolu Efes",
-      "hora": "17:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports +",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
-        }
-      ],
-      "torneo": "Euroliga",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_20",
-      "titulo": "Fenerbahçe vs Anadolu Efes",
-      "hora": "10:45",
-      "fecha_completa": "2026-12-10T12:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports +",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
-        }
-      ],
-      "torneo": "Euroliga",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_21",
-      "titulo": "Brighton vs Mónaco",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney30"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_22",
-      "titulo": "Sint-Truiden vs Ajax",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 1",
-          "url": "https://streamxhd1.com/live1.php?stream=disney1"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_23",
-      "titulo": "Hajduk Split vs Nordsjaelland",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 2",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_24",
-      "titulo": "AGF Aarhus vs Twente",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 3",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_25",
-      "titulo": "Hearts vs Borac Banja Luka",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 4",
-          "url": "https://streamxhd1.com/live1.php?stream=disney4"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_26",
-      "titulo": "Thun vs Gent",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 5",
-          "url": "https://streamxhd1.com/live1.php?stream=disney5"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_27",
-      "titulo": "Mjällby vs Pafos",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 6",
-          "url": "https://streamxhd1.com/live1.php?stream=disney6"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_28",
-      "titulo": "Egnatia vs Kauno Žalgiris",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 7",
-          "url": "https://streamxhd1.com/live1.php?stream=disney7"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_29",
-      "titulo": "AC Milan vs Sunderland",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN",
-          "url": "https://streamxhd1.com/live1.php?stream=espn"
-        },
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney21"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_30",
-      "titulo": "Benfica vs OFI Creta",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        },
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney22"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_31",
-      "titulo": "Bayer Leverkusen vs Beşiktaş",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 4",
-          "url": "https://streamxhd1.com/live1.php?stream=espn4"
-        },
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney23"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_32",
-      "titulo": "Real Sociedad vs Torreense",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney24"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_33",
-      "titulo": "Olympique Lyon vs Union Saint-Gilloise",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 3",
-          "url": "https://streamxhd1.com/live1.php?stream=espn3"
-        },
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney25"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_34",
-      "titulo": "Bournemouth vs Viktoria Plzen",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 7",
-          "url": "https://streamxhd1.com/live1.php?stream=espn7"
-        },
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney26"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_35",
-      "titulo": "Salzburg vs Sparta Praga",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney27"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_36",
-      "titulo": "Lech Poznan vs Ferencváros",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney28"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_37",
-      "titulo": "Levski Sofia vs Lillestrøm",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney29"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_38",
-      "titulo": "Leicester City vs Sheffield Wednesday",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 8",
-          "url": "https://streamxhd1.com/live1.php?stream=disney8"
-        }
-      ],
-      "torneo": "League One",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_21",
-      "titulo": "Brighton vs Mónaco",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney30"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_22",
-      "titulo": "Sint-Truiden vs Ajax",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 1",
-          "url": "https://streamxhd1.com/live1.php?stream=disney1"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_23",
-      "titulo": "Hajduk Split vs Nordsjaelland",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 2",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_24",
-      "titulo": "AGF Aarhus vs Twente",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 3",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_25",
-      "titulo": "Hearts vs Borac Banja Luka",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 4",
-          "url": "https://streamxhd1.com/live1.php?stream=disney4"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_26",
-      "titulo": "Thun vs Gent",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 5",
-          "url": "https://streamxhd1.com/live1.php?stream=disney5"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_27",
-      "titulo": "Mjällby vs Pafos",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 6",
-          "url": "https://streamxhd1.com/live1.php?stream=disney6"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_28",
-      "titulo": "Egnatia vs Kauno Žalgiris",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 7",
-          "url": "https://streamxhd1.com/live1.php?stream=disney7"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_29",
-      "titulo": "AC Milan vs Sunderland",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN",
-          "url": "https://streamxhd1.com/live1.php?stream=espn"
-        },
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney21"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_30",
-      "titulo": "Benfica vs OFI Creta",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        },
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney22"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_31",
-      "titulo": "Bayer Leverkusen vs Beşiktaş",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 4",
-          "url": "https://streamxhd1.com/live1.php?stream=espn4"
-        },
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney23"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_32",
-      "titulo": "Real Sociedad vs Torreense",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney24"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_33",
-      "titulo": "Olympique Lyon vs Union Saint-Gilloise",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 3",
-          "url": "https://streamxhd1.com/live1.php?stream=espn3"
-        },
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney25"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_34",
-      "titulo": "Bournemouth vs Viktoria Plzen",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 7",
-          "url": "https://streamxhd1.com/live1.php?stream=espn7"
-        },
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney26"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_35",
-      "titulo": "Salzburg vs Sparta Praga",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney27"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_36",
-      "titulo": "Lech Poznan vs Ferencváros",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney28"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_37",
-      "titulo": "Levski Sofia vs Lillestrøm",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney29"
-        }
-      ],
-      "torneo": "Europa League",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_38",
-      "titulo": "Leicester City vs Sheffield Wednesday",
-      "hora": "13:00",
-      "fecha_completa": "2026-12-10T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 8",
-          "url": "https://streamxhd1.com/live1.php?stream=disney8"
-        }
-      ],
-      "torneo": "League One",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_39",
-      "titulo": "Independiente del Valle vs Universidad Católica",
-      "hora": "00:00",
-      "fecha_completa": "2026-12-10T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ZAPPING EC",
-          "url": "https://streamxhd1.com/live1.php?stream=zapping_ec"
-        }
-      ],
-      "torneo": "Copa Ecuador",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_39",
-      "titulo": "Independiente del Valle vs Universidad Católica",
-      "hora": "17:00",
-      "fecha_completa": "2026-12-10T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ZAPPING EC",
-          "url": "https://streamxhd1.com/live1.php?stream=zapping_ec"
-        }
-      ],
-      "torneo": "Copa Ecuador",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_40",
-      "titulo": "Chicago Bulls vs Orlando Magic",
-      "hora": "00:00",
-      "fecha_completa": "2026-12-10T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 1",
-          "url": "https://streamxhd1.com/live1.php?stream=nba1"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_41",
-      "titulo": "Detroit Pistons vs Philadelphia 76ers",
-      "hora": "00:00",
-      "fecha_completa": "2026-12-10T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 2",
-          "url": "https://streamxhd1.com/live1.php?stream=nba2"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_42",
-      "titulo": "New York Knicks vs Charlotte Hornets",
-      "hora": "00:00",
-      "fecha_completa": "2026-12-10T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 3",
-          "url": "https://streamxhd1.com/live1.php?stream=nba3"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_43",
-      "titulo": "Indiana Pacers vs Washington Wizards",
-      "hora": "00:00",
-      "fecha_completa": "2026-12-10T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 4",
-          "url": "https://streamxhd1.com/live1.php?stream=nba4"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_40",
-      "titulo": "Chicago Bulls vs Orlando Magic",
-      "hora": "17:00",
-      "fecha_completa": "2026-12-10T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 1",
-          "url": "https://streamxhd1.com/live1.php?stream=nba1"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_41",
-      "titulo": "Detroit Pistons vs Philadelphia 76ers",
-      "hora": "17:00",
-      "fecha_completa": "2026-12-10T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 2",
-          "url": "https://streamxhd1.com/live1.php?stream=nba2"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_42",
-      "titulo": "New York Knicks vs Charlotte Hornets",
-      "hora": "17:00",
-      "fecha_completa": "2026-12-10T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 3",
-          "url": "https://streamxhd1.com/live1.php?stream=nba3"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_43",
-      "titulo": "Indiana Pacers vs Washington Wizards",
-      "hora": "17:00",
-      "fecha_completa": "2026-12-10T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 4",
-          "url": "https://streamxhd1.com/live1.php?stream=nba4"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_44",
-      "titulo": "Pittsburgh Penguins vs Florida Panthers",
-      "hora": "00:00",
-      "fecha_completa": "2026-12-10T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 4",
-          "url": "https://streamxhd1.com/live1.php?stream=espn4"
-        },
-        {
-          "nombre": "DISNEY+ 9",
-          "url": "https://streamxhd1.com/live1.php?stream=disney9"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_44",
-      "titulo": "Pittsburgh Penguins vs Florida Panthers",
-      "hora": "17:00",
-      "fecha_completa": "2026-12-10T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 4",
-          "url": "https://streamxhd1.com/live1.php?stream=espn4"
-        },
-        {
-          "nombre": "DISNEY+ 9",
-          "url": "https://streamxhd1.com/live1.php?stream=disney9"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_45",
-      "titulo": "Cleveland Cavaliers vs Miami Heat",
-      "hora": "00:30",
-      "fecha_completa": "2026-12-10T19:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 5",
-          "url": "https://streamxhd1.com/live1.php?stream=nba5"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_46",
-      "titulo": "New Orleans Pelicans vs Brooklyn Nets",
-      "hora": "00:30",
-      "fecha_completa": "2026-12-10T19:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 6",
-          "url": "https://streamxhd1.com/live1.php?stream=nba6"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_45",
-      "titulo": "Cleveland Cavaliers vs Miami Heat",
-      "hora": "17:30",
-      "fecha_completa": "2026-12-10T19:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 5",
-          "url": "https://streamxhd1.com/live1.php?stream=nba5"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_46",
-      "titulo": "New Orleans Pelicans vs Brooklyn Nets",
-      "hora": "17:30",
-      "fecha_completa": "2026-12-10T19:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 6",
-          "url": "https://streamxhd1.com/live1.php?stream=nba6"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_47",
-      "titulo": "Toronto Raptors vs Milwaukee Bucks",
-      "hora": "01:00",
-      "fecha_completa": "2026-12-10T20:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 7",
-          "url": "https://streamxhd1.com/live1.php?stream=nba7"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_48",
-      "titulo": "Portland Trail Blazers vs Dallas Mavericks",
-      "hora": "01:00",
-      "fecha_completa": "2026-12-10T20:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 8",
-          "url": "https://streamxhd1.com/live1.php?stream=nba8"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_47",
-      "titulo": "Toronto Raptors vs Milwaukee Bucks",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-10T20:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 7",
-          "url": "https://streamxhd1.com/live1.php?stream=nba7"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_48",
-      "titulo": "Portland Trail Blazers vs Dallas Mavericks",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-10T20:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 8",
-          "url": "https://streamxhd1.com/live1.php?stream=nba8"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_49",
-      "titulo": "Minnesota Vikings vs New England Patriots",
-      "hora": "01:15",
-      "fecha_completa": "2026-12-10T20:15:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "DISNEY+ 10",
-          "url": "https://streamxhd1.com/live1.php?stream=disney10"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_49",
-      "titulo": "Minnesota Vikings vs New England Patriots",
-      "hora": "18:15",
-      "fecha_completa": "2026-12-10T20:15:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "DISNEY+ 10",
-          "url": "https://streamxhd1.com/live1.php?stream=disney10"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_50",
-      "titulo": "Cruz Azul vs Guadalajara",
-      "hora": "02:00",
-      "fecha_completa": "2026-12-10T21:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Canal 5 MX",
-          "url": "https://streamxhd1.com/live1.php?stream=canal5mx"
-        },
-        {
-          "nombre": "TUDN MX",
-          "url": "https://streamxhd1.com/live1.php?stream=tudnmx"
-        },
-        {
-          "nombre": "Azteca 7",
-          "url": "https://streamxhd1.com/live1.php?stream=azteca7"
-        },
-        {
-          "nombre": "TUDN USA",
-          "url": "https://streamxhd1.com/live1.php?stream=tudn_usa"
-        }
-      ],
-      "torneo": "Liga MX",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_50",
-      "titulo": "Cruz Azul vs Guadalajara",
-      "hora": "19:00",
-      "fecha_completa": "2026-12-10T21:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Canal 5 MX",
-          "url": "https://streamxhd1.com/live1.php?stream=canal5mx"
-        },
-        {
-          "nombre": "TUDN MX",
-          "url": "https://streamxhd1.com/live1.php?stream=tudnmx"
-        },
-        {
-          "nombre": "Azteca 7",
-          "url": "https://streamxhd1.com/live1.php?stream=azteca7"
-        },
-        {
-          "nombre": "TUDN USA",
-          "url": "https://streamxhd1.com/live1.php?stream=tudn_usa"
-        }
-      ],
-      "torneo": "Liga MX",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_51",
-      "titulo": "Oklahoma City Thunder vs Phoenix Suns",
-      "hora": "02:00",
-      "fecha_completa": "2026-12-10T21:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 9",
-          "url": "https://streamxhd1.com/live1.php?stream=nba9"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_51",
-      "titulo": "Oklahoma City Thunder vs Phoenix Suns",
-      "hora": "19:00",
-      "fecha_completa": "2026-12-10T21:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 9",
-          "url": "https://streamxhd1.com/live1.php?stream=nba9"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_52",
-      "titulo": "Minnesota Timberwolves vs Sacramento Kings",
-      "hora": "03:00",
-      "fecha_completa": "2026-12-10T22:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA League Pass 10",
-          "url": "https://streamxhd1.com/live1.php?stream=nba10"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_53",
-      "titulo": "Denver Nuggets vs Golden State Warriors",
-      "hora": "03:00",
-      "fecha_completa": "2026-12-10T22:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA League Pass 11",
-          "url": "https://streamxhd1.com/live1.php?stream=nba11"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_54",
-      "titulo": "Utah Jazz vs Los Angeles Lakers",
-      "hora": "03:00",
-      "fecha_completa": "2026-12-10T22:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA League Pass 12",
-          "url": "https://streamxhd1.com/live1.php?stream=nba12"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_52",
-      "titulo": "Minnesota Timberwolves vs Sacramento Kings",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T22:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA League Pass 10",
-          "url": "https://streamxhd1.com/live1.php?stream=nba10"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_53",
-      "titulo": "Denver Nuggets vs Golden State Warriors",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T22:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA League Pass 11",
-          "url": "https://streamxhd1.com/live1.php?stream=nba11"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_54",
-      "titulo": "Utah Jazz vs Los Angeles Lakers",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-10T22:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA League Pass 12",
-          "url": "https://streamxhd1.com/live1.php?stream=nba12"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_55",
-      "titulo": "Houston Rockets vs Los Angeles Clippers",
-      "hora": "03:30",
-      "fecha_completa": "2026-12-10T22:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 1",
-          "url": "https://streamxhd1.com/live1.php?stream=nba1"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/"
-      ],
-      "flags": [
-        "unico_origen"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_55",
-      "titulo": "Houston Rockets vs Los Angeles Clippers",
+      "titulo": "Mushuc Runa vs Deportivo Cuenca",
       "hora": "20:30",
-      "fecha_completa": "2026-12-10T22:30:00-05:00",
+      "fecha_completa": "2026-12-11T15:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ZAPPING EC",
+          "url": "https://streamxhd1.com/live1.php?stream=zapping_ec"
+        }
+      ],
+      "torneo": "Liga Ecuador",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL",
+      "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "evt_13",
+      "titulo": "Mushuc Runa vs Deportivo Cuenca",
+      "hora": "15:30",
+      "fecha_completa": "2026-12-11T15:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ZAPPING EC",
+          "url": "https://streamxhd1.com/live1.php?stream=zapping_ec"
+        }
+      ],
+      "torneo": "Liga Ecuador",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL",
+      "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "evt_14",
+      "titulo": "San Antonio Spurs vs Boston Celtics",
+      "hora": "01:00",
+      "fecha_completa": "2026-12-11T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 1",
           "url": "https://streamxhd1.com/live1.php?stream=nba1"
+        },
+        {
+          "nombre": "PRIME VIDEO 1",
+          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
         }
       ],
-      "torneo": "NBA",
+      "torneo": "NBA Cup",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_14",
+      "titulo": "San Antonio Spurs vs Boston Celtics",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-11T20:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 1",
+          "url": "https://streamxhd1.com/live1.php?stream=nba1"
+        },
+        {
+          "nombre": "PRIME VIDEO 1",
+          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
+        }
+      ],
+      "torneo": "NBA Cup",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA",
       "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_15",
+      "titulo": "Erik Miloc vs Samuel Avendaño",
+      "hora": "01:00",
+      "fecha_completa": "2026-12-11T20:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        }
+      ],
+      "torneo": "Boxeo",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "BOXEO",
+      "deporte_upper": "OTROS"
+    },
+    {
+      "id": "evt_15",
+      "titulo": "Erik Miloc vs Samuel Avendaño",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-11T20:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        }
+      ],
+      "torneo": "Boxeo",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "BOXEO",
+      "deporte_upper": "OTROS"
     }
   ]
 }
