@@ -1,30 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-12T01:33:34Z",
-  "total": 10,
+  "fecha_actualizacion": "2026-12-12T16:02:51Z",
+  "total": 7,
   "eventos": [
     {
-      "id": "evt_1",
-      "titulo": "Erik Miloc vs Samuel Avendaño",
-      "hora": "01:00",
-      "fecha_completa": "2026-12-11T20:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        }
-      ],
-      "torneo": "Boxeo",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "BOXEO"
-    },
-    {
-      "id": "evt_41",
+      "id": "evt_35",
       "titulo": "Preliminares",
       "hora": "22:00",
       "fecha_completa": "2026-12-12T17:00:00-05:00",
@@ -46,14 +25,16 @@
       "torneo": "UFC",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "OTROS",
       "subdeporte": "UFC"
     },
     {
-      "id": "evt_50",
+      "id": "evt_44",
       "titulo": "Erislandy Lara vs Tim Tszyu",
       "hora": "02:00",
       "fecha_completa": "2026-12-12T21:00:00-05:00",
@@ -67,14 +48,16 @@
       "torneo": "Boxeo",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "OTROS",
       "subdeporte": "BOXEO"
     },
     {
-      "id": "evt_51",
+      "id": "evt_45",
       "titulo": "Charles Oliveira vs Diego Lopes",
       "hora": "02:00",
       "fecha_completa": "2026-12-12T21:00:00-05:00",
@@ -96,37 +79,18 @@
       "torneo": "UFC",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.com/"
+      ],
+      "flags": [
+        "unico_origen"
       ],
       "deporte": "OTROS",
       "subdeporte": "UFC"
     },
     {
-      "id": "evt_1",
-      "titulo": "Erik Miloc vs Samuel Avendaño",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-11T20:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        }
-      ],
-      "torneo": "Boxeo",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "BOXEO"
-    },
-    {
-      "id": "evt_41",
+      "id": "evt_35",
       "titulo": "Preliminares",
-      "hora": "17:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-12T17:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -147,15 +111,16 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
       "subdeporte": "UFC"
     },
     {
-      "id": "evt_50",
+      "id": "evt_44",
       "titulo": "Erislandy Lara vs Tim Tszyu",
-      "hora": "21:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-12T21:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -168,15 +133,16 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
       "subdeporte": "BOXEO"
     },
     {
-      "id": "evt_51",
+      "id": "evt_45",
       "titulo": "Charles Oliveira vs Diego Lopes",
-      "hora": "21:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-12T21:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -197,6 +163,7 @@
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
@@ -205,34 +172,13 @@
     {
       "id": "wsl_live_CjnBCOaNvkI_0",
       "titulo": "RE-AIR Lexus Pipe Masters 2026 - Day 1",
-      "hora": "01:33",
-      "fecha_completa": "2026-12-12T01:33:34Z",
+      "hora": "16:02",
+      "fecha_completa": "2026-12-12T16:02:51Z",
       "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "YOUTUBE WSL LIVE",
           "url": "https://www.youtube.com/watch?v=CjnBCOaNvkI",
-          "tipo": "youtube"
-        }
-      ],
-      "torneo": "WSL · World Surf League",
-      "source": "youtube_wsl",
-      "confirmado_en": [
-        "youtube_wsl"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "SURF"
-    },
-    {
-      "id": "wsl_live_VMze2nvl4Zs_1",
-      "titulo": "🔴 WATCH LIVE: Day 2 of the WSL Hainan Pro",
-      "hora": "01:33",
-      "fecha_completa": "2026-12-12T01:33:34Z",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=VMze2nvl4Zs",
           "tipo": "youtube"
         }
       ],
