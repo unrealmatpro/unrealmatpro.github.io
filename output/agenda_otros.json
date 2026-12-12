@@ -1,38 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-11T08:05:46Z",
-  "total": 9,
+  "fecha_actualizacion": "2026-12-12T01:33:34Z",
+  "total": 10,
   "eventos": [
     {
-      "id": "evt_6",
-      "titulo": "Round Robin - Día 3",
-      "hora": "18:30",
-      "fecha_completa": "2026-12-11T13:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 3",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
-        },
-        {
-          "nombre": "ESPN 4",
-          "url": "https://streamxhd1.com/live1.php?stream=espn4"
-        }
-      ],
-      "torneo": "Next Gen ATP Finals",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "TENIS"
-    },
-    {
-      "id": "evt_15",
+      "id": "evt_1",
       "titulo": "Erik Miloc vs Samuel Avendaño",
       "hora": "01:00",
       "fecha_completa": "2026-12-11T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -49,86 +24,90 @@
       "subdeporte": "BOXEO"
     },
     {
-      "id": "evt_21",
-      "titulo": "Pittsburgh Penguins vs Florida Panthers",
-      "hora": "00:00",
-      "fecha_completa": "2026-12-10T19:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 4",
-          "url": "https://streamxhd1.com/live1.php?stream=espn4"
-        },
-        {
-          "nombre": "DISNEY+ 9",
-          "url": "https://streamxhd1.com/live1.php?stream=disney9"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_26",
-      "titulo": "Minnesota Vikings vs New England Patriots",
-      "hora": "01:15",
-      "fecha_completa": "2026-12-10T20:15:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "DISNEY+ 10",
-          "url": "https://streamxhd1.com/live1.php?stream=disney10"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_6",
-      "titulo": "Round Robin - Día 3",
-      "hora": "13:30",
-      "fecha_completa": "2026-12-11T13:30:00-05:00",
+      "id": "evt_41",
+      "titulo": "Preliminares",
+      "hora": "22:00",
+      "fecha_completa": "2026-12-12T17:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 3",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
+          "nombre": "Paramount Español",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount1"
         },
         {
-          "nombre": "ESPN 4",
-          "url": "https://streamxhd1.com/live1.php?stream=espn4"
+          "nombre": "Paramount Inglés",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount2"
+        },
+        {
+          "nombre": "Paramount Portugués",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount3"
         }
       ],
-      "torneo": "Next Gen ATP Finals",
+      "torneo": "UFC",
       "source": "json",
       "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
       ],
       "deporte": "OTROS",
-      "subdeporte": "TENIS"
+      "subdeporte": "UFC"
     },
     {
-      "id": "evt_15",
+      "id": "evt_50",
+      "titulo": "Erislandy Lara vs Tim Tszyu",
+      "hora": "02:00",
+      "fecha_completa": "2026-12-12T21:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
+        }
+      ],
+      "torneo": "Boxeo",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "BOXEO"
+    },
+    {
+      "id": "evt_51",
+      "titulo": "Charles Oliveira vs Diego Lopes",
+      "hora": "02:00",
+      "fecha_completa": "2026-12-12T21:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Paramount Español",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount1"
+        },
+        {
+          "nombre": "Paramount Inglés",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount2"
+        },
+        {
+          "nombre": "Paramount Portugués",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount3"
+        }
+      ],
+      "torneo": "UFC",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "UFC"
+    },
+    {
+      "id": "evt_1",
       "titulo": "Erik Miloc vs Samuel Avendaño",
       "hora": "20:00",
       "fecha_completa": "2026-12-11T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -145,65 +124,115 @@
       "subdeporte": "BOXEO"
     },
     {
-      "id": "evt_21",
-      "titulo": "Pittsburgh Penguins vs Florida Panthers",
-      "hora": "19:00",
-      "fecha_completa": "2026-12-10T19:00:00-05:00",
-      "status": "FINALIZADO",
+      "id": "evt_41",
+      "titulo": "Preliminares",
+      "hora": "17:00",
+      "fecha_completa": "2026-12-12T17:00:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "ESPN 4",
-          "url": "https://streamxhd1.com/live1.php?stream=espn4"
+          "nombre": "Paramount Español",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount1"
         },
         {
-          "nombre": "DISNEY+ 9",
-          "url": "https://streamxhd1.com/live1.php?stream=disney9"
+          "nombre": "Paramount Inglés",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount2"
+        },
+        {
+          "nombre": "Paramount Portugués",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount3"
         }
       ],
-      "torneo": "NHL",
+      "torneo": "UFC",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
-      "subdeporte": "NHL"
+      "subdeporte": "UFC"
     },
     {
-      "id": "evt_26",
-      "titulo": "Minnesota Vikings vs New England Patriots",
-      "hora": "20:15",
-      "fecha_completa": "2026-12-10T20:15:00-05:00",
-      "status": "FINALIZADO",
+      "id": "evt_50",
+      "titulo": "Erislandy Lara vs Tim Tszyu",
+      "hora": "21:00",
+      "fecha_completa": "2026-12-12T21:00:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "DISNEY+ 10",
-          "url": "https://streamxhd1.com/live1.php?stream=disney10"
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
         }
       ],
-      "torneo": "NFL",
+      "torneo": "Boxeo",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
-      "subdeporte": "NFL"
+      "subdeporte": "BOXEO"
     },
     {
-      "id": "wsl_live_9RQHHky8ZiI_0",
+      "id": "evt_51",
+      "titulo": "Charles Oliveira vs Diego Lopes",
+      "hora": "21:00",
+      "fecha_completa": "2026-12-12T21:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Paramount Español",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount1"
+        },
+        {
+          "nombre": "Paramount Inglés",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount2"
+        },
+        {
+          "nombre": "Paramount Portugués",
+          "url": "https://streamxhd1.com/live1.php?stream=paramount3"
+        }
+      ],
+      "torneo": "UFC",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "UFC"
+    },
+    {
+      "id": "wsl_live_CjnBCOaNvkI_0",
       "titulo": "RE-AIR Lexus Pipe Masters 2026 - Day 1",
-      "hora": "08:05",
-      "fecha_completa": "2026-12-11T08:05:46Z",
+      "hora": "01:33",
+      "fecha_completa": "2026-12-12T01:33:34Z",
       "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=9RQHHky8ZiI",
+          "url": "https://www.youtube.com/watch?v=CjnBCOaNvkI",
+          "tipo": "youtube"
+        }
+      ],
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
+      "confirmado_en": [
+        "youtube_wsl"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "SURF"
+    },
+    {
+      "id": "wsl_live_VMze2nvl4Zs_1",
+      "titulo": "🔴 WATCH LIVE: Day 2 of the WSL Hainan Pro",
+      "hora": "01:33",
+      "fecha_completa": "2026-12-12T01:33:34Z",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=VMze2nvl4Zs",
           "tipo": "youtube"
         }
       ],
