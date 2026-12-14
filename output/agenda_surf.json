@@ -1,12 +1,12 @@
 {
-  "fecha_actualizacion": "2026-12-14T02:58:02Z",
+  "fecha_actualizacion": "2026-12-14T23:57:59Z",
   "total": 2,
   "eventos": [
     {
       "videoId": "uBkk_qnTFDw",
       "title": "🔴 WATCH LIVE Lexus Pipe Masters 2026 - Day 2",
       "live_status": "is_upcoming",
-      "scheduledStart": "2026-12-14T10:00:00Z",
+      "scheduledStart": "2026-12-15T10:00:00Z",
       "actualStart": null,
       "url": "https://www.youtube.com/watch?v=uBkk_qnTFDw"
     },
@@ -14,7 +14,7 @@
       "videoId": "NHpHPZPv2jY",
       "title": "🔴 AO VIVO Lexus Pipe Masters 2026- Dia 2",
       "live_status": "is_upcoming",
-      "scheduledStart": "2026-12-14T10:00:00Z",
+      "scheduledStart": "2026-12-15T10:00:00Z",
       "actualStart": null,
       "url": "https://www.youtube.com/watch?v=NHpHPZPv2jY"
     }
