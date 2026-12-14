@@ -1,59 +1,21 @@
 {
-  "fecha_actualizacion": "2026-12-13T22:10:31Z",
-  "total": 7,
+  "fecha_actualizacion": "2026-12-14T10:00:29Z",
+  "total": 4,
   "eventos": [
     {
-      "id": "evt_5",
-      "titulo": "Los Angeles Chargers vs Las Vegas Raiders",
-      "hora": "21:05",
-      "fecha_completa": "2026-12-13T16:05:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 7",
-          "url": "https://streamxhd1.com/live1.php?stream=espn7"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_6",
-      "titulo": "Los Angeles Rams vs San Francisco 49ers",
-      "hora": "21:25",
-      "fecha_completa": "2026-12-13T16:25:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_15",
-      "titulo": "Buffalo Bills vs Green Bay Packers",
-      "hora": "01:20",
-      "fecha_completa": "2026-12-13T20:20:00-05:00",
+      "id": "evt_16",
+      "titulo": "Pittsburgh Steelers vs Jacksonville Jaguars",
+      "hora": "01:15",
+      "fecha_completa": "2026-12-14T20:15:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
           "nombre": "ESPN 2",
           "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN DEPORTES",
+          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
         }
       ],
       "torneo": "NFL",
@@ -66,53 +28,36 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_5",
-      "titulo": "Los Angeles Chargers vs Las Vegas Raiders",
-      "hora": "16:05",
-      "fecha_completa": "2026-12-13T16:05:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 7",
-          "url": "https://streamxhd1.com/live1.php?stream=espn7"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_6",
-      "titulo": "Los Angeles Rams vs San Francisco 49ers",
-      "hora": "16:25",
-      "fecha_completa": "2026-12-13T16:25:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_15",
-      "titulo": "Buffalo Bills vs Green Bay Packers",
-      "hora": "20:20",
-      "fecha_completa": "2026-12-13T20:20:00-05:00",
+      "id": "evt_16",
+      "titulo": "Pittsburgh Steelers vs Jacksonville Jaguars",
+      "hora": "19:15",
+      "fecha_completa": "2026-12-14T20:15:00-05:00",
       "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN DEPORTES",
+          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_21",
+      "titulo": "Buffalo Bills vs Green Bay Packers",
+      "hora": "19:20",
+      "fecha_completa": "2026-12-13T20:20:00-05:00",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -131,8 +76,8 @@
     {
       "id": "wsl_live_H7adza8-sS8_0",
       "titulo": "RE-AIR Lexus Pipe Masters 2026 - Day 1",
-      "hora": "22:10",
-      "fecha_completa": "2026-12-13T22:10:31Z",
+      "hora": "10:00",
+      "fecha_completa": "2026-12-14T10:00:18Z",
       "status": "EN VIVO",
       "servidores": [
         {
