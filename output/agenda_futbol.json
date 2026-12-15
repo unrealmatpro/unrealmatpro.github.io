@@ -1,28 +1,20 @@
 {
-  "fecha_actualizacion": "2026-12-14T10:00:29Z",
-  "total": 19,
+  "fecha_actualizacion": "2026-12-15T07:24:49Z",
+  "total": 22,
   "eventos": [
     {
       "id": "evt_0",
-      "titulo": "Gaziantep FK vs Beşiktaş",
-      "hora": "17:00",
-      "fecha_completa": "2026-12-14T12:00:00-05:00",
+      "titulo": "Al Hazem vs Al Qadisiya",
+      "hora": "14:50",
+      "fecha_completa": "2026-12-15T09:50:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 1",
-          "url": "https://streamxhd1.com/live1.php?stream=disney1"
-        },
-        {
-          "nombre": "ESPN 7",
-          "url": "https://streamxhd1.com/live1.php?stream=espn7"
-        },
-        {
-          "nombre": "FOX SPORTS 2 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=fox2ar"
+          "nombre": "FOX DEPORTES USA",
+          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
         }
       ],
-      "torneo": "Superliga Turquía",
+      "torneo": "Liga Arabia Saudita",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.com/",
@@ -33,25 +25,17 @@
     },
     {
       "id": "evt_1",
-      "titulo": "Atalanta vs Genoa",
+      "titulo": "Al Ahli vs Al Ettifaq",
       "hora": "17:30",
-      "fecha_completa": "2026-12-14T12:30:00-05:00",
+      "fecha_completa": "2026-12-15T12:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 2",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2"
-        },
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "UNIVERSO",
-          "url": "https://streamxhd1.com/live1.php?stream=universo"
+          "nombre": "SPORTV 1",
+          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr1"
         }
       ],
-      "torneo": "Serie A",
+      "torneo": "Liga Arabia Saudita",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.com/",
@@ -62,17 +46,17 @@
     },
     {
       "id": "evt_2",
-      "titulo": "Eldense vs FC Andorra",
-      "hora": "19:30",
-      "fecha_completa": "2026-12-14T14:30:00-05:00",
+      "titulo": "Zamora vs Real Betis",
+      "hora": "18:00",
+      "fecha_completa": "2026-12-15T13:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "LALIGA HYPERMOTION",
-          "url": "https://streamxhd1.com/live1.php?stream=laligahypermotion"
+          "nombre": "DISNEY+ 1",
+          "url": "https://streamxhd1.com/live1.php?stream=disney1"
         }
       ],
-      "torneo": "LaLiga Hypermotion",
+      "torneo": "Copa del Rey",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.com/",
@@ -83,21 +67,17 @@
     },
     {
       "id": "evt_3",
-      "titulo": "Juventus vs Monza",
-      "hora": "19:45",
-      "fecha_completa": "2026-12-14T14:45:00-05:00",
+      "titulo": "CE Europa vs Málaga",
+      "hora": "18:00",
+      "fecha_completa": "2026-12-15T13:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 3",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
-        },
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+          "nombre": "DISNEY+ 2",
+          "url": "https://streamxhd1.com/live1.php?stream=disney2"
         }
       ],
-      "torneo": "Serie A",
+      "torneo": "Copa del Rey",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.com/",
@@ -108,25 +88,25 @@
     },
     {
       "id": "evt_4",
-      "titulo": "Hull City vs Tottenham",
+      "titulo": "Real Zaragoza vs Barcelona",
       "hora": "20:00",
-      "fecha_completa": "2026-12-14T15:00:00-05:00",
+      "fecha_completa": "2026-12-15T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 4",
-          "url": "https://streamxhd1.com/live1.php?stream=disney4"
+          "nombre": "DISNEY+ 3",
+          "url": "https://streamxhd1.com/live1.php?stream=disney3"
         },
         {
-          "nombre": "ESPN",
-          "url": "https://streamxhd1.com/live1.php?stream=espn"
+          "nombre": "ESPN DEPORTES",
+          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
         },
         {
-          "nombre": "UNIVERSO",
-          "url": "https://streamxhd1.com/live1.php?stream=universo"
+          "nombre": "ESPN +",
+          "url": "https://streamxhd1.com/live1.php?stream=espnplus1"
         }
       ],
-      "torneo": "Premier League",
+      "torneo": "Copa del Rey",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.com/",
@@ -137,25 +117,17 @@
     },
     {
       "id": "evt_5",
-      "titulo": "Espanyol vs Celta Vigo",
+      "titulo": "Cartagena vs Sevilla",
       "hora": "20:00",
-      "fecha_completa": "2026-12-14T15:00:00-05:00",
+      "fecha_completa": "2026-12-15T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DSPORTS",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports"
-        },
-        {
-          "nombre": "DSports PE",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportspe"
-        },
-        {
-          "nombre": "ESPN DEPORTES",
-          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
+          "nombre": "DISNEY+ 5",
+          "url": "https://streamxhd1.com/live1.php?stream=disney5"
         }
       ],
-      "torneo": "LaLiga",
+      "torneo": "Copa del Rey",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.com/",
@@ -166,17 +138,17 @@
     },
     {
       "id": "evt_6",
-      "titulo": "Benfica vs Sporting Braga",
-      "hora": "20:15",
-      "fecha_completa": "2026-12-14T15:15:00-05:00",
+      "titulo": "Antequera vs Villarreal",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-15T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
+          "nombre": "DISNEY+ 6",
+          "url": "https://streamxhd1.com/live1.php?stream=disney6"
         }
       ],
-      "torneo": "Liga Portugal",
+      "torneo": "Copa del Rey",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.com/",
@@ -187,21 +159,67 @@
     },
     {
       "id": "evt_7",
-      "titulo": "Marshall vs Oregon State",
-      "hora": "00:00",
-      "fecha_completa": "2026-12-14T19:00:00-05:00",
+      "titulo": "Manchester City vs Bradford City",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-15T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 5",
-          "url": "https://streamxhd1.com/live1.php?stream=disney5"
+          "nombre": "DISNEY+ 4",
+          "url": "https://streamxhd1.com/live1.php?stream=disney4"
         },
         {
-          "nombre": "ESPN 3",
-          "url": "https://streamxhd1.com/live1.php?stream=espn3"
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
         }
       ],
-      "torneo": "NCAA Fútbol",
+      "torneo": "Carabao Cup",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_8",
+      "titulo": "Bologna vs Palermo",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-15T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSPORTS",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports"
+        },
+        {
+          "nombre": "DSports PE",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportspe"
+        }
+      ],
+      "torneo": "Copa Italia",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_9",
+      "titulo": "Corinthians vs Athletico Paranaense",
+      "hora": "23:00",
+      "fecha_completa": "2026-12-15T18:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "SPORTV 1",
+          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr1"
+        }
+      ],
+      "torneo": "Supercopa Brasil Sub-17",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.com/",
@@ -212,17 +230,17 @@
     },
     {
       "id": "evt_12",
-      "titulo": "América vs Pumas UNAM",
-      "hora": "01:00",
-      "fecha_completa": "2026-12-14T20:00:00-05:00",
+      "titulo": "América de Cali vs Once Caldas",
+      "hora": "00:30",
+      "fecha_completa": "2026-12-15T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "TUDN MX",
-          "url": "https://streamxhd1.com/live1.php?stream=tudnmx"
+          "nombre": "WIN SPORTS +",
+          "url": "https://streamxhd1.com/live1.php?stream=winplus"
         }
       ],
-      "torneo": "Liga MX Femenil",
+      "torneo": "Copa Colombia",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.com/",
@@ -233,25 +251,17 @@
     },
     {
       "id": "evt_0",
-      "titulo": "Gaziantep FK vs Beşiktaş",
-      "hora": "11:00",
-      "fecha_completa": "2026-12-14T12:00:00-05:00",
+      "titulo": "Al Hazem vs Al Qadisiya",
+      "hora": "07:50",
+      "fecha_completa": "2026-12-15T09:50:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 1",
-          "url": "https://streamxhd1.com/live1.php?stream=disney1"
-        },
-        {
-          "nombre": "ESPN 7",
-          "url": "https://streamxhd1.com/live1.php?stream=espn7"
-        },
-        {
-          "nombre": "FOX SPORTS 2 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=fox2ar"
+          "nombre": "FOX DEPORTES USA",
+          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
         }
       ],
-      "torneo": "Superliga Turquía",
+      "torneo": "Liga Arabia Saudita",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
@@ -262,25 +272,17 @@
     },
     {
       "id": "evt_1",
-      "titulo": "Atalanta vs Genoa",
-      "hora": "11:30",
-      "fecha_completa": "2026-12-14T12:30:00-05:00",
+      "titulo": "Al Ahli vs Al Ettifaq",
+      "hora": "10:30",
+      "fecha_completa": "2026-12-15T12:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 2",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2"
-        },
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "UNIVERSO",
-          "url": "https://streamxhd1.com/live1.php?stream=universo"
+          "nombre": "SPORTV 1",
+          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr1"
         }
       ],
-      "torneo": "Serie A",
+      "torneo": "Liga Arabia Saudita",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
@@ -291,17 +293,17 @@
     },
     {
       "id": "evt_2",
-      "titulo": "Eldense vs FC Andorra",
-      "hora": "13:30",
-      "fecha_completa": "2026-12-14T14:30:00-05:00",
+      "titulo": "Zamora vs Real Betis",
+      "hora": "11:00",
+      "fecha_completa": "2026-12-15T13:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "LALIGA HYPERMOTION",
-          "url": "https://streamxhd1.com/live1.php?stream=laligahypermotion"
+          "nombre": "DISNEY+ 1",
+          "url": "https://streamxhd1.com/live1.php?stream=disney1"
         }
       ],
-      "torneo": "LaLiga Hypermotion",
+      "torneo": "Copa del Rey",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
@@ -312,21 +314,17 @@
     },
     {
       "id": "evt_3",
-      "titulo": "Juventus vs Monza",
-      "hora": "13:45",
-      "fecha_completa": "2026-12-14T14:45:00-05:00",
+      "titulo": "CE Europa vs Málaga",
+      "hora": "11:00",
+      "fecha_completa": "2026-12-15T13:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 3",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
-        },
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+          "nombre": "DISNEY+ 2",
+          "url": "https://streamxhd1.com/live1.php?stream=disney2"
         }
       ],
-      "torneo": "Serie A",
+      "torneo": "Copa del Rey",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
@@ -337,25 +335,25 @@
     },
     {
       "id": "evt_4",
-      "titulo": "Hull City vs Tottenham",
-      "hora": "14:00",
-      "fecha_completa": "2026-12-14T15:00:00-05:00",
+      "titulo": "Real Zaragoza vs Barcelona",
+      "hora": "13:00",
+      "fecha_completa": "2026-12-15T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 4",
-          "url": "https://streamxhd1.com/live1.php?stream=disney4"
+          "nombre": "DISNEY+ 3",
+          "url": "https://streamxhd1.com/live1.php?stream=disney3"
         },
         {
-          "nombre": "ESPN",
-          "url": "https://streamxhd1.com/live1.php?stream=espn"
+          "nombre": "ESPN DEPORTES",
+          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
         },
         {
-          "nombre": "UNIVERSO",
-          "url": "https://streamxhd1.com/live1.php?stream=universo"
+          "nombre": "ESPN +",
+          "url": "https://streamxhd1.com/live1.php?stream=espnplus1"
         }
       ],
-      "torneo": "Premier League",
+      "torneo": "Copa del Rey",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
@@ -366,25 +364,17 @@
     },
     {
       "id": "evt_5",
-      "titulo": "Espanyol vs Celta Vigo",
-      "hora": "14:00",
-      "fecha_completa": "2026-12-14T15:00:00-05:00",
+      "titulo": "Cartagena vs Sevilla",
+      "hora": "13:00",
+      "fecha_completa": "2026-12-15T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DSPORTS",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports"
-        },
-        {
-          "nombre": "DSports PE",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportspe"
-        },
-        {
-          "nombre": "ESPN DEPORTES",
-          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
+          "nombre": "DISNEY+ 5",
+          "url": "https://streamxhd1.com/live1.php?stream=disney5"
         }
       ],
-      "torneo": "LaLiga",
+      "torneo": "Copa del Rey",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
@@ -395,17 +385,17 @@
     },
     {
       "id": "evt_6",
-      "titulo": "Benfica vs Sporting Braga",
-      "hora": "14:15",
-      "fecha_completa": "2026-12-14T15:15:00-05:00",
+      "titulo": "Antequera vs Villarreal",
+      "hora": "13:00",
+      "fecha_completa": "2026-12-15T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
+          "nombre": "DISNEY+ 6",
+          "url": "https://streamxhd1.com/live1.php?stream=disney6"
         }
       ],
-      "torneo": "Liga Portugal",
+      "torneo": "Copa del Rey",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
@@ -416,21 +406,67 @@
     },
     {
       "id": "evt_7",
-      "titulo": "Marshall vs Oregon State",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-14T19:00:00-05:00",
+      "titulo": "Manchester City vs Bradford City",
+      "hora": "13:00",
+      "fecha_completa": "2026-12-15T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 5",
-          "url": "https://streamxhd1.com/live1.php?stream=disney5"
+          "nombre": "DISNEY+ 4",
+          "url": "https://streamxhd1.com/live1.php?stream=disney4"
         },
         {
-          "nombre": "ESPN 3",
-          "url": "https://streamxhd1.com/live1.php?stream=espn3"
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
         }
       ],
-      "torneo": "NCAA Fútbol",
+      "torneo": "Carabao Cup",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_8",
+      "titulo": "Bologna vs Palermo",
+      "hora": "13:00",
+      "fecha_completa": "2026-12-15T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSPORTS",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports"
+        },
+        {
+          "nombre": "DSports PE",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportspe"
+        }
+      ],
+      "torneo": "Copa Italia",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_9",
+      "titulo": "Corinthians vs Athletico Paranaense",
+      "hora": "16:00",
+      "fecha_completa": "2026-12-15T18:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "SPORTV 1",
+          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr1"
+        }
+      ],
+      "torneo": "Supercopa Brasil Sub-17",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
@@ -441,42 +477,17 @@
     },
     {
       "id": "evt_12",
-      "titulo": "América vs Pumas UNAM",
-      "hora": "19:00",
-      "fecha_completa": "2026-12-14T20:00:00-05:00",
+      "titulo": "América de Cali vs Once Caldas",
+      "hora": "17:30",
+      "fecha_completa": "2026-12-15T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "TUDN MX",
-          "url": "https://streamxhd1.com/live1.php?stream=tudnmx"
+          "nombre": "WIN SPORTS +",
+          "url": "https://streamxhd1.com/live1.php?stream=winplus"
         }
       ],
-      "torneo": "Liga MX Femenil",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_23",
-      "titulo": "Guadalajara vs Cruz Azul",
-      "hora": "20:07",
-      "fecha_completa": "2026-12-13T21:07:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "PRIME VIDEO 1",
-          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
-        },
-        {
-          "nombre": "Telemundo",
-          "url": "https://streamxhd1.com/live1.php?stream=telemundo"
-        }
-      ],
-      "torneo": "Liga MX",
+      "torneo": "Copa Colombia",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
