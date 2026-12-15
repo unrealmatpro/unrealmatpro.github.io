@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-15T07:24:49Z",
+  "fecha_actualizacion": "2026-12-15T15:22:29Z",
   "total": 39,
   "eventos": [
     {
       "id": "evt_15",
       "titulo": "Miami Heat vs Chicago Bulls",
-      "hora": "18:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-14T20:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -27,7 +27,7 @@
     {
       "id": "evt_16",
       "titulo": "Golden State Warriors vs Memphis Grizzlies",
-      "hora": "18:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-14T20:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -49,7 +49,7 @@
     {
       "id": "evt_17",
       "titulo": "Milwaukee Bucks vs Dallas Mavericks",
-      "hora": "18:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-14T20:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -71,7 +71,7 @@
     {
       "id": "evt_18",
       "titulo": "Pittsburgh Steelers vs Jacksonville Jaguars",
-      "hora": "18:15",
+      "hora": "17:15",
       "fecha_completa": "2026-12-14T20:15:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -97,7 +97,7 @@
     {
       "id": "evt_19",
       "titulo": "New York Knicks vs Houston Rockets",
-      "hora": "18:30",
+      "hora": "17:30",
       "fecha_completa": "2026-12-14T20:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -119,7 +119,7 @@
     {
       "id": "evt_20",
       "titulo": "Atlanta Hawks vs Phoenix Suns",
-      "hora": "19:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-14T21:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -141,7 +141,7 @@
     {
       "id": "evt_21",
       "titulo": "Minnesota Timberwolves vs Utah Jazz",
-      "hora": "19:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-14T21:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -163,7 +163,7 @@
     {
       "id": "evt_22",
       "titulo": "New Orleans Pelicans vs Los Angeles Lakers",
-      "hora": "20:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-14T22:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -183,33 +183,11 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "wsl_live_EnoI0slAaKg_0",
-      "titulo": "RE-AIR Lexus Pipe Masters 2026 - Day 1",
-      "hora": "07:24",
-      "fecha_completa": "2026-12-15T07:24:49Z",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=EnoI0slAaKg",
-          "tipo": "youtube"
-        }
-      ],
-      "torneo": "WSL · World Surf League",
-      "source": "youtube_wsl",
-      "confirmado_en": [
-        "youtube_wsl"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "SURF",
-      "deporte_upper": "OTROS"
-    },
-    {
       "id": "evt_0",
       "titulo": "Al Hazem vs Al Qadisiya",
       "hora": "14:50",
       "fecha_completa": "2026-12-15T09:50:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "FOX DEPORTES USA",
@@ -229,9 +207,9 @@
     {
       "id": "evt_0",
       "titulo": "Al Hazem vs Al Qadisiya",
-      "hora": "07:50",
+      "hora": "06:50",
       "fecha_completa": "2026-12-15T09:50:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "FOX DEPORTES USA",
@@ -247,6 +225,28 @@
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "wsl_live_EnoI0slAaKg_0",
+      "titulo": "RE-AIR Lexus Pipe Masters 2026 - Day 1",
+      "hora": "15:22",
+      "fecha_completa": "2026-12-15T15:22:20Z",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=EnoI0slAaKg",
+          "tipo": "youtube"
+        }
+      ],
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
+      "confirmado_en": [
+        "youtube_wsl"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "SURF",
+      "deporte_upper": "OTROS"
     },
     {
       "id": "evt_1",
@@ -273,7 +273,7 @@
     {
       "id": "evt_1",
       "titulo": "Al Ahli vs Al Ettifaq",
-      "hora": "10:30",
+      "hora": "09:30",
       "fecha_completa": "2026-12-15T12:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -339,7 +339,7 @@
     {
       "id": "evt_2",
       "titulo": "Zamora vs Real Betis",
-      "hora": "11:00",
+      "hora": "10:00",
       "fecha_completa": "2026-12-15T13:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -361,7 +361,7 @@
     {
       "id": "evt_3",
       "titulo": "CE Europa vs Málaga",
-      "hora": "11:00",
+      "hora": "10:00",
       "fecha_completa": "2026-12-15T13:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -509,7 +509,7 @@
     {
       "id": "evt_4",
       "titulo": "Real Zaragoza vs Barcelona",
-      "hora": "13:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-15T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -539,7 +539,7 @@
     {
       "id": "evt_5",
       "titulo": "Cartagena vs Sevilla",
-      "hora": "13:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-15T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -561,7 +561,7 @@
     {
       "id": "evt_6",
       "titulo": "Antequera vs Villarreal",
-      "hora": "13:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-15T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -583,7 +583,7 @@
     {
       "id": "evt_7",
       "titulo": "Manchester City vs Bradford City",
-      "hora": "13:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-15T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -609,7 +609,7 @@
     {
       "id": "evt_8",
       "titulo": "Bologna vs Palermo",
-      "hora": "13:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-15T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -657,7 +657,7 @@
     {
       "id": "evt_9",
       "titulo": "Corinthians vs Athletico Paranaense",
-      "hora": "16:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-15T18:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -723,7 +723,7 @@
     {
       "id": "evt_10",
       "titulo": "Tampa Bay Lightning vs Pittsburgh Penguins",
-      "hora": "17:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-15T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -745,7 +745,7 @@
     {
       "id": "evt_11",
       "titulo": "New York Rangers vs New Jersey Devils",
-      "hora": "17:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-15T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -789,7 +789,7 @@
     {
       "id": "evt_12",
       "titulo": "América de Cali vs Once Caldas",
-      "hora": "17:30",
+      "hora": "16:30",
       "fecha_completa": "2026-12-15T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -837,7 +837,7 @@
     {
       "id": "evt_13",
       "titulo": "San Antonio Spurs vs Cleveland Cavaliers",
-      "hora": "18:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-15T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -889,7 +889,7 @@
     {
       "id": "evt_14",
       "titulo": "Denver Nuggets vs Portland Trail Blazers",
-      "hora": "21:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-15T23:00:00-05:00",
       "status": "PRONTO",
       "servidores": [

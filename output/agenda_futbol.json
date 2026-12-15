@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-15T07:24:49Z",
+  "fecha_actualizacion": "2026-12-15T15:22:29Z",
   "total": 22,
   "eventos": [
     {
@@ -7,7 +7,7 @@
       "titulo": "Al Hazem vs Al Qadisiya",
       "hora": "14:50",
       "fecha_completa": "2026-12-15T09:50:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "FOX DEPORTES USA",
@@ -252,9 +252,9 @@
     {
       "id": "evt_0",
       "titulo": "Al Hazem vs Al Qadisiya",
-      "hora": "07:50",
+      "hora": "06:50",
       "fecha_completa": "2026-12-15T09:50:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "FOX DEPORTES USA",
@@ -273,7 +273,7 @@
     {
       "id": "evt_1",
       "titulo": "Al Ahli vs Al Ettifaq",
-      "hora": "10:30",
+      "hora": "09:30",
       "fecha_completa": "2026-12-15T12:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -294,7 +294,7 @@
     {
       "id": "evt_2",
       "titulo": "Zamora vs Real Betis",
-      "hora": "11:00",
+      "hora": "10:00",
       "fecha_completa": "2026-12-15T13:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -315,7 +315,7 @@
     {
       "id": "evt_3",
       "titulo": "CE Europa vs Málaga",
-      "hora": "11:00",
+      "hora": "10:00",
       "fecha_completa": "2026-12-15T13:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -336,7 +336,7 @@
     {
       "id": "evt_4",
       "titulo": "Real Zaragoza vs Barcelona",
-      "hora": "13:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-15T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -365,7 +365,7 @@
     {
       "id": "evt_5",
       "titulo": "Cartagena vs Sevilla",
-      "hora": "13:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-15T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -386,7 +386,7 @@
     {
       "id": "evt_6",
       "titulo": "Antequera vs Villarreal",
-      "hora": "13:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-15T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -407,7 +407,7 @@
     {
       "id": "evt_7",
       "titulo": "Manchester City vs Bradford City",
-      "hora": "13:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-15T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -432,7 +432,7 @@
     {
       "id": "evt_8",
       "titulo": "Bologna vs Palermo",
-      "hora": "13:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-15T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -457,7 +457,7 @@
     {
       "id": "evt_9",
       "titulo": "Corinthians vs Athletico Paranaense",
-      "hora": "16:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-15T18:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -478,7 +478,7 @@
     {
       "id": "evt_12",
       "titulo": "América de Cali vs Once Caldas",
-      "hora": "17:30",
+      "hora": "16:30",
       "fecha_completa": "2026-12-15T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [

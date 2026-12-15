@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-15T07:24:49Z",
+  "fecha_actualizacion": "2026-12-15T15:22:29Z",
   "total": 6,
   "eventos": [
     {
@@ -47,7 +47,7 @@
     {
       "id": "evt_10",
       "titulo": "Tampa Bay Lightning vs Pittsburgh Penguins",
-      "hora": "17:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-15T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -68,7 +68,7 @@
     {
       "id": "evt_11",
       "titulo": "New York Rangers vs New Jersey Devils",
-      "hora": "17:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-15T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -89,7 +89,7 @@
     {
       "id": "evt_18",
       "titulo": "Pittsburgh Steelers vs Jacksonville Jaguars",
-      "hora": "18:15",
+      "hora": "17:15",
       "fecha_completa": "2026-12-14T20:15:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -114,8 +114,8 @@
     {
       "id": "wsl_live_EnoI0slAaKg_0",
       "titulo": "RE-AIR Lexus Pipe Masters 2026 - Day 1",
-      "hora": "07:24",
-      "fecha_completa": "2026-12-15T07:24:49Z",
+      "hora": "15:22",
+      "fecha_completa": "2026-12-15T15:22:20Z",
       "status": "EN VIVO",
       "servidores": [
         {

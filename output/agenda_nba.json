@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-15T07:24:49Z",
+  "fecha_actualizacion": "2026-12-15T15:22:29Z",
   "total": 11,
   "eventos": [
     {
@@ -55,7 +55,7 @@
     {
       "id": "evt_13",
       "titulo": "San Antonio Spurs vs Cleveland Cavaliers",
-      "hora": "18:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-15T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -80,7 +80,7 @@
     {
       "id": "evt_14",
       "titulo": "Denver Nuggets vs Portland Trail Blazers",
-      "hora": "21:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-15T23:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -105,7 +105,7 @@
     {
       "id": "evt_15",
       "titulo": "Miami Heat vs Chicago Bulls",
-      "hora": "18:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-14T20:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -126,7 +126,7 @@
     {
       "id": "evt_16",
       "titulo": "Golden State Warriors vs Memphis Grizzlies",
-      "hora": "18:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-14T20:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -147,7 +147,7 @@
     {
       "id": "evt_17",
       "titulo": "Milwaukee Bucks vs Dallas Mavericks",
-      "hora": "18:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-14T20:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -168,7 +168,7 @@
     {
       "id": "evt_19",
       "titulo": "New York Knicks vs Houston Rockets",
-      "hora": "18:30",
+      "hora": "17:30",
       "fecha_completa": "2026-12-14T20:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -189,7 +189,7 @@
     {
       "id": "evt_20",
       "titulo": "Atlanta Hawks vs Phoenix Suns",
-      "hora": "19:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-14T21:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -210,7 +210,7 @@
     {
       "id": "evt_21",
       "titulo": "Minnesota Timberwolves vs Utah Jazz",
-      "hora": "19:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-14T21:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -231,7 +231,7 @@
     {
       "id": "evt_22",
       "titulo": "New Orleans Pelicans vs Los Angeles Lakers",
-      "hora": "20:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-14T22:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
