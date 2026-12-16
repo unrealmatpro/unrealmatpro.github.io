@@ -1,59 +1,117 @@
 {
-  "fecha_actualizacion": "2026-12-16T14:26:07Z",
-  "total": 3,
+  "fecha_actualizacion": "2026-12-16T22:19:32Z",
+  "total": 5,
   "eventos": [
     {
-      "id": "evt_39",
-      "titulo": "Tampa Bay Lightning vs Pittsburgh Penguins",
-      "hora": "16:00",
-      "fecha_completa": "2026-12-15T19:00:00-05:00",
-      "status": "FINALIZADO",
+      "id": "evt_43",
+      "titulo": "San Francisco 49ers vs Los Angeles Chargers",
+      "hora": "01:15",
+      "fecha_completa": "2026-12-17T20:15:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 7",
-          "url": "https://streamxhd1.com/live1.php?stream=disney7"
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        },
+        {
+          "nombre": "PRIME VIDEO 1",
+          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
         }
       ],
-      "torneo": "NHL",
+      "torneo": "NFL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_64",
+      "titulo": "Davi Costa vs Mason Hartshorn",
+      "hora": "02:00",
+      "fecha_completa": "2026-12-18T21:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN DEPORTES",
+          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
+        }
+      ],
+      "torneo": "MMA LFA 248",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "MMA"
+    },
+    {
+      "id": "evt_43",
+      "titulo": "San Francisco 49ers vs Los Angeles Chargers",
+      "hora": "19:15",
+      "fecha_completa": "2026-12-17T20:15:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        },
+        {
+          "nombre": "PRIME VIDEO 1",
+          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
+        }
+      ],
+      "torneo": "NFL",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
-      "subdeporte": "NHL"
+      "subdeporte": "NFL"
     },
     {
-      "id": "evt_40",
-      "titulo": "New York Rangers vs New Jersey Devils",
-      "hora": "16:00",
-      "fecha_completa": "2026-12-15T19:00:00-05:00",
-      "status": "FINALIZADO",
+      "id": "evt_64",
+      "titulo": "Davi Costa vs Mason Hartshorn",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-18T21:00:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 8",
-          "url": "https://streamxhd1.com/live1.php?stream=disney8"
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN DEPORTES",
+          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
         }
       ],
-      "torneo": "NHL",
+      "torneo": "MMA LFA 248",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
-      "subdeporte": "NHL"
+      "subdeporte": "MMA"
     },
     {
-      "id": "wsl_live_diHGIdKQ1XI_0",
+      "id": "wsl_live_nuBbAiQpuGA_0",
       "titulo": "RE-AIR Lexus Pipe Masters 2026",
-      "hora": "14:26",
-      "fecha_completa": "2026-12-16T14:26:02Z",
+      "hora": "22:19",
+      "fecha_completa": "2026-12-16T22:19:32Z",
       "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=diHGIdKQ1XI",
+          "url": "https://www.youtube.com/watch?v=nuBbAiQpuGA",
           "tipo": "youtube"
         }
       ],
