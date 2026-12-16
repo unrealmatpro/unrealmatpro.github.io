@@ -1,126 +1,59 @@
 {
-  "fecha_actualizacion": "2026-12-15T15:22:29Z",
-  "total": 6,
+  "fecha_actualizacion": "2026-12-16T03:08:00Z",
+  "total": 3,
   "eventos": [
     {
-      "id": "evt_10",
+      "id": "evt_41",
       "titulo": "Tampa Bay Lightning vs Pittsburgh Penguins",
-      "hora": "00:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-15T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 7",
-          "url": "https://streamxhd1.com/live1.php?stream=disney7"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_11",
-      "titulo": "New York Rangers vs New Jersey Devils",
-      "hora": "00:00",
-      "fecha_completa": "2026-12-15T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 8",
-          "url": "https://streamxhd1.com/live1.php?stream=disney8"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_10",
-      "titulo": "Tampa Bay Lightning vs Pittsburgh Penguins",
-      "hora": "16:00",
-      "fecha_completa": "2026-12-15T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 7",
-          "url": "https://streamxhd1.com/live1.php?stream=disney7"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_11",
-      "titulo": "New York Rangers vs New Jersey Devils",
-      "hora": "16:00",
-      "fecha_completa": "2026-12-15T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 8",
-          "url": "https://streamxhd1.com/live1.php?stream=disney8"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL"
-    },
-    {
-      "id": "evt_18",
-      "titulo": "Pittsburgh Steelers vs Jacksonville Jaguars",
-      "hora": "17:15",
-      "fecha_completa": "2026-12-14T20:15:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
         {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        },
-        {
-          "nombre": "ESPN DEPORTES",
-          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
+          "nombre": "DISNEY+ 7",
+          "url": "https://streamxhd1.com/live1.php?stream=disney7"
         }
       ],
-      "torneo": "NFL",
+      "torneo": "NHL",
       "source": "json",
       "confirmado_en": [
         "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
-      "subdeporte": "NFL"
+      "subdeporte": "NHL"
     },
     {
-      "id": "wsl_live_EnoI0slAaKg_0",
-      "titulo": "RE-AIR Lexus Pipe Masters 2026 - Day 1",
-      "hora": "15:22",
-      "fecha_completa": "2026-12-15T15:22:20Z",
+      "id": "evt_42",
+      "titulo": "New York Rangers vs New Jersey Devils",
+      "hora": "18:00",
+      "fecha_completa": "2026-12-15T19:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 8",
+          "url": "https://streamxhd1.com/live1.php?stream=disney8"
+        }
+      ],
+      "torneo": "NHL",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NHL"
+    },
+    {
+      "id": "wsl_live_zaIm8PtIDdM_0",
+      "titulo": "🔴 WATCH LIVE: Day 6 of the WSL Hainan Pro",
+      "hora": "03:08",
+      "fecha_completa": "2026-12-16T03:08:00Z",
       "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=EnoI0slAaKg",
+          "url": "https://www.youtube.com/watch?v=zaIm8PtIDdM",
           "tipo": "youtube"
         }
       ],
