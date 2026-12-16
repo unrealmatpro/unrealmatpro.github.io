@@ -1,11 +1,1157 @@
 {
-  "fecha_actualizacion": "2026-12-16T11:52:12Z",
-  "total": 2,
+  "fecha_actualizacion": "2026-12-16T14:01:35Z",
+  "total": 52,
   "eventos": [
+    {
+      "id": "evt_0",
+      "titulo": "Al Fayha vs Al Nassr",
+      "hora": "16:00",
+      "fecha_completa": "2026-12-16T11:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "FOX DEPORTES USA",
+          "url": "https://stream04.xyz/libre/live1.php?stream=fox_deportes_usa"
+        }
+      ],
+      "torneo": "Liga Arabia Saudita",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_1",
+      "titulo": "PSG vs Mamelodi Sundowns",
+      "hora": "16:00",
+      "fecha_completa": "2026-12-16T11:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "TUDN MX",
+          "url": "https://stream04.xyz/libre/live1.php?stream=tudnmx"
+        },
+        {
+          "nombre": "SPORTV 1",
+          "url": "https://stream04.xyz/libre/live1.php?stream=sporttvbr1"
+        }
+      ],
+      "torneo": "Copa Intercontinental",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_2",
+      "titulo": "GVVV vs Feyenoord",
+      "hora": "17:45",
+      "fecha_completa": "2026-12-16T12:45:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSports 2",
+          "url": "https://stream04.xyz/libre/live1.php?stream=dsports2"
+        }
+      ],
+      "torneo": "Copa Holanda",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_3",
+      "titulo": "Reus FC Reddis vs Real Sociedad",
+      "hora": "18:00",
+      "fecha_completa": "2026-12-16T13:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 1",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney1"
+        },
+        {
+          "nombre": "ESPN +",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espnplus1"
+        }
+      ],
+      "torneo": "Copa del Rey",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_4",
+      "titulo": "Girona vs Deportivo Alavés",
+      "hora": "18:00",
+      "fecha_completa": "2026-12-16T13:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 2",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney2"
+        },
+        {
+          "nombre": "ESPN + 2",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espnplus2"
+        }
+      ],
+      "torneo": "Copa del Rey",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_5",
+      "titulo": "Castellón vs Albacete",
+      "hora": "18:00",
+      "fecha_completa": "2026-12-16T13:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 3",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney3"
+        },
+        {
+          "nombre": "ESPN +",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espnplus3"
+        }
+      ],
+      "torneo": "Copa del Rey",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_6",
+      "titulo": "Crystal Palace vs Sunderland",
+      "hora": "19:30",
+      "fecha_completa": "2026-12-16T14:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 4",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney4"
+        },
+        {
+          "nombre": "ESPN 5",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espn5"
+        }
+      ],
+      "torneo": "Carabao Cup",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_7",
+      "titulo": "Arosa vs Atlético de Madrid",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 5",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney5"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espn2ar"
+        },
+        {
+          "nombre": "ESPN +",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espnplus4"
+        }
+      ],
+      "torneo": "Copa del Rey",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_8",
+      "titulo": "Sant Andreu vs Valencia",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 9",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney9"
+        }
+      ],
+      "torneo": "Copa del Rey",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_9",
+      "titulo": "Mirandés vs Deportivo La Coruña",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 10",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney10"
+        }
+      ],
+      "torneo": "Copa del Rey",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_10",
+      "titulo": "Rayo Majadahonda vs Osasuna",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 11",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney11"
+        }
+      ],
+      "torneo": "Copa del Rey",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_11",
+      "titulo": "Liverpool vs Bournemouth",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 6",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney6"
+        },
+        {
+          "nombre": "ESPN",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espn"
+        },
+        {
+          "nombre": "ESPN AR",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espnar"
+        }
+      ],
+      "torneo": "Carabao Cup",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_12",
+      "titulo": "Napoli vs Fiorentina",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSPORTS",
+          "url": "https://stream04.xyz/libre/live1.php?stream=dsports"
+        },
+        {
+          "nombre": "DSports PE",
+          "url": "https://stream04.xyz/libre/live1.php?stream=dsportspe"
+        }
+      ],
+      "torneo": "Copa Italia",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_13",
+      "titulo": "PSV vs Vitesse",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSports 2",
+          "url": "https://stream04.xyz/libre/live1.php?stream=dsports2"
+        }
+      ],
+      "torneo": "Copa Holanda",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_14",
+      "titulo": "Bayern Múnich vs Barcelona",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 7",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney7"
+        },
+        {
+          "nombre": "ESPN DEPORTES",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espndeportes"
+        }
+      ],
+      "torneo": "UEFA Champions League Femenina",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_15",
+      "titulo": "Roma vs Real Madrid",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 8",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney8"
+        },
+        {
+          "nombre": "ESPN 4",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espn4"
+        }
+      ],
+      "torneo": "UEFA Champions League Femenina",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_16",
+      "titulo": "PSG vs Juventus",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 12",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney12"
+        }
+      ],
+      "torneo": "UEFA Champions League Femenina",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_17",
+      "titulo": "Inter de Milán vs Arsenal",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 13",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney13"
+        }
+      ],
+      "torneo": "UEFA Champions League Femenina",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_18",
+      "titulo": "Manchester City vs Austria Viena",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 14",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney14"
+        }
+      ],
+      "torneo": "UEFA Champions League Femenina",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_19",
+      "titulo": "OH Leuven vs Chelsea",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 15",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney15"
+        }
+      ],
+      "torneo": "UEFA Champions League Femenina",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_20",
+      "titulo": "Olympique Lyon vs BK Häcken",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 16",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney16"
+        }
+      ],
+      "torneo": "UEFA Champions League Femenina",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_21",
+      "titulo": "HB Køge vs Benfica",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney17"
+        }
+      ],
+      "torneo": "UEFA Champions League Femenina",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_22",
+      "titulo": "Servette vs Paris FC",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney18"
+        }
+      ],
+      "torneo": "UEFA Champions League Femenina",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_23",
+      "titulo": "Sporting Lisboa vs Atlético CP",
+      "hora": "20:45",
+      "fecha_completa": "2026-12-16T15:45:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Evento 1",
+          "url": "https://stream04.xyz/libre/live1.php?stream=evento1"
+        }
+      ],
+      "torneo": "Copa Portugal",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_29",
+      "titulo": "Atlético Bucaramanga vs Independiente Santa Fe",
+      "hora": "00:30",
+      "fecha_completa": "2026-12-16T19:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "WIN SPORTS +",
+          "url": "https://stream04.xyz/libre/live1.php?stream=winplus"
+        }
+      ],
+      "torneo": "Liga Colombia",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_0",
+      "titulo": "Al Fayha vs Al Nassr",
+      "hora": "11:00",
+      "fecha_completa": "2026-12-16T11:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "FOX DEPORTES USA",
+          "url": "https://stream04.xyz/libre/live1.php?stream=fox_deportes_usa"
+        }
+      ],
+      "torneo": "Liga Arabia Saudita",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_1",
+      "titulo": "PSG vs Mamelodi Sundowns",
+      "hora": "11:00",
+      "fecha_completa": "2026-12-16T11:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "TUDN MX",
+          "url": "https://stream04.xyz/libre/live1.php?stream=tudnmx"
+        },
+        {
+          "nombre": "SPORTV 1",
+          "url": "https://stream04.xyz/libre/live1.php?stream=sporttvbr1"
+        }
+      ],
+      "torneo": "Copa Intercontinental",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_2",
+      "titulo": "GVVV vs Feyenoord",
+      "hora": "12:45",
+      "fecha_completa": "2026-12-16T12:45:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSports 2",
+          "url": "https://stream04.xyz/libre/live1.php?stream=dsports2"
+        }
+      ],
+      "torneo": "Copa Holanda",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_3",
+      "titulo": "Reus FC Reddis vs Real Sociedad",
+      "hora": "13:00",
+      "fecha_completa": "2026-12-16T13:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 1",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney1"
+        },
+        {
+          "nombre": "ESPN +",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espnplus1"
+        }
+      ],
+      "torneo": "Copa del Rey",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_4",
+      "titulo": "Girona vs Deportivo Alavés",
+      "hora": "13:00",
+      "fecha_completa": "2026-12-16T13:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 2",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney2"
+        },
+        {
+          "nombre": "ESPN + 2",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espnplus2"
+        }
+      ],
+      "torneo": "Copa del Rey",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_5",
+      "titulo": "Castellón vs Albacete",
+      "hora": "13:00",
+      "fecha_completa": "2026-12-16T13:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 3",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney3"
+        },
+        {
+          "nombre": "ESPN +",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espnplus3"
+        }
+      ],
+      "torneo": "Copa del Rey",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_6",
+      "titulo": "Crystal Palace vs Sunderland",
+      "hora": "14:30",
+      "fecha_completa": "2026-12-16T14:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 4",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney4"
+        },
+        {
+          "nombre": "ESPN 5",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espn5"
+        }
+      ],
+      "torneo": "Carabao Cup",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_7",
+      "titulo": "Arosa vs Atlético de Madrid",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 5",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney5"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espn2ar"
+        },
+        {
+          "nombre": "ESPN +",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espnplus4"
+        }
+      ],
+      "torneo": "Copa del Rey",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_8",
+      "titulo": "Sant Andreu vs Valencia",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 9",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney9"
+        }
+      ],
+      "torneo": "Copa del Rey",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_9",
+      "titulo": "Mirandés vs Deportivo La Coruña",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 10",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney10"
+        }
+      ],
+      "torneo": "Copa del Rey",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_10",
+      "titulo": "Rayo Majadahonda vs Osasuna",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 11",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney11"
+        }
+      ],
+      "torneo": "Copa del Rey",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_11",
+      "titulo": "Liverpool vs Bournemouth",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 6",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney6"
+        },
+        {
+          "nombre": "ESPN",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espn"
+        },
+        {
+          "nombre": "ESPN AR",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espnar"
+        }
+      ],
+      "torneo": "Carabao Cup",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_12",
+      "titulo": "Napoli vs Fiorentina",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSPORTS",
+          "url": "https://stream04.xyz/libre/live1.php?stream=dsports"
+        },
+        {
+          "nombre": "DSports PE",
+          "url": "https://stream04.xyz/libre/live1.php?stream=dsportspe"
+        }
+      ],
+      "torneo": "Copa Italia",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_13",
+      "titulo": "PSV vs Vitesse",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSports 2",
+          "url": "https://stream04.xyz/libre/live1.php?stream=dsports2"
+        }
+      ],
+      "torneo": "Copa Holanda",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_14",
+      "titulo": "Bayern Múnich vs Barcelona",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 7",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney7"
+        },
+        {
+          "nombre": "ESPN DEPORTES",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espndeportes"
+        }
+      ],
+      "torneo": "UEFA Champions League Femenina",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_15",
+      "titulo": "Roma vs Real Madrid",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 8",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney8"
+        },
+        {
+          "nombre": "ESPN 4",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espn4"
+        }
+      ],
+      "torneo": "UEFA Champions League Femenina",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_16",
+      "titulo": "PSG vs Juventus",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 12",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney12"
+        }
+      ],
+      "torneo": "UEFA Champions League Femenina",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_17",
+      "titulo": "Inter de Milán vs Arsenal",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 13",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney13"
+        }
+      ],
+      "torneo": "UEFA Champions League Femenina",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_18",
+      "titulo": "Manchester City vs Austria Viena",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 14",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney14"
+        }
+      ],
+      "torneo": "UEFA Champions League Femenina",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_19",
+      "titulo": "OH Leuven vs Chelsea",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 15",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney15"
+        }
+      ],
+      "torneo": "UEFA Champions League Femenina",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_20",
+      "titulo": "Olympique Lyon vs BK Häcken",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 16",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney16"
+        }
+      ],
+      "torneo": "UEFA Champions League Femenina",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_21",
+      "titulo": "HB Køge vs Benfica",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney17"
+        }
+      ],
+      "torneo": "UEFA Champions League Femenina",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_22",
+      "titulo": "Servette vs Paris FC",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-16T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney +",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney18"
+        }
+      ],
+      "torneo": "UEFA Champions League Femenina",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_23",
+      "titulo": "Sporting Lisboa vs Atlético CP",
+      "hora": "15:45",
+      "fecha_completa": "2026-12-16T15:45:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Evento 1",
+          "url": "https://stream04.xyz/libre/live1.php?stream=evento1"
+        }
+      ],
+      "torneo": "Copa Portugal",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_29",
+      "titulo": "Atlético Bucaramanga vs Independiente Santa Fe",
+      "hora": "19:30",
+      "fecha_completa": "2026-12-16T19:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "WIN SPORTS +",
+          "url": "https://stream04.xyz/libre/live1.php?stream=winplus"
+        }
+      ],
+      "torneo": "Liga Colombia",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
     {
       "id": "evt_38",
       "titulo": "Corinthians vs Athletico Paranaense",
-      "hora": "15:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-15T18:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -26,7 +1172,7 @@
     {
       "id": "evt_41",
       "titulo": "América de Cali vs Once Caldas",
-      "hora": "16:30",
+      "hora": "19:30",
       "fecha_completa": "2026-12-15T19:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
