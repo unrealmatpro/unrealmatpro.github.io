@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-16T03:08:00Z",
+  "fecha_actualizacion": "2026-12-16T11:52:12Z",
   "total": 2,
   "eventos": [
     {
-      "id": "evt_40",
+      "id": "evt_38",
       "titulo": "Corinthians vs Athletico Paranaense",
-      "hora": "17:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-15T18:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -24,9 +24,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_43",
+      "id": "evt_41",
       "titulo": "América de Cali vs Once Caldas",
-      "hora": "18:30",
+      "hora": "16:30",
       "fecha_completa": "2026-12-15T19:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [

@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-16T03:08:00Z",
-  "total": 9,
+  "fecha_actualizacion": "2026-12-16T11:52:12Z",
+  "total": 7,
   "eventos": [
     {
-      "id": "evt_40",
+      "id": "evt_38",
       "titulo": "Corinthians vs Athletico Paranaense",
-      "hora": "17:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-15T18:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -25,9 +25,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_41",
+      "id": "evt_39",
       "titulo": "Tampa Bay Lightning vs Pittsburgh Penguins",
-      "hora": "18:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-15T19:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -47,9 +47,9 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_42",
+      "id": "evt_40",
       "titulo": "New York Rangers vs New Jersey Devils",
-      "hora": "18:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-15T19:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -69,9 +69,9 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_43",
+      "id": "evt_41",
       "titulo": "América de Cali vs Once Caldas",
-      "hora": "18:30",
+      "hora": "16:30",
       "fecha_completa": "2026-12-15T19:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -91,37 +91,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_0",
+      "id": "evt_42",
       "titulo": "San Antonio Spurs vs Cleveland Cavaliers",
-      "hora": "01:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-15T20:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 1",
-          "url": "https://streamxhd1.com/live1.php?stream=nba1"
-        },
-        {
-          "nombre": "PRIME VIDEO 1",
-          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_0",
-      "titulo": "San Antonio Spurs vs Cleveland Cavaliers",
-      "hora": "19:00",
-      "fecha_completa": "2026-12-15T20:00:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 1",
@@ -143,15 +117,41 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "wsl_live_zaIm8PtIDdM_0",
-      "titulo": "🔴 WATCH LIVE: Day 6 of the WSL Hainan Pro",
-      "hora": "03:08",
-      "fecha_completa": "2026-12-16T03:08:00Z",
+      "id": "evt_43",
+      "titulo": "Denver Nuggets vs Portland Trail Blazers",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-15T23:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 2",
+          "url": "https://streamxhd1.com/live1.php?stream=nba2"
+        },
+        {
+          "nombre": "PRIME VIDEO 1",
+          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "wsl_live_diHGIdKQ1XI_0",
+      "titulo": "RE-AIR Lexus Pipe Masters 2026",
+      "hora": "11:52",
+      "fecha_completa": "2026-12-16T11:52:08Z",
       "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=zaIm8PtIDdM",
+          "url": "https://www.youtube.com/watch?v=diHGIdKQ1XI",
           "tipo": "youtube"
         }
       ],
@@ -163,58 +163,6 @@
       "deporte": "OTROS",
       "subdeporte": "SURF",
       "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_1",
-      "titulo": "Denver Nuggets vs Portland Trail Blazers",
-      "hora": "04:00",
-      "fecha_completa": "2026-12-15T23:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 2",
-          "url": "https://streamxhd1.com/live1.php?stream=nba2"
-        },
-        {
-          "nombre": "PRIME VIDEO 1",
-          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_1",
-      "titulo": "Denver Nuggets vs Portland Trail Blazers",
-      "hora": "22:00",
-      "fecha_completa": "2026-12-15T23:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 2",
-          "url": "https://streamxhd1.com/live1.php?stream=nba2"
-        },
-        {
-          "nombre": "PRIME VIDEO 1",
-          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
     }
   ]
 }

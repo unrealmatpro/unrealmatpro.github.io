@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-16T03:08:00Z",
+  "fecha_actualizacion": "2026-12-16T11:52:12Z",
   "total": 3,
   "eventos": [
     {
-      "id": "evt_41",
+      "id": "evt_39",
       "titulo": "Tampa Bay Lightning vs Pittsburgh Penguins",
-      "hora": "18:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-15T19:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -24,9 +24,9 @@
       "subdeporte": "NHL"
     },
     {
-      "id": "evt_42",
+      "id": "evt_40",
       "titulo": "New York Rangers vs New Jersey Devils",
-      "hora": "18:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-15T19:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -45,15 +45,15 @@
       "subdeporte": "NHL"
     },
     {
-      "id": "wsl_live_zaIm8PtIDdM_0",
-      "titulo": "🔴 WATCH LIVE: Day 6 of the WSL Hainan Pro",
-      "hora": "03:08",
-      "fecha_completa": "2026-12-16T03:08:00Z",
+      "id": "wsl_live_diHGIdKQ1XI_0",
+      "titulo": "RE-AIR Lexus Pipe Masters 2026",
+      "hora": "11:52",
+      "fecha_completa": "2026-12-16T11:52:08Z",
       "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=zaIm8PtIDdM",
+          "url": "https://www.youtube.com/watch?v=diHGIdKQ1XI",
           "tipo": "youtube"
         }
       ],

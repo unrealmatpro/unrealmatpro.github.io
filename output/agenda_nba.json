@@ -1,63 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-16T03:08:00Z",
-  "total": 4,
+  "fecha_actualizacion": "2026-12-16T11:52:12Z",
+  "total": 2,
   "eventos": [
     {
-      "id": "evt_0",
+      "id": "evt_42",
       "titulo": "San Antonio Spurs vs Cleveland Cavaliers",
-      "hora": "01:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-15T20:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 1",
-          "url": "https://streamxhd1.com/live1.php?stream=nba1"
-        },
-        {
-          "nombre": "PRIME VIDEO 1",
-          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_1",
-      "titulo": "Denver Nuggets vs Portland Trail Blazers",
-      "hora": "04:00",
-      "fecha_completa": "2026-12-15T23:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 2",
-          "url": "https://streamxhd1.com/live1.php?stream=nba2"
-        },
-        {
-          "nombre": "PRIME VIDEO 1",
-          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_0",
-      "titulo": "San Antonio Spurs vs Cleveland Cavaliers",
-      "hora": "19:00",
-      "fecha_completa": "2026-12-15T20:00:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 1",
@@ -78,11 +28,11 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_1",
+      "id": "evt_43",
       "titulo": "Denver Nuggets vs Portland Trail Blazers",
-      "hora": "22:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-15T23:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 2",
