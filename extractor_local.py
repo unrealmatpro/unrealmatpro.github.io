@@ -139,8 +139,25 @@ for _dep, _equipos in EQUIPOS_POR_DEPORTE.items():
 
 ONBOARD_RE = re.compile(r"\bON\s*-?\s*BOARD\b", re.IGNORECASE)
 
-SERVER_URL_RE = re.compile(r"(https?://streamxhd\d*\.[a-z]+/(?:live\d*\.php\?[^\s\"'<>]+))")
-GENERIC_STREAM_RE = re.compile(r"(https?://streamxhd\d*\.[a-z]+/[^\s\"'<>]+\.php\?[^\s\"'<>]+)")
+# ============================================================
+# EXTRACCIÓN DE URLs DE STREAM (CDN streamXX.xyz, etc.)
+# ============================================================
+# Acepta cualquier dominio con path terminado en .php?query.
+# Ejemplos válidos:
+#   https://stream04.xyz/libre/live1.php?stream=fox_deportes_usa
+#   https://stream01.xyz/live/3.php?stream=disney1&token=abc
+STREAM_URL_RE = re.compile(r"(https?://[a-zA-Z0-9.-]+/[^\s\"'<>]*\.php\?[^\s\"'<>]+)")
+
+def es_url_stream(url: str) -> bool:
+    """True si la cadena contiene una URL de stream válida."""
+    return bool(url and STREAM_URL_RE.search(url))
+
+def extraer_url_stream(texto: str) -> Optional[str]:
+    """Extrae la primera URL de stream encontrada en un texto."""
+    if not texto:
+        return None
+    m = STREAM_URL_RE.search(texto)
+    return m.group(1) if m else None
 
 def extraer_stream_id(full_url: str) -> str:
     try:
@@ -225,7 +242,7 @@ async def _estado_stream_yt(video_id: str) -> Optional[str]:
             page = await context.new_page()
             await page.goto(f"https://www.youtube.com/watch?v={video_id}", wait_until="domcontentloaded", timeout=TIMEOUT_MS)
             await page.wait_for_timeout(3000)
-            
+
             # Extraer estado desde ytInitialPlayerResponse
             status = await page.evaluate("""
                 () => {
@@ -644,56 +661,92 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
             servidores = []
             seen = set()
 
+            # Fuente principal: filas .compact-server-row
             rows = art.find_all("div", class_="compact-server-row")
             for row in rows:
-                name_div = row.find("div", class_="compact-server-name")
+                # Nombre (viene del title del div, o del texto)
+                name_div = row.find(class_="compact-server-name")
                 name = ""
                 if name_div:
                     name = name_div.get("title") or name_div.text.strip()
                     name = re.sub(r"^\d+\s*", "", name).strip()
-                url_div = row.find("div", class_="compact-server-url")
-                stream_url = ""
-                if url_div:
-                    stream_url = url_div.get("title") or url_div.text.strip()
-                btn = row.find("button", class_="compact-server-action")
-                if not stream_url and btn:
-                    stream_url = btn.get("data-url") or btn.get("data-copy") or ""
-                if stream_url and "streamxhd" in stream_url:
-                    m = SERVER_URL_RE.search(stream_url) or GENERIC_STREAM_RE.search(stream_url)
-                    if m:
-                        full_url = m.group(1)
-                        stream_id = extraer_stream_id(full_url)
-                        display_name = CANALES_NOMBRES.get(stream_id, name or stream_id.upper())
-                        if full_url not in seen:
-                            seen.add(full_url)
-                            servidores.append({"nombre": display_name, "url": full_url})
 
+                # URL — probar fuentes en orden de fiabilidad.
+                # OJO: el elemento .compact-server-url es un <button> (no <div>),
+                # y la URL real vive en el CDN streamXX.xyz (no en streamxhd.*).
+                stream_url = ""
+
+                url_elem = row.find(class_="compact-server-url")  # <button> o <div>
+                if url_elem:
+                    stream_url = (
+                        url_elem.get("data-copy")
+                        or extraer_url_stream(url_elem.get("title") or "")
+                        or url_elem.text.strip()
+                        or ""
+                    )
+
+                if not stream_url:
+                    btn = row.find("button", class_="compact-server-action")
+                    if btn:
+                        stream_url = btn.get("data-url") or btn.get("data-copy") or ""
+
+                full_url = extraer_url_stream(stream_url)
+                if full_url:
+                    stream_id = extraer_stream_id(full_url)  # ej. "fox_deportes_usa"
+                    display_name = CANALES_NOMBRES.get(stream_id, name or stream_id.upper())
+                    if full_url not in seen:
+                        seen.add(full_url)
+                        servidores.append({"nombre": display_name, "url": full_url})
+
+            # Fallback 1: cualquier botón con data-url / data-copy (incluye iframes anidados)
             if not servidores:
-                for btn in art.find_all("button", class_="compact-server-action") + art.find_all("button", class_="server"):
+                candidatos = (
+                    art.find_all("button", class_="compact-server-action")
+                    + art.find_all("button", class_="server")
+                    + art.find_all("div", class_="compact-server-action")
+                )
+                for btn in candidatos:
                     stream_url = btn.get("data-url") or btn.get("data-copy") or ""
                     if "iframe" in stream_url or "<" in stream_url:
                         m = re.search(r'src=["\']([^"\']+)["\']', stream_url)
-                        if m: stream_url = m.group(1)
-                    if stream_url and "streamxhd" in stream_url:
-                        m = SERVER_URL_RE.search(stream_url) or GENERIC_STREAM_RE.search(stream_url)
                         if m:
-                            full_url = m.group(1)
-                            stream_id = extraer_stream_id(full_url)
-                            if full_url not in seen:
-                                seen.add(full_url)
-                                servidores.append({"nombre": CANALES_NOMBRES.get(stream_id, stream_id.upper()), "url": full_url})
+                            stream_url = m.group(1)
+                    full_url = extraer_url_stream(stream_url)
+                    if full_url and full_url not in seen:
+                        seen.add(full_url)
+                        stream_id = extraer_stream_id(full_url)
+                        servidores.append({
+                            "nombre": CANALES_NOMBRES.get(stream_id, stream_id.upper()),
+                            "url": full_url,
+                        })
 
+            # Fallback 2: cualquier .compact-server-url en texto plano o atributos
             if not servidores:
-                for srv_div in art.find_all("div", class_="compact-server-url"):
-                    stream_url = srv_div.get("title") or srv_div.text.strip()
-                    if stream_url and "streamxhd" in stream_url:
-                        m = SERVER_URL_RE.search(stream_url) or GENERIC_STREAM_RE.search(stream_url)
-                        if m:
-                            full_url = m.group(1)
+                for el in art.find_all(class_="compact-server-url"):
+                    stream_url = el.get("data-copy") or el.get("title") or el.text.strip()
+                    full_url = extraer_url_stream(stream_url or "")
+                    if full_url and full_url not in seen:
+                        seen.add(full_url)
+                        stream_id = extraer_stream_id(full_url)
+                        servidores.append({
+                            "nombre": CANALES_NOMBRES.get(stream_id, stream_id.upper()),
+                            "url": full_url,
+                        })
+
+            # Fallback 3 (último recurso): iframe del player (por si algún día trae src)
+            if not servidores:
+                player_div = art.find("div", class_="player")
+                if player_div:
+                    ifr_tag = player_div.find("iframe")
+                    if ifr_tag and ifr_tag.get("src"):
+                        full_url = extraer_url_stream(ifr_tag["src"])
+                        if full_url and full_url not in seen:
+                            seen.add(full_url)
                             stream_id = extraer_stream_id(full_url)
-                            if full_url not in seen:
-                                seen.add(full_url)
-                                servidores.append({"nombre": CANALES_NOMBRES.get(stream_id, stream_id.upper()), "url": full_url})
+                            servidores.append({
+                                "nombre": CANALES_NOMBRES.get(stream_id, stream_id.upper()),
+                                "url": full_url,
+                            })
 
             if not servidores:
                 stats["sin_servidores"] += 1
