@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-16T14:01:35Z",
+  "fecha_actualizacion": "2026-12-16T14:26:07Z",
   "total": 28,
   "eventos": [
     {
@@ -286,7 +286,7 @@
     {
       "id": "evt_24",
       "titulo": "Washington Wizards vs Boston Celtics",
-      "hora": "19:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-16T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -311,7 +311,7 @@
     {
       "id": "evt_25",
       "titulo": "Golden State Warriors vs Indiana Pacers",
-      "hora": "19:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-16T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -332,7 +332,7 @@
     {
       "id": "evt_26",
       "titulo": "Cleveland Cavaliers vs Orlando Magic",
-      "hora": "19:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-16T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -353,7 +353,7 @@
     {
       "id": "evt_27",
       "titulo": "Phoenix Suns vs Detroit Pistons",
-      "hora": "19:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-16T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -374,7 +374,7 @@
     {
       "id": "evt_28",
       "titulo": "Los Angeles Clippers vs Charlotte Hornets",
-      "hora": "19:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-16T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -395,7 +395,7 @@
     {
       "id": "evt_30",
       "titulo": "San Antonio Spurs vs Toronto Raptors",
-      "hora": "19:30",
+      "hora": "16:30",
       "fecha_completa": "2026-12-16T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -416,7 +416,7 @@
     {
       "id": "evt_31",
       "titulo": "Dallas Mavericks vs Brooklyn Nets",
-      "hora": "19:30",
+      "hora": "16:30",
       "fecha_completa": "2026-12-16T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -437,7 +437,7 @@
     {
       "id": "evt_32",
       "titulo": "Utah Jazz vs Chicago Bulls",
-      "hora": "20:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-16T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -458,7 +458,7 @@
     {
       "id": "evt_33",
       "titulo": "Sacramento Kings vs Oklahoma City Thunder",
-      "hora": "20:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-16T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -479,7 +479,7 @@
     {
       "id": "evt_34",
       "titulo": "Miami Heat vs Memphis Grizzlies",
-      "hora": "20:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-16T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -500,7 +500,7 @@
     {
       "id": "evt_35",
       "titulo": "New York Knicks vs New Orleans Pelicans",
-      "hora": "20:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-16T20:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -521,7 +521,7 @@
     {
       "id": "evt_36",
       "titulo": "Milwaukee Bucks vs Houston Rockets",
-      "hora": "20:30",
+      "hora": "17:30",
       "fecha_completa": "2026-12-16T20:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -542,7 +542,7 @@
     {
       "id": "evt_37",
       "titulo": "Los Angeles Lakers vs Minnesota Timberwolves",
-      "hora": "21:30",
+      "hora": "18:30",
       "fecha_completa": "2026-12-16T21:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -567,7 +567,7 @@
     {
       "id": "evt_42",
       "titulo": "San Antonio Spurs vs Cleveland Cavaliers",
-      "hora": "20:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-15T20:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -592,7 +592,7 @@
     {
       "id": "evt_43",
       "titulo": "Denver Nuggets vs Portland Trail Blazers",
-      "hora": "23:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-15T23:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [

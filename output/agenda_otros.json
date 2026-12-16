@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-16T14:01:35Z",
+  "fecha_actualizacion": "2026-12-16T14:26:07Z",
   "total": 3,
   "eventos": [
     {
       "id": "evt_39",
       "titulo": "Tampa Bay Lightning vs Pittsburgh Penguins",
-      "hora": "19:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-15T19:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -26,7 +26,7 @@
     {
       "id": "evt_40",
       "titulo": "New York Rangers vs New Jersey Devils",
-      "hora": "19:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-15T19:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -47,8 +47,8 @@
     {
       "id": "wsl_live_diHGIdKQ1XI_0",
       "titulo": "RE-AIR Lexus Pipe Masters 2026",
-      "hora": "14:01",
-      "fecha_completa": "2026-12-16T14:01:31Z",
+      "hora": "14:26",
+      "fecha_completa": "2026-12-16T14:26:02Z",
       "status": "EN VIVO",
       "servidores": [
         {

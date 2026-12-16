@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-16T14:01:35Z",
+  "fecha_actualizacion": "2026-12-16T14:26:07Z",
   "total": 52,
   "eventos": [
     {
@@ -578,7 +578,7 @@
     {
       "id": "evt_0",
       "titulo": "Al Fayha vs Al Nassr",
-      "hora": "11:00",
+      "hora": "08:00",
       "fecha_completa": "2026-12-16T11:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -599,7 +599,7 @@
     {
       "id": "evt_1",
       "titulo": "PSG vs Mamelodi Sundowns",
-      "hora": "11:00",
+      "hora": "08:00",
       "fecha_completa": "2026-12-16T11:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -624,7 +624,7 @@
     {
       "id": "evt_2",
       "titulo": "GVVV vs Feyenoord",
-      "hora": "12:45",
+      "hora": "09:45",
       "fecha_completa": "2026-12-16T12:45:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -645,7 +645,7 @@
     {
       "id": "evt_3",
       "titulo": "Reus FC Reddis vs Real Sociedad",
-      "hora": "13:00",
+      "hora": "10:00",
       "fecha_completa": "2026-12-16T13:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -670,7 +670,7 @@
     {
       "id": "evt_4",
       "titulo": "Girona vs Deportivo Alavés",
-      "hora": "13:00",
+      "hora": "10:00",
       "fecha_completa": "2026-12-16T13:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -695,7 +695,7 @@
     {
       "id": "evt_5",
       "titulo": "Castellón vs Albacete",
-      "hora": "13:00",
+      "hora": "10:00",
       "fecha_completa": "2026-12-16T13:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -720,7 +720,7 @@
     {
       "id": "evt_6",
       "titulo": "Crystal Palace vs Sunderland",
-      "hora": "14:30",
+      "hora": "11:30",
       "fecha_completa": "2026-12-16T14:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -745,7 +745,7 @@
     {
       "id": "evt_7",
       "titulo": "Arosa vs Atlético de Madrid",
-      "hora": "15:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-16T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -774,7 +774,7 @@
     {
       "id": "evt_8",
       "titulo": "Sant Andreu vs Valencia",
-      "hora": "15:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-16T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -795,7 +795,7 @@
     {
       "id": "evt_9",
       "titulo": "Mirandés vs Deportivo La Coruña",
-      "hora": "15:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-16T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -816,7 +816,7 @@
     {
       "id": "evt_10",
       "titulo": "Rayo Majadahonda vs Osasuna",
-      "hora": "15:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-16T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -837,7 +837,7 @@
     {
       "id": "evt_11",
       "titulo": "Liverpool vs Bournemouth",
-      "hora": "15:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-16T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -866,7 +866,7 @@
     {
       "id": "evt_12",
       "titulo": "Napoli vs Fiorentina",
-      "hora": "15:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-16T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -891,7 +891,7 @@
     {
       "id": "evt_13",
       "titulo": "PSV vs Vitesse",
-      "hora": "15:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-16T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -912,7 +912,7 @@
     {
       "id": "evt_14",
       "titulo": "Bayern Múnich vs Barcelona",
-      "hora": "15:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-16T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -937,7 +937,7 @@
     {
       "id": "evt_15",
       "titulo": "Roma vs Real Madrid",
-      "hora": "15:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-16T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -962,7 +962,7 @@
     {
       "id": "evt_16",
       "titulo": "PSG vs Juventus",
-      "hora": "15:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-16T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -983,7 +983,7 @@
     {
       "id": "evt_17",
       "titulo": "Inter de Milán vs Arsenal",
-      "hora": "15:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-16T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1004,7 +1004,7 @@
     {
       "id": "evt_18",
       "titulo": "Manchester City vs Austria Viena",
-      "hora": "15:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-16T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1025,7 +1025,7 @@
     {
       "id": "evt_19",
       "titulo": "OH Leuven vs Chelsea",
-      "hora": "15:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-16T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1046,7 +1046,7 @@
     {
       "id": "evt_20",
       "titulo": "Olympique Lyon vs BK Häcken",
-      "hora": "15:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-16T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1067,7 +1067,7 @@
     {
       "id": "evt_21",
       "titulo": "HB Køge vs Benfica",
-      "hora": "15:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-16T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1088,7 +1088,7 @@
     {
       "id": "evt_22",
       "titulo": "Servette vs Paris FC",
-      "hora": "15:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-16T15:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1109,7 +1109,7 @@
     {
       "id": "evt_23",
       "titulo": "Sporting Lisboa vs Atlético CP",
-      "hora": "15:45",
+      "hora": "12:45",
       "fecha_completa": "2026-12-16T15:45:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1130,7 +1130,7 @@
     {
       "id": "evt_29",
       "titulo": "Atlético Bucaramanga vs Independiente Santa Fe",
-      "hora": "19:30",
+      "hora": "16:30",
       "fecha_completa": "2026-12-16T19:30:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -1151,7 +1151,7 @@
     {
       "id": "evt_38",
       "titulo": "Corinthians vs Athletico Paranaense",
-      "hora": "18:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-15T18:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -1172,7 +1172,7 @@
     {
       "id": "evt_41",
       "titulo": "América de Cali vs Once Caldas",
-      "hora": "19:30",
+      "hora": "16:30",
       "fecha_completa": "2026-12-15T19:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
