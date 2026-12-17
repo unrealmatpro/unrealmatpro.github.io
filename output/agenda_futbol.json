@@ -1,6 +1,6 @@
 {
-  "fecha_actualizacion": "2026-12-17T08:48:25Z",
-  "total": 34,
+  "fecha_actualizacion": "2026-12-17T13:41:47Z",
+  "total": 33,
   "eventos": [
     {
       "id": "evt_0",
@@ -894,29 +894,6 @@
         "https://streamxhd.click/",
         "https://streamxhd.com/",
         "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_55",
-      "titulo": "Atlético Bucaramanga vs Independiente Santa Fe",
-      "hora": "19:30",
-      "fecha_completa": "2026-12-16T19:30:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "WIN SPORTS +",
-          "url": "https://stream04.xyz/libre/live1.php?stream=winplus"
-        }
-      ],
-      "torneo": "Liga Colombia",
-      "source": "json",
-      "card_id": "QXRsw6l0aWNvIEJ1Y2FyYW1hbmdhIHZzIEluZGVwZW5kaWVudGUgU2FudGEgRmV8SW5kZXBlbmRpZW50ZSBTYW50YSBGZXwyMDI2LTEyLTE2VDE5OjMwOjAwLTA1OjAwfExpZ2EgQ29sb21iaWE",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",

@@ -1,15 +1,7 @@
 {
   "fecha_actualizacion": "2026-12-17T12:07:22Z",
-  "total": 2,
+  "total": 1,
   "eventos": [
-    {
-      "videoId": "qrW3UmiAqmU",
-      "title": "🔴 AO VIVO Lexus Pipe Masters 2026 - Dia 3",
-      "live_status": "is_upcoming",
-      "scheduledStart": "2026-12-16T10:00:00Z",
-      "actualStart": null,
-      "url": "https://www.youtube.com/watch?v=qrW3UmiAqmU"
-    },
     {
       "videoId": "vAZ0GV_V0Yk",
       "title": "🔴 WATCH LIVE: Day 8 of the WSL Hainan Pro",
