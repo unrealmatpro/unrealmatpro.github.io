@@ -1,35 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-17T13:41:47Z",
+  "fecha_actualizacion": "2026-12-17T15:28:56Z",
   "total": 51,
   "eventos": [
-    {
-      "id": "wsl_live_nuBbAiQpuGA_0",
-      "titulo": "RE-AIR Lexus Pipe Masters 2026",
-      "hora": "13:41",
-      "fecha_completa": "2026-12-17T13:41:43Z",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=nuBbAiQpuGA",
-          "tipo": "youtube"
-        }
-      ],
-      "torneo": "WSL · World Surf League",
-      "source": "youtube_wsl",
-      "confirmado_en": [
-        "youtube_wsl"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "SURF",
-      "deporte_upper": "OTROS"
-    },
     {
       "id": "evt_0",
       "titulo": "Sorteo",
       "hora": "15:00",
       "fecha_completa": "2026-12-17T10:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 1",
@@ -53,6 +31,28 @@
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL",
       "deporte_upper": "FUTBOL"
+    },
+    {
+      "id": "wsl_live_nuBbAiQpuGA_0",
+      "titulo": "RE-AIR Lexus Pipe Masters 2026",
+      "hora": "15:28",
+      "fecha_completa": "2026-12-17T15:28:51Z",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=nuBbAiQpuGA",
+          "tipo": "youtube"
+        }
+      ],
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
+      "confirmado_en": [
+        "youtube_wsl"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "SURF",
+      "deporte_upper": "OTROS"
     },
     {
       "id": "evt_1",
