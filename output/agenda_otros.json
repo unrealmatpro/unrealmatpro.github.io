@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-17T02:59:26Z",
+  "fecha_actualizacion": "2026-12-17T08:48:25Z",
   "total": 4,
   "eventos": [
     {
-      "id": "evt_41",
+      "id": "evt_28",
       "titulo": "San Francisco 49ers vs Los Angeles Chargers",
       "hora": "01:15",
       "fecha_completa": "2026-12-17T20:15:00-05:00",
@@ -32,7 +32,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_62",
+      "id": "evt_49",
       "titulo": "Davi Costa vs Mason Hartshorn",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
@@ -63,8 +63,8 @@
     {
       "id": "wsl_live_aUbe-vxuK9Y_0",
       "titulo": "🔴 WATCH LIVE: Day 7 of the WSL Hainan Pro",
-      "hora": "02:59",
-      "fecha_completa": "2026-12-17T02:59:26Z",
+      "hora": "08:48",
+      "fecha_completa": "2026-12-17T08:48:25Z",
       "status": "EN VIVO",
       "servidores": [
         {
@@ -84,8 +84,8 @@
     {
       "id": "wsl_live_nuBbAiQpuGA_1",
       "titulo": "RE-AIR Lexus Pipe Masters 2026",
-      "hora": "02:59",
-      "fecha_completa": "2026-12-17T02:59:26Z",
+      "hora": "08:48",
+      "fecha_completa": "2026-12-17T08:48:25Z",
       "status": "EN VIVO",
       "servidores": [
         {
