@@ -1,633 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-17T19:56:46Z",
-  "total": 31,
+  "fecha_actualizacion": "2026-12-17T23:17:11Z",
+  "total": 8,
   "eventos": [
     {
-      "id": "evt_0",
-      "titulo": "Cádiz vs Sporting Gijón",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-17T13:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 2",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2"
-        }
-      ],
-      "torneo": "Copa del Rey",
-      "source": "json",
-      "card_id": "Q8OhZGl6IHZzIFNwb3J0aW5nIEdpasOzbnxTcG9ydGluZyBHaWrDs258MjAyNi0xMi0xNyAxMzowMHxDb3BhIGRlbCBSZXk",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_1",
-      "titulo": "FC Andorra vs Tenerife",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-17T13:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 3",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
-        }
-      ],
-      "torneo": "Copa del Rey",
-      "source": "json",
-      "card_id": "RkMgQW5kb3JyYSB2cyBUZW5lcmlmZXxUZW5lcmlmZXwyMDI2LTEyLTE3VDEzOjAwOjAwLTA1OjAwfENvcGEgZGVsIFJleQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_2",
-      "titulo": "Real Ávila vs Real Madrid",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 4",
-          "url": "https://streamxhd1.com/live1.php?stream=disney4"
-        },
-        {
-          "nombre": "ESPN",
-          "url": "https://streamxhd1.com/live1.php?stream=espn"
-        },
-        {
-          "nombre": "ESPN AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espnar"
-        },
-        {
-          "nombre": "ESPN DEPORTES",
-          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
-        },
-        {
-          "nombre": "ESPN +",
-          "url": "https://streamxhd1.com/live1.php?stream=espnplus1"
-        }
-      ],
-      "torneo": "Copa del Rey",
-      "source": "json",
-      "card_id": "UmVhbCDDgXZpbGEgdnMgUmVhbCBNYWRyaWR8UmVhbCBNYWRyaWR8MjAyNi0xMi0xN1QxNTowMDowMC0wNTowMHxDb3BhIGRlbCBSZXk",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_3",
-      "titulo": "Granada vs Athletic Bilbao",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 10",
-          "url": "https://streamxhd1.com/live1.php?stream=disney10"
-        }
-      ],
-      "torneo": "Copa del Rey",
-      "source": "json",
-      "card_id": "R3JhbmFkYSB2cyBBdGhsZXRpYyBCaWxiYW98QXRobGV0aWMgQmlsYmFvfDIwMjYtMTItMTdUMTU6MDA6MDAtMDU6MDB8Q29wYSBkZWwgUmV5",
-      "card_meta": "Granada vs Athletic Bilbao|Athletic Bilbao|2026-12-17T15:00:00-05:00|Copa del Rey",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
       "id": "evt_4",
-      "titulo": "Fleetwood Town vs Everton",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 9",
-          "url": "https://streamxhd1.com/live1.php?stream=disney9"
-        },
-        {
-          "nombre": "ESPN 4",
-          "url": "https://streamxhd1.com/live1.php?stream=espn4"
-        }
-      ],
-      "torneo": "Carabao Cup",
-      "source": "json",
-      "card_id": "RmxlZXR3b29kIFRvd24gdnMgRXZlcnRvbnxFdmVydG9ufDIwMjYtMTItMTdUMTU6MDA6MDAtMDU6MDB8Q2FyYWJhbyBDdXA",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_5",
-      "titulo": "Ajax vs Getafe",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 5",
-          "url": "https://streamxhd1.com/live1.php?stream=disney5"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "card_id": "QWpheCB2cyBHZXRhZmV8R2V0YWZlfDIwMjYtMTItMTdUMTU6MDA6MDAtMDU6MDB8Q29uZmVyZW5jZSBMZWFndWU",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_6",
-      "titulo": "Panathinaikos vs Brighton",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 6",
-          "url": "https://streamxhd1.com/live1.php?stream=disney6"
-        },
-        {
-          "nombre": "ESPN 3",
-          "url": "https://streamxhd1.com/live1.php?stream=espn3"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "card_id": "UGFuYXRoaW5haWtvcyB2cyBCcmlnaHRvbnxCcmlnaHRvbnwyMDI2LTEyLTE3VDE1OjAwOjAwLTA1OjAwfENvbmZlcmVuY2UgTGVhZ3Vl",
-      "card_meta": "Panathinaikos vs Brighton|Brighton|2026-12-17T15:00:00-05:00|Conference League",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_7",
-      "titulo": "Atalanta vs Mjällby",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 7",
-          "url": "https://streamxhd1.com/live1.php?stream=disney7"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "card_id": "QXRhbGFudGEgdnMgTWrDpGxsYnl8TWrDpGxsYnl8MjAyNi0xMi0xN1QxNTowMDowMC0wNTowMHxDb25mZXJlbmNlIExlYWd1ZQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_8",
-      "titulo": "Mónaco vs Lincoln Red Imps",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 8",
-          "url": "https://streamxhd1.com/live1.php?stream=disney8"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "card_id": "TcOzbmFjbyB2cyBMaW5jb2xuIFJlZCBJbXBzfExpbmNvbG4gUmVkIEltcHN8MjAyNi0xMi0xN1QxNTowMDowMC0wNTowMHxDb25mZXJlbmNlIExlYWd1ZQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_9",
-      "titulo": "Estrella Roja vs Trabzonspor",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 11",
-          "url": "https://streamxhd1.com/live1.php?stream=disney11"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "card_id": "RXN0cmVsbGEgUm9qYSB2cyBUcmFiem9uc3BvcnxUcmFiem9uc3BvcnwyMDI2LTEyLTE3VDE1OjAwOjAwLTA1OjAwfENvbmZlcmVuY2UgTGVhZ3Vl",
-      "card_meta": "Estrella Roja vs Trabzonspor|Trabzonspor|2026-12-17T15:00:00-05:00|Conference League",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_10",
-      "titulo": "SC Braga vs Egnatia",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 12",
-          "url": "https://streamxhd1.com/live1.php?stream=disney12"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "card_id": "U0MgQnJhZ2EgdnMgRWduYXRpYXxFZ25hdGlhfDIwMjYtMTItMTdUMTU6MDA6MDAtMDU6MDB8Q29uZmVyZW5jZSBMZWFndWU",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_11",
-      "titulo": "Kauno Žalgiris vs Freiburg",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 13",
-          "url": "https://streamxhd1.com/live1.php?stream=disney13"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "card_id": "S2F1bm8gxb1hbGdpcmlzIHZzIEZyZWlidXJnfEZyZWlidXJnfDIwMjYtMTItMTdUMTU6MDA6MDAtMDU6MDB8Q29uZmVyZW5jZSBMZWFndWU",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_12",
-      "titulo": "Twente vs Kairat Almaty",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 14",
-          "url": "https://streamxhd1.com/live1.php?stream=disney14"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "card_id": "VHdlbnRlIHZzIEthaXJhdCBBbG1hdHl8S2FpcmF0IEFsbWF0eXwyMDI2LTEyLTE3VDE1OjAwOjAwLTA1OjAwfENvbmZlcmVuY2UgTGVhZ3Vl",
-      "card_meta": "Twente vs Kairat Almaty|Kairat Almaty|2026-12-17T15:00:00-05:00|Conference League",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_13",
-      "titulo": "Midtjylland vs Hajduk Split",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 15",
-          "url": "https://streamxhd1.com/live1.php?stream=disney15"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "card_id": "TWlkdGp5bGxhbmQgdnMgSGFqZHVrIFNwbGl0fEhhamR1ayBTcGxpdHwyMDI2LTEyLTE3VDE1OjAwOjAwLTA1OjAwfENvbmZlcmVuY2UgTGVhZ3Vl",
-      "card_meta": "Midtjylland vs Hajduk Split|Hajduk Split|2026-12-17T15:00:00-05:00|Conference League",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_14",
-      "titulo": "Universitatea Craiova vs Copenhague",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 16",
-          "url": "https://streamxhd1.com/live1.php?stream=disney16"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "card_id": "VW5pdmVyc2l0YXRlYSBDcmFpb3ZhIHZzIENvcGVuaGFndWV8Q29wZW5oYWd1ZXwyMDI2LTEyLTE3VDE1OjAwOjAwLTA1OjAwfENvbmZlcmVuY2UgTGVhZ3Vl",
-      "card_meta": "Universitatea Craiova vs Copenhague|Copenhague|2026-12-17T15:00:00-05:00|Conference League",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_15",
-      "titulo": "Gent vs Brann",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney17"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "card_id": "R2VudCB2cyBCcmFubnxCcmFubnwyMDI2LTEyLTE3VDE1OjAwOjAwLTA1OjAwfENvbmZlcmVuY2UgTGVhZ3Vl",
-      "card_meta": "Gent vs Brann|Brann|2026-12-17T15:00:00-05:00|Conference League",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_16",
-      "titulo": "Lugano vs Sint-Truiden",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney18"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "card_id": "THVnYW5vIHZzIFNpbnQtVHJ1aWRlbnxTaW50LVRydWlkZW58MjAyNi0xMi0xN1QxNTowMDowMC0wNTowMHxDb25mZXJlbmNlIExlYWd1ZQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_17",
-      "titulo": "Pafos vs Hearts",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney19"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "card_id": "UGFmb3MgdnMgSGVhcnRzfEhlYXJ0c3wyMDI2LTEyLTE3VDE1OjAwOjAwLTA1OjAwfENvbmZlcmVuY2UgTGVhZ3Vl",
-      "card_meta": "Pafos vs Hearts|Hearts|2026-12-17T15:00:00-05:00|Conference League",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_18",
-      "titulo": "Nordsjaelland vs KuPS",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney20"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "card_id": "Tm9yZHNqYWVsbGFuZCB2cyBLdVBTfEt1UFN8MjAyNi0xMi0xN1QxNTowMDowMC0wNTowMHxDb25mZXJlbmNlIExlYWd1ZQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_19",
-      "titulo": "CSKA Sofia vs Thun",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney21"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "card_id": "Q1NLQSBTb2ZpYSB2cyBUaHVufFRodW58MjAyNi0xMi0xN1QxNTowMDowMC0wNTowMHxDb25mZXJlbmNlIExlYWd1ZQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_20",
-      "titulo": "Borac Banja Luka vs Riga FC",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney22"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "card_id": "Qm9yYWMgQmFuamEgTHVrYSB2cyBSaWdhIEZDfFJpZ2EgRkN8MjAyNi0xMi0xN1QxNTowMDowMC0wNTowMHxDb25mZXJlbmNlIExlYWd1ZQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_21",
-      "titulo": "Jablonec vs Iberia 1999",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney23"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "card_id": "SmFibG9uZWMgdnMgSWJlcmlhIDE5OTl8SWJlcmlhIDE5OTl8MjAyNi0xMi0xN1QxNTowMDowMC0wNTowMHxDb25mZXJlbmNlIExlYWd1ZQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_22",
-      "titulo": "Inter Escaldes vs AGF Aarhus",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-17T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney24"
-        }
-      ],
-      "torneo": "Conference League",
-      "source": "json",
-      "card_id": "SW50ZXIgRXNjYWxkZXMgdnMgQUdGIEFhcmh1c3xBR0YgQWFyaHVzfDIwMjYtMTItMTdUMTU6MDA6MDAtMDU6MDB8Q29uZmVyZW5jZSBMZWFndWU",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_23",
-      "titulo": "Benfica vs Tondela",
-      "hora": "20:45",
-      "fecha_completa": "2026-12-17T15:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Evento 1",
-          "url": "https://streamxhd1.com/live1.php?stream=evento1"
-        }
-      ],
-      "torneo": "Copa Portugal",
-      "source": "json",
-      "card_id": "QmVuZmljYSB2cyBUb25kZWxhfFRvbmRlbGF8MjAyNi0xMi0xN1QxNTo0NTowMC0wNTowMHxDb3BhIFBvcnR1Z2Fs",
-      "card_meta": "Benfica vs Tondela|Tondela|2026-12-17T15:45:00-05:00|Copa Portugal",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_28",
       "titulo": "Kasımpaşa vs Fenerbahçe",
       "hora": "17:00",
       "fecha_completa": "2026-12-18T12:00:00-05:00",
@@ -652,7 +28,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_29",
+      "id": "evt_5",
       "titulo": "Frosinone vs Lazio",
       "hora": "17:30",
       "fecha_completa": "2026-12-18T12:30:00-05:00",
@@ -689,7 +65,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_30",
+      "id": "evt_6",
       "titulo": "Bayern Múnich vs Werder Bremen",
       "hora": "19:30",
       "fecha_completa": "2026-12-18T14:30:00-05:00",
@@ -730,7 +106,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_31",
+      "id": "evt_7",
       "titulo": "Lecce vs Inter de Milán",
       "hora": "19:45",
       "fecha_completa": "2026-12-18T14:45:00-05:00",
@@ -755,7 +131,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_32",
+      "id": "evt_8",
       "titulo": "West Bromwich Albion vs Sheffield United",
       "hora": "20:00",
       "fecha_completa": "2026-12-18T15:00:00-05:00",
@@ -784,7 +160,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_45",
+      "id": "evt_21",
       "titulo": "Monterrey vs América",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
@@ -817,7 +193,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_46",
+      "id": "evt_22",
       "titulo": "Vancouver Whitecaps vs New England Revolution",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
@@ -840,6 +216,29 @@
         "https://streamxhd.click/",
         "https://streamxhd.com/",
         "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_24",
+      "titulo": "Benfica vs Tondela",
+      "hora": "14:45",
+      "fecha_completa": "2026-12-17T15:45:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "Evento 1",
+          "url": "https://streamxhd1.com/live1.php?stream=evento1"
+        }
+      ],
+      "torneo": "Copa Portugal",
+      "source": "json",
+      "card_id": "QmVuZmljYSB2cyBUb25kZWxhfFRvbmRlbGF8MjAyNi0xMi0xNyAxNTo0NXxDb3BhIFBvcnR1Z2Fs",
+      "card_meta": "Benfica vs Tondela|Tondela|2026-12-17 15:45|Copa Portugal",
+      "confirmado_en": [
+        "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",

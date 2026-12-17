@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-17T19:56:46Z",
-  "total": 2,
+  "fecha_actualizacion": "2026-12-17T23:17:11Z",
+  "total": 3,
   "eventos": [
     {
-      "id": "evt_26",
+      "id": "evt_2",
       "titulo": "San Francisco 49ers vs Los Angeles Chargers",
       "hora": "01:15",
       "fecha_completa": "2026-12-17T20:15:00-05:00",
@@ -32,7 +32,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_47",
+      "id": "evt_23",
       "titulo": "Davi Costa vs Mason Hartshorn",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
@@ -59,6 +59,28 @@
       ],
       "deporte": "OTROS",
       "subdeporte": "MMA"
+    },
+    {
+      "id": "wsl_upcoming_vAZ0GV_V0Yk",
+      "titulo": "🔴 WATCH LIVE: Day 8 of the WSL Hainan Pro",
+      "hora": "12:00",
+      "fecha_completa": "2026-12-17T12:00:00Z",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=vAZ0GV_V0Yk",
+          "tipo": "youtube"
+        }
+      ],
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl_agenda",
+      "card_id": "youtube_vAZ0GV_V0Yk",
+      "confirmado_en": [
+        "youtube_wsl_agenda"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "SURF"
     }
   ]
 }
