@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-17T15:28:56Z",
-  "total": 3,
+  "fecha_actualizacion": "2026-12-17T19:05:28Z",
+  "total": 4,
   "eventos": [
     {
-      "id": "evt_28",
+      "id": "evt_26",
       "titulo": "San Francisco 49ers vs Los Angeles Chargers",
       "hora": "01:15",
       "fecha_completa": "2026-12-17T20:15:00-05:00",
@@ -32,7 +32,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_49",
+      "id": "evt_47",
       "titulo": "Davi Costa vs Mason Hartshorn",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
@@ -61,15 +61,36 @@
       "subdeporte": "MMA"
     },
     {
-      "id": "wsl_live_nuBbAiQpuGA_0",
-      "titulo": "RE-AIR Lexus Pipe Masters 2026",
-      "hora": "15:28",
-      "fecha_completa": "2026-12-17T15:28:51Z",
+      "id": "wsl_live_qrW3UmiAqmU_0",
+      "titulo": "🔴 AO VIVO Lexus Pipe Masters 2026 - Dia 3",
+      "hora": "19:05",
+      "fecha_completa": "2026-12-17T19:05:28Z",
       "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=nuBbAiQpuGA",
+          "url": "https://www.youtube.com/watch?v=qrW3UmiAqmU",
+          "tipo": "youtube"
+        }
+      ],
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
+      "confirmado_en": [
+        "youtube_wsl"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "SURF"
+    },
+    {
+      "id": "wsl_live_I3VDWSwd9lE_1",
+      "titulo": "🔴 WATCH LIVE Lexus Pipe Masters 2026 - Day 3",
+      "hora": "19:05",
+      "fecha_completa": "2026-12-17T19:05:28Z",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=I3VDWSwd9lE",
           "tipo": "youtube"
         }
       ],

@@ -1,26 +1,22 @@
 {
-  "fecha_actualizacion": "2026-12-17T15:28:56Z",
-  "total": 33,
+  "fecha_actualizacion": "2026-12-17T19:05:28Z",
+  "total": 31,
   "eventos": [
     {
       "id": "evt_0",
-      "titulo": "Sorteo",
-      "hora": "15:00",
-      "fecha_completa": "2026-12-17T10:00:00-05:00",
+      "titulo": "Cádiz vs Sporting Gijón",
+      "hora": "18:00",
+      "fecha_completa": "2026-12-17T13:00:00-05:00",
       "status": "EN VIVO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 1",
-          "url": "https://streamxhd1.com/live1.php?stream=disney1"
-        },
-        {
-          "nombre": "ESPN",
-          "url": "https://streamxhd1.com/live1.php?stream=espn"
+          "nombre": "DISNEY+ 2",
+          "url": "https://streamxhd1.com/live1.php?stream=disney2"
         }
       ],
-      "torneo": "CONMEBOL Copa Libertadores y Sudamericana 2027",
+      "torneo": "Copa del Rey",
       "source": "json",
-      "card_id": "U29ydGVvfHwyMDI2LTEyLTE3VDEwOjAwOjAwLTA1OjAwfENPTk1FQk9MIENvcGEgTGliZXJ0YWRvcmVzIHkgU3VkYW1lcmljYW5hIDIwMjc",
+      "card_id": "Q8OhZGl6IHZzIFNwb3J0aW5nIEdpasOzbnxTcG9ydGluZyBHaWrDs258MjAyNi0xMi0xNyAxMzowMHxDb3BhIGRlbCBSZXk",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
@@ -33,60 +29,10 @@
     },
     {
       "id": "evt_1",
-      "titulo": "Al Hilal vs Abha",
-      "hora": "16:00",
-      "fecha_completa": "2026-12-17T11:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "FOX DEPORTES USA",
-          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
-        }
-      ],
-      "torneo": "Liga Arabia Saudita",
-      "source": "json",
-      "card_id": "QWwgSGlsYWwgdnMgQWJoYXxBYmhhfDIwMjYtMTItMTcgMTE6MDB8TGlnYSBBcmFiaWEgU2F1ZGl0YQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_2",
-      "titulo": "Cádiz vs Sporting Gijón",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-17T13:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 2",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2"
-        }
-      ],
-      "torneo": "Copa del Rey",
-      "source": "json",
-      "card_id": "Q8OhZGl6IHZzIFNwb3J0aW5nIEdpasOzbnxTcG9ydGluZyBHaWrDs258MjAyNi0xMi0xN1QxMzowMDowMC0wNTowMHxDb3BhIGRlbCBSZXk",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_3",
       "titulo": "FC Andorra vs Tenerife",
       "hora": "18:00",
       "fecha_completa": "2026-12-17T13:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 3",
@@ -107,7 +53,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_4",
+      "id": "evt_2",
       "titulo": "Real Ávila vs Real Madrid",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -148,7 +94,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_5",
+      "id": "evt_3",
       "titulo": "Granada vs Athletic Bilbao",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -173,7 +119,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_6",
+      "id": "evt_4",
       "titulo": "Fleetwood Town vs Everton",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -202,7 +148,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_7",
+      "id": "evt_5",
       "titulo": "Ajax vs Getafe",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -227,7 +173,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_8",
+      "id": "evt_6",
       "titulo": "Panathinaikos vs Brighton",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -256,7 +202,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_9",
+      "id": "evt_7",
       "titulo": "Atalanta vs Mjällby",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -281,7 +227,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_10",
+      "id": "evt_8",
       "titulo": "Mónaco vs Lincoln Red Imps",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -306,7 +252,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_11",
+      "id": "evt_9",
       "titulo": "Estrella Roja vs Trabzonspor",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -331,7 +277,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_12",
+      "id": "evt_10",
       "titulo": "SC Braga vs Egnatia",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -356,7 +302,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_13",
+      "id": "evt_11",
       "titulo": "Kauno Žalgiris vs Freiburg",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -381,7 +327,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_14",
+      "id": "evt_12",
       "titulo": "Twente vs Kairat Almaty",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -406,7 +352,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_15",
+      "id": "evt_13",
       "titulo": "Midtjylland vs Hajduk Split",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -431,7 +377,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_16",
+      "id": "evt_14",
       "titulo": "Universitatea Craiova vs Copenhague",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -456,7 +402,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_17",
+      "id": "evt_15",
       "titulo": "Gent vs Brann",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -481,7 +427,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_18",
+      "id": "evt_16",
       "titulo": "Lugano vs Sint-Truiden",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -506,7 +452,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_19",
+      "id": "evt_17",
       "titulo": "Pafos vs Hearts",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -531,7 +477,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_20",
+      "id": "evt_18",
       "titulo": "Nordsjaelland vs KuPS",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -556,7 +502,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_21",
+      "id": "evt_19",
       "titulo": "CSKA Sofia vs Thun",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -581,7 +527,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_22",
+      "id": "evt_20",
       "titulo": "Borac Banja Luka vs Riga FC",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -606,7 +552,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_23",
+      "id": "evt_21",
       "titulo": "Jablonec vs Iberia 1999",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -631,7 +577,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_24",
+      "id": "evt_22",
       "titulo": "Inter Escaldes vs AGF Aarhus",
       "hora": "20:00",
       "fecha_completa": "2026-12-17T15:00:00-05:00",
@@ -656,7 +602,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_25",
+      "id": "evt_23",
       "titulo": "Benfica vs Tondela",
       "hora": "20:45",
       "fecha_completa": "2026-12-17T15:45:00-05:00",
@@ -681,7 +627,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_30",
+      "id": "evt_28",
       "titulo": "Kasımpaşa vs Fenerbahçe",
       "hora": "17:00",
       "fecha_completa": "2026-12-18T12:00:00-05:00",
@@ -706,7 +652,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_31",
+      "id": "evt_29",
       "titulo": "Frosinone vs Lazio",
       "hora": "17:30",
       "fecha_completa": "2026-12-18T12:30:00-05:00",
@@ -743,7 +689,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_32",
+      "id": "evt_30",
       "titulo": "Bayern Múnich vs Werder Bremen",
       "hora": "19:30",
       "fecha_completa": "2026-12-18T14:30:00-05:00",
@@ -784,7 +730,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_33",
+      "id": "evt_31",
       "titulo": "Lecce vs Inter de Milán",
       "hora": "19:45",
       "fecha_completa": "2026-12-18T14:45:00-05:00",
@@ -809,7 +755,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_34",
+      "id": "evt_32",
       "titulo": "West Bromwich Albion vs Sheffield United",
       "hora": "20:00",
       "fecha_completa": "2026-12-18T15:00:00-05:00",
@@ -838,7 +784,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_47",
+      "id": "evt_45",
       "titulo": "Monterrey vs América",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
@@ -871,7 +817,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_48",
+      "id": "evt_46",
       "titulo": "Vancouver Whitecaps vs New England Revolution",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
