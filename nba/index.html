@@ -250,14 +250,24 @@
   function escapeHTML(str){ if(!str) return ''; return String(str).replace(/[&<>'"]/g, t=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[t])); }
   function jsonAttr(s){ return escapeHTML(JSON.stringify(s==null?'':s)); }
   function normalizar(t){ return (t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase(); }
-  function iniciarReloj(){ setInterval(()=>{ document.getElementById('current-time-display').textContent = new Date().toLocaleTimeString('es-ES'); },1000); }
 
+  // FIX 1: guard de null en iniciarReloj (el elemento #current-time-display no existe en el DOM)
+  function iniciarReloj(){
+    setInterval(()=>{
+      const el = document.getElementById('current-time-display');
+      if(el) el.textContent = new Date().toLocaleTimeString('es-ES');
+    }, 1000);
+  }
+
+  // FIX 2: whitelist ampliada — acepta streamxhd*.com/.st/.click/.sbs Y el CDN streamNN.xyz
   function isValidStreamUrl(url){
     if(!url || typeof url !== 'string') return false;
     try{
       const u = new URL(url);
       if(u.protocol !== 'https:' && u.protocol !== 'http:') return false;
-      return /^streamxhd\d*\.[a-z]{2,}$/.test(u.hostname.toLowerCase());
+      const h = u.hostname.toLowerCase();
+      return /^streamxhd\d*\.[a-z]{2,}$/.test(h)
+          || /^stream\d+\.[a-z]{2,}$/.test(h);
     }catch(e){ return false; }
   }
 
@@ -374,8 +384,6 @@
       const res = await fetchWithBackoff(`../output/agenda_nba.json`);
       const data = await res.json();
       const lista = data.eventos || [];
-      const ahora = new Date();
-      const dur = getDuracionMs(DEPORTE_ACTUAL);
       
       const normalizados = lista.map(e => {
         const item = { ...e };
@@ -391,17 +399,19 @@
         return item;
       });
 
-      // AGRUPACIÓN POR FECHA COMPLETA (Para evitar duplicados por diferencia horaria)
+      // FIX 3: el scraper YA deduplica por card_id. Confiamos en el JSON:
+      //  - Usamos card_id como clave (idéntico entre dominios).
+      //  - Filtramos finalizados con getDynamicStatus (no con diff > dur suelto).
       const map = new Map();
       for (const item of normalizados) {
         if(!item.eventDateObj) continue;
-        const diff = ahora.getTime() - item.eventDateObj.getTime();
-        if(diff > dur) continue; // Omitir finalizados
+        const status = getDynamicStatus(item.eventDateObj, item.status);
+        if(status === 'FINALIZADO') continue; // omitir finalizados
 
-        const titleClean = normalizar(item.titulo || item.summary).replace(/[^A-Z0-9]/g, '');
-        const dateKey = item.eventDateObj.toISOString().split('.')[0]; 
-        const key = titleClean + '_' + dateKey;
-        
+        const key = item.card_id || (
+          normalizar(item.titulo || item.summary).replace(/[^A-Z0-9]/g, '') +
+          '_' + item.eventDateObj.toISOString().split('.')[0]
+        );
         if (!map.has(key)) {
           map.set(key, { ...item, servidores: [...item.servidores] });
         } else {
@@ -421,6 +431,7 @@
       hideOfflineBanner();
       actualizarFiltros();
       renderSidebarFeed();
+      const dur = getDuracionMs(DEPORTE_ACTUAL);
       console.info(`[NBA] ${allEvents.length} eventos cargados (ventana ${dur/HOUR_MS}h)`);
     }catch(e){
       console.error("Error cargando agenda:", e);
@@ -579,7 +590,8 @@
     const WINDOW_END = 10 * 60 * 1000;
     const eventsList = allEvents || [];
     for(const e of eventsList){
-      if(e.deporte === DEPORTE_ACTUAL) continue;
+      // FIX 4: solo notificar los eventos del deporte actual (antes estaba invertido)
+      if(e.deporte !== DEPORTE_ACTUAL) continue;
       if(!e.eventDateObj) continue;
       const t = e.eventDateObj.getTime();
       if(t < now + WINDOW_START) continue;
