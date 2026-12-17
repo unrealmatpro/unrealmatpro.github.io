@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-16T22:19:32Z",
-  "total": 5,
+  "fecha_actualizacion": "2026-12-17T02:32:26Z",
+  "total": 6,
   "eventos": [
     {
-      "id": "evt_43",
+      "id": "evt_42",
       "titulo": "San Francisco 49ers vs Los Angeles Chargers",
       "hora": "01:15",
       "fecha_completa": "2026-12-17T20:15:00-05:00",
@@ -28,7 +28,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_64",
+      "id": "evt_63",
       "titulo": "Davi Costa vs Mason Hartshorn",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
@@ -53,9 +53,9 @@
       "subdeporte": "MMA"
     },
     {
-      "id": "evt_43",
+      "id": "evt_42",
       "titulo": "San Francisco 49ers vs Los Angeles Chargers",
-      "hora": "19:15",
+      "hora": "18:15",
       "fecha_completa": "2026-12-17T20:15:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -78,9 +78,9 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_64",
+      "id": "evt_63",
       "titulo": "Davi Costa vs Mason Hartshorn",
-      "hora": "20:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
@@ -103,10 +103,31 @@
       "subdeporte": "MMA"
     },
     {
-      "id": "wsl_live_nuBbAiQpuGA_0",
+      "id": "wsl_live_aUbe-vxuK9Y_0",
+      "titulo": "🔴 WATCH LIVE: Day 7 of the WSL Hainan Pro",
+      "hora": "02:32",
+      "fecha_completa": "2026-12-17T02:32:26Z",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=aUbe-vxuK9Y",
+          "tipo": "youtube"
+        }
+      ],
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
+      "confirmado_en": [
+        "youtube_wsl"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "SURF"
+    },
+    {
+      "id": "wsl_live_nuBbAiQpuGA_1",
       "titulo": "RE-AIR Lexus Pipe Masters 2026",
-      "hora": "22:19",
-      "fecha_completa": "2026-12-16T22:19:32Z",
+      "hora": "02:32",
+      "fecha_completa": "2026-12-17T02:32:26Z",
       "status": "EN VIVO",
       "servidores": [
         {
