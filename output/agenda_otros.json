@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-17T02:32:26Z",
-  "total": 6,
+  "fecha_actualizacion": "2026-12-17T02:59:26Z",
+  "total": 4,
   "eventos": [
     {
-      "id": "evt_42",
+      "id": "evt_41",
       "titulo": "San Francisco 49ers vs Los Angeles Chargers",
       "hora": "01:15",
       "fecha_completa": "2026-12-17T20:15:00-05:00",
@@ -20,15 +20,19 @@
       ],
       "torneo": "NFL",
       "source": "json",
+      "card_id": "U2FuIEZyYW5jaXNjbyA0OWVycyB2cyBMb3MgQW5nZWxlcyBDaGFyZ2Vyc3xMb3MgQW5nZWxlcyBDaGFyZ2Vyc3wyMDI2LTEyLTE3VDIwOjE1OjAwLTA1OjAwfE5GTA",
+      "card_meta": "",
       "confirmado_en": [
+        "https://streamxhd.click/",
         "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_63",
+      "id": "evt_62",
       "titulo": "Davi Costa vs Mason Hartshorn",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
@@ -45,58 +49,12 @@
       ],
       "torneo": "MMA LFA 248",
       "source": "json",
+      "card_id": "RGF2aSBDb3N0YSB2cyBNYXNvbiBIYXJ0c2hvcm58TWFzb24gSGFydHNob3JufDIwMjYtMTItMThUMjE6MDA6MDAtMDU6MDB8TU1BIExGQSAyNDg",
+      "card_meta": "",
       "confirmado_en": [
+        "https://streamxhd.click/",
         "https://streamxhd.com/",
-        "https://streamxhd.sbs/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "MMA"
-    },
-    {
-      "id": "evt_42",
-      "titulo": "San Francisco 49ers vs Los Angeles Chargers",
-      "hora": "18:15",
-      "fecha_completa": "2026-12-17T20:15:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "PRIME VIDEO 1",
-          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_63",
-      "titulo": "Davi Costa vs Mason Hartshorn",
-      "hora": "19:00",
-      "fecha_completa": "2026-12-18T21:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        },
-        {
-          "nombre": "ESPN DEPORTES",
-          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
-        }
-      ],
-      "torneo": "MMA LFA 248",
-      "source": "json",
-      "confirmado_en": [
-        "https://streamxhd.click/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
@@ -105,8 +63,8 @@
     {
       "id": "wsl_live_aUbe-vxuK9Y_0",
       "titulo": "🔴 WATCH LIVE: Day 7 of the WSL Hainan Pro",
-      "hora": "02:32",
-      "fecha_completa": "2026-12-17T02:32:26Z",
+      "hora": "02:59",
+      "fecha_completa": "2026-12-17T02:59:26Z",
       "status": "EN VIVO",
       "servidores": [
         {
@@ -126,8 +84,8 @@
     {
       "id": "wsl_live_nuBbAiQpuGA_1",
       "titulo": "RE-AIR Lexus Pipe Masters 2026",
-      "hora": "02:32",
-      "fecha_completa": "2026-12-17T02:32:26Z",
+      "hora": "02:59",
+      "fecha_completa": "2026-12-17T02:59:26Z",
       "status": "EN VIVO",
       "servidores": [
         {
