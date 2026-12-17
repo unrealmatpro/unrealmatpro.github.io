@@ -25,8 +25,8 @@ WAIT_AFTER_LOAD = 5000
 # AGENDA SURF (WSL) — ventana de publicación
 # ============================================================
 AGENDA_SURF_PATH = LOCAL_OUT / "agenda_surf.json"
-SURF_VENTANA_ANTES = timedelta(minutes=15)   # publicar 15 min antes del scheduledStart
-SURF_VENTANA_DESPUES = timedelta(hours=6)    # mantener mientras esté en vivo
+SURF_VENTANA_ANTES = timedelta(minutes=5)    # publicar 5 min antes del scheduledStart
+SURF_VENTANA_DESPUES = timedelta(hours=24)   # mantener hasta 24h después (retrasos de olas/surf)
 
 # Huso horario de la fuente (Colombia/Perú/Ecuador por defecto, -05:00)
 FUENTE_OFFSET_STR = "-05:00"
@@ -60,9 +60,7 @@ def clave_dedup(titulo: str, hora: str, fecha_completa: Optional[str] = None) ->
         si no, cae a la hora HH:MM.
     """
     t = normalizar(titulo)
-    # Unificar separadores de "vs"
     t = re.sub(r"\b(V|VS|VRS|VS\.|V\.S\.|V/S)\b", "VS", t)
-    # Eliminar guiones/separadores y colapsar espacios
     t = re.sub(r"[\-–—_,\.\|·/]+", " ", t)
     t = re.sub(r"\s+", " ", t).strip()
 
@@ -80,31 +78,17 @@ def clave_dedup(titulo: str, hora: str, fecha_completa: Optional[str] = None) ->
 
     return f"{t}__{fecha_key}"
 
-
 def _clave_evento(e: Dict) -> str:
-    """
-    Clave de dedup por evento. Prioriza `card_id` (idéntico entre dominios
-    para el mismo partido). Si no hay card_id, cae a la clave heurística.
-    """
     if e.get("card_id"):
         return f"card__{e['card_id']}"
     return clave_dedup(e.get("titulo", ""), e.get("hora", ""), e.get("fecha_completa"))
 
-
 def _add_flag(evento: Dict, flag: str) -> None:
-    """Añade un flag a la lista `flags` sin duplicar."""
     flags = evento.setdefault("flags", [])
     if flag not in flags:
         flags.append(flag)
 
 def _normalizar_fecha(raw: Optional[str]) -> Optional[str]:
-    """
-    Normaliza una fecha de la fuente a ISO-8601 con offset local de la fuente.
-    Preserva el formato actual (-05:00) y añade robustez para:
-      - fechas con Z (UTC) → convertidas a -05:00
-      - fechas solo día (YYYY-MM-DD) → 00:00:00-05:00
-      - fechas con segundos fraccionarios
-    """
     if not raw:
         return None
     raw = raw.strip()
@@ -132,7 +116,6 @@ def _normalizar_fecha(raw: Optional[str]) -> Optional[str]:
 # ============================================================
 # KEYWORDS POR DEPORTE
 # ============================================================
-# Identidad fuerte de F1 y categorías asociadas: matchean siempre.
 F1_STRONG_KEYWORDS = [normalizar(k) for k in [
     "F1", "FORMULA 1", "FIA F1", "F1 ACADEMY", "FORMULA 2", "F2", "FORMULA 3", "F3",
     "INDYCAR", "FORMULA E", "MOTOGP", "MOTO GP", "MOTO2", "MOTO3",
@@ -140,12 +123,9 @@ F1_STRONG_KEYWORDS = [normalizar(k) for k in [
     "VERSTAPPEN", "HAMILTON", "LECLERC", "SAINZ", "ALONSO", "PEREZ",
     "RED BULL", "FERRARI", "MCLAREN", "FP1", "FP2", "FP3", "COLAPINTO",
 ]]
-
-# Términos de sesión: solo agrupan con contexto (F1_STRONG o torneo F1).
 F1_SESSION_KEYWORDS = [normalizar(k) for k in [
     "PRACTICA", "FREE PRACTICE", "CLASIFICACION", "QUALY", "SPRINT",
 ]]
-
 NBA_KEYWORDS = [normalizar(k) for k in ["NBA", "BASKET", "BALONCESTO", "LAKERS", "CELTICS", "BULLS", "HEAT", "WARRIORS", "BUCKS", "SUNS", "MAVERICKS", "KNICKS", "BLAZERS", "NETS", "76ERS", "SIXERS", "NUGGETS", "CLIPPERS", "SPURS", "ROCKETS", "GRIZZLIES", "PELICANS", "THUNDER", "TIMBERWOLVES", "CAVALIERS", "PISTONS", "PACERS", "HORNETS", "WIZARDS", "MAGIC", "HAWKS", "RAPTORS", "KINGS", "JAZZ"]]
 NFL_KEYWORDS = [normalizar(k) for k in ["NFL", "RAVENS", "JAGUARS", "CHIEFS", "PATRIOTS", "COWBOYS", "PACKERS", "49ERS", "EAGLES", "STEELERS", "BRONCOS", "VIKINGS", "BILLS", "DOLPHINS", "LIONS", "BENGALS", "TEXANS", "SEAHAWKS", "FALCONS", "SAINTS", "RAMS", "CHARGERS", "RAIDERS", "BEARS", "COMMANDERS", "BUCCANEERS", "CARDINALS", "TITANS", "COLTS", "GIANTS", "JETS", "PANTHERS", "BROWNS"]]
 MLB_KEYWORDS = [normalizar(k) for k in ["MLB", "BASEBALL", "BEISBOL", "YANKEES", "DODGERS", "RED SOX", "METS", "ASTROS", "BRAVES", "PADRES", "PHILLIES", "CUBS", "CARDINALS", "MARINERS", "ORIOLES", "RANGERS", "GUARDIANS", "TWINS", "BREWERS", "BLUE JAYS", "GIANTS", "WHITE SOX", "TIGERS", "ROYALS", "PIRATES", "REDS", "ROCKIES", "DIAMONDBACKS", "ATHLETICS", "ANGELS", "RAYS", "MARLINS", "NATIONALS"]]
@@ -159,7 +139,7 @@ MOTOR_OTROS_KEYWORDS = [normalizar(k) for k in ["WRC", "RALLY", "RALLYCROSS", "W
 SURF_KEYWORDS = [normalizar(k) for k in ["SURF", "SURFING", "WSL", "WORLD SURF LEAGUE", "CHAMPIONSHIP TOUR", "CHALLENGER SERIES", "BIG WAVE", "PIPE MASTERS", "HEAT"]]
 
 # ============================================================
-# EQUIPOS POR DEPORTE (para desambiguar nombres repetidos)
+# EQUIPOS POR DEPORTE
 # ============================================================
 EQUIPOS_POR_DEPORTE: Dict[str, List[str]] = {
     "NBA": ["LAKERS", "CELTICS", "BULLS", "HEAT", "WARRIORS", "BUCKS", "SUNS", "MAVERICKS", "KNICKS", "BLAZERS", "NETS", "76ERS", "SIXERS", "NUGGETS", "CLIPPERS", "SPURS", "ROCKETS", "GRIZZLIES", "PELICANS", "THUNDER", "TIMBERWOLVES", "CAVALIERS", "PISTONS", "PACERS", "HORNETS", "WIZARDS", "MAGIC", "HAWKS", "RAPTORS", "KINGS", "JAZZ"],
@@ -175,20 +155,14 @@ for _dep, _equipos in EQUIPOS_POR_DEPORTE.items():
 ONBOARD_RE = re.compile(r"\bON\s*-?\s*BOARD\b", re.IGNORECASE)
 
 # ============================================================
-# EXTRACCIÓN DE URLs DE STREAM (CDN streamXX.xyz, etc.)
+# EXTRACCIÓN DE URLs DE STREAM
 # ============================================================
-# Acepta cualquier dominio con path terminado en .php?query.
-# Ejemplos válidos:
-#   https://stream04.xyz/libre/live1.php?stream=fox_deportes_usa
-#   https://stream01.xyz/live/3.php?stream=disney1&token=abc
 STREAM_URL_RE = re.compile(r"(https?://[a-zA-Z0-9.-]+/[^\s\"'<>]*\.php\?[^\s\"'<>]+)")
 
 def es_url_stream(url: str) -> bool:
-    """True si la cadena contiene una URL de stream válida."""
     return bool(url and STREAM_URL_RE.search(url))
 
 def extraer_url_stream(texto: str) -> Optional[str]:
-    """Extrae la primera URL de stream encontrada en un texto."""
     if not texto:
         return None
     m = STREAM_URL_RE.search(texto)
@@ -207,18 +181,11 @@ def extraer_stream_id(full_url: str) -> str:
         return ""
 
 def _match_kw(text: str, keywords: List[str]) -> bool:
-    """Busca keywords con límite de palabra (evita PRACTICAMOS vs PRACTICA)."""
     if not text:
         return False
     return any(re.search(rf"\b{re.escape(k)}\b", text) for k in keywords)
 
 def _clasificar_por_equipo(t: str, tor_up: str, hint: str) -> Tuple[Optional[str], bool]:
-    """
-    Devuelve (deporte, ambiguo).
-      - (None, False): no se menciona ningún equipo conocido
-      - (deporte, False): equipo(s) desambiguan a un único deporte
-      - (None, True): menciona equipos de varios deportes sin desambiguar
-    """
     matches: set = set()
     for eq, deps in EQUIPO_A_DEPORTES.items():
         if re.search(rf"\b{re.escape(eq)}\b", t):
@@ -227,7 +194,6 @@ def _clasificar_por_equipo(t: str, tor_up: str, hint: str) -> Tuple[Optional[str
         return None, False
     if len(matches) == 1:
         return next(iter(matches)), False
-
     if hint in matches:
         return hint, False
     for sport in matches:
@@ -236,7 +202,7 @@ def _clasificar_por_equipo(t: str, tor_up: str, hint: str) -> Tuple[Optional[str
     return None, True
 
 # ============================================================
-# AGENDA SURF: lectura + ventana + estado
+# AGENDA SURF / YOUTUBE WSL
 # ============================================================
 def _parse_iso_utc(s: Optional[str]) -> Optional[datetime]:
     if not s:
@@ -246,30 +212,22 @@ def _parse_iso_utc(s: Optional[str]) -> Optional[datetime]:
     except Exception:
         return None
 
-
 def cargar_agenda_surf() -> List[Dict]:
-    """Lee output/agenda_surf.json. Si no existe o está corrupto, devuelve []."""
     if not AGENDA_SURF_PATH.exists():
-        LOG.warning(f"No existe {AGENDA_SURF_PATH}; se omite la agenda de surf.")
         return []
     try:
         data = json.loads(AGENDA_SURF_PATH.read_text(encoding="utf-8"))
         return data.get("eventos", []) if isinstance(data, dict) else []
-    except Exception as e:
-        LOG.warning(f"Agenda surf ilegible ({e}); se omite.")
+    except Exception:
         return []
 
-
 def _surf_en_ventana(ev: Dict, ahora: datetime) -> bool:
-    """True si ahora está dentro de [scheduledStart - VENTANA_ANTES, scheduledStart + VENTANA_DESPUES]."""
     sched = _parse_iso_utc(ev.get("scheduledStart"))
     if not sched:
         return False
     return (sched - SURF_VENTANA_ANTES) <= ahora <= (sched + SURF_VENTANA_DESPUES)
 
-
 async def _estado_stream_yt(video_id: str) -> Optional[str]:
-    """Consulta el estado actual con Playwright (evita bloqueos de yt-dlp)."""
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=True, args=["--no-sandbox"])
         try:
@@ -277,8 +235,6 @@ async def _estado_stream_yt(video_id: str) -> Optional[str]:
             page = await context.new_page()
             await page.goto(f"https://www.youtube.com/watch?v={video_id}", wait_until="domcontentloaded", timeout=TIMEOUT_MS)
             await page.wait_for_timeout(3000)
-
-            # Extraer estado desde ytInitialPlayerResponse
             status = await page.evaluate("""
                 () => {
                     try {
@@ -288,7 +244,6 @@ async def _estado_stream_yt(video_id: str) -> Optional[str]:
                             if (pr.videoDetails.isLiveContent === false) return "was_live";
                             if (pr.playabilityStatus && pr.playabilityStatus.status === "LIVE_STREAM_OFFLINE") return "is_upcoming";
                         }
-                        // Fallback visual
                         const html = document.body.innerText;
                         if (html.includes("EN VIVO") || html.includes("LIVE NOW")) return "is_live";
                         if (html.includes("PRÓXIMAMENTE") || html.includes("UPCOMING")) return "is_upcoming";
@@ -297,37 +252,27 @@ async def _estado_stream_yt(video_id: str) -> Optional[str]:
                 }
             """)
             return status
-        except Exception as e:
-            LOG.warning(f"Playwright estado falló para {video_id}: {e}")
+        except Exception:
             return None
         finally:
             await browser.close()
 
-
 async def obtener_surf_por_agenda() -> List[Dict]:
-    """
-    Lee la agenda y, para cada evento dentro de la ventana, consulta su estado real.
-    Solo devuelve los que estén is_live ahora mismo.
-
-    IMPORTANTE: se devuelven con source='youtube_wsl_agenda' y sport_hint='SURF',
-    de modo que clasificar_evento() los enruta SIEMPRE a 'otros' y, por tanto,
-    aparecen en output/agenda_otros.json.
-    """
     agenda = cargar_agenda_surf()
     if not agenda:
         return []
-
     ahora = datetime.now(timezone.utc)
     eventos_surf: List[Dict] = []
-
     for ev in agenda:
         if not _surf_en_ventana(ev, ahora):
             continue
         vid = ev.get("videoId")
         if not vid:
             continue
-
+        sched_dt = _parse_iso_utc(ev.get("scheduledStart"))
         estado = await _estado_stream_yt(vid)
+        if estado == "was_live":
+            continue
         if estado == "is_live":
             eventos_surf.append({
                 "id": f"wsl_live_{vid}",
@@ -343,15 +288,33 @@ async def obtener_surf_por_agenda() -> List[Dict]:
                 "torneo": "WSL · World Surf League",
                 "sport_hint": "SURF",
                 "source": "youtube_wsl_agenda",
+                "card_id": f"youtube_{vid}",
             })
             LOG.info(f"🏄 Surf en vivo por agenda: {ev.get('title')} ({vid})")
+        elif estado == "is_upcoming" and sched_dt and ahora >= sched_dt - SURF_VENTANA_ANTES:
+            eventos_surf.append({
+                "id": f"wsl_upcoming_{vid}",
+                "titulo": ev.get("title") or f"WSL Programado ({vid})",
+                "hora": sched_dt.strftime("%H:%M"),
+                "fecha_completa": sched_dt.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "status": "PRONTO",
+                "servidores": [{
+                    "nombre": "YOUTUBE WSL LIVE",
+                    "url": ev.get("url") or f"https://www.youtube.com/watch?v={vid}",
+                    "tipo": "youtube",
+                }],
+                "torneo": "WSL · World Surf League",
+                "sport_hint": "SURF",
+                "source": "youtube_wsl_agenda",
+                "card_id": f"youtube_{vid}",
+            })
+            LOG.info(f"🏄 Surf programado (publicado 5m antes): {ev.get('title')} ({vid})")
         else:
-            LOG.info(f"⏳ Surf aún no en vivo ({estado}): {ev.get('title')} ({vid})")
-
+            LOG.info(f"⏳ Surf aún fuera de ventana/estado ({estado}): {ev.get('title')} ({vid})")
     return eventos_surf
 
 # ============================================================
-# WSL: SOLO TRANSMISIONES EN VIVO
+# WSL: LIVE + UPCOMING DESDE @wsl/streams
 # ============================================================
 async def _aceptar_cookies_yt(page) -> None:
     for selector in [
@@ -372,8 +335,10 @@ async def _aceptar_cookies_yt(page) -> None:
 
 async def obtener_wsl_en_vivo() -> List[Dict]:
     """
-    Extrae ÚNICAMENTE las transmisiones actualmente EN VIVO ('Live' / 'En vivo')
-    desde https://www.youtube.com/@wsl/streams (y respaldo en /@wsl/live).
+    Extrae desde @wsl/streams:
+      1) Transmisiones EN VIVO ahora -> status EN VIVO (hora = ahora).
+      2) Transmisiones UPCOMING (con scheduledStart) publicadas desde 5 min antes
+         hasta 24h después (por retrasos del surf) -> status PRONTO.
     """
     eventos_wsl: List[Dict] = []
     async with async_playwright() as p:
@@ -386,20 +351,19 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
             )
             page = await context.new_page()
 
-            # ------------------------------------------------------------
-            # CAPA 1 y 2: /@wsl/streams (ytInitialData + DOM)
-            # ------------------------------------------------------------
-            LOG.info(f"Consultando transmisiones en vivo WSL: {WSL_STREAMS_URL}")
+            LOG.info(f"Consultando transmisiones en vivo/programadas WSL: {WSL_STREAMS_URL}")
             await page.goto(WSL_STREAMS_URL, wait_until="domcontentloaded", timeout=TIMEOUT_MS)
             await page.wait_for_timeout(WAIT_AFTER_LOAD)
             await _aceptar_cookies_yt(page)
-            await page.evaluate("window.scrollBy(0, 600)")
-            await page.wait_for_timeout(1500)
+            await page.evaluate("window.scrollBy(0, 800)")
+            await page.wait_for_timeout(1800)
 
-            raw_live = await page.evaluate("""
+            raw = await page.evaluate("""
                 () => {
-                    const items = [];
-                    const seen = new Set();
+                    const liveItems = [];
+                    const upcomingItems = [];
+                    const seenLive = new Set();
+                    const seenUpcoming = new Set();
 
                     function extractText(obj) {
                         if (!obj) return '';
@@ -421,7 +385,6 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
                             const vid = node.videoId;
                             const badges = Array.isArray(node.badges) ? node.badges : [];
                             const overlays = Array.isArray(node.thumbnailOverlays) ? node.thumbnailOverlays : [];
-
                             const isLiveBadge = badges.some(b => {
                                 const m = b && b.metadataBadgeRenderer;
                                 return m && (m.style === 'BADGE_STYLE_TYPE_LIVE_NOW' || (m.label || '').toUpperCase().includes('LIVE'));
@@ -430,16 +393,30 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
                                 const t = o && o.thumbnailOverlayTimeStatusRenderer;
                                 return t && t.style === 'LIVE';
                             });
-                            const isUpcoming = Boolean(node.upcomingEventData);
+                            const upcomingData = node.upcomingEventData;
+                            const isUpcoming = Boolean(upcomingData);
+                            const title = extractText(node.title).trim();
 
-                            if ((isLiveBadge || isLiveOverlay) && !isUpcoming && !seen.has(vid)) {
-                                const title = extractText(node.title).trim();
-                                seen.add(vid);
-                                items.push({
+                            if ((isLiveBadge || isLiveOverlay) && !isUpcoming && !seenLive.has(vid)) {
+                                seenLive.add(vid);
+                                liveItems.push({
                                     video_id: vid,
                                     titulo: title || `WSL Live (${vid})`,
                                     url: `https://www.youtube.com/watch?v=${vid}`
                                 });
+                            }
+
+                            if (isUpcoming && upcomingData && upcomingData.startTime && !seenUpcoming.has(vid)) {
+                                const startTs = parseInt(upcomingData.startTime, 10);
+                                if (!isNaN(startTs)) {
+                                    seenUpcoming.add(vid);
+                                    upcomingItems.push({
+                                        video_id: vid,
+                                        titulo: title || `WSL Programado (${vid})`,
+                                        url: `https://www.youtube.com/watch?v=${vid}`,
+                                        scheduled_start: new Date(startTs * 1000).toISOString()
+                                    });
+                                }
                             }
                         }
 
@@ -449,91 +426,17 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
                     }
 
                     try {
-                        if (window.ytInitialData) {
-                            scanYtData(window.ytInitialData);
-                        }
+                        if (window.ytInitialData) scanYtData(window.ytInitialData);
                     } catch (e) {}
 
-                    const anchors = Array.from(document.querySelectorAll('a[href*="/watch?v="], a[href*="/live/"]'));
-                    for (const a of anchors) {
-                        const href = a.getAttribute('href') || '';
-                        let videoId = '';
-                        const watchMatch = href.match(/[?&]v=([a-zA-Z0-9_-]{11})/);
-                        const liveMatch = href.match(/\\/live\\/([a-zA-Z0-9_-]{11})/);
-                        if (watchMatch) videoId = watchMatch[1];
-                        else if (liveMatch) videoId = liveMatch[1];
-                        if (!videoId || seen.has(videoId)) continue;
-
-                        const card = a.closest(
-                            'ytd-rich-item-renderer, yt-lockup-view-model, ytd-grid-video-renderer, ytd-video-renderer'
-                        ) || a.parentElement;
-                        if (!card) continue;
-
-                        const allNodes = [card, ...Array.from(card.querySelectorAll('*'))];
-                        let hasLiveSignal = false;
-                        let hasUpcomingSignal = false;
-
-                        for (const el of allNodes) {
-                            const txt = (el.textContent || '').trim().toUpperCase();
-                            const aria = (el.getAttribute && (el.getAttribute('aria-label') || '')).toUpperCase();
-                            const cls = (el.className && typeof el.className === 'string' ? el.className : '').toUpperCase();
-                            const tag = (el.tagName || '').toUpperCase();
-
-                            if (
-                                aria.includes('UPCOMING') ||
-                                aria.includes('PREMIERE') ||
-                                aria.includes('PRÓXIMO') ||
-                                aria.includes('PROXIMO') ||
-                                cls.includes('UPCOMING')
-                            ) {
-                                hasUpcomingSignal = true;
-                            }
-
-                            const shortTxt = txt.length <= 20 ? txt : '';
-                            if (
-                                shortTxt === 'LIVE' ||
-                                shortTxt === 'EN VIVO' ||
-                                shortTxt === 'LIVE NOW' ||
-                                shortTxt === 'DIRECTO' ||
-                                aria.includes('LIVE NOW') ||
-                                aria.includes('WATCHING') ||
-                                aria.includes('EN VIVO') ||
-                                cls.includes('LIVE-NOW') ||
-                                cls.includes('BADGE-STYLE-TYPE-LIVE') ||
-                                (tag.includes('BADGE') && (cls.includes('LIVE') || aria.includes('LIVE')))
-                            ) {
-                                hasLiveSignal = true;
-                            }
-                        }
-
-                        if (hasLiveSignal && !hasUpcomingSignal) {
-                            const titleEl = card.querySelector('#video-title, a#video-title-link, h3 a, span[role="text"]');
-                            let title = '';
-                            if (titleEl && titleEl.innerText) {
-                                title = titleEl.innerText.split('\\n')[0].trim();
-                            }
-                            if (!title) {
-                                title = (a.getAttribute('aria-label') || '').split('\\n')[0].trim();
-                            }
-                            if (title && title.length >= 2) {
-                                seen.add(videoId);
-                                items.push({
-                                    video_id: videoId,
-                                    titulo: title,
-                                    url: `https://www.youtube.com/watch?v=${videoId}`
-                                });
-                            }
-                        }
-                    }
-
-                    return items;
+                    return { live: liveItems, upcoming: upcomingItems };
                 }
             """)
 
-            # ------------------------------------------------------------
-            # CAPA 3: Respaldo directo en /@wsl/live
-            # ------------------------------------------------------------
-            if not raw_live:
+            live_list = raw.get("live", []) if isinstance(raw, dict) else []
+            upcoming_list = raw.get("upcoming", []) if isinstance(raw, dict) else []
+
+            if not live_list and not upcoming_list:
                 LOG.info(f"Sin detecciones en /streams; verificando respaldo {WSL_LIVE_URL}")
                 try:
                     await page.goto(WSL_LIVE_URL, wait_until="domcontentloaded", timeout=TIMEOUT_MS)
@@ -555,7 +458,7 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
                         }
                     """)
                     if live_fallback:
-                        raw_live.append(live_fallback)
+                        live_list.append(live_fallback)
                 except Exception as e:
                     LOG.warning(f"Respaldo /@wsl/live no disponible: {e}")
 
@@ -563,39 +466,63 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
             hora_utc = ahora_dt.strftime("%H:%M")
             fecha_iso = ahora_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
 
-            for idx, item in enumerate(raw_live):
+            for item in live_list:
                 eventos_wsl.append({
-                    "id": f"wsl_live_{item['video_id']}_{idx}",
+                    "id": f"wsl_live_{item['video_id']}",
                     "titulo": item["titulo"],
                     "hora": hora_utc,
                     "fecha_completa": fecha_iso,
                     "status": "EN VIVO",
-                    "servidores": [
-                        {
+                    "servidores": [{
+                        "nombre": "YOUTUBE WSL LIVE",
+                        "url": item["url"],
+                        "tipo": "youtube"
+                    }],
+                    "torneo": "WSL · World Surf League",
+                    "sport_hint": "SURF",
+                    "source": "youtube_wsl",
+                    "card_id": f"youtube_{item['video_id']}",
+                })
+
+            for item in upcoming_list:
+                sched_dt = _parse_iso_utc(item.get("scheduled_start"))
+                if not sched_dt:
+                    continue
+                # Publicar desde 5 minutos antes hasta 24 horas después
+                if (sched_dt - SURF_VENTANA_ANTES) <= ahora_dt <= (sched_dt + SURF_VENTANA_DESPUES):
+                    eventos_wsl.append({
+                        "id": f"wsl_upcoming_{item['video_id']}",
+                        "titulo": item["titulo"],
+                        "hora": sched_dt.strftime("%H:%M"),
+                        "fecha_completa": sched_dt.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                        "status": "PRONTO",
+                        "servidores": [{
                             "nombre": "YOUTUBE WSL LIVE",
                             "url": item["url"],
                             "tipo": "youtube"
-                        }
-                    ],
-                    "torneo": "WSL · World Surf League",
-                    "sport_hint": "SURF",
-                    "source": "youtube_wsl"
-                })
+                        }],
+                        "torneo": "WSL · World Surf League",
+                        "sport_hint": "SURF",
+                        "source": "youtube_wsl",
+                        "card_id": f"youtube_{item['video_id']}",
+                    })
+                    LOG.info(f"🏄 WSL programado detectado (en ventana 5m antes): {item['titulo']} ({item['video_id']}) -> {item.get('scheduled_start')}")
+                else:
+                    LOG.info(f"⏳ WSL upcoming fuera de ventana: {item['titulo']} ({item['scheduled_start']})")
 
-            LOG.info(f"🏄 WSL en vivo detectados: {len(eventos_wsl)}")
+            LOG.info(f"🏄 WSL detectados: {len(live_list)} en vivo, {len(eventos_wsl)-len(live_list)} programados en ventana")
             await context.close()
         except Exception as e:
-            LOG.error(f"Error consultando WSL en vivo: {e}")
+            LOG.error(f"Error consultando WSL: {e}")
         finally:
             await browser.close()
 
     return eventos_wsl
 
 # ============================================================
-# SCRAPING STREAMXHD (LÓGICA DESACOPLADA DEL NAVEGADOR)
+# SCRAPING STREAMXHD
 # ============================================================
 async def _scrape_url_logic(url: str, context) -> List[Dict]:
-    """Scraping puro sobre un contexto Playwright ya creado. Cierra su propia page."""
     eventos: List[Dict] = []
     stats = {"total_articles": 0, "sin_titulo": 0, "sin_servidores": 0, "ok": 0}
     page = await context.new_page()
@@ -619,7 +546,6 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
                 except Exception:
                     pass
 
-            # ==== TÍTULO ====
             titulo = None
             h2 = art.find("h2", class_="event-title")
             if h2 and h2.text.strip():
@@ -641,7 +567,6 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
                 stats["sin_titulo"] += 1
                 continue
 
-            # ==== FECHA/HORA ====
             time_div = art.find("div", class_="event-time") or art.find("span", class_="compact-list-time")
             fecha_completa = None
             time_str = "00:00"
@@ -653,14 +578,12 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
                 if match:
                     time_str = match.group(1).zfill(5)
 
-            # ==== STATUS ====
             status_elem = art.find(class_="status") or art.find(class_="compact-list-status")
             status_text = status_elem.text.strip().upper() if status_elem else "PRONTO"
             if "VIVO" in status_text: status_text = "EN VIVO"
             elif "FINAL" in status_text: status_text = "FINALIZADO"
             elif "PRONTO" in status_text: status_text = "PRONTO"
 
-            # ==== TORNEO ====
             torneo = "DEPORTE"
             if meta_text:
                 partes = meta_text.split('|')
@@ -670,7 +593,6 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
                 league_tag = art.find("span", class_="compact-list-league")
                 if league_tag: torneo = league_tag.text.strip()
 
-            # ==== SPORT HINT ====
             sport_hint = ""
             for tag in art.find_all("span", class_="tag"):
                 tag_txt = tag.text.strip()
@@ -692,26 +614,19 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
                 elif "SURF" in tag_up or "SURFING" in tag_up: sport_hint = "SURF"
                 elif "RALLY" in tag_up or "WRC" in tag_up or "DAKAR" in tag_up or "NASCAR" in tag_up: sport_hint = "MOTOR_OTROS"
 
-            # ==== SERVIDORES ====
             servidores = []
             seen = set()
 
-            # Fuente principal: filas .compact-server-row
             rows = art.find_all("div", class_="compact-server-row")
             for row in rows:
-                # Nombre (viene del title del div, o del texto)
                 name_div = row.find(class_="compact-server-name")
                 name = ""
                 if name_div:
                     name = name_div.get("title") or name_div.text.strip()
                     name = re.sub(r"^\d+\s*", "", name).strip()
 
-                # URL — probar fuentes en orden de fiabilidad.
-                # OJO: el elemento .compact-server-url es un <button> (no <div>),
-                # y la URL real vive en el CDN streamXX.xyz (no en streamxhd.*).
                 stream_url = ""
-
-                url_elem = row.find(class_="compact-server-url")  # <button> o <div>
+                url_elem = row.find(class_="compact-server-url")
                 if url_elem:
                     stream_url = (
                         url_elem.get("data-copy")
@@ -719,7 +634,6 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
                         or url_elem.text.strip()
                         or ""
                     )
-
                 if not stream_url:
                     btn = row.find("button", class_="compact-server-action")
                     if btn:
@@ -727,13 +641,12 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
 
                 full_url = extraer_url_stream(stream_url)
                 if full_url:
-                    stream_id = extraer_stream_id(full_url)  # ej. "fox_deportes_usa"
+                    stream_id = extraer_stream_id(full_url)
                     display_name = CANALES_NOMBRES.get(stream_id, name or stream_id.upper())
                     if full_url not in seen:
                         seen.add(full_url)
                         servidores.append({"nombre": display_name, "url": full_url})
 
-            # Fallback 1: cualquier botón con data-url / data-copy (incluye iframes anidados)
             if not servidores:
                 candidatos = (
                     art.find_all("button", class_="compact-server-action")
@@ -755,7 +668,6 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
                             "url": full_url,
                         })
 
-            # Fallback 2: cualquier .compact-server-url en texto plano o atributos
             if not servidores:
                 for el in art.find_all(class_="compact-server-url"):
                     stream_url = el.get("data-copy") or el.get("title") or el.text.strip()
@@ -768,7 +680,6 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
                             "url": full_url,
                         })
 
-            # Fallback 3 (último recurso): iframe del player (por si algún día trae src)
             if not servidores:
                 player_div = art.find("div", class_="player")
                 if player_div:
@@ -798,8 +709,8 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
                 "torneo": torneo,
                 "sport_hint": sport_hint,
                 "source": "json",
-                "card_id": event_id,        # ← NUEVO: base64 canónico entre dominios
-                "card_meta": meta_text,     # ← NUEVO: texto decodificado
+                "card_id": event_id,
+                "card_meta": meta_text,
             })
 
         if eventos:
@@ -813,7 +724,6 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
             LOG.warning(f"📄 HTML guardado en {debug_file}")
         except Exception as e:
             LOG.error(f"No se pudo guardar HTML de debug: {e}")
-
         return eventos
     except Exception as e:
         LOG.error(f"Error en {url}: {e}")
@@ -824,9 +734,7 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
         except Exception:
             pass
 
-
 async def _scrape_varios(urls: List[str]) -> List[Tuple[str, List[Dict]]]:
-    """Scrapea todos los dominios en paralelo con un único navegador."""
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=True, args=["--no-sandbox"])
         try:
@@ -839,7 +747,6 @@ async def _scrape_varios(urls: List[str]) -> List[Tuple[str, List[Dict]]]:
                         await ctx.close()
                     except Exception:
                         pass
-
             resultados = await asyncio.gather(*[one(u) for u in urls], return_exceptions=True)
             pares: List[Tuple[str, List[Dict]]] = []
             for url, res in zip(urls, resultados):
@@ -852,16 +759,8 @@ async def _scrape_varios(urls: List[str]) -> List[Tuple[str, List[Dict]]]:
         finally:
             await browser.close()
 
-
-async def _scrape_url(url: str) -> List[Dict]:
-    """Wrapper de compatibilidad para un único dominio."""
-    pares = await _scrape_varios([url])
-    return pares[0][1] if pares else []
-
-
 async def obtener_eventos() -> List[Dict]:
     from collections import defaultdict
-
     pares = await _scrape_varios(BASE_URLS)
     todos: List[Dict] = []
     origenes_por_clave: Dict[str, set] = defaultdict(set)
@@ -874,7 +773,6 @@ async def obtener_eventos() -> List[Dict]:
             todos.append(e)
             origenes_por_clave[_clave_evento(e)].add(url)
 
-    # Anotar origen y marcar "único origen" SOLO si hay ≥2 dominios con datos
     for e in todos:
         k = _clave_evento(e)
         origenes = sorted(origenes_por_clave[k])
@@ -884,17 +782,14 @@ async def obtener_eventos() -> List[Dict]:
 
     LOG.info(f"Dominios con eventos: {dominios_con_eventos}/{len(BASE_URLS)} · eventos crudos: {len(todos)}")
 
-    # WSL (fuente única por diseño, no se marca)
     try:
         wsl_live = await obtener_wsl_en_vivo()
         for w in wsl_live:
             w["confirmado_en"] = ["youtube_wsl"]
         todos.extend(wsl_live)
     except Exception as e:
-        LOG.error(f"Fallo al obtener WSL en vivo: {e}")
+        LOG.error(f"Fallo al obtener WSL: {e}")
 
-    # WSL por agenda: publica cuando el evento está dentro de la ventana y ya is_live.
-    # Se marca con source='youtube_wsl_agenda' para forzar su clasificación en 'otros'.
     try:
         surf_agenda = await obtener_surf_por_agenda()
         for w in surf_agenda:
@@ -905,12 +800,9 @@ async def obtener_eventos() -> List[Dict]:
 
     return todos
 
-
 def deduplicar_eventos(eventos: List[Dict]) -> List[Dict]:
     dedup: Dict[str, Dict] = {}
     for e in eventos:
-        # Prioridad 1: card_id (idéntico entre dominios)
-        # Fallback: clave heurística con título normalizado + fecha UTC
         clave = _clave_evento(e)
         if clave not in dedup:
             dedup[clave] = e
@@ -921,47 +813,49 @@ def deduplicar_eventos(eventos: List[Dict]) -> List[Dict]:
                 if srv["url"] not in urls_vistas:
                     existing["servidores"].append(srv)
                     urls_vistas.add(srv["url"])
-            if e["status"] == "EN VIVO":
+
+            if e["status"] == "EN VIVO" and existing["status"] != "EN VIVO":
+                existing["status"] = "EN VIVO"
+                if e.get("fecha_completa"):
+                    existing["fecha_completa"] = e["fecha_completa"]
+                if e.get("hora"):
+                    existing["hora"] = e["hora"]
+            elif e["status"] == "EN VIVO":
                 existing["status"] = "EN VIVO"
             elif e["status"] == "PRONTO" and existing["status"] == "FINALIZADO":
                 existing["status"] = "PRONTO"
-            # Unir confirmado_en
+
             conf = existing.get("confirmado_en", [])
             for c in e.get("confirmado_en", []):
                 if c not in conf:
                     conf.append(c)
             if conf:
                 existing["confirmado_en"] = conf
-            # Unir flags
             for f in e.get("flags", []):
                 _add_flag(existing, f)
     return list(dedup.values())
 
 # ============================================================
-# AGRUPAR ON BOARD (ESTRICTO)
+# AGRUPAR ON BOARD
 # ============================================================
 def _extraer_base_onboard(titulo: str) -> str:
     partes = ONBOARD_RE.split(titulo, maxsplit=1)
-    base = partes[0].strip(" -|·:→").strip()
-    return base
+    return partes[0].strip(" -|·:→").strip()
 
 def agrupar_onboard(eventos: List[Dict]) -> List[Dict]:
-    bases: List[Dict] = []          # salida final (incluye onboards sueltos)
-    bases_match: List[Dict] = []    # solo candidatos (eventos NO onboard) — no crece con sueltos
+    bases: List[Dict] = []
+    bases_match: List[Dict] = []
     onboards: List[Dict] = []
-
     for e in eventos:
         if ONBOARD_RE.search(e["titulo"]):
             onboards.append(e)
         else:
             bases.append(e)
             bases_match.append(e)
-
     if not onboards:
         return eventos
 
     STOPWORDS = {"THE", "AND", "DE", "LA", "EL", "LOS", "LAS", "DEL", "POR", "PARA", "Y", "A", "EN"}
-
     def _tokens_significativos(txt: str) -> List[str]:
         return [tok for tok in re.split(r"\s+", normalizar(txt)) if len(tok) >= 3 and tok not in STOPWORDS]
 
@@ -987,22 +881,16 @@ def agrupar_onboard(eventos: List[Dict]) -> List[Dict]:
                 base_ts = datetime.fromisoformat(base["fecha_completa"].replace("Z", "+00:00")).timestamp() if base.get("fecha_completa") else 0
             except Exception:
                 base_ts = 0
-
             match_titulo = (base_norm in base_norm2) or (base_norm2 in base_norm)
             match_tiempo = bool(ob_ts and base_ts and abs(base_ts - ob_ts) <= 30 * 60)
             match_torneo = bool(ob_tor and ob_tor == normalizar(base.get("torneo", "")))
-
             if es_especifica:
                 if match_titulo and (match_tiempo or match_torneo):
-                    score = 2 + int(match_tiempo) + int(match_torneo)
-                    candidatos.append((base, score))
+                    candidatos.append((base, 2 + int(match_tiempo) + int(match_torneo)))
             else:
-                # Base genérica ("F1", "NBA", ...): exigir torneo coincidente Y timestamp próximo.
                 if match_torneo and match_tiempo:
                     candidatos.append((base, 1))
-
         candidatos.sort(key=lambda x: x[1], reverse=True)
-
         ganador: Optional[Dict] = None
         if len(candidatos) == 1:
             ganador = candidatos[0][0]
@@ -1015,11 +903,9 @@ def agrupar_onboard(eventos: List[Dict]) -> List[Dict]:
             for srv in ob["servidores"]:
                 srv_copia = dict(srv)
                 srv_copia["tipo"] = "onboard"
-                srv_copia["nombre"] = (f"OnBoard {sufijo} - {srv['nombre']}" if sufijo
-                                       else f"OnBoard - {srv['nombre']}")
+                srv_copia["nombre"] = (f"OnBoard {sufijo} - {srv['nombre']}" if sufijo else f"OnBoard - {srv['nombre']}")
                 ganador["servidores"].append(srv_copia)
         else:
-            # Suelto: no se fusiona. Se publica con flag para revisión.
             ob["grupo"] = "onboard_suelto"
             _add_flag(ob, "onboard_sin_base" if not candidatos else "onboard_multiple_candidatos")
             if ob.get("torneo") and not normalizar(ob["torneo"]).startswith("ONBOARD"):
@@ -1027,8 +913,6 @@ def agrupar_onboard(eventos: List[Dict]) -> List[Dict]:
             elif not ob.get("torneo"):
                 ob["torneo"] = "OnBoard"
             bases.append(ob)
-            # ⚠️ NO se añade a bases_match → no contamina agrupaciones posteriores
-
     return bases
 
 # ============================================================
@@ -1039,11 +923,8 @@ def clasificar_evento(titulo: str, torneo: str, sport_hint: str) -> Tuple[str, s
     tor_up = normalizar(torneo)
     hint = normalizar(sport_hint)
 
-    # Short-circuit: el surf por agenda WSL SIEMPRE va a 'otros' → agenda_otros.json
     if hint == "SURF":
         return "otros", torneo if tor_up and tor_up != "DEPORTE" else "SURF", "SURF"
-
-    # 1) Hints explícitos del sitio
     if hint == "F1":          return "f1",     torneo, "F1"
     if hint == "F2":          return "f1",     torneo, "F2"
     if hint == "MOTOGP":      return "f1",     torneo, "MOTOGP"
@@ -1060,7 +941,6 @@ def clasificar_evento(titulo: str, torneo: str, sport_hint: str) -> Tuple[str, s
     if hint == "RUGBY":       return "otros",  torneo if tor_up and tor_up != "DEPORTE" else "RUGBY", "RUGBY"
     if hint == "FUTBOL":      return "futbol", torneo, "FUTBOL"
 
-    # 2) F1 fuerte: identidad inequívoca
     if _match_kw(t, F1_STRONG_KEYWORDS) or _match_kw(tor_up, F1_STRONG_KEYWORDS):
         if "FORMULA 2" in t or re.search(r"\bF2\b", t) or re.search(r"\bF2\b", tor_up):
             return "f1", torneo, "F2"
@@ -1072,7 +952,6 @@ def clasificar_evento(titulo: str, torneo: str, sport_hint: str) -> Tuple[str, s
             return "f1", torneo, "MOTOR_OTROS"
         return "f1", torneo, "F1"
 
-    # 3) Deportes de equipo (con desambiguación)
     dep_eq, ambiguo = _clasificar_por_equipo(t, tor_up, hint)
     if ambiguo:
         return "otros", torneo if tor_up and tor_up != "DEPORTE" else "OTROS", "OTROS"
@@ -1081,7 +960,6 @@ def clasificar_evento(titulo: str, torneo: str, sport_hint: str) -> Tuple[str, s
     if dep_eq == "MLB": return "otros", torneo if tor_up and tor_up != "DEPORTE" else "MLB", "MLB"
     if dep_eq == "NHL": return "otros", torneo if tor_up and tor_up != "DEPORTE" else "NHL", "NHL"
 
-    # 4) Keywords genéricas por deporte
     if _match_kw(t, NBA_KEYWORDS) or _match_kw(tor_up, NBA_KEYWORDS):
         return "nba", torneo, "NBA"
     if _match_kw(t, NFL_KEYWORDS) or _match_kw(tor_up, NFL_KEYWORDS):
@@ -1104,13 +982,9 @@ def clasificar_evento(titulo: str, torneo: str, sport_hint: str) -> Tuple[str, s
         return "otros", torneo if tor_up and tor_up != "DEPORTE" else "SURF", "SURF"
     if _match_kw(t, MOTOR_OTROS_KEYWORDS) or _match_kw(tor_up, MOTOR_OTROS_KEYWORDS):
         return "f1", torneo, "MOTOR_OTROS"
-
-    # 5) Último recurso: sesión F1 sin contexto fuerte → F1 con flag (revisar luego)
     if _match_kw(t, F1_SESSION_KEYWORDS) or _match_kw(tor_up, F1_SESSION_KEYWORDS):
         return "f1", torneo, "F1"
-
     return "otros", torneo if tor_up and tor_up != "DEPORTE" else "OTROS", "OTROS"
-
 
 def clasificar_eventos(eventos: List[Dict]) -> Dict[str, List[Dict]]:
     clasificados = {"futbol": [], "nba": [], "f1": [], "otros": []}
@@ -1119,21 +993,15 @@ def clasificar_eventos(eventos: List[Dict]) -> Dict[str, List[Dict]]:
         hint_up = normalizar(hint)
         t_up = normalizar(e["titulo"])
         tor_up = normalizar(e.get("torneo", ""))
-
         deporte, torneo_final, subdeporte = clasificar_evento(e["titulo"], e.get("torneo", ""), hint)
-
-        # Flag: F1 clasificado solo por keyword de sesión, sin identidad fuerte
         if subdeporte == "F1" and hint_up != "F1":
             fuerte = _match_kw(t_up, F1_STRONG_KEYWORDS) or _match_kw(tor_up, F1_STRONG_KEYWORDS)
             if not fuerte:
                 _add_flag(e, "posible_f1_sesion_sin_contexto")
-
-        # Flag: equipo ambiguo que terminó en OTROS
         if deporte == "otros" and subdeporte == "OTROS":
             _, ambiguo = _clasificar_por_equipo(t_up, tor_up, hint_up)
             if ambiguo:
                 _add_flag(e, "equipo_ambiguo")
-
         e["torneo"] = torneo_final
         e["deporte"] = deporte.upper()
         e["subdeporte"] = subdeporte
@@ -1162,7 +1030,6 @@ def generar_agenda_all(clasificados: Dict[str, List[Dict]], ahora_iso: str) -> s
     payload = {"fecha_actualizacion": ahora_iso, "total": len(todos), "eventos": todos}
     return json.dumps(payload, ensure_ascii=False, indent=2)
 
-
 async def main():
     eventos_crudos = await obtener_eventos()
     if not eventos_crudos:
@@ -1177,7 +1044,6 @@ async def main():
 
     clasificados = clasificar_eventos(eventos)
 
-    # Refuerzo: cualquier evento de surf por agenda debe quedar en 'otros' (agenda_otros.json)
     for dep in ("futbol", "nba", "f1"):
         mover = [e for e in clasificados[dep] if e.get("source") == "youtube_wsl_agenda"]
         for e in mover:
@@ -1186,7 +1052,6 @@ async def main():
             LOG.info(f"↪️ Movido a 'otros': {e.get('titulo')} (source=youtube_wsl_agenda)")
 
     ahora = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-
     LOG.info(f"Clasificación → Fútbol={len(clasificados['futbol'])} NBA={len(clasificados['nba'])} F1={len(clasificados['f1'])} OTROS={len(clasificados['otros'])}")
 
     subdeportes_count = {}
@@ -1195,13 +1060,6 @@ async def main():
         subdeportes_count[sub] = subdeportes_count.get(sub, 0) + 1
     if subdeportes_count:
         LOG.info(f"   Subdeportes en OTROS: {subdeportes_count}")
-
-    f1_sub = {}
-    for e in clasificados["f1"]:
-        sub = e.get("subdeporte", "F1")
-        f1_sub[sub] = f1_sub.get(sub, 0) + 1
-    if f1_sub:
-        LOG.info(f"   Subdeportes en F1: {f1_sub}")
 
     flags_count: Dict[str, int] = {}
     for lista in clasificados.values():
@@ -1221,7 +1079,7 @@ async def main():
     (LOCAL_OUT / "agenda_all.json").write_text(contenido_all, encoding="utf-8")
     LOG.info("✅ Guardado agenda_all.json (unificado)")
 
-    # Limpieza: elimina de agenda_surf.json los eventos ya pasados (+6h) o was_live
+    # Limpieza de agenda_surf.json (ventana 24h)
     try:
         if AGENDA_SURF_PATH.exists():
             data = json.loads(AGENDA_SURF_PATH.read_text(encoding="utf-8"))
@@ -1243,7 +1101,6 @@ async def main():
         LOG.warning(f"No se pudo depurar agenda_surf.json: {e}")
 
     return 0
-
 
 if __name__ == "__main__":
     sys.exit(asyncio.run(main()))
