@@ -51,10 +51,45 @@ def normalizar(texto: str) -> str:
     if not texto: return ""
     return unicodedata.normalize("NFKD", texto).encode("ASCII", "ignore").decode("utf-8").upper().strip()
 
-def clave_dedup(titulo: str, hora: str) -> str:
-    t = re.sub(r"[\-–—_,\.\|]+", " ", normalizar(titulo))
+def clave_dedup(titulo: str, hora: str, fecha_completa: Optional[str] = None) -> str:
+    """
+    Clave de dedup robusta:
+      - Normaliza título: sin acentos, mayúsculas, colapsa espacios,
+        unifica separadores de equipos (vs / v / - / – / — / · / /) a " VS ".
+      - Usa la fecha_completa normalizada (ISO → UTC) si está disponible;
+        si no, cae a la hora HH:MM.
+    """
+    t = normalizar(titulo)
+    # Unificar separadores de "vs"
+    t = re.sub(r"\b(V|VS|VRS|VS\.|V\.S\.|V/S)\b", "VS", t)
+    # Eliminar guiones/separadores y colapsar espacios
+    t = re.sub(r"[\-–—_,\.\|·/]+", " ", t)
     t = re.sub(r"\s+", " ", t).strip()
-    return f"{t}__{(hora or '00:00').zfill(5)}"
+
+    if fecha_completa:
+        try:
+            dt = datetime.fromisoformat(fecha_completa.replace("Z", "+00:00"))
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=FUENTE_TZ)
+            dt_utc = dt.astimezone(timezone.utc)
+            fecha_key = dt_utc.strftime("%Y-%m-%dT%H:%M")
+        except Exception:
+            fecha_key = (hora or "00:00").zfill(5)
+    else:
+        fecha_key = (hora or "00:00").zfill(5)
+
+    return f"{t}__{fecha_key}"
+
+
+def _clave_evento(e: Dict) -> str:
+    """
+    Clave de dedup por evento. Prioriza `card_id` (idéntico entre dominios
+    para el mismo partido). Si no hay card_id, cae a la clave heurística.
+    """
+    if e.get("card_id"):
+        return f"card__{e['card_id']}"
+    return clave_dedup(e.get("titulo", ""), e.get("hora", ""), e.get("fecha_completa"))
+
 
 def _add_flag(evento: Dict, flag: str) -> None:
     """Añade un flag a la lista `flags` sin duplicar."""
@@ -762,7 +797,9 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
                 "servidores": servidores,
                 "torneo": torneo,
                 "sport_hint": sport_hint,
-                "source": "json"
+                "source": "json",
+                "card_id": event_id,        # ← NUEVO: base64 canónico entre dominios
+                "card_meta": meta_text,     # ← NUEVO: texto decodificado
             })
 
         if eventos:
@@ -835,11 +872,11 @@ async def obtener_eventos() -> List[Dict]:
             dominios_con_eventos += 1
         for e in eventos:
             todos.append(e)
-            origenes_por_clave[clave_dedup(e["titulo"], e["hora"])].add(url)
+            origenes_por_clave[_clave_evento(e)].add(url)
 
     # Anotar origen y marcar "único origen" SOLO si hay ≥2 dominios con datos
     for e in todos:
-        k = clave_dedup(e["titulo"], e["hora"])
+        k = _clave_evento(e)
         origenes = sorted(origenes_por_clave[k])
         e["confirmado_en"] = origenes
         if dominios_con_eventos >= 2 and len(origenes) == 1:
@@ -872,7 +909,9 @@ async def obtener_eventos() -> List[Dict]:
 def deduplicar_eventos(eventos: List[Dict]) -> List[Dict]:
     dedup: Dict[str, Dict] = {}
     for e in eventos:
-        clave = clave_dedup(e["titulo"], e["hora"])
+        # Prioridad 1: card_id (idéntico entre dominios)
+        # Fallback: clave heurística con título normalizado + fecha UTC
+        clave = _clave_evento(e)
         if clave not in dedup:
             dedup[clave] = e
         else:
@@ -881,6 +920,7 @@ def deduplicar_eventos(eventos: List[Dict]) -> List[Dict]:
             for srv in e["servidores"]:
                 if srv["url"] not in urls_vistas:
                     existing["servidores"].append(srv)
+                    urls_vistas.add(srv["url"])
             if e["status"] == "EN VIVO":
                 existing["status"] = "EN VIVO"
             elif e["status"] == "PRONTO" and existing["status"] == "FINALIZADO":
