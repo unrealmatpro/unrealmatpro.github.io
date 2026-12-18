@@ -1,104 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-18T20:00:36Z",
-  "total": 7,
+  "fecha_actualizacion": "2026-12-18T23:24:08Z",
+  "total": 5,
   "eventos": [
     {
-      "id": "evt_0",
-      "titulo": "Bayern Múnich vs Werder Bremen",
-      "hora": "19:30",
-      "fecha_completa": "2026-12-18T14:30:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 3",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
-        },
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        },
-        {
-          "nombre": "ESPN 2 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
-        },
-        {
-          "nombre": "SPORTV 1",
-          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr1"
-        },
-        {
-          "nombre": "UNIVERSO",
-          "url": "https://streamxhd1.com/live1.php?stream=universo"
-        }
-      ],
-      "torneo": "Bundesliga",
-      "source": "json",
-      "card_id": "QmF5ZXJuIE3Dum5pY2ggdnMgV2VyZGVyIEJyZW1lbnxXZXJkZXIgQnJlbWVufDIwMjYtMTItMThUMTQ6MzA6MDAtMDU6MDB8QnVuZGVzbGlnYQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_1",
-      "titulo": "Lecce vs Inter de Milán",
-      "hora": "19:45",
-      "fecha_completa": "2026-12-18T14:45:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 4",
-          "url": "https://streamxhd1.com/live1.php?stream=disney4"
-        }
-      ],
-      "torneo": "Serie A",
-      "source": "json",
-      "card_id": "TGVjY2UgdnMgSW50ZXIgZGUgTWlsw6FufEludGVyIGRlIE1pbMOhbnwyMDI2LTEyLTE4VDE0OjQ1OjAwLTA1OjAwfFNlcmllIEE",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_2",
-      "titulo": "West Bromwich Albion vs Sheffield United",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-18T15:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "FOX SPORTS 1 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=fox1ar"
-        }
-      ],
-      "torneo": "Championship",
-      "source": "json",
-      "card_id": "V2VzdCBCcm9td2ljaCBBbGJpb24gdnMgU2hlZmZpZWxkIFVuaXRlZHxTaGVmZmllbGQgVW5pdGVkfDIwMjYtMTItMThUMTU6MDA6MDAtMDU6MDB8Q2hhbXBpb25zaGlw",
-      "card_meta": "West Bromwich Albion vs Sheffield United|Sheffield United|2026-12-18T15:00:00-05:00|Championship",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_15",
+      "id": "evt_12",
       "titulo": "Monterrey vs América",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
@@ -131,7 +36,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_16",
+      "id": "evt_13",
       "titulo": "Vancouver Whitecaps vs New England Revolution",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
@@ -160,38 +65,15 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_22",
-      "titulo": "Kasımpaşa vs Fenerbahçe",
-      "hora": "12:00",
-      "fecha_completa": "2026-12-18T12:00:00-05:00",
+      "id": "evt_15",
+      "titulo": "Bayern Múnich vs Werder Bremen",
+      "hora": "13:30",
+      "fecha_completa": "2026-12-18T14:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
         {
-          "nombre": "DISNEY+ 1",
-          "url": "https://streamxhd1.com/live1.php?stream=disney1"
-        }
-      ],
-      "torneo": "Superliga Turquía",
-      "source": "json",
-      "card_id": "S2FzxLFtcGHFn2EgdnMgRmVuZXJiYWjDp2V8RmVuZXJiYWjDp2V8MjAyNi0xMi0xOCAxMjowMHxTdXBlcmxpZ2EgVHVycXXDrWE",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_23",
-      "titulo": "Frosinone vs Lazio",
-      "hora": "12:30",
-      "fecha_completa": "2026-12-18T12:30:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 2",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2"
+          "nombre": "DISNEY+ 3",
+          "url": "https://streamxhd1.com/live1.php?stream=disney3"
         },
         {
           "nombre": "ESPN 2",
@@ -202,14 +84,68 @@
           "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
         },
         {
+          "nombre": "SPORTV 1",
+          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr1"
+        },
+        {
           "nombre": "UNIVERSO",
           "url": "https://streamxhd1.com/live1.php?stream=universo"
         }
       ],
+      "torneo": "Bundesliga",
+      "source": "json",
+      "card_id": "QmF5ZXJuIE3Dum5pY2ggdnMgV2VyZGVyIEJyZW1lbnxXZXJkZXIgQnJlbWVufDIwMjYtMTItMThUMTQ6MzA6MDAtMDU6MDB8QnVuZGVzbGlnYQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_16",
+      "titulo": "Lecce vs Inter de Milán",
+      "hora": "13:45",
+      "fecha_completa": "2026-12-18T14:45:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 4",
+          "url": "https://streamxhd1.com/live1.php?stream=disney4"
+        }
+      ],
       "torneo": "Serie A",
       "source": "json",
-      "card_id": "RnJvc2lub25lIHZzIExhemlvfExhemlvfDIwMjYtMTItMThUMTI6MzA6MDAtMDU6MDB8U2VyaWUgQQ",
+      "card_id": "TGVjY2UgdnMgSW50ZXIgZGUgTWlsw6FufEludGVyIGRlIE1pbMOhbnwyMDI2LTEyLTE4IDE0OjQ1fFNlcmllIEE",
       "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_17",
+      "titulo": "West Bromwich Albion vs Sheffield United",
+      "hora": "14:00",
+      "fecha_completa": "2026-12-18T15:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        },
+        {
+          "nombre": "FOX SPORTS 1 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=fox1ar"
+        }
+      ],
+      "torneo": "Championship",
+      "source": "json",
+      "card_id": "V2VzdCBCcm9td2ljaCBBbGJpb24gdnMgU2hlZmZpZWxkIFVuaXRlZHxTaGVmZmllbGQgVW5pdGVkfDIwMjYtMTItMThUMTU6MDA6MDAtMDU6MDB8Q2hhbXBpb25zaGlw",
+      "card_meta": "West Bromwich Albion vs Sheffield United|Sheffield United|2026-12-18T15:00:00-05:00|Championship",
       "confirmado_en": [
         "https://streamxhd.click/",
         "https://streamxhd.st/"

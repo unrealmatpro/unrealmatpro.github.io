@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-18T20:00:36Z",
-  "total": 4,
+  "fecha_actualizacion": "2026-12-18T23:24:08Z",
+  "total": 3,
   "eventos": [
     {
-      "id": "evt_17",
+      "id": "evt_14",
       "titulo": "Davi Costa vs Mason Hartshorn",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
@@ -32,33 +32,10 @@
       "subdeporte": "MMA"
     },
     {
-      "id": "evt_20",
-      "titulo": "San Francisco 49ers vs Los Angeles Chargers",
-      "hora": "20:15",
-      "fecha_completa": "2026-12-17T20:15:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "U2FuIEZyYW5jaXNjbyA0OWVycyB2cyBMb3MgQW5nZWxlcyBDaGFyZ2Vyc3xMb3MgQW5nZWxlcyBDaGFyZ2Vyc3wyMDI2LTEyLTE3IDIwOjE1fE5GTA",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
       "id": "wsl_live_ryJUXKZfZ60",
       "titulo": "🔴 AO VIVO Lexus Pipe Masters 2026 - FINALS DAY",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-18T20:00:26Z",
+      "hora": "23:23",
+      "fecha_completa": "2026-12-18T23:23:58Z",
       "status": "EN VIVO",
       "servidores": [
         {
@@ -79,8 +56,8 @@
     {
       "id": "wsl_live_6_fTYcyQyHk",
       "titulo": "🔴 WATCH LIVE Lexus Pipe Masters 2026 - Finals Day",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-18T20:00:26Z",
+      "hora": "23:23",
+      "fecha_completa": "2026-12-18T23:23:58Z",
       "status": "EN VIVO",
       "servidores": [
         {
