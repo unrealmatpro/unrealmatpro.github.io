@@ -1,34 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-18T02:21:35Z",
+  "fecha_actualizacion": "2026-12-18T08:42:47Z",
   "total": 2,
   "eventos": [
     {
-      "id": "evt_2",
-      "titulo": "San Francisco 49ers vs Los Angeles Chargers",
-      "hora": "01:15",
-      "fecha_completa": "2026-12-17T20:15:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "U2FuIEZyYW5jaXNjbyA0OWVycyB2cyBMb3MgQW5nZWxlcyBDaGFyZ2Vyc3xMb3MgQW5nZWxlcyBDaGFyZ2Vyc3wyMDI2LTEyLTE3IDIwOjE1fE5GTA",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_23",
+      "id": "evt_19",
       "titulo": "Davi Costa vs Mason Hartshorn",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
@@ -55,6 +30,29 @@
       ],
       "deporte": "OTROS",
       "subdeporte": "MMA"
+    },
+    {
+      "id": "evt_22",
+      "titulo": "San Francisco 49ers vs Los Angeles Chargers",
+      "hora": "17:15",
+      "fecha_completa": "2026-12-17T20:15:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "U2FuIEZyYW5jaXNjbyA0OWVycyB2cyBMb3MgQW5nZWxlcyBDaGFyZ2Vyc3xMb3MgQW5nZWxlcyBDaGFyZ2Vyc3wyMDI2LTEyLTE3IDIwOjE1fE5GTA",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
     }
   ]
 }
