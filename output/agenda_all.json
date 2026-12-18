@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-18T17:18:21Z",
+  "fecha_actualizacion": "2026-12-18T20:00:36Z",
   "total": 26,
   "eventos": [
     {
-      "id": "evt_20",
+      "id": "evt_18",
       "titulo": "Dallas Mavericks vs Philadelphia 76ers",
-      "hora": "16:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-17T19:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -27,9 +27,9 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_21",
+      "id": "evt_19",
       "titulo": "Portland Trail Blazers vs Indiana Pacers",
-      "hora": "16:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-17T19:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -51,9 +51,9 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_22",
+      "id": "evt_20",
       "titulo": "San Francisco 49ers vs Los Angeles Chargers",
-      "hora": "17:15",
+      "hora": "20:15",
       "fecha_completa": "2026-12-17T20:15:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -75,9 +75,9 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_23",
+      "id": "evt_21",
       "titulo": "Atlanta Hawks vs Denver Nuggets",
-      "hora": "18:00",
+      "hora": "21:00",
       "fecha_completa": "2026-12-17T21:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -99,11 +99,11 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_0",
+      "id": "evt_22",
       "titulo": "Kasımpaşa vs Fenerbahçe",
-      "hora": "17:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-18T12:00:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 1",
@@ -116,8 +116,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -125,57 +123,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "wsl_live_ryJUXKZfZ60",
-      "titulo": "🔴 AO VIVO Lexus Pipe Masters 2026 - FINALS DAY",
-      "hora": "17:18",
-      "fecha_completa": "2026-12-18T17:18:11Z",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=ryJUXKZfZ60",
-          "tipo": "youtube"
-        }
-      ],
-      "torneo": "WSL · World Surf League",
-      "source": "youtube_wsl",
-      "card_id": "youtube_ryJUXKZfZ60",
-      "confirmado_en": [
-        "youtube_wsl"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "SURF",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "wsl_live_6_fTYcyQyHk",
-      "titulo": "🔴 WATCH LIVE Lexus Pipe Masters 2026 - Finals Day",
-      "hora": "17:18",
-      "fecha_completa": "2026-12-18T17:18:11Z",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=6_fTYcyQyHk",
-          "tipo": "youtube"
-        }
-      ],
-      "torneo": "WSL · World Surf League",
-      "source": "youtube_wsl",
-      "card_id": "youtube_6_fTYcyQyHk",
-      "confirmado_en": [
-        "youtube_wsl"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "SURF",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_1",
+      "id": "evt_23",
       "titulo": "Frosinone vs Lazio",
-      "hora": "17:30",
+      "hora": "12:30",
       "fecha_completa": "2026-12-18T12:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 2",
@@ -200,8 +152,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -209,11 +159,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_2",
+      "id": "evt_0",
       "titulo": "Bayern Múnich vs Werder Bremen",
       "hora": "19:30",
       "fecha_completa": "2026-12-18T14:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 3",
@@ -251,11 +201,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_3",
+      "id": "evt_1",
       "titulo": "Lecce vs Inter de Milán",
       "hora": "19:45",
       "fecha_completa": "2026-12-18T14:45:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 4",
@@ -277,11 +227,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_4",
+      "id": "evt_2",
       "titulo": "West Bromwich Albion vs Sheffield United",
       "hora": "20:00",
       "fecha_completa": "2026-12-18T15:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 5",
@@ -307,7 +257,53 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_5",
+      "id": "wsl_live_ryJUXKZfZ60",
+      "titulo": "🔴 AO VIVO Lexus Pipe Masters 2026 - FINALS DAY",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-18T20:00:26Z",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=ryJUXKZfZ60",
+          "tipo": "youtube"
+        }
+      ],
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
+      "card_id": "youtube_ryJUXKZfZ60",
+      "confirmado_en": [
+        "youtube_wsl"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "SURF",
+      "deporte_upper": "OTROS"
+    },
+    {
+      "id": "wsl_live_6_fTYcyQyHk",
+      "titulo": "🔴 WATCH LIVE Lexus Pipe Masters 2026 - Finals Day",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-18T20:00:26Z",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=6_fTYcyQyHk",
+          "tipo": "youtube"
+        }
+      ],
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
+      "card_id": "youtube_6_fTYcyQyHk",
+      "confirmado_en": [
+        "youtube_wsl"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "SURF",
+      "deporte_upper": "OTROS"
+    },
+    {
+      "id": "evt_3",
       "titulo": "Oklahoma City Thunder vs Charlotte Hornets",
       "hora": "00:00",
       "fecha_completa": "2026-12-18T19:00:00-05:00",
@@ -333,7 +329,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_6",
+      "id": "evt_4",
       "titulo": "New York Knicks vs Washington Wizards",
       "hora": "00:00",
       "fecha_completa": "2026-12-18T19:00:00-05:00",
@@ -359,7 +355,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_7",
+      "id": "evt_5",
       "titulo": "Golden State Warriors vs Toronto Raptors",
       "hora": "00:00",
       "fecha_completa": "2026-12-18T19:00:00-05:00",
@@ -389,7 +385,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_8",
+      "id": "evt_6",
       "titulo": "Cleveland Cavaliers vs Detroit Pistons",
       "hora": "00:30",
       "fecha_completa": "2026-12-18T19:30:00-05:00",
@@ -415,7 +411,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_9",
+      "id": "evt_7",
       "titulo": "Utah Jazz vs Boston Celtics",
       "hora": "00:30",
       "fecha_completa": "2026-12-18T19:30:00-05:00",
@@ -441,7 +437,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_10",
+      "id": "evt_8",
       "titulo": "Orlando Magic vs Brooklyn Nets",
       "hora": "00:30",
       "fecha_completa": "2026-12-18T19:30:00-05:00",
@@ -467,7 +463,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_11",
+      "id": "evt_9",
       "titulo": "Chicago Bulls vs San Antonio Spurs",
       "hora": "01:00",
       "fecha_completa": "2026-12-18T20:00:00-05:00",
@@ -493,7 +489,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_12",
+      "id": "evt_10",
       "titulo": "Phoenix Suns vs Milwaukee Bucks",
       "hora": "01:00",
       "fecha_completa": "2026-12-18T20:00:00-05:00",
@@ -519,7 +515,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_13",
+      "id": "evt_11",
       "titulo": "Los Angeles Clippers vs Miami Heat",
       "hora": "01:00",
       "fecha_completa": "2026-12-18T20:00:00-05:00",
@@ -545,7 +541,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_14",
+      "id": "evt_12",
       "titulo": "Houston Rockets vs Memphis Grizzlies",
       "hora": "01:00",
       "fecha_completa": "2026-12-18T20:00:00-05:00",
@@ -571,7 +567,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_15",
+      "id": "evt_13",
       "titulo": "Los Angeles Lakers vs Minnesota Timberwolves",
       "hora": "01:00",
       "fecha_completa": "2026-12-18T20:00:00-05:00",
@@ -597,7 +593,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_16",
+      "id": "evt_14",
       "titulo": "Sacramento Kings vs New Orleans Pelicans",
       "hora": "01:00",
       "fecha_completa": "2026-12-18T20:00:00-05:00",
@@ -623,7 +619,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_17",
+      "id": "evt_15",
       "titulo": "Monterrey vs América",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
@@ -657,7 +653,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_18",
+      "id": "evt_16",
       "titulo": "Vancouver Whitecaps vs New England Revolution",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
@@ -687,7 +683,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_19",
+      "id": "evt_17",
       "titulo": "Davi Costa vs Mason Hartshorn",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",

@@ -1,75 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-18T17:18:21Z",
+  "fecha_actualizacion": "2026-12-18T20:00:36Z",
   "total": 7,
   "eventos": [
     {
       "id": "evt_0",
-      "titulo": "Kasımpaşa vs Fenerbahçe",
-      "hora": "17:00",
-      "fecha_completa": "2026-12-18T12:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 1",
-          "url": "https://streamxhd1.com/live1.php?stream=disney1"
-        }
-      ],
-      "torneo": "Superliga Turquía",
-      "source": "json",
-      "card_id": "S2FzxLFtcGHFn2EgdnMgRmVuZXJiYWjDp2V8RmVuZXJiYWjDp2V8MjAyNi0xMi0xOCAxMjowMHxTdXBlcmxpZ2EgVHVycXXDrWE",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_1",
-      "titulo": "Frosinone vs Lazio",
-      "hora": "17:30",
-      "fecha_completa": "2026-12-18T12:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 2",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2"
-        },
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        },
-        {
-          "nombre": "ESPN 2 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
-        },
-        {
-          "nombre": "UNIVERSO",
-          "url": "https://streamxhd1.com/live1.php?stream=universo"
-        }
-      ],
-      "torneo": "Serie A",
-      "source": "json",
-      "card_id": "RnJvc2lub25lIHZzIExhemlvfExhemlvfDIwMjYtMTItMThUMTI6MzA6MDAtMDU6MDB8U2VyaWUgQQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_2",
       "titulo": "Bayern Múnich vs Werder Bremen",
       "hora": "19:30",
       "fecha_completa": "2026-12-18T14:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 3",
@@ -106,11 +44,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_3",
+      "id": "evt_1",
       "titulo": "Lecce vs Inter de Milán",
       "hora": "19:45",
       "fecha_completa": "2026-12-18T14:45:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 4",
@@ -131,11 +69,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_4",
+      "id": "evt_2",
       "titulo": "West Bromwich Albion vs Sheffield United",
       "hora": "20:00",
       "fecha_completa": "2026-12-18T15:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 5",
@@ -160,7 +98,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_17",
+      "id": "evt_15",
       "titulo": "Monterrey vs América",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
@@ -193,7 +131,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_18",
+      "id": "evt_16",
       "titulo": "Vancouver Whitecaps vs New England Revolution",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
@@ -216,6 +154,64 @@
         "https://streamxhd.click/",
         "https://streamxhd.com/",
         "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_22",
+      "titulo": "Kasımpaşa vs Fenerbahçe",
+      "hora": "12:00",
+      "fecha_completa": "2026-12-18T12:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 1",
+          "url": "https://streamxhd1.com/live1.php?stream=disney1"
+        }
+      ],
+      "torneo": "Superliga Turquía",
+      "source": "json",
+      "card_id": "S2FzxLFtcGHFn2EgdnMgRmVuZXJiYWjDp2V8RmVuZXJiYWjDp2V8MjAyNi0xMi0xOCAxMjowMHxTdXBlcmxpZ2EgVHVycXXDrWE",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_23",
+      "titulo": "Frosinone vs Lazio",
+      "hora": "12:30",
+      "fecha_completa": "2026-12-18T12:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 2",
+          "url": "https://streamxhd1.com/live1.php?stream=disney2"
+        },
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
+        },
+        {
+          "nombre": "UNIVERSO",
+          "url": "https://streamxhd1.com/live1.php?stream=universo"
+        }
+      ],
+      "torneo": "Serie A",
+      "source": "json",
+      "card_id": "RnJvc2lub25lIHZzIExhemlvfExhemlvfDIwMjYtMTItMThUMTI6MzA6MDAtMDU6MDB8U2VyaWUgQQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",

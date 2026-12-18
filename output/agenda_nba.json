@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-18T17:18:21Z",
+  "fecha_actualizacion": "2026-12-18T20:00:36Z",
   "total": 15,
   "eventos": [
     {
-      "id": "evt_5",
+      "id": "evt_3",
       "titulo": "Oklahoma City Thunder vs Charlotte Hornets",
       "hora": "00:00",
       "fecha_completa": "2026-12-18T19:00:00-05:00",
@@ -28,7 +28,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_6",
+      "id": "evt_4",
       "titulo": "New York Knicks vs Washington Wizards",
       "hora": "00:00",
       "fecha_completa": "2026-12-18T19:00:00-05:00",
@@ -53,7 +53,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_7",
+      "id": "evt_5",
       "titulo": "Golden State Warriors vs Toronto Raptors",
       "hora": "00:00",
       "fecha_completa": "2026-12-18T19:00:00-05:00",
@@ -82,7 +82,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_8",
+      "id": "evt_6",
       "titulo": "Cleveland Cavaliers vs Detroit Pistons",
       "hora": "00:30",
       "fecha_completa": "2026-12-18T19:30:00-05:00",
@@ -107,7 +107,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_9",
+      "id": "evt_7",
       "titulo": "Utah Jazz vs Boston Celtics",
       "hora": "00:30",
       "fecha_completa": "2026-12-18T19:30:00-05:00",
@@ -132,7 +132,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_10",
+      "id": "evt_8",
       "titulo": "Orlando Magic vs Brooklyn Nets",
       "hora": "00:30",
       "fecha_completa": "2026-12-18T19:30:00-05:00",
@@ -157,7 +157,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_11",
+      "id": "evt_9",
       "titulo": "Chicago Bulls vs San Antonio Spurs",
       "hora": "01:00",
       "fecha_completa": "2026-12-18T20:00:00-05:00",
@@ -182,7 +182,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_12",
+      "id": "evt_10",
       "titulo": "Phoenix Suns vs Milwaukee Bucks",
       "hora": "01:00",
       "fecha_completa": "2026-12-18T20:00:00-05:00",
@@ -207,7 +207,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_13",
+      "id": "evt_11",
       "titulo": "Los Angeles Clippers vs Miami Heat",
       "hora": "01:00",
       "fecha_completa": "2026-12-18T20:00:00-05:00",
@@ -232,7 +232,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_14",
+      "id": "evt_12",
       "titulo": "Houston Rockets vs Memphis Grizzlies",
       "hora": "01:00",
       "fecha_completa": "2026-12-18T20:00:00-05:00",
@@ -257,7 +257,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_15",
+      "id": "evt_13",
       "titulo": "Los Angeles Lakers vs Minnesota Timberwolves",
       "hora": "01:00",
       "fecha_completa": "2026-12-18T20:00:00-05:00",
@@ -282,7 +282,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_16",
+      "id": "evt_14",
       "titulo": "Sacramento Kings vs New Orleans Pelicans",
       "hora": "01:00",
       "fecha_completa": "2026-12-18T20:00:00-05:00",
@@ -307,9 +307,9 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_20",
+      "id": "evt_18",
       "titulo": "Dallas Mavericks vs Philadelphia 76ers",
-      "hora": "16:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-17T19:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -330,9 +330,9 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_21",
+      "id": "evt_19",
       "titulo": "Portland Trail Blazers vs Indiana Pacers",
-      "hora": "16:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-17T19:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -353,9 +353,9 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_23",
+      "id": "evt_21",
       "titulo": "Atlanta Hawks vs Denver Nuggets",
-      "hora": "18:00",
+      "hora": "21:00",
       "fecha_completa": "2026-12-17T21:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [

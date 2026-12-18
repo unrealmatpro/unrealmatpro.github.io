@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-18T17:18:21Z",
+  "fecha_actualizacion": "2026-12-18T20:00:36Z",
   "total": 4,
   "eventos": [
     {
-      "id": "evt_19",
+      "id": "evt_17",
       "titulo": "Davi Costa vs Mason Hartshorn",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
@@ -32,9 +32,9 @@
       "subdeporte": "MMA"
     },
     {
-      "id": "evt_22",
+      "id": "evt_20",
       "titulo": "San Francisco 49ers vs Los Angeles Chargers",
-      "hora": "17:15",
+      "hora": "20:15",
       "fecha_completa": "2026-12-17T20:15:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -57,8 +57,8 @@
     {
       "id": "wsl_live_ryJUXKZfZ60",
       "titulo": "🔴 AO VIVO Lexus Pipe Masters 2026 - FINALS DAY",
-      "hora": "17:18",
-      "fecha_completa": "2026-12-18T17:18:11Z",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-18T20:00:26Z",
       "status": "EN VIVO",
       "servidores": [
         {
@@ -79,8 +79,8 @@
     {
       "id": "wsl_live_6_fTYcyQyHk",
       "titulo": "🔴 WATCH LIVE Lexus Pipe Masters 2026 - Finals Day",
-      "hora": "17:18",
-      "fecha_completa": "2026-12-18T17:18:11Z",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-18T20:00:26Z",
       "status": "EN VIVO",
       "servidores": [
         {
