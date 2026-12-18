@@ -1,26 +1,22 @@
 {
-  "fecha_actualizacion": "2026-12-17T23:17:11Z",
-  "total": 3,
+  "fecha_actualizacion": "2026-12-18T02:21:35Z",
+  "total": 2,
   "eventos": [
     {
       "id": "evt_2",
       "titulo": "San Francisco 49ers vs Los Angeles Chargers",
       "hora": "01:15",
       "fecha_completa": "2026-12-17T20:15:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 5",
           "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "PRIME VIDEO 1",
-          "url": "https://streamxhd1.com/live1.php?stream=amazon1"
         }
       ],
       "torneo": "NFL",
       "source": "json",
-      "card_id": "U2FuIEZyYW5jaXNjbyA0OWVycyB2cyBMb3MgQW5nZWxlcyBDaGFyZ2Vyc3xMb3MgQW5nZWxlcyBDaGFyZ2Vyc3wyMDI2LTEyLTE3VDIwOjE1OjAwLTA1OjAwfE5GTA",
+      "card_id": "U2FuIEZyYW5jaXNjbyA0OWVycyB2cyBMb3MgQW5nZWxlcyBDaGFyZ2Vyc3xMb3MgQW5nZWxlcyBDaGFyZ2Vyc3wyMDI2LTEyLTE3IDIwOjE1fE5GTA",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
@@ -59,28 +55,6 @@
       ],
       "deporte": "OTROS",
       "subdeporte": "MMA"
-    },
-    {
-      "id": "wsl_upcoming_vAZ0GV_V0Yk",
-      "titulo": "🔴 WATCH LIVE: Day 8 of the WSL Hainan Pro",
-      "hora": "12:00",
-      "fecha_completa": "2026-12-17T12:00:00Z",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=vAZ0GV_V0Yk",
-          "tipo": "youtube"
-        }
-      ],
-      "torneo": "WSL · World Surf League",
-      "source": "youtube_wsl_agenda",
-      "card_id": "youtube_vAZ0GV_V0Yk",
-      "confirmado_en": [
-        "youtube_wsl_agenda"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "SURF"
     }
   ]
 }

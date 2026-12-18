@@ -1,6 +1,6 @@
 {
-  "fecha_actualizacion": "2026-12-17T23:17:11Z",
-  "total": 8,
+  "fecha_actualizacion": "2026-12-18T02:21:35Z",
+  "total": 7,
   "eventos": [
     {
       "id": "evt_4",
@@ -16,7 +16,7 @@
       ],
       "torneo": "Superliga Turquía",
       "source": "json",
-      "card_id": "S2FzxLFtcGHFn2EgdnMgRmVuZXJiYWjDp2V8RmVuZXJiYWjDp2V8MjAyNi0xMi0xOFQxMjowMDowMC0wNTowMHxTdXBlcmxpZ2EgVHVycXXDrWE",
+      "card_id": "S2FzxLFtcGHFn2EgdnMgRmVuZXJiYWjDp2V8RmVuZXJiYWjDp2V8MjAyNi0xMi0xOCAxMjowMHxTdXBlcmxpZ2EgVHVycXXDrWE",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
@@ -216,29 +216,6 @@
         "https://streamxhd.click/",
         "https://streamxhd.com/",
         "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_24",
-      "titulo": "Benfica vs Tondela",
-      "hora": "14:45",
-      "fecha_completa": "2026-12-17T15:45:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "Evento 1",
-          "url": "https://streamxhd1.com/live1.php?stream=evento1"
-        }
-      ],
-      "torneo": "Copa Portugal",
-      "source": "json",
-      "card_id": "QmVuZmljYSB2cyBUb25kZWxhfFRvbmRlbGF8MjAyNi0xMi0xNyAxNTo0NXxDb3BhIFBvcnR1Z2Fs",
-      "card_meta": "Benfica vs Tondela|Tondela|2026-12-17 15:45|Copa Portugal",
-      "confirmado_en": [
-        "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
