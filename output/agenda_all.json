@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-18T13:13:11Z",
+  "fecha_actualizacion": "2026-12-18T15:29:29Z",
   "total": 28,
   "eventos": [
     {
       "id": "evt_20",
       "titulo": "Dallas Mavericks vs Philadelphia 76ers",
-      "hora": "16:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-17T19:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -29,7 +29,7 @@
     {
       "id": "evt_21",
       "titulo": "Portland Trail Blazers vs Indiana Pacers",
-      "hora": "16:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-17T19:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -53,7 +53,7 @@
     {
       "id": "evt_22",
       "titulo": "San Francisco 49ers vs Los Angeles Chargers",
-      "hora": "17:15",
+      "hora": "20:15",
       "fecha_completa": "2026-12-17T20:15:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -77,7 +77,7 @@
     {
       "id": "evt_23",
       "titulo": "Atlanta Hawks vs Denver Nuggets",
-      "hora": "18:00",
+      "hora": "21:00",
       "fecha_completa": "2026-12-17T21:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -101,8 +101,8 @@
     {
       "id": "wsl_live_HyPnIp34QIA",
       "titulo": "RE-AIR Lexus Pipe Masters 2026",
-      "hora": "13:13",
-      "fecha_completa": "2026-12-18T13:13:11Z",
+      "hora": "15:29",
+      "fecha_completa": "2026-12-18T15:29:29Z",
       "status": "EN VIVO",
       "servidores": [
         {
@@ -124,8 +124,8 @@
     {
       "id": "wsl_live_qrW3UmiAqmU",
       "titulo": "🔴 AO VIVO Lexus Pipe Masters 2026 - Dia 3",
-      "hora": "13:13",
-      "fecha_completa": "2026-12-18T13:13:11Z",
+      "hora": "15:29",
+      "fecha_completa": "2026-12-18T15:29:29Z",
       "status": "EN VIVO",
       "servidores": [
         {
@@ -147,8 +147,8 @@
     {
       "id": "wsl_live_NHpHPZPv2jY",
       "titulo": "🔴 AO VIVO Lexus Pipe Masters 2026 - Dia 2",
-      "hora": "13:13",
-      "fecha_completa": "2026-12-18T13:13:11Z",
+      "hora": "15:29",
+      "fecha_completa": "2026-12-18T15:29:29Z",
       "status": "EN VIVO",
       "servidores": [
         {
@@ -170,8 +170,8 @@
     {
       "id": "wsl_live_rXZeN_GvdAY",
       "titulo": "🔴 AO VIVO Lexus Pipe Masters 2026- Dia 1",
-      "hora": "13:13",
-      "fecha_completa": "2026-12-18T13:13:11Z",
+      "hora": "15:29",
+      "fecha_completa": "2026-12-18T15:29:29Z",
       "status": "EN VIVO",
       "servidores": [
         {
