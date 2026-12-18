@@ -106,7 +106,6 @@ def _normalizar_fecha(raw: Optional[str]) -> Optional[str]:
         return raw
 
 def _parse_timestamp(val) -> Optional[datetime]:
-    """Acepta epoch en segundos (str/int) o ISO-8601 y devuelve datetime UTC."""
     if val is None:
         return None
     s = str(val).strip()
@@ -228,22 +227,77 @@ def cargar_agenda_surf() -> List[Dict]:
     except Exception:
         return []
 
-def _surf_en_ventana(ev: Dict, ahora: datetime) -> bool:
-    sched = _parse_iso_utc(ev.get("scheduledStart"))
-    if not sched:
-        return False
-    return (sched - SURF_VENTANA_ANTES) <= ahora <= (sched + SURF_VENTANA_DESPUES)
+def guardar_agenda_surf(items: List[Dict]) -> None:
+    """
+    Fusiona los items detectados en @wsl/streams con el agenda_surf.json existente,
+    y escribe el archivo para que el hub central y el blog de surf lo consuman.
+    """
+    ahora_dt = datetime.now(timezone.utc)
+    existentes = cargar_agenda_surf()
+    por_vid: Dict[str, Dict] = {}
+
+    def _norm_item(it: Dict) -> Dict:
+        vid = it.get("videoId") or it.get("video_id")
+        return {
+            "videoId": vid,
+            "title": it.get("title") or it.get("titulo") or f"WSL ({vid})",
+            "url": it.get("url") or f"https://www.youtube.com/watch?v={vid}",
+            "scheduledStart": it.get("scheduledStart") or it.get("scheduled_start"),
+            "live_status": it.get("live_status") or it.get("status_raw") or "is_live",
+        }
+
+    for ev in existentes:
+        it = _norm_item(ev)
+        if it["videoId"]:
+            por_vid[it["videoId"]] = it
+
+    for new_ev in items:
+        it = _norm_item(new_ev)
+        vid = it["videoId"]
+        if not vid:
+            continue
+        prev = por_vid.get(vid)
+        if prev:
+            # Actualizar campos no vacíos
+            for k in ("title", "url", "scheduledStart", "live_status"):
+                if it.get(k):
+                    prev[k] = it[k]
+        else:
+            por_vid[vid] = it
+
+    vigentes = []
+    for it in por_vid.values():
+        ls = (it.get("live_status") or "").lower()
+        if ls == "was_live":
+            continue
+        sched = _parse_timestamp(it.get("scheduledStart"))
+        if ls == "is_live":
+            # Si está en vivo ahora, mantenerlo (actualizar scheduledStart si faltaba o es muy viejo)
+            if not sched or (ahora_dt - sched) > SURF_VENTANA_DESPUES:
+                it["scheduledStart"] = ahora_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+            vigentes.append(it)
+        else:
+            if sched and (ahora_dt - sched) > SURF_VENTANA_DESPUES:
+                continue
+            vigentes.append(it)
+
+    payload = {
+        "fecha_actualizacion": ahora_dt.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "total": len(vigentes),
+        "eventos": vigentes,
+    }
+    AGENDA_SURF_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    LOG.info(f"💾 agenda_surf.json actualizado ({len(vigentes)} streams)")
 
 async def _estado_stream_yt(video_id: str) -> Optional[Dict]:
-    """Consulta el estado real de un video de YouTube (soporta LIVE, RE-AIR y UPCOMING)."""
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=True, args=["--no-sandbox"])
         try:
-            context = await browser.new_context(user_agent=UA, locale="en-US")
+            context = await browser.new_context(user_agent=UA, locale="es-ES")
             page = await context.new_page()
             await page.goto(f"https://www.youtube.com/watch?v={video_id}", wait_until="domcontentloaded", timeout=TIMEOUT_MS)
             await page.wait_for_timeout(3500)
-            info = await page.evaluate("""
+            info = await page.evaluate(r"""
                 () => {
                     try {
                         const pr = window.ytInitialPlayerResponse || {};
@@ -252,7 +306,11 @@ async def _estado_stream_yt(video_id: str) -> Optional[Dict]:
                         const lbd = mf.liveBroadcastDetails || {};
                         const ps = pr.playabilityStatus || {};
 
-                        if (lbd.isLiveNow === true || vd.isLive === true) {
+                        const hasLiveDom = !!document.querySelector('.ytp-live-badge, .ytp-live');
+                        const bodyTxt = (document.body.innerText || "").toUpperCase();
+                        const isEnded = bodyTxt.includes("TRANSMISIÓN FINALIZADA") || bodyTxt.includes("STREAM ENDED") || bodyTxt.includes("TRANSMISION FINALIZADA");
+
+                        if (lbd.isLiveNow === true || vd.isLive === true || (!isEnded && hasLiveDom)) {
                             return {
                                 status: "is_live",
                                 video_id: vd.videoId || "",
@@ -268,19 +326,7 @@ async def _estado_stream_yt(video_id: str) -> Optional[Dict]:
                                 start_timestamp: lbd.startTimestamp || null
                             };
                         }
-
-                        const bodyTxt = (document.body.innerText || "").toUpperCase();
-                        const hasLiveDom = !!document.querySelector('.ytp-live-badge, .ytp-live');
-                        const isEnded = bodyTxt.includes("TRANSMISIÓN FINALIZADA") || bodyTxt.includes("STREAM ENDED") || bodyTxt.includes("TRANSMISION FINALIZADA");
-                        if (!isEnded && (hasLiveDom || bodyTxt.includes("EN VIVO") || bodyTxt.includes("LIVE NOW") || bodyTxt.includes("PERSONAS MIRANDO AHORA") || bodyTxt.includes("WATCHING NOW"))) {
-                            return {
-                                status: "is_live",
-                                video_id: vd.videoId || "",
-                                title: vd.title || "",
-                                start_timestamp: lbd.startTimestamp || null
-                            };
-                        }
-                        if (vd.isLiveContent === true || lbd.endTimestamp) {
+                        if (vd.isLiveContent === true || lbd.endTimestamp || isEnded) {
                             return {
                                 status: "was_live",
                                 video_id: vd.videoId || "",
@@ -308,12 +354,14 @@ async def obtener_surf_por_agenda() -> List[Dict]:
     ahora = datetime.now(timezone.utc)
     eventos_surf: List[Dict] = []
     for ev in agenda:
-        if not _surf_en_ventana(ev, ahora):
-            continue
         vid = ev.get("videoId")
         if not vid:
             continue
-        sched_dt = _parse_iso_utc(ev.get("scheduledStart"))
+        sched_dt = _parse_timestamp(ev.get("scheduledStart"))
+        if not sched_dt:
+            continue
+        if not ((sched_dt - SURF_VENTANA_ANTES) <= ahora <= (sched_dt + SURF_VENTANA_DESPUES)):
+            continue
         info = await _estado_stream_yt(vid)
         estado = info.get("status") if info else None
         if estado == "was_live":
@@ -336,7 +384,7 @@ async def obtener_surf_por_agenda() -> List[Dict]:
                 "card_id": f"youtube_{vid}",
             })
             LOG.info(f"🏄 Surf en vivo por agenda: {ev.get('title')} ({vid})")
-        elif estado == "is_upcoming" and sched_dt and ahora >= sched_dt - SURF_VENTANA_ANTES:
+        elif estado == "is_upcoming" and ahora >= sched_dt - SURF_VENTANA_ANTES:
             eventos_surf.append({
                 "id": f"wsl_upcoming_{vid}",
                 "titulo": ev.get("title") or f"WSL Programado ({vid})",
@@ -355,11 +403,11 @@ async def obtener_surf_por_agenda() -> List[Dict]:
             })
             LOG.info(f"🏄 Surf programado (publicado 5m antes): {ev.get('title')} ({vid})")
         else:
-            LOG.info(f"⏳ Surf aún fuera de ventana/estado ({estado}): {ev.get('title')} ({vid})")
+            LOG.info(f"⏳ Surf fuera de estado/ventana ({estado}): {ev.get('title')} ({vid})")
     return eventos_surf
 
 # ============================================================
-# WSL: LIVE + UPCOMING DESDE @wsl/streams + RESPALDO @wsl/live
+# WSL: LIVE + UPCOMING DESDE @wsl/streams + VERIFICACIÓN REAL
 # ============================================================
 async def _aceptar_cookies_yt(page) -> None:
     for selector in [
@@ -382,6 +430,7 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
     eventos_wsl: List[Dict] = []
     live_by_id: Dict[str, Dict] = {}
     upcoming_by_id: Dict[str, Dict] = {}
+    surf_json_items: List[Dict] = []
 
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=True, args=["--no-sandbox"])
@@ -400,12 +449,18 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
             await page.evaluate("window.scrollBy(0, 900)")
             await page.wait_for_timeout(2000)
 
-            raw = await page.evaluate("""
+            # Usamos raw string r""" para evitar SyntaxWarning de \/ en Python
+            raw = await page.evaluate(r"""
                 () => {
                     const liveItems = [];
                     const upcomingItems = [];
                     const seenLive = new Set();
                     const seenUpcoming = new Set();
+                    const ytMap = {};
+
+                    const LIVE_LABELS_EXACT = new Set([
+                        "EN VIVO", "LIVE", "LIVE NOW", "AO VIVO", "DIRECTO", "EN DIRECTE"
+                    ]);
 
                     function extractText(obj) {
                         if (!obj) return '';
@@ -416,8 +471,25 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
                         return '';
                     }
 
-                    // 1) Escaneo de ytInitialData (videoRenderer + lockupViewModel + upcomingEventData)
-                    const ytMap = {};
+                    function isLiveBadgeObj(b) {
+                        const m = b && (b.metadataBadgeRenderer || b.badgeRenderer);
+                        if (!m) return false;
+                        const style = (m.style || '').toUpperCase();
+                        const label = (m.label || extractText(m.text) || '').trim().toUpperCase();
+                        if (style === 'BADGE_STYLE_TYPE_LIVE_NOW') return true;
+                        return LIVE_LABELS_EXACT.has(label);
+                    }
+
+                    function isLiveOverlayObj(o) {
+                        const t = o && o.thumbnailOverlayTimeStatusRenderer;
+                        if (!t) return false;
+                        const style = (t.style || '').toUpperCase();
+                        const txt = (extractText(t.text) || '').trim().toUpperCase();
+                        if (style === 'LIVE') return true;
+                        return LIVE_LABELS_EXACT.has(txt);
+                    }
+
+                    // 1) Escanear ytInitialData
                     function scanYtData(node, depth) {
                         if (!node || typeof node !== 'object' || depth > 30) return;
                         if (Array.isArray(node)) {
@@ -436,27 +508,15 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
 
                             const badges = Array.isArray(node.badges) ? node.badges : [];
                             const overlays = Array.isArray(node.thumbnailOverlays) ? node.thumbnailOverlays : [];
-                            const isLiveBadge = badges.some(b => {
-                                const m = b && b.metadataBadgeRenderer;
-                                return m && (m.style === 'BADGE_STYLE_TYPE_LIVE_NOW' || (m.label || '').toUpperCase().includes('LIVE') || (m.label || '').toUpperCase().includes('EN VIVO'));
-                            });
-                            const isLiveOverlay = overlays.some(o => {
-                                const t = o && o.thumbnailOverlayTimeStatusRenderer;
-                                return t && (t.style === 'LIVE' || (extractText(t.text) || '').toUpperCase().includes('EN VIVO') || (extractText(t.text) || '').toUpperCase().includes('LIVE'));
-                            });
-                            if (isLiveBadge || isLiveOverlay) entry.live = true;
+                            if (badges.some(isLiveBadgeObj) || overlays.some(isLiveOverlayObj)) {
+                                entry.live = true;
+                            }
 
                             if (node.upcomingEventData && node.upcomingEventData.startTime) {
                                 entry.scheduled_start = String(node.upcomingEventData.startTime);
+                                entry.live = false; // upcoming no es live
                             }
                             ytMap[vid] = entry;
-                        }
-
-                        if (node.upcomingEventData && node.upcomingEventData.startTime) {
-                            // por si upcomingEventData está en nivel padre
-                            for (const k of Object.keys(ytMap)) {
-                                if (!ytMap[k].scheduled_start) ytMap[k].scheduled_start = String(node.upcomingEventData.startTime);
-                            }
                         }
 
                         for (const key of Object.keys(node)) {
@@ -467,7 +527,7 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
                         if (window.ytInitialData) scanYtData(window.ytInitialData, 0);
                     } catch (e) {}
 
-                    // 2) Escaneo del DOM (cubre lockupViewModel y RE-AIR)
+                    // 2) Escanear DOM SOLO en badges/overlays/meta (NUNCA en el título)
                     const anchors = Array.from(document.querySelectorAll('a[href*="/watch?v="], a[href*="/live/"]'));
                     for (const a of anchors) {
                         const href = a.getAttribute('href') || '';
@@ -483,50 +543,68 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
                         ) || a.parentElement;
                         if (!card) continue;
 
-                        let fullTxt = ((card.innerText || '') + ' ' + (card.textContent || '')).toUpperCase();
-                        const allEls = [card, ...Array.from(card.querySelectorAll('*'))];
-                        let extraTxt = '';
-                        for (const el of allEls) {
-                            if (el.getAttribute) {
-                                const aria = el.getAttribute('aria-label') || '';
-                                const title = el.getAttribute('title') || '';
-                                const cls = (typeof el.className === 'string' ? el.className : '').toUpperCase();
-                                extraTxt += ' ' + aria + ' ' + title + ' ' + cls;
-                            }
-                        }
-                        fullTxt += ' ' + extraTxt.toUpperCase();
-
-                        const isUpcomingCard = (
-                            fullTxt.includes('PRÓXIMAMENTE') || fullTxt.includes('PROXIMAMENTE') ||
-                            fullTxt.includes('UPCOMING') || fullTxt.includes('EN ESPERA') ||
-                            fullTxt.includes('ESPERANDO') || fullTxt.includes('WAITING') ||
-                            fullTxt.includes('NOTIFICARME') || fullTxt.includes('PROGRAMADO') ||
-                            fullTxt.includes('ESTRENO') || fullTxt.includes('PREMIERE')
-                        );
-
-                        const hasLiveText = (
-                            fullTxt.includes('EN VIVO') || fullTxt.includes('LIVE NOW') ||
-                            fullTxt.includes('AO VIVO') || fullTxt.includes('DIRECTO') ||
-                            fullTxt.includes('LO ESTÁN VIENDO') || fullTxt.includes('LO ESTAN VIENDO') ||
-                            fullTxt.includes('PERSONAS MIRANDO') || fullTxt.includes('MIRANDO AHORA') ||
-                            fullTxt.includes('WATCHING NOW') || fullTxt.includes('ASSISTINDO') ||
-                            /\\d[\\d.,]*\\s*[KM]?\\s*(LO ESTÁN VIENDO|LO ESTAN VIENDO|WATCHING)/i.test(fullTxt)
-                        );
-                        const hasLiveClass = (
-                            fullTxt.includes('BADGE-STYLE-TYPE-LIVE') ||
-                            fullTxt.includes('LIVE-NOW') ||
-                            fullTxt.includes('YTLIVEBADGE')
-                        );
-
-                        const ytInfo = ytMap[videoId] || {};
+                        // Título (para mostrarlo)
                         const titleEl = card.querySelector('#video-title, a#video-title-link, h3 a, span[role="text"], yt-formatted-string#video-title');
                         let titulo = '';
-                        if (titleEl && titleEl.innerText) titulo = titleEl.innerText.split('\\n')[0].trim();
-                        if (!titulo) titulo = (a.getAttribute('aria-label') || '').split('\\n')[0].trim();
+                        if (titleEl && titleEl.innerText) titulo = titleEl.innerText.split('\n')[0].trim();
+                        if (!titulo) titulo = (a.getAttribute('aria-label') || '').split('\n')[0].trim();
+                        const ytInfo = ytMap[videoId] || {};
                         if (!titulo) titulo = ytInfo.titulo || '';
 
-                        // Si es upcoming (y no tiene señal clara de vivo con espectadores)
-                        if (isUpcomingCard && !hasLiveText) {
+                        // 2a) Badges / overlays reales
+                        let hasLiveBadge = !!ytInfo.live;
+                        const badgeEls = card.querySelectorAll(
+                            'ytd-thumbnail-overlay-time-status-renderer, badge-shape, ytd-badge-supported-renderer, .ytd-thumbnail-overlay-time-status-renderer, .ytp-live-badge, [class*="badge-style-type-live"]'
+                        );
+                        for (const el of badgeEls) {
+                            const cls = (typeof el.className === 'string' ? el.className : '').toUpperCase();
+                            const aria = (el.getAttribute && (el.getAttribute('aria-label') || '')).trim().toUpperCase();
+                            const txt = (el.textContent || '').trim().toUpperCase();
+                            if (
+                                cls.includes('BADGE-STYLE-TYPE-LIVE') ||
+                                cls.includes('LIVE-NOW') ||
+                                LIVE_LABELS_EXACT.has(aria) ||
+                                LIVE_LABELS_EXACT.has(txt)
+                            ) {
+                                hasLiveBadge = true;
+                            }
+                        }
+
+                        // 2b) Texto de espectadores en metadata (SOLO si no es título y no es "estuvieron")
+                        let hasViewerLiveMeta = false;
+                        const metaEls = card.querySelectorAll('#metadata-line, ytd-video-meta-block, .yt-content-metadata-view-model, span, div');
+                        for (const el of metaEls) {
+                            if (titleEl && (el === titleEl || titleEl.contains(el) || el.contains(titleEl))) continue;
+                            const t = (el.textContent || '').trim().toUpperCase();
+                            if (t.length > 80) continue;
+                            if (t.includes('ESTUVIERON') || t.includes('WERE WATCHING') || t.includes('TRANSMITIDO HACE') || t.includes('STREAMED')) continue;
+                            if (
+                                /^\d[\d.,]*\s*[KM]?\s*(LO ESTÁN VIENDO|LO ESTAN VIENDO|PERSONAS MIRANDO|WATCHING NOW|ASSISTINDO)/i.test(t) ||
+                                t.includes('PERSONAS MIRANDO AHORA') ||
+                                t.includes('LO ESTÁN VIENDO') ||
+                                t.includes('LO ESTAN VIENDO') ||
+                                t.includes('WATCHING NOW')
+                            ) {
+                                hasViewerLiveMeta = true;
+                                break;
+                            }
+                        }
+
+                        // 2c) Señales de upcoming
+                        let hasUpcomingBadge = false;
+                        for (const el of badgeEls) {
+                            const aria = (el.getAttribute && (el.getAttribute('aria-label') || '')).toUpperCase();
+                            const txt = (el.textContent || '').toUpperCase();
+                            if (
+                                txt.includes('PRÓXIMAMENTE') || txt.includes('PROXIMAMENTE') ||
+                                txt.includes('UPCOMING') || txt.includes('EN ESPERA') ||
+                                txt.includes('NOTIFICARME') || aria.includes('UPCOMING')
+                            ) {
+                                hasUpcomingBadge = true;
+                            }
+                        }
+
+                        if (ytInfo.scheduled_start || hasUpcomingBadge) {
                             if (!seenUpcoming.has(videoId)) {
                                 seenUpcoming.add(videoId);
                                 upcomingItems.push({
@@ -539,16 +617,13 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
                             continue;
                         }
 
-                        // Si tiene señal de vivo (texto/dom/ytInitialData)
-                        if (hasLiveText || hasLiveClass || ytInfo.live) {
-                            if (!seenLive.has(videoId)) {
-                                seenLive.add(videoId);
-                                liveItems.push({
-                                    video_id: videoId,
-                                    titulo: titulo || `WSL Live (${videoId})`,
-                                    url: `https://www.youtube.com/watch?v=${videoId}`
-                                });
-                            }
+                        if ((hasLiveBadge || hasViewerLiveMeta) && !seenLive.has(videoId)) {
+                            seenLive.add(videoId);
+                            liveItems.push({
+                                video_id: videoId,
+                                titulo: titulo || `WSL Live (${videoId})`,
+                                url: `https://www.youtube.com/watch?v=${videoId}`
+                            });
                         }
                     }
 
@@ -578,20 +653,32 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
                 }
             """)
 
-            live_list = raw.get("live", []) if isinstance(raw, dict) else []
+            live_candidates = raw.get("live", []) if isinstance(raw, dict) else []
             upcoming_list = raw.get("upcoming", []) if isinstance(raw, dict) else []
-            LOG.info(f"🔎 /@wsl/streams: {len(live_list)} live(s), {len(upcoming_list)} upcoming(s)")
+            LOG.info(f"🔎 /@wsl/streams candidatos: {len(live_candidates)} live(s), {len(upcoming_list)} upcoming(s)")
 
-            for it in live_list:
-                vid = it.get("video_id")
-                if vid:
-                    live_by_id[vid] = it
-            for it in upcoming_list:
-                vid = it.get("video_id")
-                if vid and vid not in live_by_id:
-                    upcoming_by_id[vid] = it
+            # Verificación real en paralelo de cada candidato live (elimina falsos positivos)
+            if live_candidates:
+                async def verificar_candidato(item):
+                    vid = item.get("video_id")
+                    if not vid:
+                        return None
+                    info = await _estado_stream_yt(vid)
+                    if info and info.get("status") == "is_live":
+                        return {
+                            "video_id": vid,
+                            "titulo": info.get("title") or item.get("titulo") or f"WSL Live ({vid})",
+                            "url": item.get("url") or f"https://www.youtube.com/watch?v={vid}",
+                            "start_timestamp": info.get("start_timestamp")
+                        }
+                    return None
 
-            # 4) Respaldo directo en /@wsl/live (incluso si /streams no devolvió nada o para captar RE-AIR)
+                resultados = await asyncio.gather(*[verificar_candidato(it) for it in live_candidates], return_exceptions=True)
+                for res in resultados:
+                    if isinstance(res, dict) and res.get("video_id"):
+                        live_by_id[res["video_id"]] = res
+
+            # Respaldo /@wsl/live si no quedó ninguno confirmado
             if not live_by_id:
                 LOG.info(f"Verificando respaldo {WSL_LIVE_URL}")
                 try:
@@ -600,30 +687,26 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
                     await _aceptar_cookies_yt(page)
                     await page.wait_for_timeout(1500)
 
-                    fb = await page.evaluate("""
+                    fb = await page.evaluate(r"""
                         () => {
                             try {
                                 const pr = window.ytInitialPlayerResponse || {};
                                 const vd = pr.videoDetails || {};
                                 const mf = (pr.microformat && pr.microformat.playerMicroformatRenderer) || {};
                                 const lbd = mf.liveBroadcastDetails || {};
-                                const ps = pr.playabilityStatus || {};
-
-                                let videoId = vd.videoId || '';
-                                if (!videoId) {
-                                    const m = location.href.match(/[?&]v=([a-zA-Z0-9_-]{11})/);
-                                    if (m) videoId = m[1];
-                                }
-
-                                const bodyTxt = (document.body.innerText || '').toUpperCase();
+                                const bodyTxt = (document.body.innerText || "").toUpperCase();
                                 const hasLiveDom = !!document.querySelector('.ytp-live-badge, .ytp-live');
                                 const isEnded = bodyTxt.includes("TRANSMISIÓN FINALIZADA") || bodyTxt.includes("STREAM ENDED") || bodyTxt.includes("TRANSMISION FINALIZADA");
                                 const isLiveNow = (
                                     lbd.isLiveNow === true ||
                                     vd.isLive === true ||
-                                    (!isEnded && (hasLiveDom || bodyTxt.includes("EN VIVO") || bodyTxt.includes("LIVE NOW") || bodyTxt.includes("PERSONAS MIRANDO AHORA") || bodyTxt.includes("WATCHING NOW")))
+                                    (!isEnded && hasLiveDom)
                                 );
-
+                                let videoId = vd.videoId || '';
+                                if (!videoId) {
+                                    const m = location.href.match(/[?&]v=([a-zA-Z0-9_-]{11})/);
+                                    if (m) videoId = m[1];
+                                }
                                 if (videoId && isLiveNow) {
                                     return {
                                         video_id: videoId,
@@ -641,31 +724,44 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
                 except Exception as e:
                     LOG.warning(f"Respaldo /@wsl/live no disponible: {e}")
 
-            # 5) Verificar candidatos upcoming sin scheduled_start y confirmar si ya están live
+            # Upcoming: filtrar y verificar si ya pasó a live
             ahora_dt = datetime.now(timezone.utc)
-            for vid, item in list(upcoming_by_id.items()):
+            for item in upcoming_list:
+                vid = item.get("video_id")
+                if not vid or vid in live_by_id:
+                    continue
                 sched_dt = _parse_timestamp(item.get("scheduled_start"))
                 if not sched_dt:
                     info = await _estado_stream_yt(vid)
-                    if info:
-                        if info.get("status") == "is_live":
-                            live_by_id[vid] = {
-                                "video_id": vid,
-                                "titulo": info.get("title") or item.get("titulo"),
-                                "url": item.get("url") or f"https://www.youtube.com/watch?v={vid}",
-                            }
-                            upcoming_by_id.pop(vid, None)
-                            continue
-                        elif info.get("status") == "is_upcoming":
-                            sched_dt = _parse_timestamp(info.get("start_timestamp"))
-                            if sched_dt:
-                                item["scheduled_start"] = sched_dt.isoformat()
+                    if info and info.get("status") == "is_upcoming":
+                        sched_dt = _parse_timestamp(info.get("start_timestamp"))
+                        if sched_dt:
+                            item["scheduled_start"] = sched_dt.isoformat()
+                    elif info and info.get("status") == "is_live":
+                        live_by_id[vid] = {
+                            "video_id": vid,
+                            "titulo": info.get("title") or item.get("titulo"),
+                            "url": item.get("url") or f"https://www.youtube.com/watch?v={vid}",
+                            "start_timestamp": info.get("start_timestamp")
+                        }
+                        continue
+                if sched_dt and (sched_dt - SURF_VENTANA_ANTES) <= ahora_dt <= (sched_dt + SURF_VENTANA_DESPUES):
+                    upcoming_by_id[vid] = item
 
-            # 6) Construir eventos finales
+            # Construir eventos + alimentar agenda_surf.json
             hora_utc = ahora_dt.strftime("%H:%M")
             fecha_iso = ahora_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
 
             for vid, item in live_by_id.items():
+                start_dt = _parse_timestamp(item.get("start_timestamp"))
+                scheduled_for_json = (start_dt or ahora_dt).strftime("%Y-%m-%dT%H:%M:%SZ")
+                surf_json_items.append({
+                    "videoId": vid,
+                    "title": item.get("titulo") or f"WSL Live ({vid})",
+                    "url": item.get("url") or f"https://www.youtube.com/watch?v={vid}",
+                    "scheduledStart": scheduled_for_json,
+                    "live_status": "is_live",
+                })
                 eventos_wsl.append({
                     "id": f"wsl_live_{vid}",
                     "titulo": item.get("titulo") or f"WSL Live ({vid})",
@@ -687,26 +783,36 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
                 sched_dt = _parse_timestamp(item.get("scheduled_start"))
                 if not sched_dt:
                     continue
-                if (sched_dt - SURF_VENTANA_ANTES) <= ahora_dt <= (sched_dt + SURF_VENTANA_DESPUES):
-                    eventos_wsl.append({
-                        "id": f"wsl_upcoming_{vid}",
-                        "titulo": item.get("titulo") or f"WSL Programado ({vid})",
-                        "hora": sched_dt.strftime("%H:%M"),
-                        "fecha_completa": sched_dt.strftime("%Y-%m-%dT%H:%M:%SZ"),
-                        "status": "PRONTO",
-                        "servidores": [{
-                            "nombre": "YOUTUBE WSL LIVE",
-                            "url": item.get("url") or f"https://www.youtube.com/watch?v={vid}",
-                            "tipo": "youtube"
-                        }],
-                        "torneo": "WSL · World Surf League",
-                        "sport_hint": "SURF",
-                        "source": "youtube_wsl",
-                        "card_id": f"youtube_{vid}",
-                    })
-                    LOG.info(f"🏄 WSL programado en ventana: {item.get('titulo')} ({vid}) -> {sched_dt.isoformat()}")
+                surf_json_items.append({
+                    "videoId": vid,
+                    "title": item.get("titulo") or f"WSL Programado ({vid})",
+                    "url": item.get("url") or f"https://www.youtube.com/watch?v={vid}",
+                    "scheduledStart": sched_dt.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                    "live_status": "is_upcoming",
+                })
+                eventos_wsl.append({
+                    "id": f"wsl_upcoming_{vid}",
+                    "titulo": item.get("titulo") or f"WSL Programado ({vid})",
+                    "hora": sched_dt.strftime("%H:%M"),
+                    "fecha_completa": sched_dt.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                    "status": "PRONTO",
+                    "servidores": [{
+                        "nombre": "YOUTUBE WSL LIVE",
+                        "url": item.get("url") or f"https://www.youtube.com/watch?v={vid}",
+                        "tipo": "youtube"
+                    }],
+                    "torneo": "WSL · World Surf League",
+                    "sport_hint": "SURF",
+                    "source": "youtube_wsl",
+                    "card_id": f"youtube_{vid}",
+                })
+                LOG.info(f"🏄 WSL programado en ventana: {item.get('titulo')} ({vid}) -> {sched_dt.isoformat()}")
 
-            LOG.info(f"🏄 WSL detectados: {len(live_by_id)} en vivo, {len(eventos_wsl)-len(live_by_id)} programados en ventana")
+            # Guardar / fusionar en agenda_surf.json para el hub central
+            if surf_json_items:
+                guardar_agenda_surf(surf_json_items)
+
+            LOG.info(f"🏄 WSL confirmados: {len(live_by_id)} en vivo, {len(upcoming_by_id)} programados en ventana")
             await context.close()
         except Exception as e:
             LOG.error(f"Error consultando WSL: {e}")
@@ -1274,27 +1380,6 @@ async def main():
     contenido_all = generar_agenda_all(clasificados, ahora)
     (LOCAL_OUT / "agenda_all.json").write_text(contenido_all, encoding="utf-8")
     LOG.info("✅ Guardado agenda_all.json (unificado)")
-
-    # Limpieza de agenda_surf.json (ventana 24h)
-    try:
-        if AGENDA_SURF_PATH.exists():
-            data = json.loads(AGENDA_SURF_PATH.read_text(encoding="utf-8"))
-            ahora_dt = datetime.now(timezone.utc)
-            vigentes = []
-            for ev in data.get("eventos", []):
-                if ev.get("live_status") == "was_live":
-                    continue
-                sched = _parse_iso_utc(ev.get("scheduledStart"))
-                if sched and (ahora_dt - sched) > SURF_VENTANA_DESPUES:
-                    continue
-                vigentes.append(ev)
-            if len(vigentes) != len(data.get("eventos", [])):
-                data["eventos"] = vigentes
-                data["total"] = len(vigentes)
-                AGENDA_SURF_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-                LOG.info(f"🧹 Agenda surf depurada: {len(vigentes)} eventos vigentes")
-    except Exception as e:
-        LOG.warning(f"No se pudo depurar agenda_surf.json: {e}")
 
     return 0
 
