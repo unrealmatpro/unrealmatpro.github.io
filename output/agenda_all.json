@@ -1,6 +1,6 @@
 {
-  "fecha_actualizacion": "2026-12-18T13:02:02Z",
-  "total": 24,
+  "fecha_actualizacion": "2026-12-18T13:13:11Z",
+  "total": 28,
   "eventos": [
     {
       "id": "evt_20",
@@ -97,6 +97,98 @@
       "deporte": "NBA",
       "subdeporte": "NBA",
       "deporte_upper": "NBA"
+    },
+    {
+      "id": "wsl_live_HyPnIp34QIA",
+      "titulo": "RE-AIR Lexus Pipe Masters 2026",
+      "hora": "13:13",
+      "fecha_completa": "2026-12-18T13:13:11Z",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=HyPnIp34QIA",
+          "tipo": "youtube"
+        }
+      ],
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
+      "card_id": "youtube_HyPnIp34QIA",
+      "confirmado_en": [
+        "youtube_wsl"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "SURF",
+      "deporte_upper": "OTROS"
+    },
+    {
+      "id": "wsl_live_qrW3UmiAqmU",
+      "titulo": "🔴 AO VIVO Lexus Pipe Masters 2026 - Dia 3",
+      "hora": "13:13",
+      "fecha_completa": "2026-12-18T13:13:11Z",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=qrW3UmiAqmU",
+          "tipo": "youtube"
+        }
+      ],
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
+      "card_id": "youtube_qrW3UmiAqmU",
+      "confirmado_en": [
+        "youtube_wsl"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "SURF",
+      "deporte_upper": "OTROS"
+    },
+    {
+      "id": "wsl_live_NHpHPZPv2jY",
+      "titulo": "🔴 AO VIVO Lexus Pipe Masters 2026 - Dia 2",
+      "hora": "13:13",
+      "fecha_completa": "2026-12-18T13:13:11Z",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=NHpHPZPv2jY",
+          "tipo": "youtube"
+        }
+      ],
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
+      "card_id": "youtube_NHpHPZPv2jY",
+      "confirmado_en": [
+        "youtube_wsl"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "SURF",
+      "deporte_upper": "OTROS"
+    },
+    {
+      "id": "wsl_live_rXZeN_GvdAY",
+      "titulo": "🔴 AO VIVO Lexus Pipe Masters 2026- Dia 1",
+      "hora": "13:13",
+      "fecha_completa": "2026-12-18T13:13:11Z",
+      "status": "EN VIVO",
+      "servidores": [
+        {
+          "nombre": "YOUTUBE WSL LIVE",
+          "url": "https://www.youtube.com/watch?v=rXZeN_GvdAY",
+          "tipo": "youtube"
+        }
+      ],
+      "torneo": "WSL · World Surf League",
+      "source": "youtube_wsl",
+      "card_id": "youtube_rXZeN_GvdAY",
+      "confirmado_en": [
+        "youtube_wsl"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "SURF",
+      "deporte_upper": "OTROS"
     },
     {
       "id": "evt_0",
