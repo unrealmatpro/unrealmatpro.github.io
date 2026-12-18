@@ -119,6 +119,9 @@
     .sport-badge.MLB { background: rgba(239,68,68,0.15); color: #ef4444; border: 1px solid rgba(239,68,68,0.35); }
     .sport-badge.NFL { background: rgba(34,197,94,0.15); color: #22c55e; border: 1px solid rgba(34,197,94,0.35); }
     .sport-badge.UFC { background: rgba(220,38,38,0.15); color: #dc2626; border: 1px solid rgba(220,38,38,0.35); }
+    .sport-badge.MMA { background: rgba(220,38,38,0.15); color: #f87171; border: 1px solid rgba(220,38,38,0.35); }
+    .sport-badge.BOXEO { background: rgba(220,38,38,0.15); color: #f87171; border: 1px solid rgba(220,38,38,0.35); }
+    .sport-badge.SURF { background: rgba(14,165,233,0.15); color: #38bdf8; border: 1px solid rgba(14,165,233,0.35); }
     .sport-badge.OTROS { background: rgba(157,78,221,0.15); color: #c77dff; border: 1px solid rgba(157,78,221,0.35); }
     
     /* TOASTS */
@@ -208,7 +211,7 @@
   let filtroEstado = 'TODOS';
 
   const HOUR_MS = 60 * 60 * 1000;
-  const DURACION_MS = { FUTBOL: 2*HOUR_MS, NBA: 2.5*HOUR_MS, F1: 1.5*HOUR_MS, NFL: 3*HOUR_MS, NHL: 3*HOUR_MS, MLB: 3*HOUR_MS, TENIS: 3*HOUR_MS, UFC: 6*HOUR_MS, MMA: 6*HOUR_MS, BOXEO: 6*HOUR_MS, WRESTLING: 6*HOUR_MS, OTROS: 3*HOUR_MS };
+  const DURACION_MS = { FUTBOL: 2*HOUR_MS, NBA: 2.5*HOUR_MS, F1: 1.5*HOUR_MS, NFL: 3*HOUR_MS, NHL: 3*HOUR_MS, MLB: 3*HOUR_MS, TENIS: 3*HOUR_MS, UFC: 6*HOUR_MS, MMA: 6*HOUR_MS, BOXEO: 6*HOUR_MS, WRESTLING: 6*HOUR_MS, SURF: 12*HOUR_MS, OTROS: 3*HOUR_MS };
   function getDuracionMs(sportKey){ return DURACION_MS[sportKey] || DURACION_MS.OTROS; }
 
   /* ============ BANNER OFFLINE ============ */
@@ -266,24 +269,39 @@
   function escapeHTML(str){ if(!str) return ''; return String(str).replace(/[&<>'"]/g, t=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[t])); }
   function jsonAttr(s){ return escapeHTML(JSON.stringify(s==null?'':s)); }
   function normalizar(t){ return (t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase(); }
+
+  /* ============ VALIDACIÓN DE URLs (incluye YouTube para SURF) ============ */
   function isValidStreamUrl(url){
-  if(!url || typeof url !== 'string') return false;
-  try{
-    const u = new URL(url);
-    if(u.protocol !== 'https:' && u.protocol !== 'http:') return false;
-    const h = u.hostname.toLowerCase();
-    return /^streamxhd\d*\.[a-z]{2,}$/.test(h)
-        || /^stream\d+\.[a-z]{2,}$/.test(h)
-        || /(^|\.)youtube\.com$/.test(h)
-        || /(^|\.)youtu\.be$/.test(h);
-  }catch(e){ return false; }
-}
+    if(!url || typeof url !== 'string') return false;
+    try{
+      const u = new URL(url);
+      if(u.protocol !== 'https:' && u.protocol !== 'http:') return false;
+      const h = u.hostname.toLowerCase();
+      return /^streamxhd\d*\.[a-z]{2,}$/.test(h)
+          || /^stream\d+\.[a-z]{2,}$/.test(h)
+          || /(^|\.)youtube\.com$/.test(h)
+          || /(^|\.)youtu\.be$/.test(h);
+    }catch(e){ return false; }
+  }
+
   function parseEventDate(e){
     if(e.fecha_completa){ let d=new Date(e.fecha_completa); if(!isNaN(d.getTime())) return d; if(/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(e.fecha_completa)){ let d2=new Date(e.fecha_completa.replace(" ","T")+":00-05:00"); if(!isNaN(d2.getTime())) return d2; } }
     if(e.hora && e.hora!=="00:00"){ const now=new Date(); const utc=new Date(now.getTime()-(5*60*60*1000)); const iso=`${utc.getUTCFullYear()}-${String(utc.getUTCMonth()+1).padStart(2,'0')}-${String(utc.getUTCDate()).padStart(2,'0')}T${e.hora}:00-05:00`; let d3=new Date(iso); if(!isNaN(d3.getTime())) return d3; }
     return null;
   }
-  function getDynamicStatus(date, orig){ if(!date) return orig||"PRÓXIMO"; const dur = getDuracionMs(DEPORTE_ACTUAL); const diff=(new Date().getTime()-date.getTime()); if(diff<0) return "PRÓXIMO"; if(diff<=dur) return "EN VIVO"; return "FINALIZADO"; }
+
+  /* ============ ESTADO DINÁMICO (respeta EN VIVO del scraper) ============ */
+  function getDynamicStatus(date, orig){
+    if(orig === 'EN VIVO') return 'EN VIVO';
+    if(orig === 'FINALIZADO') return 'FINALIZADO';
+    if(!date) return orig || 'PRÓXIMO';
+    const dur = getDuracionMs(DEPORTE_ACTUAL);
+    const diff = (new Date().getTime() - date.getTime());
+    if(diff < 0) return 'PRÓXIMO';
+    if(diff <= dur) return 'EN VIVO';
+    return 'FINALIZADO';
+  }
+
   function getSlotCount(){ return document.querySelectorAll('.stadium-monitor').length; }
   function findFirstEmptySlot(){ for(let i=0;i<getSlotCount();i++){ if(!slotData[i]||!slotData[i].url) return i; } return -1; }
 
@@ -379,13 +397,12 @@
     }
   }
 
+  /* ============ CARGA DE AGENDA ============ */
   async function cargarAgenda(){
     try{
       const res = await fetchWithBackoff(`../output/agenda_otros.json?v=${Date.now()}`);
       const data = await res.json();
       const lista = data.eventos || [];
-      const ahora = new Date();
-      const dur = getDuracionMs(DEPORTE_ACTUAL);
 
       // 1. Normalizar
       const normalizados = lista.map(e => {
@@ -399,28 +416,33 @@
           item.servidores = [];
         }
         item.eventDateObj = parseEventDate(item);
-        
-        const t = normalizar(item.titulo + ' ' + (item.torneo||''));
-        if(/WWE|AEW|TNA|NJPW|IMPACT|WRESTLING|SMACKDOWN|RAW/.test(t)) item.subdeporte = 'WRESTLING';
-        else if(/NHL|HOCKEY/.test(t)) item.subdeporte = 'NHL';
-        else if(/MLB|BASEBALL|BEISBOL/.test(t)) item.subdeporte = 'MLB';
-        else if(/NFL/.test(t)) item.subdeporte = 'NFL';
-        else if(/UFC|MMA|BOXING|BOXEO/.test(t)) item.subdeporte = 'UFC';
-        else item.subdeporte = 'OTROS';
+
+        // Subdeporte: respetar el del scraper; si no, inferir por título/torneo
+        if(!item.subdeporte){
+          const t = normalizar((item.titulo||'') + ' ' + (item.torneo||''));
+          if(/WWE|AEW|TNA|NJPW|IMPACT|WRESTLING|SMACKDOWN|RAW/.test(t)) item.subdeporte = 'WRESTLING';
+          else if(/NHL|HOCKEY/.test(t)) item.subdeporte = 'NHL';
+          else if(/MLB|BASEBALL|BEISBOL/.test(t)) item.subdeporte = 'MLB';
+          else if(/NFL/.test(t)) item.subdeporte = 'NFL';
+          else if(/SURF|WSL|PIPE MASTERS|CHAMPIONSHIP TOUR|CHALLENGER SERIES/.test(t)) item.subdeporte = 'SURF';
+          else if(/UFC|MMA|BOXING|BOXEO/.test(t)) item.subdeporte = 'UFC';
+          else item.subdeporte = 'OTROS';
+        }
         return item;
       });
 
-      // 2. AGRUPACIÓN POR FECHA COMPLETA (Para evitar duplicados por diferencia horaria)
+      // 2. Dedup usando card_id del scraper (si existe) para no duplicar
       const map = new Map();
       for (const item of normalizados) {
-        if(!item.eventDateObj) continue;
-        const diff = ahora.getTime() - item.eventDateObj.getTime();
-        if(diff > dur) continue; // Omitir finalizados
+        const status = getDynamicStatus(item.eventDateObj, item.status);
+        if(status === 'FINALIZADO') continue;
+        if(!item.eventDateObj && !item.card_id) continue;
 
-        const titleClean = normalizar(item.titulo || item.summary).replace(/[^A-Z0-9]/g, '');
-        const dateKey = item.eventDateObj.toISOString().split('.')[0]; 
-        const key = titleClean + '_' + dateKey;
-        
+        const key = item.card_id || (
+          normalizar(item.titulo || item.summary).replace(/[^A-Z0-9]/g, '') +
+          '_' + (item.eventDateObj ? item.eventDateObj.toISOString().split('.')[0] : 'nodate')
+        );
+
         if (!map.has(key)) {
           map.set(key, { ...item, servidores: [...item.servidores] });
         } else {
@@ -432,9 +454,13 @@
           });
         }
       }
-      
+
       datosOriginales = Array.from(map.values());
-      datosOriginales.sort((a,b) => a.eventDateObj.getTime() - b.eventDateObj.getTime());
+      datosOriginales.sort((a,b) => {
+        const ta = a.eventDateObj ? a.eventDateObj.getTime() : Number.MAX_SAFE_INTEGER;
+        const tb = b.eventDateObj ? b.eventDateObj.getTime() : Number.MAX_SAFE_INTEGER;
+        return ta - tb;
+      });
 
       lastSyncOk = true;
       hideOfflineBanner();
@@ -584,6 +610,7 @@
     document.getElementById('exit-cinema-btn').style.display='none';
   }
 
+  /* ============ NOTIFICACIONES (corregido: solo OTROS) ============ */
   function checkUpcomingEvents(){
     const now = Date.now();
     const cutoff = now - 24*60*60*1000;
@@ -594,7 +621,7 @@
     const WINDOW_END = 10 * 60 * 1000;
     const eventsList = datosOriginales || [];
     for(const e of eventsList){
-      if(e.deporte === DEPORTE_ACTUAL) continue;
+      if(e.deporte !== DEPORTE_ACTUAL) continue;
       if(!e.eventDateObj) continue;
       const t = e.eventDateObj.getTime();
       if(t < now + WINDOW_START) continue;
