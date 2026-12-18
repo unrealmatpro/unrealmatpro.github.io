@@ -20,7 +20,6 @@
     }
     * { margin: 0; padding: 0; box-sizing: border-box; }
     
-    /* FONDO INMERSIVO */
     body { 
       background: var(--otros-dark); 
       color: var(--text-main); 
@@ -35,7 +34,6 @@
     
     .stadium-app { width: 100%; height: 100vh; display: flex; flex-direction: column; }
     
-    /* HEADER ESTILO NEÓN */
     header { 
       height: 76px; 
       display: flex; 
@@ -83,7 +81,6 @@
     .alt-btn { background: rgba(255,255,255,0.05); color: #fff; border: 1px solid rgba(255,255,255,0.1); padding: 8px 16px; border-radius: 4px; cursor: pointer; font-size: 12px; font-weight: 800; transition: 0.2s; text-transform: uppercase; }
     .alt-btn:hover { background: var(--otros-purple); border-color: var(--otros-purple); box-shadow: 0 0 10px rgba(157, 78, 221, 0.4); }
     
-    /* SIDEBAR ESTILO ESTADÍSTICAS */
     .stadium-sidebar { background: #0f0620; border-left: 1px solid rgba(255,255,255,0.05); display: flex; flex-direction: column; height: 100%; overflow: hidden; }
     .tab-navigation { display: flex; background: rgba(0, 0, 0, 0.4); border-bottom: 2px solid var(--otros-purple); flex-shrink: 0; }
     .tab-link { flex: 1; padding: 14px; background: transparent; border: none; color: var(--text-soft); font-weight: 800; font-size: 12px; text-align: center; text-transform: uppercase; letter-spacing: 1px; }
@@ -100,7 +97,6 @@
     .tab-content::-webkit-scrollbar-thumb { background: var(--otros-purple); border-radius: 3px; }
     .tab-content::-webkit-scrollbar-thumb:hover { background: var(--otros-gold); }
     
-    /* TARJETAS DE EVENTOS */
     .stadium-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.05); border-radius: 4px; padding: 12px; cursor: pointer; transition: 0.2s; position: relative; border-left: 4px solid var(--otros-purple); flex-shrink: 0; }
     .stadium-card:hover { background: rgba(255,255,255,0.07); border-left-color: var(--otros-gold); transform: translateX(3px); box-shadow: 0 4px 12px rgba(0,0,0,0.5); }
     .card-top { display: flex; justify-content: space-between; margin-bottom: 6px; align-items: center; }
@@ -112,7 +108,6 @@
     #exit-cinema-btn { position: fixed; bottom: 24px; right: 24px; background: var(--otros-purple); color: white; border: none; padding: 14px 22px; border-radius: 50px; font-size: 12px; font-weight: 800; cursor: pointer; z-index: 99999; display: none; box-shadow: 0 6px 20px rgba(0,0,0,0.7); transition: 0.2s; text-transform: uppercase; letter-spacing: 1px; }
     #exit-cinema-btn:hover { background: #7a3eb0; }
     
-    /* BADGES DE DEPORTES */
     .sport-badge { display: inline-flex; align-items: center; gap: 4px; font-size: 9px; font-weight: 800; padding: 2px 7px; border-radius: 3px; text-transform: uppercase; letter-spacing: 0.5px; }
     .sport-badge.WRESTLING { background: rgba(255,183,0,0.15); color: #ffb700; border: 1px solid rgba(255,183,0,0.35); }
     .sport-badge.NHL { background: rgba(56,189,248,0.15); color: #38bdf8; border: 1px solid rgba(56,189,248,0.35); }
@@ -124,7 +119,6 @@
     .sport-badge.SURF { background: rgba(14,165,233,0.15); color: #38bdf8; border: 1px solid rgba(14,165,233,0.35); }
     .sport-badge.OTROS { background: rgba(157,78,221,0.15); color: #c77dff; border: 1px solid rgba(157,78,221,0.35); }
     
-    /* TOASTS */
     .um-toast-container { position: fixed; bottom: 20px; right: 20px; z-index: 99998; display: flex; flex-direction: column; gap: 10px; max-width: 340px; }
     .um-toast { background: linear-gradient(135deg, #1e0f33 0%, #0a0612 100%); border: 1px solid var(--toast-accent); border-left: 4px solid var(--toast-accent); border-radius: 8px; padding: 14px 16px; box-shadow: 0 8px 32px rgba(0,0,0,0.6); display: flex; flex-direction: column; gap: 10px; animation: toastSlideIn 0.3s ease; }
     .um-toast-header { display: flex; align-items: center; gap: 8px; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: var(--toast-accent); }
@@ -214,7 +208,6 @@
   const DURACION_MS = { FUTBOL: 2*HOUR_MS, NBA: 2.5*HOUR_MS, F1: 1.5*HOUR_MS, NFL: 3*HOUR_MS, NHL: 3*HOUR_MS, MLB: 3*HOUR_MS, TENIS: 3*HOUR_MS, UFC: 6*HOUR_MS, MMA: 6*HOUR_MS, BOXEO: 6*HOUR_MS, WRESTLING: 6*HOUR_MS, SURF: 12*HOUR_MS, OTROS: 3*HOUR_MS };
   function getDuracionMs(sportKey){ return DURACION_MS[sportKey] || DURACION_MS.OTROS; }
 
-  /* ============ BANNER OFFLINE ============ */
   function ensureOfflineBanner(){
     if(document.getElementById('offline-banner')) return;
     const div = document.createElement('div');
@@ -249,7 +242,6 @@
     if(b) b.classList.remove('visible');
   }
 
-  /* ============ BACKOFF ============ */
   async function fetchWithBackoff(url, retries=3, baseDelayMs=1000){
     for(let attempt=0; attempt<=retries; attempt++){
       try{
@@ -270,7 +262,7 @@
   function jsonAttr(s){ return escapeHTML(JSON.stringify(s==null?'':s)); }
   function normalizar(t){ return (t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase(); }
 
-  /* ============ VALIDACIÓN DE URLs (incluye YouTube para SURF) ============ */
+  /* ============ VALIDACIÓN Y CONVERSIÓN A EMBED ============ */
   function isValidStreamUrl(url){
     if(!url || typeof url !== 'string') return false;
     try{
@@ -284,13 +276,45 @@
     }catch(e){ return false; }
   }
 
+  function isYouTubeUrl(url){
+    try{
+      const h = new URL(url).hostname.toLowerCase();
+      return /(^|\.)youtube\.com$/.test(h) || /(^|\.)youtu\.be$/.test(h);
+    }catch(e){ return false; }
+  }
+
+  function toEmbedUrl(url, muted){
+    try{
+      const u = new URL(url);
+      const h = u.hostname.toLowerCase();
+      if(/(^|\.)youtube\.com$/.test(h) || /(^|\.)youtu\.be$/.test(h)){
+        let vid = '';
+        if(/(^|\.)youtu\.be$/.test(h)){
+          vid = u.pathname.replace(/^\//, '').split('/')[0];
+        } else {
+          vid = u.searchParams.get('v') || '';
+          if(!vid){
+            const m = u.pathname.match(/\/(?:live|embed|shorts)\/([a-zA-Z0-9_-]{11})/);
+            if(m) vid = m[1];
+          }
+        }
+        if(vid){
+          let embed = `https://www.youtube.com/embed/${vid}?autoplay=1&playsinline=1&rel=0`;
+          if(muted) embed += '&mute=1';
+          return embed;
+        }
+      }
+      if(muted){ const sep = url.includes('?') ? '&' : '?'; return url + sep + 'mute=1'; }
+      return url;
+    }catch(e){ return url; }
+  }
+
   function parseEventDate(e){
     if(e.fecha_completa){ let d=new Date(e.fecha_completa); if(!isNaN(d.getTime())) return d; if(/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(e.fecha_completa)){ let d2=new Date(e.fecha_completa.replace(" ","T")+":00-05:00"); if(!isNaN(d2.getTime())) return d2; } }
     if(e.hora && e.hora!=="00:00"){ const now=new Date(); const utc=new Date(now.getTime()-(5*60*60*1000)); const iso=`${utc.getUTCFullYear()}-${String(utc.getUTCMonth()+1).padStart(2,'0')}-${String(utc.getUTCDate()).padStart(2,'0')}T${e.hora}:00-05:00`; let d3=new Date(iso); if(!isNaN(d3.getTime())) return d3; }
     return null;
   }
 
-  /* ============ ESTADO DINÁMICO (respeta EN VIVO del scraper) ============ */
   function getDynamicStatus(date, orig){
     if(orig === 'EN VIVO') return 'EN VIVO';
     if(orig === 'FINALIZADO') return 'FINALIZADO';
@@ -380,16 +404,27 @@
   function renderStream(slotIdx, url, muted){
     const core=document.getElementById('stadium-core-'+slotIdx); if(!core) return;
     if(!isValidStreamUrl(url)){ core.innerHTML='<div style="color:#ff3b30;padding:20px;text-align:center;"><i class="fas fa-shield-alt" style="font-size:30px;margin-bottom:10px;"></i><br>URL bloqueada.</div>'; return; }
-    let finalUrl=url; if(muted){ const sep=url.includes('?')?'&':'?'; finalUrl=url+sep+'mute=1'; }
-    const isMobile=/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+
+    const yt = isYouTubeUrl(url);
+    const finalUrl = toEmbedUrl(url, muted);
+    const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+
     core.innerHTML='';
     const f=document.createElement('iframe');
-    f.src=finalUrl; f.style.cssText='width:100%;height:100%;border:none;';
-    f.setAttribute('allowfullscreen','true'); f.setAttribute('webkitallowfullscreen','true'); f.setAttribute('mozallowfullscreen','true');
-    f.setAttribute('sandbox','allow-scripts allow-same-origin allow-presentation allow-popups allow-popups-to-escape-sandbox allow-forms');
-    f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture; user-activation';
+    f.src=finalUrl;
+    f.style.cssText='width:100%;height:100%;border:none;';
+    f.setAttribute('allowfullscreen','true');
+    f.setAttribute('webkitallowfullscreen','true');
+    f.setAttribute('mozallowfullscreen','true');
+    f.allow='autoplay; encrypted-media; picture-in-picture';
     f.setAttribute('referrerpolicy','no-referrer-when-downgrade');
+
+    if(!yt){
+      f.setAttribute('sandbox','allow-scripts allow-same-origin allow-presentation allow-popups allow-popups-to-escape-sandbox allow-forms');
+    }
+
     core.appendChild(f);
+
     if(isMobile){
       const ov=document.createElement('div'); ov.style.cssText='position:absolute;bottom:10px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,0.85);color:#ffcc00;padding:8px 15px;border-radius:6px;font-size:10px;font-weight:bold;text-align:center;width:90%;max-width:400px;z-index:99999;border:1px solid #ffcc00;pointer-events:none;';
       ov.innerHTML='⚠️ Si el video no carga, activa el <b>bloqueador de ventanas emergentes</b>.';
@@ -397,14 +432,12 @@
     }
   }
 
-  /* ============ CARGA DE AGENDA ============ */
   async function cargarAgenda(){
     try{
       const res = await fetchWithBackoff(`../output/agenda_otros.json?v=${Date.now()}`);
       const data = await res.json();
       const lista = data.eventos || [];
 
-      // 1. Normalizar
       const normalizados = lista.map(e => {
         const item = { ...e };
         item.deporte = 'OTROS';
@@ -417,7 +450,6 @@
         }
         item.eventDateObj = parseEventDate(item);
 
-        // Subdeporte: respetar el del scraper; si no, inferir por título/torneo
         if(!item.subdeporte){
           const t = normalizar((item.titulo||'') + ' ' + (item.torneo||''));
           if(/WWE|AEW|TNA|NJPW|IMPACT|WRESTLING|SMACKDOWN|RAW/.test(t)) item.subdeporte = 'WRESTLING';
@@ -431,7 +463,6 @@
         return item;
       });
 
-      // 2. Dedup usando card_id del scraper (si existe) para no duplicar
       const map = new Map();
       for (const item of normalizados) {
         const status = getDynamicStatus(item.eventDateObj, item.status);
@@ -610,7 +641,6 @@
     document.getElementById('exit-cinema-btn').style.display='none';
   }
 
-  /* ============ NOTIFICACIONES (corregido: solo OTROS) ============ */
   function checkUpcomingEvents(){
     const now = Date.now();
     const cutoff = now - 24*60*60*1000;
