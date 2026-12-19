@@ -1,73 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-19T02:34:50Z",
+  "fecha_actualizacion": "2026-12-19T08:29:55Z",
   "total": 5,
   "eventos": [
     {
-      "id": "evt_12",
-      "titulo": "Monterrey vs América",
-      "hora": "02:00",
-      "fecha_completa": "2026-12-18T21:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "Canal 5 MX",
-          "url": "https://streamxhd1.com/live1.php?stream=canal5mx"
-        },
-        {
-          "nombre": "TUDN MX",
-          "url": "https://streamxhd1.com/live1.php?stream=tudnmx"
-        },
-        {
-          "nombre": "TUDN USA",
-          "url": "https://streamxhd1.com/live1.php?stream=tudn_usa"
-        }
-      ],
-      "torneo": "Liga MX Femenil",
-      "source": "json",
-      "card_id": "TW9udGVycmV5IHZzIEFtw6lyaWNhfEFtw6lyaWNhfDIwMjYtMTItMThUMjE6MDA6MDAtMDU6MDB8TGlnYSBNWCBGZW1lbmls",
-      "card_meta": "Monterrey vs América|América|2026-12-18T21:00:00-05:00|Liga MX Femenil",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_13",
-      "titulo": "Vancouver Whitecaps vs New England Revolution",
-      "hora": "02:00",
-      "fecha_completa": "2026-12-18T21:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "Apple TV 1",
-          "url": "https://streamxhd1.com/live1.php?stream=appletv1"
-        },
-        {
-          "nombre": "FOX DEPORTES USA",
-          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
-        }
-      ],
-      "torneo": "MLS",
-      "source": "json",
-      "card_id": "VmFuY291dmVyIFdoaXRlY2FwcyB2cyBOZXcgRW5nbGFuZCBSZXZvbHV0aW9ufE5ldyBFbmdsYW5kIFJldm9sdXRpb258MjAyNi0xMi0xOFQyMTowMDowMC0wNTowMHxNTFM",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_15",
+      "id": "evt_0",
       "titulo": "Bayern Múnich vs Werder Bremen",
-      "hora": "13:30",
+      "hora": "14:30",
       "fecha_completa": "2026-12-18T14:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -104,9 +42,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_16",
+      "id": "evt_1",
       "titulo": "Lecce vs Inter de Milán",
-      "hora": "13:45",
+      "hora": "14:45",
       "fecha_completa": "2026-12-18T14:45:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -127,9 +65,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_17",
+      "id": "evt_2",
       "titulo": "West Bromwich Albion vs Sheffield United",
-      "hora": "14:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-18T15:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -146,6 +84,64 @@
       "source": "json",
       "card_id": "V2VzdCBCcm9td2ljaCBBbGJpb24gdnMgU2hlZmZpZWxkIFVuaXRlZHxTaGVmZmllbGQgVW5pdGVkfDIwMjYtMTItMThUMTU6MDA6MDAtMDU6MDB8Q2hhbXBpb25zaGlw",
       "card_meta": "West Bromwich Albion vs Sheffield United|Sheffield United|2026-12-18T15:00:00-05:00|Championship",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_15",
+      "titulo": "Monterrey vs América",
+      "hora": "21:00",
+      "fecha_completa": "2026-12-18T21:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "Canal 5 MX",
+          "url": "https://streamxhd1.com/live1.php?stream=canal5mx"
+        },
+        {
+          "nombre": "TUDN MX",
+          "url": "https://streamxhd1.com/live1.php?stream=tudnmx"
+        },
+        {
+          "nombre": "TUDN USA",
+          "url": "https://streamxhd1.com/live1.php?stream=tudn_usa"
+        }
+      ],
+      "torneo": "Liga MX Femenil",
+      "source": "json",
+      "card_id": "TW9udGVycmV5IHZzIEFtw6lyaWNhfEFtw6lyaWNhfDIwMjYtMTItMThUMjE6MDA6MDAtMDU6MDB8TGlnYSBNWCBGZW1lbmls",
+      "card_meta": "Monterrey vs América|América|2026-12-18T21:00:00-05:00|Liga MX Femenil",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_16",
+      "titulo": "Vancouver Whitecaps vs New England Revolution",
+      "hora": "21:00",
+      "fecha_completa": "2026-12-18T21:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "Apple TV 1",
+          "url": "https://streamxhd1.com/live1.php?stream=appletv1"
+        },
+        {
+          "nombre": "FOX DEPORTES USA",
+          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
+        }
+      ],
+      "torneo": "MLS",
+      "source": "json",
+      "card_id": "VmFuY291dmVyIFdoaXRlY2FwcyB2cyBOZXcgRW5nbGFuZCBSZXZvbHV0aW9ufE5ldyBFbmdsYW5kIFJldm9sdXRpb258MjAyNi0xMi0xOFQyMTowMDowMC0wNTowMHxNTFM",
+      "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
         "https://streamxhd.st/"
