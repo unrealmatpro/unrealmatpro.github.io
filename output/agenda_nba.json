@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-18T23:24:08Z",
+  "fecha_actualizacion": "2026-12-19T02:34:50Z",
   "total": 12,
   "eventos": [
     {
@@ -7,7 +7,7 @@
       "titulo": "Oklahoma City Thunder vs Charlotte Hornets",
       "hora": "00:00",
       "fecha_completa": "2026-12-18T19:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 1",
@@ -32,7 +32,7 @@
       "titulo": "New York Knicks vs Washington Wizards",
       "hora": "00:00",
       "fecha_completa": "2026-12-18T19:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 2",
@@ -57,7 +57,7 @@
       "titulo": "Golden State Warriors vs Toronto Raptors",
       "hora": "00:00",
       "fecha_completa": "2026-12-18T19:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 3",
@@ -86,7 +86,7 @@
       "titulo": "Cleveland Cavaliers vs Detroit Pistons",
       "hora": "00:30",
       "fecha_completa": "2026-12-18T19:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 4",
@@ -111,7 +111,7 @@
       "titulo": "Utah Jazz vs Boston Celtics",
       "hora": "00:30",
       "fecha_completa": "2026-12-18T19:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 5",
@@ -136,7 +136,7 @@
       "titulo": "Orlando Magic vs Brooklyn Nets",
       "hora": "00:30",
       "fecha_completa": "2026-12-18T19:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 6",
@@ -161,7 +161,7 @@
       "titulo": "Chicago Bulls vs San Antonio Spurs",
       "hora": "01:00",
       "fecha_completa": "2026-12-18T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 7",
@@ -186,7 +186,7 @@
       "titulo": "Phoenix Suns vs Milwaukee Bucks",
       "hora": "01:00",
       "fecha_completa": "2026-12-18T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 8",
@@ -211,7 +211,7 @@
       "titulo": "Los Angeles Clippers vs Miami Heat",
       "hora": "01:00",
       "fecha_completa": "2026-12-18T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 9",
@@ -236,7 +236,7 @@
       "titulo": "Houston Rockets vs Memphis Grizzlies",
       "hora": "01:00",
       "fecha_completa": "2026-12-18T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA League Pass 10",
@@ -261,7 +261,7 @@
       "titulo": "Los Angeles Lakers vs Minnesota Timberwolves",
       "hora": "01:00",
       "fecha_completa": "2026-12-18T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA League Pass 11",
@@ -286,7 +286,7 @@
       "titulo": "Sacramento Kings vs New Orleans Pelicans",
       "hora": "01:00",
       "fecha_completa": "2026-12-18T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA League Pass 12",

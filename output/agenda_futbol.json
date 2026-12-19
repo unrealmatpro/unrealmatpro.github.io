@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-18T23:24:08Z",
+  "fecha_actualizacion": "2026-12-19T02:34:50Z",
   "total": 5,
   "eventos": [
     {
@@ -7,7 +7,7 @@
       "titulo": "Monterrey vs América",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "Canal 5 MX",
@@ -40,7 +40,7 @@
       "titulo": "Vancouver Whitecaps vs New England Revolution",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "Apple TV 1",

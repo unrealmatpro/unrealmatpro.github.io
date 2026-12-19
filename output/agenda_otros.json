@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-18T23:24:08Z",
+  "fecha_actualizacion": "2026-12-19T02:34:50Z",
   "total": 3,
   "eventos": [
     {
@@ -7,7 +7,7 @@
       "titulo": "Davi Costa vs Mason Hartshorn",
       "hora": "02:00",
       "fecha_completa": "2026-12-18T21:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -34,8 +34,8 @@
     {
       "id": "wsl_live_ryJUXKZfZ60",
       "titulo": "🔴 AO VIVO Lexus Pipe Masters 2026 - FINALS DAY",
-      "hora": "23:23",
-      "fecha_completa": "2026-12-18T23:23:58Z",
+      "hora": "02:34",
+      "fecha_completa": "2026-12-19T02:34:40Z",
       "status": "EN VIVO",
       "servidores": [
         {
@@ -56,8 +56,8 @@
     {
       "id": "wsl_live_6_fTYcyQyHk",
       "titulo": "🔴 WATCH LIVE Lexus Pipe Masters 2026 - Finals Day",
-      "hora": "23:23",
-      "fecha_completa": "2026-12-18T23:23:58Z",
+      "hora": "02:34",
+      "fecha_completa": "2026-12-19T02:34:40Z",
       "status": "EN VIVO",
       "servidores": [
         {
