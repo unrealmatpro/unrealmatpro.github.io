@@ -1,39 +1,112 @@
 {
-  "fecha_actualizacion": "2026-12-19T08:29:55Z",
-  "total": 3,
+  "fecha_actualizacion": "2026-12-19T14:35:13Z",
+  "total": 6,
   "eventos": [
     {
-      "id": "evt_17",
-      "titulo": "Davi Costa vs Mason Hartshorn",
-      "hora": "21:00",
-      "fecha_completa": "2026-12-18T21:00:00-05:00",
-      "status": "FINALIZADO",
+      "id": "evt_21",
+      "titulo": "Anthony Cacace vs Nick Ball",
+      "hora": "19:00",
+      "fecha_completa": "2026-12-19T14:00:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
           "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        },
-        {
-          "nombre": "ESPN DEPORTES",
-          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
+          "url": "https://stream04.xyz/libre/live1.php?stream=espn2"
         }
       ],
-      "torneo": "MMA LFA 248",
+      "torneo": "Boxeo",
       "source": "json",
-      "card_id": "RGF2aSBDb3N0YSB2cyBNYXNvbiBIYXJ0c2hvcm58TWFzb24gSGFydHNob3JufDIwMjYtMTItMThUMjE6MDA6MDAtMDU6MDB8TU1BIExGQSAyNDg",
-      "card_meta": "",
+      "card_id": "QW50aG9ueSBDYWNhY2UgdnMgTmljayBCYWxsfE5pY2sgQmFsbHwyMDI2LTEyLTE5VDE0OjAwOjAwLTA1OjAwfEJveGVv",
+      "card_meta": "Anthony Cacace vs Nick Ball|Nick Ball|2026-12-19T14:00:00-05:00|Boxeo",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
-      "subdeporte": "MMA"
+      "subdeporte": "BOXEO"
+    },
+    {
+      "id": "evt_26",
+      "titulo": "Seattle Seahawks vs Philadelphia Eagles",
+      "hora": "22:00",
+      "fecha_completa": "2026-12-19T17:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 3",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espn3"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "U2VhdHRsZSBTZWFoYXdrcyB2cyBQaGlsYWRlbHBoaWEgRWFnbGVzfFBoaWxhZGVscGhpYSBFYWdsZXN8MjAyNi0xMi0xOVQxNzowMDowMC0wNTowMHxORkw",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_33",
+      "titulo": "Chicago Bears vs Buffalo Bills",
+      "hora": "01:20",
+      "fecha_completa": "2026-12-19T20:20:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 3",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espn3"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "Q2hpY2FnbyBCZWFycyB2cyBCdWZmYWxvIEJpbGxzfEJ1ZmZhbG8gQmlsbHN8MjAyNi0xMi0xOVQyMDoyMDowMC0wNTowMHxORkw",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_35",
+      "titulo": "Adrián Curiel vs Pedro Guevara",
+      "hora": "02:00",
+      "fecha_completa": "2026-12-19T21:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espn2"
+        }
+      ],
+      "torneo": "Boxeo",
+      "source": "json",
+      "card_id": "QWRyacOhbiBDdXJpZWwgdnMgUGVkcm8gR3VldmFyYXxQZWRybyBHdWV2YXJhfDIwMjYtMTItMTlUMjE6MDA6MDAtMDU6MDB8Qm94ZW8",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "BOXEO"
     },
     {
       "id": "wsl_live_ryJUXKZfZ60",
       "titulo": "🔴 AO VIVO Lexus Pipe Masters 2026 - FINALS DAY",
-      "hora": "08:29",
-      "fecha_completa": "2026-12-19T08:29:46Z",
+      "hora": "14:35",
+      "fecha_completa": "2026-12-19T14:35:03Z",
       "status": "EN VIVO",
       "servidores": [
         {
@@ -54,8 +127,8 @@
     {
       "id": "wsl_live_6_fTYcyQyHk",
       "titulo": "🔴 WATCH LIVE Lexus Pipe Masters 2026 - Finals Day",
-      "hora": "08:29",
-      "fecha_completa": "2026-12-19T08:29:46Z",
+      "hora": "14:35",
+      "fecha_completa": "2026-12-19T14:35:03Z",
       "status": "EN VIVO",
       "servidores": [
         {
