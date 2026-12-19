@@ -1,183 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-19T18:45:14Z",
-  "total": 51,
+  "fecha_actualizacion": "2026-12-19T21:47:39Z",
+  "total": 49,
   "eventos": [
     {
-      "id": "evt_0",
-      "titulo": "AC Milan vs Como",
-      "hora": "17:00",
-      "fecha_completa": "2026-12-19T12:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 16",
-          "url": "https://stream04.xyz/libre/live1.php?stream=disney16"
-        },
-        {
-          "nombre": "ESPN 2",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espn2"
-        }
-      ],
-      "torneo": "Serie A",
-      "source": "json",
-      "card_id": "QUMgTWlsYW4gdnMgQ29tb3xDb21vfDIwMjYtMTItMTkgMTI6MDB8U2VyaWUgQQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
       "id": "evt_1",
-      "titulo": "Lannion vs Le Mans",
-      "hora": "17:00",
-      "fecha_completa": "2026-12-19T12:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "WIN SPORTS +",
-          "url": "https://stream04.xyz/libre/live1.php?stream=winplus"
-        }
-      ],
-      "torneo": "Copa de Francia",
-      "source": "json",
-      "card_id": "TGFubmlvbiB2cyBMZSBNYW5zfExlIE1hbnN8MjAyNi0xMi0xOVQxMjowMDowMC0wNTowMHxDb3BhIGRlIEZyYW5jaWE",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_2",
-      "titulo": "RB Leipzig vs Borussia Dortmund",
-      "hora": "17:30",
-      "fecha_completa": "2026-12-19T12:30:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "Disney+",
-          "url": "https://stream04.xyz/libre/live1.php?stream=disney18"
-        }
-      ],
-      "torneo": "Bundesliga",
-      "source": "json",
-      "card_id": "UkIgTGVpcHppZyB2cyBCb3J1c3NpYSBEb3J0bXVuZHxCb3J1c3NpYSBEb3J0bXVuZHwyMDI2LTEyLTE5VDEyOjMwOjAwLTA1OjAwfEJ1bmRlc2xpZ2E",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_3",
-      "titulo": "Liverpool vs Tottenham Hotspur",
-      "hora": "17:30",
-      "fecha_completa": "2026-12-19T12:30:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "Disney+",
-          "url": "https://stream04.xyz/libre/live1.php?stream=disney17"
-        },
-        {
-          "nombre": "ESPN",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espn"
-        },
-        {
-          "nombre": "ESPN AR",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espnar"
-        },
-        {
-          "nombre": "Telemundo",
-          "url": "https://stream04.xyz/libre/live1.php?stream=telemundo"
-        }
-      ],
-      "torneo": "Premier League",
-      "source": "json",
-      "card_id": "TGl2ZXJwb29sIHZzIFRvdHRlbmhhbSBIb3RzcHVyfFRvdHRlbmhhbSBIb3RzcHVyfDIwMjYtMTItMTlUMTI6MzA6MDAtMDU6MDB8UHJlbWllciBMZWFndWU",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_4",
-      "titulo": "Osasuna vs Villarreal",
-      "hora": "17:30",
-      "fecha_completa": "2026-12-19T12:30:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DSPORTS",
-          "url": "https://stream04.xyz/libre/live1.php?stream=dsports"
-        },
-        {
-          "nombre": "DSports PE",
-          "url": "https://stream04.xyz/libre/live1.php?stream=dsportspe"
-        }
-      ],
-      "torneo": "LaLiga",
-      "source": "json",
-      "card_id": "T3Nhc3VuYSB2cyBWaWxsYXJyZWFsfFZpbGxhcnJlYWx8MjAyNi0xMi0xOVQxMjozMDowMC0wNTowMHxMYUxpZ2E",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_6",
-      "titulo": "Bochum vs Magdeburg",
-      "hora": "19:30",
-      "fecha_completa": "2026-12-19T14:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "FOX SPORTS 1 AR",
-          "url": "https://stream04.xyz/libre/live1.php?stream=fox1ar"
-        }
-      ],
-      "torneo": "2. Bundesliga",
-      "source": "json",
-      "card_id": "Qm9jaHVtIHZzIE1hZ2RlYnVyZ3xNYWdkZWJ1cmd8MjAyNi0xMi0xOVQxNDozMDowMC0wNTowMHwyLiBCdW5kZXNsaWdh",
-      "card_meta": "Bochum vs Magdeburg|Magdeburg|2026-12-19T14:30:00-05:00|2. Bundesliga",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_7",
       "titulo": "Roma vs Juventus",
       "hora": "19:45",
       "fecha_completa": "2026-12-19T14:45:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "Disney+",
@@ -190,7 +20,7 @@
       ],
       "torneo": "Serie A",
       "source": "json",
-      "card_id": "Um9tYSB2cyBKdXZlbnR1c3xKdXZlbnR1c3wyMDI2LTEyLTE5VDE0OjQ1OjAwLTA1OjAwfFNlcmllIEE",
+      "card_id": "Um9tYSB2cyBKdXZlbnR1c3xKdXZlbnR1c3wyMDI2LTEyLTE5IDE0OjQ1fFNlcmllIEE",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
@@ -202,11 +32,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_8",
+      "id": "evt_2",
       "titulo": "Barcelona vs Real Sociedad",
       "hora": "20:00",
       "fecha_completa": "2026-12-19T15:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "Disney+",
@@ -239,11 +69,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_9",
+      "id": "evt_3",
       "titulo": "Saint-Pierre Milizac vs PSG",
       "hora": "20:00",
       "fecha_completa": "2026-12-19T15:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "WIN SPORTS +",
@@ -264,7 +94,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_11",
+      "id": "evt_5",
       "titulo": "River Plate vs Belgrano",
       "hora": "22:30",
       "fecha_completa": "2026-12-19T17:30:00-05:00",
@@ -305,7 +135,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_12",
+      "id": "evt_6",
       "titulo": "Once Caldas vs América de Cali",
       "hora": "23:00",
       "fecha_completa": "2026-12-19T18:00:00-05:00",
@@ -330,7 +160,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_15",
+      "id": "evt_9",
       "titulo": "The Last Dance - Teófilo Gutiérrez",
       "hora": "01:00",
       "fecha_completa": "2026-12-19T20:00:00-05:00",
@@ -355,7 +185,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_20",
+      "id": "evt_14",
       "titulo": "Fiorentina vs Bologna",
       "hora": "11:30",
       "fecha_completa": "2026-12-20T06:30:00-05:00",
@@ -388,7 +218,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_21",
+      "id": "evt_15",
       "titulo": "Heidenheim vs Eintracht Braunschweig",
       "hora": "12:30",
       "fecha_completa": "2026-12-20T07:30:00-05:00",
@@ -413,7 +243,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_22",
+      "id": "evt_16",
       "titulo": "Hannover 96 vs Kaiserslautern",
       "hora": "12:30",
       "fecha_completa": "2026-12-20T07:30:00-05:00",
@@ -438,7 +268,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_23",
+      "id": "evt_17",
       "titulo": "Darmstadt 98 vs Greuther Fürth",
       "hora": "12:30",
       "fecha_completa": "2026-12-20T07:30:00-05:00",
@@ -463,7 +293,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_24",
+      "id": "evt_18",
       "titulo": "Rayo Vallecano vs Málaga",
       "hora": "13:00",
       "fecha_completa": "2026-12-20T08:00:00-05:00",
@@ -500,7 +330,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_25",
+      "id": "evt_19",
       "titulo": "Albacete vs Mallorca",
       "hora": "13:00",
       "fecha_completa": "2026-12-20T08:00:00-05:00",
@@ -525,7 +355,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_26",
+      "id": "evt_20",
       "titulo": "Feyenoord vs FC Twente",
       "hora": "13:30",
       "fecha_completa": "2026-12-20T08:30:00-05:00",
@@ -554,7 +384,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_27",
+      "id": "evt_21",
       "titulo": "Tercer puesto",
       "hora": "13:30",
       "fecha_completa": "2026-12-20T08:30:00-05:00",
@@ -579,7 +409,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_28",
+      "id": "evt_22",
       "titulo": "Castanet vs Olympique Marsella",
       "hora": "13:45",
       "fecha_completa": "2026-12-20T08:45:00-05:00",
@@ -604,7 +434,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_29",
+      "id": "evt_23",
       "titulo": "Torino vs Cagliari",
       "hora": "14:00",
       "fecha_completa": "2026-12-20T09:00:00-05:00",
@@ -629,7 +459,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_30",
+      "id": "evt_24",
       "titulo": "Venezia vs Monza",
       "hora": "14:00",
       "fecha_completa": "2026-12-20T09:00:00-05:00",
@@ -658,7 +488,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_31",
+      "id": "evt_25",
       "titulo": "Sunderland vs Crystal Palace",
       "hora": "14:00",
       "fecha_completa": "2026-12-20T09:00:00-05:00",
@@ -683,7 +513,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_32",
+      "id": "evt_26",
       "titulo": "Brighton vs Ipswich Town",
       "hora": "14:00",
       "fecha_completa": "2026-12-20T09:00:00-05:00",
@@ -720,7 +550,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_33",
+      "id": "evt_27",
       "titulo": "Nottingham Forest vs Everton",
       "hora": "14:00",
       "fecha_completa": "2026-12-20T09:00:00-05:00",
@@ -745,7 +575,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_34",
+      "id": "evt_28",
       "titulo": "Freiburg vs Stuttgart",
       "hora": "14:30",
       "fecha_completa": "2026-12-20T09:30:00-05:00",
@@ -774,7 +604,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_35",
+      "id": "evt_29",
       "titulo": "Celta de Vigo vs Atlético de Madrid",
       "hora": "15:15",
       "fecha_completa": "2026-12-20T10:15:00-05:00",
@@ -815,7 +645,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_36",
+      "id": "evt_30",
       "titulo": "Tenerife vs Real Oviedo",
       "hora": "15:15",
       "fecha_completa": "2026-12-20T10:15:00-05:00",
@@ -840,7 +670,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_37",
+      "id": "evt_31",
       "titulo": "Go Ahead Eagles vs Ajax",
       "hora": "15:45",
       "fecha_completa": "2026-12-20T10:45:00-05:00",
@@ -869,7 +699,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_38",
+      "id": "evt_32",
       "titulo": "Ajax vs FC Utrecht",
       "hora": "15:45",
       "fecha_completa": "2026-12-20T10:45:00-05:00",
@@ -894,7 +724,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_39",
+      "id": "evt_33",
       "titulo": "Besiktas vs Rizespor",
       "hora": "16:00",
       "fecha_completa": "2026-12-20T11:00:00-05:00",
@@ -927,7 +757,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_40",
+      "id": "evt_34",
       "titulo": "Al Nassr vs Al Kholood",
       "hora": "16:00",
       "fecha_completa": "2026-12-20T11:00:00-05:00",
@@ -952,7 +782,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_41",
+      "id": "evt_35",
       "titulo": "Union Berlin vs Hoffenheim",
       "hora": "16:30",
       "fecha_completa": "2026-12-20T11:30:00-05:00",
@@ -977,7 +807,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_42",
+      "id": "evt_36",
       "titulo": "Arsenal vs Manchester United",
       "hora": "16:30",
       "fecha_completa": "2026-12-20T11:30:00-05:00",
@@ -1014,7 +844,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_43",
+      "id": "evt_37",
       "titulo": "Riviera FC vs AS Monaco",
       "hora": "16:30",
       "fecha_completa": "2026-12-20T11:30:00-05:00",
@@ -1039,7 +869,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_44",
+      "id": "evt_38",
       "titulo": "Genoa vs Udinese",
       "hora": "17:00",
       "fecha_completa": "2026-12-20T12:00:00-05:00",
@@ -1064,7 +894,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_45",
+      "id": "evt_39",
       "titulo": "Final",
       "hora": "17:00",
       "fecha_completa": "2026-12-20T12:00:00-05:00",
@@ -1089,7 +919,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_46",
+      "id": "evt_40",
       "titulo": "Alavés vs Elche",
       "hora": "17:30",
       "fecha_completa": "2026-12-20T12:30:00-05:00",
@@ -1122,7 +952,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_47",
+      "id": "evt_41",
       "titulo": "Getafe vs Levante",
       "hora": "17:30",
       "fecha_completa": "2026-12-20T12:30:00-05:00",
@@ -1151,7 +981,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_48",
+      "id": "evt_42",
       "titulo": "Sporting Gijón vs Leganés",
       "hora": "17:30",
       "fecha_completa": "2026-12-20T12:30:00-05:00",
@@ -1176,7 +1006,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_49",
+      "id": "evt_43",
       "titulo": "FC Andorra vs Cádiz",
       "hora": "17:30",
       "fecha_completa": "2026-12-20T12:30:00-05:00",
@@ -1201,7 +1031,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_54",
+      "id": "evt_48",
       "titulo": "Schalke 04 vs Borussia Mönchengladbach",
       "hora": "18:30",
       "fecha_completa": "2026-12-20T13:30:00-05:00",
@@ -1226,7 +1056,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_55",
+      "id": "evt_49",
       "titulo": "PSV vs PEC Zwolle",
       "hora": "19:00",
       "fecha_completa": "2026-12-20T14:00:00-05:00",
@@ -1251,7 +1081,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_56",
+      "id": "evt_50",
       "titulo": "Logroño United vs FC Barcelona",
       "hora": "19:00",
       "fecha_completa": "2026-12-20T14:00:00-05:00",
@@ -1276,7 +1106,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_57",
+      "id": "evt_51",
       "titulo": "Atalanta vs Napoli",
       "hora": "19:45",
       "fecha_completa": "2026-12-20T14:45:00-05:00",
@@ -1293,7 +1123,7 @@
       ],
       "torneo": "Serie A",
       "source": "json",
-      "card_id": "QXRhbGFudGEgdnMgTmFwb2xpfE5hcG9saXwyMDI2LTEyLTIwVDE0OjQ1OjAwLTA1OjAwfFNlcmllIEE",
+      "card_id": "QXRhbGFudGEgdnMgTmFwb2xpfE5hcG9saXwyMDI2LTEyLTIwIDE0OjQ1fFNlcmllIEE",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
@@ -1305,7 +1135,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_58",
+      "id": "evt_52",
       "titulo": "Deportivo La Coruña vs Real Madrid",
       "hora": "20:00",
       "fecha_completa": "2026-12-20T15:00:00-05:00",
@@ -1342,7 +1172,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_59",
+      "id": "evt_53",
       "titulo": "RC Lens vs Reipertswiller",
       "hora": "20:00",
       "fecha_completa": "2026-12-20T15:00:00-05:00",
@@ -1367,7 +1197,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_60",
+      "id": "evt_54",
       "titulo": "Castellón vs Granada",
       "hora": "20:00",
       "fecha_completa": "2026-12-20T15:00:00-05:00",
@@ -1392,7 +1222,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_66",
+      "id": "evt_60",
       "titulo": "Despedida de Carlos Tévez",
       "hora": "22:00",
       "fecha_completa": "2026-12-20T17:00:00-05:00",
@@ -1421,7 +1251,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_69",
+      "id": "evt_63",
       "titulo": "Municipal vs Xelajú",
       "hora": "00:00",
       "fecha_completa": "2026-12-20T19:00:00-05:00",
@@ -1440,6 +1270,114 @@
         "https://streamxhd.click/",
         "https://streamxhd.com/",
         "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_70",
+      "titulo": "RB Leipzig vs Borussia Dortmund",
+      "hora": "10:30",
+      "fecha_completa": "2026-12-19T12:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "Disney+",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney18"
+        }
+      ],
+      "torneo": "Bundesliga",
+      "source": "json",
+      "card_id": "UkIgTGVpcHppZyB2cyBCb3J1c3NpYSBEb3J0bXVuZHxCb3J1c3NpYSBEb3J0bXVuZHwyMDI2LTEyLTE5VDEyOjMwOjAwLTA1OjAwfEJ1bmRlc2xpZ2E",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_71",
+      "titulo": "Liverpool vs Tottenham Hotspur",
+      "hora": "10:30",
+      "fecha_completa": "2026-12-19T12:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "Disney+",
+          "url": "https://stream04.xyz/libre/live1.php?stream=disney17"
+        },
+        {
+          "nombre": "ESPN",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espn"
+        },
+        {
+          "nombre": "ESPN AR",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espnar"
+        },
+        {
+          "nombre": "Telemundo",
+          "url": "https://stream04.xyz/libre/live1.php?stream=telemundo"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "TGl2ZXJwb29sIHZzIFRvdHRlbmhhbSBIb3RzcHVyfFRvdHRlbmhhbSBIb3RzcHVyfDIwMjYtMTItMTlUMTI6MzA6MDAtMDU6MDB8UHJlbWllciBMZWFndWU",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_72",
+      "titulo": "Osasuna vs Villarreal",
+      "hora": "10:30",
+      "fecha_completa": "2026-12-19T12:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DSPORTS",
+          "url": "https://stream04.xyz/libre/live1.php?stream=dsports"
+        },
+        {
+          "nombre": "DSports PE",
+          "url": "https://stream04.xyz/libre/live1.php?stream=dsportspe"
+        }
+      ],
+      "torneo": "LaLiga",
+      "source": "json",
+      "card_id": "T3Nhc3VuYSB2cyBWaWxsYXJyZWFsfFZpbGxhcnJlYWx8MjAyNi0xMi0xOVQxMjozMDowMC0wNTowMHxMYUxpZ2E",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_73",
+      "titulo": "Bochum vs Magdeburg",
+      "hora": "12:30",
+      "fecha_completa": "2026-12-19T14:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "FOX SPORTS 1 AR",
+          "url": "https://stream04.xyz/libre/live1.php?stream=fox1ar"
+        }
+      ],
+      "torneo": "2. Bundesliga",
+      "source": "json",
+      "card_id": "Qm9jaHVtIHZzIE1hZ2RlYnVyZ3xNYWdkZWJ1cmd8MjAyNi0xMi0xOVQxNDozMDowMC0wNTowMHwyLiBCdW5kZXNsaWdh",
+      "card_meta": "Bochum vs Magdeburg|Magdeburg|2026-12-19T14:30:00-05:00|2. Bundesliga",
+      "confirmado_en": [
+        "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
