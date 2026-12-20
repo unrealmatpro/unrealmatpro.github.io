@@ -1,100 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-20T00:15:23Z",
-  "total": 49,
+  "fecha_actualizacion": "2026-12-20T05:03:53Z",
+  "total": 40,
   "eventos": [
     {
       "id": "evt_1",
-      "titulo": "River Plate vs Belgrano",
-      "hora": "22:30",
-      "fecha_completa": "2026-12-19T17:30:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "ESPN PREMIUM",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espnpremium"
-        },
-        {
-          "nombre": "TNT SPORTS",
-          "url": "https://stream04.xyz/libre/live1.php?stream=tntsports"
-        },
-        {
-          "nombre": "Disney+",
-          "url": "https://stream04.xyz/libre/live1.php?stream=disney21"
-        },
-        {
-          "nombre": "VIX 1",
-          "url": "https://stream04.xyz/libre/live1.php?stream=vix1"
-        }
-      ],
-      "torneo": "Trofeo de Campeones",
-      "source": "json",
-      "card_id": "Uml2ZXIgUGxhdGUgdnMgQmVsZ3Jhbm98QmVsZ3Jhbm98MjAyNi0xMi0xOVQxNzozMDowMC0wNTowMHxUcm9mZW8gZGUgQ2FtcGVvbmVz",
-      "card_meta": "River Plate vs Belgrano|Belgrano|2026-12-19T17:30:00-05:00|Trofeo de Campeones",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_2",
-      "titulo": "Once Caldas vs América de Cali",
-      "hora": "23:00",
-      "fecha_completa": "2026-12-19T18:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "WIN SPORTS +",
-          "url": "https://stream04.xyz/libre/live1.php?stream=winplus"
-        }
-      ],
-      "torneo": "Copa Colombia",
-      "source": "json",
-      "card_id": "T25jZSBDYWxkYXMgdnMgQW3DqXJpY2EgZGUgQ2FsaXxBbcOpcmljYSBkZSBDYWxpfDIwMjYtMTItMTlUMTg6MDA6MDAtMDU6MDB8Q29wYSBDb2xvbWJpYQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_5",
-      "titulo": "The Last Dance - Teófilo Gutiérrez",
-      "hora": "01:00",
-      "fecha_completa": "2026-12-19T20:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espn"
-        }
-      ],
-      "torneo": "Partido de Despedida",
-      "source": "json",
-      "card_id": "VGhlIExhc3QgRGFuY2UgLSBUZcOzZmlsbyBHdXRpw6lycmV6fFRlw7NmaWxvIEd1dGnDqXJyZXp8MjAyNi0xMi0xOVQyMDowMDowMC0wNTowMHxQYXJ0aWRvIGRlIERlc3BlZGlkYQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_10",
       "titulo": "Fiorentina vs Bologna",
       "hora": "11:30",
       "fecha_completa": "2026-12-20T06:30:00-05:00",
@@ -127,7 +36,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_11",
+      "id": "evt_2",
       "titulo": "Heidenheim vs Eintracht Braunschweig",
       "hora": "12:30",
       "fecha_completa": "2026-12-20T07:30:00-05:00",
@@ -152,7 +61,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_12",
+      "id": "evt_3",
       "titulo": "Hannover 96 vs Kaiserslautern",
       "hora": "12:30",
       "fecha_completa": "2026-12-20T07:30:00-05:00",
@@ -177,7 +86,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_13",
+      "id": "evt_4",
       "titulo": "Darmstadt 98 vs Greuther Fürth",
       "hora": "12:30",
       "fecha_completa": "2026-12-20T07:30:00-05:00",
@@ -202,7 +111,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_14",
+      "id": "evt_5",
       "titulo": "Rayo Vallecano vs Málaga",
       "hora": "13:00",
       "fecha_completa": "2026-12-20T08:00:00-05:00",
@@ -239,7 +148,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_15",
+      "id": "evt_6",
       "titulo": "Albacete vs Mallorca",
       "hora": "13:00",
       "fecha_completa": "2026-12-20T08:00:00-05:00",
@@ -264,7 +173,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_16",
+      "id": "evt_7",
       "titulo": "Feyenoord vs FC Twente",
       "hora": "13:30",
       "fecha_completa": "2026-12-20T08:30:00-05:00",
@@ -293,7 +202,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_17",
+      "id": "evt_8",
       "titulo": "Tercer puesto",
       "hora": "13:30",
       "fecha_completa": "2026-12-20T08:30:00-05:00",
@@ -318,7 +227,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_18",
+      "id": "evt_9",
       "titulo": "Castanet vs Olympique Marsella",
       "hora": "13:45",
       "fecha_completa": "2026-12-20T08:45:00-05:00",
@@ -343,7 +252,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_19",
+      "id": "evt_10",
       "titulo": "Torino vs Cagliari",
       "hora": "14:00",
       "fecha_completa": "2026-12-20T09:00:00-05:00",
@@ -368,7 +277,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_20",
+      "id": "evt_11",
       "titulo": "Venezia vs Monza",
       "hora": "14:00",
       "fecha_completa": "2026-12-20T09:00:00-05:00",
@@ -397,7 +306,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_21",
+      "id": "evt_12",
       "titulo": "Sunderland vs Crystal Palace",
       "hora": "14:00",
       "fecha_completa": "2026-12-20T09:00:00-05:00",
@@ -422,7 +331,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_22",
+      "id": "evt_13",
       "titulo": "Brighton vs Ipswich Town",
       "hora": "14:00",
       "fecha_completa": "2026-12-20T09:00:00-05:00",
@@ -459,7 +368,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_23",
+      "id": "evt_14",
       "titulo": "Nottingham Forest vs Everton",
       "hora": "14:00",
       "fecha_completa": "2026-12-20T09:00:00-05:00",
@@ -484,7 +393,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_24",
+      "id": "evt_15",
       "titulo": "Freiburg vs Stuttgart",
       "hora": "14:30",
       "fecha_completa": "2026-12-20T09:30:00-05:00",
@@ -513,7 +422,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_25",
+      "id": "evt_16",
       "titulo": "Celta de Vigo vs Atlético de Madrid",
       "hora": "15:15",
       "fecha_completa": "2026-12-20T10:15:00-05:00",
@@ -554,7 +463,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_26",
+      "id": "evt_17",
       "titulo": "Tenerife vs Real Oviedo",
       "hora": "15:15",
       "fecha_completa": "2026-12-20T10:15:00-05:00",
@@ -579,7 +488,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_27",
+      "id": "evt_18",
       "titulo": "Go Ahead Eagles vs Ajax",
       "hora": "15:45",
       "fecha_completa": "2026-12-20T10:45:00-05:00",
@@ -608,7 +517,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_28",
+      "id": "evt_19",
       "titulo": "Ajax vs FC Utrecht",
       "hora": "15:45",
       "fecha_completa": "2026-12-20T10:45:00-05:00",
@@ -633,7 +542,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_29",
+      "id": "evt_20",
       "titulo": "Besiktas vs Rizespor",
       "hora": "16:00",
       "fecha_completa": "2026-12-20T11:00:00-05:00",
@@ -666,7 +575,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_30",
+      "id": "evt_21",
       "titulo": "Al Nassr vs Al Kholood",
       "hora": "16:00",
       "fecha_completa": "2026-12-20T11:00:00-05:00",
@@ -691,7 +600,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_31",
+      "id": "evt_22",
       "titulo": "Union Berlin vs Hoffenheim",
       "hora": "16:30",
       "fecha_completa": "2026-12-20T11:30:00-05:00",
@@ -716,7 +625,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_32",
+      "id": "evt_23",
       "titulo": "Arsenal vs Manchester United",
       "hora": "16:30",
       "fecha_completa": "2026-12-20T11:30:00-05:00",
@@ -753,7 +662,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_33",
+      "id": "evt_24",
       "titulo": "Riviera FC vs AS Monaco",
       "hora": "16:30",
       "fecha_completa": "2026-12-20T11:30:00-05:00",
@@ -778,7 +687,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_34",
+      "id": "evt_25",
       "titulo": "Genoa vs Udinese",
       "hora": "17:00",
       "fecha_completa": "2026-12-20T12:00:00-05:00",
@@ -803,7 +712,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_35",
+      "id": "evt_26",
       "titulo": "Final",
       "hora": "17:00",
       "fecha_completa": "2026-12-20T12:00:00-05:00",
@@ -828,7 +737,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_36",
+      "id": "evt_27",
       "titulo": "Alavés vs Elche",
       "hora": "17:30",
       "fecha_completa": "2026-12-20T12:30:00-05:00",
@@ -861,7 +770,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_37",
+      "id": "evt_28",
       "titulo": "Getafe vs Levante",
       "hora": "17:30",
       "fecha_completa": "2026-12-20T12:30:00-05:00",
@@ -890,7 +799,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_38",
+      "id": "evt_29",
       "titulo": "Sporting Gijón vs Leganés",
       "hora": "17:30",
       "fecha_completa": "2026-12-20T12:30:00-05:00",
@@ -915,7 +824,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_39",
+      "id": "evt_30",
       "titulo": "FC Andorra vs Cádiz",
       "hora": "17:30",
       "fecha_completa": "2026-12-20T12:30:00-05:00",
@@ -940,7 +849,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_44",
+      "id": "evt_35",
       "titulo": "Schalke 04 vs Borussia Mönchengladbach",
       "hora": "18:30",
       "fecha_completa": "2026-12-20T13:30:00-05:00",
@@ -965,7 +874,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_45",
+      "id": "evt_36",
       "titulo": "PSV vs PEC Zwolle",
       "hora": "19:00",
       "fecha_completa": "2026-12-20T14:00:00-05:00",
@@ -990,7 +899,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_46",
+      "id": "evt_37",
       "titulo": "Logroño United vs FC Barcelona",
       "hora": "19:00",
       "fecha_completa": "2026-12-20T14:00:00-05:00",
@@ -1015,7 +924,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_47",
+      "id": "evt_38",
       "titulo": "Atalanta vs Napoli",
       "hora": "19:45",
       "fecha_completa": "2026-12-20T14:45:00-05:00",
@@ -1044,7 +953,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_48",
+      "id": "evt_39",
       "titulo": "Deportivo La Coruña vs Real Madrid",
       "hora": "20:00",
       "fecha_completa": "2026-12-20T15:00:00-05:00",
@@ -1081,7 +990,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_49",
+      "id": "evt_40",
       "titulo": "RC Lens vs Reipertswiller",
       "hora": "20:00",
       "fecha_completa": "2026-12-20T15:00:00-05:00",
@@ -1106,7 +1015,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_50",
+      "id": "evt_41",
       "titulo": "Castellón vs Granada",
       "hora": "20:00",
       "fecha_completa": "2026-12-20T15:00:00-05:00",
@@ -1131,7 +1040,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_56",
+      "id": "evt_47",
       "titulo": "Despedida de Carlos Tévez",
       "hora": "22:00",
       "fecha_completa": "2026-12-20T17:00:00-05:00",
@@ -1160,7 +1069,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_59",
+      "id": "evt_50",
       "titulo": "Municipal vs Xelajú",
       "hora": "00:00",
       "fecha_completa": "2026-12-20T19:00:00-05:00",
@@ -1185,190 +1094,20 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_66",
-      "titulo": "RB Leipzig vs Borussia Dortmund",
-      "hora": "09:30",
-      "fecha_completa": "2026-12-19T12:30:00-05:00",
+      "id": "evt_59",
+      "titulo": "The Last Dance - Teófilo Gutiérrez",
+      "hora": "17:00",
+      "fecha_completa": "2026-12-19T20:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
-        {
-          "nombre": "Disney+",
-          "url": "https://stream04.xyz/libre/live1.php?stream=disney18"
-        }
-      ],
-      "torneo": "Bundesliga",
-      "source": "json",
-      "card_id": "UkIgTGVpcHppZyB2cyBCb3J1c3NpYSBEb3J0bXVuZHxCb3J1c3NpYSBEb3J0bXVuZHwyMDI2LTEyLTE5VDEyOjMwOjAwLTA1OjAwfEJ1bmRlc2xpZ2E",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_67",
-      "titulo": "Liverpool vs Tottenham Hotspur",
-      "hora": "09:30",
-      "fecha_completa": "2026-12-19T12:30:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "Disney+",
-          "url": "https://stream04.xyz/libre/live1.php?stream=disney17"
-        },
         {
           "nombre": "ESPN",
           "url": "https://stream04.xyz/libre/live1.php?stream=espn"
-        },
-        {
-          "nombre": "ESPN AR",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espnar"
-        },
-        {
-          "nombre": "Telemundo",
-          "url": "https://stream04.xyz/libre/live1.php?stream=telemundo"
         }
       ],
-      "torneo": "Premier League",
+      "torneo": "Partido de Despedida",
       "source": "json",
-      "card_id": "TGl2ZXJwb29sIHZzIFRvdHRlbmhhbSBIb3RzcHVyfFRvdHRlbmhhbSBIb3RzcHVyfDIwMjYtMTItMTlUMTI6MzA6MDAtMDU6MDB8UHJlbWllciBMZWFndWU",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_68",
-      "titulo": "Osasuna vs Villarreal",
-      "hora": "09:30",
-      "fecha_completa": "2026-12-19T12:30:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "DSPORTS",
-          "url": "https://stream04.xyz/libre/live1.php?stream=dsports"
-        },
-        {
-          "nombre": "DSports PE",
-          "url": "https://stream04.xyz/libre/live1.php?stream=dsportspe"
-        }
-      ],
-      "torneo": "LaLiga",
-      "source": "json",
-      "card_id": "T3Nhc3VuYSB2cyBWaWxsYXJyZWFsfFZpbGxhcnJlYWx8MjAyNi0xMi0xOVQxMjozMDowMC0wNTowMHxMYUxpZ2E",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_70",
-      "titulo": "Bochum vs Magdeburg",
-      "hora": "11:30",
-      "fecha_completa": "2026-12-19T14:30:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "FOX SPORTS 1 AR",
-          "url": "https://stream04.xyz/libre/live1.php?stream=fox1ar"
-        }
-      ],
-      "torneo": "2. Bundesliga",
-      "source": "json",
-      "card_id": "Qm9jaHVtIHZzIE1hZ2RlYnVyZ3xNYWdkZWJ1cmd8MjAyNi0xMi0xOVQxNDozMDowMC0wNTowMHwyLiBCdW5kZXNsaWdh",
-      "card_meta": "Bochum vs Magdeburg|Magdeburg|2026-12-19T14:30:00-05:00|2. Bundesliga",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_71",
-      "titulo": "Roma vs Juventus",
-      "hora": "11:45",
-      "fecha_completa": "2026-12-19T14:45:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "Disney+",
-          "url": "https://stream04.xyz/libre/live1.php?stream=disney19"
-        },
-        {
-          "nombre": "ESPN 3",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espn3"
-        }
-      ],
-      "torneo": "Serie A",
-      "source": "json",
-      "card_id": "Um9tYSB2cyBKdXZlbnR1c3xKdXZlbnR1c3wyMDI2LTEyLTE5IDE0OjQ1fFNlcmllIEE",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_72",
-      "titulo": "Barcelona vs Real Sociedad",
-      "hora": "12:00",
-      "fecha_completa": "2026-12-19T15:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "Disney+",
-          "url": "https://stream04.xyz/libre/live1.php?stream=disney20"
-        },
-        {
-          "nombre": "ESPN",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espn"
-        },
-        {
-          "nombre": "ESPN DEPORTES",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espndeportes"
-        },
-        {
-          "nombre": "ESPN +",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espnplus1"
-        }
-      ],
-      "torneo": "LaLiga",
-      "source": "json",
-      "card_id": "QmFyY2Vsb25hIHZzIFJlYWwgU29jaWVkYWR8UmVhbCBTb2NpZWRhZHwyMDI2LTEyLTE5VDE1OjAwOjAwLTA1OjAwfExhTGlnYQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_73",
-      "titulo": "Saint-Pierre Milizac vs PSG",
-      "hora": "12:00",
-      "fecha_completa": "2026-12-19T15:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "WIN SPORTS +",
-          "url": "https://stream04.xyz/libre/live1.php?stream=winplus"
-        }
-      ],
-      "torneo": "Copa de Francia",
-      "source": "json",
-      "card_id": "U2FpbnQtUGllcnJlIE1pbGl6YWMgdnMgUFNHfFBTR3wyMDI2LTEyLTE5VDE1OjAwOjAwLTA1OjAwfENvcGEgZGUgRnJhbmNpYQ",
+      "card_id": "VGhlIExhc3QgRGFuY2UgLSBUZcOzZmlsbyBHdXRpw6lycmV6fFRlw7NmaWxvIEd1dGnDqXJyZXp8MjAyNi0xMi0xOVQyMDowMDowMC0wNTowMHxQYXJ0aWRvIGRlIERlc3BlZGlkYQ",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",

@@ -1,63 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-20T00:15:23Z",
-  "total": 11,
+  "fecha_actualizacion": "2026-12-20T05:03:53Z",
+  "total": 9,
   "eventos": [
     {
       "id": "evt_0",
-      "titulo": "Seattle Seahawks vs Philadelphia Eagles",
-      "hora": "22:00",
-      "fecha_completa": "2026-12-19T17:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 3",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espn3"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "U2VhdHRsZSBTZWFoYXdrcyB2cyBQaGlsYWRlbHBoaWEgRWFnbGVzfFBoaWxhZGVscGhpYSBFYWdsZXN8MjAyNi0xMi0xOVQxNzowMDowMC0wNTowMHxORkw",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_7",
-      "titulo": "Chicago Bears vs Buffalo Bills",
-      "hora": "01:20",
-      "fecha_completa": "2026-12-19T20:20:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 3",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espn3"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "Q2hpY2FnbyBCZWFycyB2cyBCdWZmYWxvIEJpbGxzfEJ1ZmZhbG8gQmlsbHN8MjAyNi0xMi0xOVQyMDoyMDowMC0wNTowMHxORkw",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_9",
       "titulo": "Adrián Curiel vs Pedro Guevara",
       "hora": "02:00",
       "fecha_completa": "2026-12-19T21:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -78,7 +28,7 @@
       "subdeporte": "BOXEO"
     },
     {
-      "id": "evt_40",
+      "id": "evt_31",
       "titulo": "RedZone",
       "hora": "18:00",
       "fecha_completa": "2026-12-20T13:00:00-05:00",
@@ -103,7 +53,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_41",
+      "id": "evt_32",
       "titulo": "Cincinnati Bengals vs Carolina Panthers",
       "hora": "18:00",
       "fecha_completa": "2026-12-20T13:00:00-05:00",
@@ -128,7 +78,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_42",
+      "id": "evt_33",
       "titulo": "Baltimore Ravens vs Pittsburgh Steelers",
       "hora": "18:00",
       "fecha_completa": "2026-12-20T13:00:00-05:00",
@@ -153,7 +103,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_43",
+      "id": "evt_34",
       "titulo": "Cleveland Browns vs New York Giants",
       "hora": "18:00",
       "fecha_completa": "2026-12-20T13:00:00-05:00",
@@ -178,7 +128,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_54",
+      "id": "evt_45",
       "titulo": "New York Jets vs Arizona Cardinals",
       "hora": "21:05",
       "fecha_completa": "2026-12-20T16:05:00-05:00",
@@ -203,7 +153,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_55",
+      "id": "evt_46",
       "titulo": "Dallas Cowboys vs Los Angeles Rams",
       "hora": "21:25",
       "fecha_completa": "2026-12-20T16:25:00-05:00",
@@ -228,7 +178,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_64",
+      "id": "evt_55",
       "titulo": "Detroit Lions vs Minnesota Vikings",
       "hora": "01:20",
       "fecha_completa": "2026-12-20T20:20:00-05:00",
@@ -253,27 +203,27 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_69",
-      "titulo": "Anthony Cacace vs Nick Ball",
-      "hora": "11:00",
-      "fecha_completa": "2026-12-19T14:00:00-05:00",
+      "id": "evt_61",
+      "titulo": "Chicago Bears vs Buffalo Bills",
+      "hora": "17:20",
+      "fecha_completa": "2026-12-19T20:20:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
         {
-          "nombre": "ESPN 2",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espn2"
+          "nombre": "ESPN 3",
+          "url": "https://stream04.xyz/libre/live1.php?stream=espn3"
         }
       ],
-      "torneo": "Boxeo",
+      "torneo": "NFL",
       "source": "json",
-      "card_id": "QW50aG9ueSBDYWNhY2UgdnMgTmljayBCYWxsfE5pY2sgQmFsbHwyMDI2LTEyLTE5VDE0OjAwOjAwLTA1OjAwfEJveGVv",
-      "card_meta": "Anthony Cacace vs Nick Ball|Nick Ball|2026-12-19T14:00:00-05:00|Boxeo",
+      "card_id": "Q2hpY2FnbyBCZWFycyB2cyBCdWZmYWxvIEJpbGxzfEJ1ZmZhbG8gQmlsbHN8MjAyNi0xMi0xOVQyMDoyMDowMC0wNTowMHxORkw",
+      "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
-      "subdeporte": "BOXEO"
+      "subdeporte": "NFL"
     }
   ]
 }
