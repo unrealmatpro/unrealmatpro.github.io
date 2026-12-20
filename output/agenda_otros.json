@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-20T10:52:15Z",
-  "total": 10,
+  "fecha_actualizacion": "2026-12-20T15:55:31Z",
+  "total": 8,
   "eventos": [
     {
-      "id": "evt_30",
+      "id": "evt_21",
       "titulo": "RedZone",
       "hora": "18:00",
       "fecha_completa": "2026-12-20T13:00:00-05:00",
@@ -28,7 +28,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_31",
+      "id": "evt_22",
       "titulo": "Cincinnati Bengals vs Carolina Panthers",
       "hora": "18:00",
       "fecha_completa": "2026-12-20T13:00:00-05:00",
@@ -53,7 +53,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_32",
+      "id": "evt_23",
       "titulo": "Baltimore Ravens vs Pittsburgh Steelers",
       "hora": "18:00",
       "fecha_completa": "2026-12-20T13:00:00-05:00",
@@ -78,7 +78,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_33",
+      "id": "evt_24",
       "titulo": "Cleveland Browns vs New York Giants",
       "hora": "18:00",
       "fecha_completa": "2026-12-20T13:00:00-05:00",
@@ -103,7 +103,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_44",
+      "id": "evt_35",
       "titulo": "New York Jets vs Arizona Cardinals",
       "hora": "21:05",
       "fecha_completa": "2026-12-20T16:05:00-05:00",
@@ -128,7 +128,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_45",
+      "id": "evt_36",
       "titulo": "Dallas Cowboys vs Los Angeles Rams",
       "hora": "21:25",
       "fecha_completa": "2026-12-20T16:25:00-05:00",
@@ -153,7 +153,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_54",
+      "id": "evt_45",
       "titulo": "Detroit Lions vs Minnesota Vikings",
       "hora": "01:20",
       "fecha_completa": "2026-12-20T20:20:00-05:00",
@@ -178,56 +178,10 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_60",
-      "titulo": "Chicago Bears vs Buffalo Bills",
-      "hora": "17:20",
-      "fecha_completa": "2026-12-19T20:20:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 3",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espn3"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "Q2hpY2FnbyBCZWFycyB2cyBCdWZmYWxvIEJpbGxzfEJ1ZmZhbG8gQmlsbHN8MjAyNi0xMi0xOVQyMDoyMDowMC0wNTowMHxORkw",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_62",
-      "titulo": "Adrián Curiel vs Pedro Guevara",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-19T21:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://stream04.xyz/libre/live1.php?stream=espn2"
-        }
-      ],
-      "torneo": "Boxeo",
-      "source": "json",
-      "card_id": "QWRyacOhbiBDdXJpZWwgdnMgUGVkcm8gR3VldmFyYXxQZWRybyBHdWV2YXJhfDIwMjYtMTItMTlUMjE6MDA6MDAtMDU6MDB8Qm94ZW8",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "BOXEO"
-    },
-    {
       "id": "wsl_live_i7JNDlshFdg",
       "titulo": "RE-AIR Lexus Pipe Masters 2026 - FINALS DAY PREVIOUSLY RECORDED",
-      "hora": "10:52",
-      "fecha_completa": "2026-12-20T10:52:11Z",
+      "hora": "15:55",
+      "fecha_completa": "2026-12-20T15:55:26Z",
       "status": "EN VIVO",
       "servidores": [
         {
