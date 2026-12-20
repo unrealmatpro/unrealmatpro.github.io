@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-19T21:47:39Z",
+  "fecha_actualizacion": "2026-12-20T00:15:23Z",
   "total": 74,
   "eventos": [
     {
-      "id": "evt_70",
+      "id": "evt_66",
       "titulo": "RB Leipzig vs Borussia Dortmund",
-      "hora": "10:30",
+      "hora": "09:30",
       "fecha_completa": "2026-12-19T12:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -27,9 +27,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_71",
+      "id": "evt_67",
       "titulo": "Liverpool vs Tottenham Hotspur",
-      "hora": "10:30",
+      "hora": "09:30",
       "fecha_completa": "2026-12-19T12:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -63,9 +63,9 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_72",
+      "id": "evt_68",
       "titulo": "Osasuna vs Villarreal",
-      "hora": "10:30",
+      "hora": "09:30",
       "fecha_completa": "2026-12-19T12:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -91,11 +91,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_0",
+      "id": "evt_69",
       "titulo": "Anthony Cacace vs Nick Ball",
-      "hora": "19:00",
+      "hora": "11:00",
       "fecha_completa": "2026-12-19T14:00:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -108,8 +108,6 @@
       "card_meta": "Anthony Cacace vs Nick Ball|Nick Ball|2026-12-19T14:00:00-05:00|Boxeo",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
@@ -117,9 +115,9 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_73",
+      "id": "evt_70",
       "titulo": "Bochum vs Magdeburg",
-      "hora": "12:30",
+      "hora": "11:30",
       "fecha_completa": "2026-12-19T14:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -141,11 +139,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_1",
+      "id": "evt_71",
       "titulo": "Roma vs Juventus",
-      "hora": "19:45",
+      "hora": "11:45",
       "fecha_completa": "2026-12-19T14:45:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "Disney+",
@@ -162,8 +160,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -171,11 +167,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_2",
+      "id": "evt_72",
       "titulo": "Barcelona vs Real Sociedad",
-      "hora": "20:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-19T15:00:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "Disney+",
@@ -200,8 +196,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -209,11 +203,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_3",
+      "id": "evt_73",
       "titulo": "Saint-Pierre Milizac vs PSG",
-      "hora": "20:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-19T15:00:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "WIN SPORTS +",
@@ -226,8 +220,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -235,11 +227,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_4",
+      "id": "evt_0",
       "titulo": "Seattle Seahawks vs Philadelphia Eagles",
       "hora": "22:00",
       "fecha_completa": "2026-12-19T17:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 3",
@@ -261,11 +253,11 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_5",
+      "id": "evt_1",
       "titulo": "River Plate vs Belgrano",
       "hora": "22:30",
       "fecha_completa": "2026-12-19T17:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 5",
@@ -303,11 +295,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_6",
+      "id": "evt_2",
       "titulo": "Once Caldas vs América de Cali",
       "hora": "23:00",
       "fecha_completa": "2026-12-19T18:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "WIN SPORTS +",
@@ -329,11 +321,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_7",
+      "id": "evt_3",
       "titulo": "Portland Trail Blazers vs Charlotte Hornets",
       "hora": "23:00",
       "fecha_completa": "2026-12-19T18:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 1",
@@ -355,11 +347,11 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_8",
+      "id": "evt_4",
       "titulo": "Orlando Magic vs Atlanta Hawks",
       "hora": "00:00",
       "fecha_completa": "2026-12-19T19:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 2",
@@ -381,7 +373,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_9",
+      "id": "evt_5",
       "titulo": "The Last Dance - Teófilo Gutiérrez",
       "hora": "01:00",
       "fecha_completa": "2026-12-19T20:00:00-05:00",
@@ -407,7 +399,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_10",
+      "id": "evt_6",
       "titulo": "Chicago Bulls vs Dallas Mavericks",
       "hora": "01:00",
       "fecha_completa": "2026-12-19T20:00:00-05:00",
@@ -433,7 +425,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_11",
+      "id": "evt_7",
       "titulo": "Chicago Bears vs Buffalo Bills",
       "hora": "01:20",
       "fecha_completa": "2026-12-19T20:20:00-05:00",
@@ -459,7 +451,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_12",
+      "id": "evt_8",
       "titulo": "Los Angeles Lakers vs Denver Nuggets",
       "hora": "02:00",
       "fecha_completa": "2026-12-19T21:00:00-05:00",
@@ -485,7 +477,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_13",
+      "id": "evt_9",
       "titulo": "Adrián Curiel vs Pedro Guevara",
       "hora": "02:00",
       "fecha_completa": "2026-12-19T21:00:00-05:00",
@@ -511,7 +503,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_14",
+      "id": "evt_10",
       "titulo": "Fiorentina vs Bologna",
       "hora": "11:30",
       "fecha_completa": "2026-12-20T06:30:00-05:00",
@@ -545,7 +537,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_15",
+      "id": "evt_11",
       "titulo": "Heidenheim vs Eintracht Braunschweig",
       "hora": "12:30",
       "fecha_completa": "2026-12-20T07:30:00-05:00",
@@ -571,7 +563,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_16",
+      "id": "evt_12",
       "titulo": "Hannover 96 vs Kaiserslautern",
       "hora": "12:30",
       "fecha_completa": "2026-12-20T07:30:00-05:00",
@@ -597,7 +589,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_17",
+      "id": "evt_13",
       "titulo": "Darmstadt 98 vs Greuther Fürth",
       "hora": "12:30",
       "fecha_completa": "2026-12-20T07:30:00-05:00",
@@ -623,7 +615,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_18",
+      "id": "evt_14",
       "titulo": "Rayo Vallecano vs Málaga",
       "hora": "13:00",
       "fecha_completa": "2026-12-20T08:00:00-05:00",
@@ -661,7 +653,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_19",
+      "id": "evt_15",
       "titulo": "Albacete vs Mallorca",
       "hora": "13:00",
       "fecha_completa": "2026-12-20T08:00:00-05:00",
@@ -687,7 +679,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_20",
+      "id": "evt_16",
       "titulo": "Feyenoord vs FC Twente",
       "hora": "13:30",
       "fecha_completa": "2026-12-20T08:30:00-05:00",
@@ -717,7 +709,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_21",
+      "id": "evt_17",
       "titulo": "Tercer puesto",
       "hora": "13:30",
       "fecha_completa": "2026-12-20T08:30:00-05:00",
@@ -743,7 +735,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_22",
+      "id": "evt_18",
       "titulo": "Castanet vs Olympique Marsella",
       "hora": "13:45",
       "fecha_completa": "2026-12-20T08:45:00-05:00",
@@ -769,7 +761,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_23",
+      "id": "evt_19",
       "titulo": "Torino vs Cagliari",
       "hora": "14:00",
       "fecha_completa": "2026-12-20T09:00:00-05:00",
@@ -795,7 +787,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_24",
+      "id": "evt_20",
       "titulo": "Venezia vs Monza",
       "hora": "14:00",
       "fecha_completa": "2026-12-20T09:00:00-05:00",
@@ -825,7 +817,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_25",
+      "id": "evt_21",
       "titulo": "Sunderland vs Crystal Palace",
       "hora": "14:00",
       "fecha_completa": "2026-12-20T09:00:00-05:00",
@@ -851,7 +843,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_26",
+      "id": "evt_22",
       "titulo": "Brighton vs Ipswich Town",
       "hora": "14:00",
       "fecha_completa": "2026-12-20T09:00:00-05:00",
@@ -889,7 +881,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_27",
+      "id": "evt_23",
       "titulo": "Nottingham Forest vs Everton",
       "hora": "14:00",
       "fecha_completa": "2026-12-20T09:00:00-05:00",
@@ -915,7 +907,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_28",
+      "id": "evt_24",
       "titulo": "Freiburg vs Stuttgart",
       "hora": "14:30",
       "fecha_completa": "2026-12-20T09:30:00-05:00",
@@ -945,7 +937,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_29",
+      "id": "evt_25",
       "titulo": "Celta de Vigo vs Atlético de Madrid",
       "hora": "15:15",
       "fecha_completa": "2026-12-20T10:15:00-05:00",
@@ -987,7 +979,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_30",
+      "id": "evt_26",
       "titulo": "Tenerife vs Real Oviedo",
       "hora": "15:15",
       "fecha_completa": "2026-12-20T10:15:00-05:00",
@@ -1013,7 +1005,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_31",
+      "id": "evt_27",
       "titulo": "Go Ahead Eagles vs Ajax",
       "hora": "15:45",
       "fecha_completa": "2026-12-20T10:45:00-05:00",
@@ -1043,7 +1035,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_32",
+      "id": "evt_28",
       "titulo": "Ajax vs FC Utrecht",
       "hora": "15:45",
       "fecha_completa": "2026-12-20T10:45:00-05:00",
@@ -1069,7 +1061,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_33",
+      "id": "evt_29",
       "titulo": "Besiktas vs Rizespor",
       "hora": "16:00",
       "fecha_completa": "2026-12-20T11:00:00-05:00",
@@ -1103,7 +1095,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_34",
+      "id": "evt_30",
       "titulo": "Al Nassr vs Al Kholood",
       "hora": "16:00",
       "fecha_completa": "2026-12-20T11:00:00-05:00",
@@ -1129,7 +1121,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_35",
+      "id": "evt_31",
       "titulo": "Union Berlin vs Hoffenheim",
       "hora": "16:30",
       "fecha_completa": "2026-12-20T11:30:00-05:00",
@@ -1155,7 +1147,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_36",
+      "id": "evt_32",
       "titulo": "Arsenal vs Manchester United",
       "hora": "16:30",
       "fecha_completa": "2026-12-20T11:30:00-05:00",
@@ -1193,7 +1185,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_37",
+      "id": "evt_33",
       "titulo": "Riviera FC vs AS Monaco",
       "hora": "16:30",
       "fecha_completa": "2026-12-20T11:30:00-05:00",
@@ -1219,7 +1211,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_38",
+      "id": "evt_34",
       "titulo": "Genoa vs Udinese",
       "hora": "17:00",
       "fecha_completa": "2026-12-20T12:00:00-05:00",
@@ -1245,7 +1237,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_39",
+      "id": "evt_35",
       "titulo": "Final",
       "hora": "17:00",
       "fecha_completa": "2026-12-20T12:00:00-05:00",
@@ -1271,7 +1263,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_40",
+      "id": "evt_36",
       "titulo": "Alavés vs Elche",
       "hora": "17:30",
       "fecha_completa": "2026-12-20T12:30:00-05:00",
@@ -1305,7 +1297,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_41",
+      "id": "evt_37",
       "titulo": "Getafe vs Levante",
       "hora": "17:30",
       "fecha_completa": "2026-12-20T12:30:00-05:00",
@@ -1335,7 +1327,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_42",
+      "id": "evt_38",
       "titulo": "Sporting Gijón vs Leganés",
       "hora": "17:30",
       "fecha_completa": "2026-12-20T12:30:00-05:00",
@@ -1361,7 +1353,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_43",
+      "id": "evt_39",
       "titulo": "FC Andorra vs Cádiz",
       "hora": "17:30",
       "fecha_completa": "2026-12-20T12:30:00-05:00",
@@ -1387,7 +1379,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_44",
+      "id": "evt_40",
       "titulo": "RedZone",
       "hora": "18:00",
       "fecha_completa": "2026-12-20T13:00:00-05:00",
@@ -1413,7 +1405,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_45",
+      "id": "evt_41",
       "titulo": "Cincinnati Bengals vs Carolina Panthers",
       "hora": "18:00",
       "fecha_completa": "2026-12-20T13:00:00-05:00",
@@ -1439,7 +1431,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_46",
+      "id": "evt_42",
       "titulo": "Baltimore Ravens vs Pittsburgh Steelers",
       "hora": "18:00",
       "fecha_completa": "2026-12-20T13:00:00-05:00",
@@ -1465,7 +1457,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_47",
+      "id": "evt_43",
       "titulo": "Cleveland Browns vs New York Giants",
       "hora": "18:00",
       "fecha_completa": "2026-12-20T13:00:00-05:00",
@@ -1491,7 +1483,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_48",
+      "id": "evt_44",
       "titulo": "Schalke 04 vs Borussia Mönchengladbach",
       "hora": "18:30",
       "fecha_completa": "2026-12-20T13:30:00-05:00",
@@ -1517,7 +1509,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_49",
+      "id": "evt_45",
       "titulo": "PSV vs PEC Zwolle",
       "hora": "19:00",
       "fecha_completa": "2026-12-20T14:00:00-05:00",
@@ -1543,7 +1535,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_50",
+      "id": "evt_46",
       "titulo": "Logroño United vs FC Barcelona",
       "hora": "19:00",
       "fecha_completa": "2026-12-20T14:00:00-05:00",
@@ -1569,7 +1561,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_51",
+      "id": "evt_47",
       "titulo": "Atalanta vs Napoli",
       "hora": "19:45",
       "fecha_completa": "2026-12-20T14:45:00-05:00",
@@ -1599,7 +1591,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_52",
+      "id": "evt_48",
       "titulo": "Deportivo La Coruña vs Real Madrid",
       "hora": "20:00",
       "fecha_completa": "2026-12-20T15:00:00-05:00",
@@ -1637,7 +1629,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_53",
+      "id": "evt_49",
       "titulo": "RC Lens vs Reipertswiller",
       "hora": "20:00",
       "fecha_completa": "2026-12-20T15:00:00-05:00",
@@ -1663,7 +1655,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_54",
+      "id": "evt_50",
       "titulo": "Castellón vs Granada",
       "hora": "20:00",
       "fecha_completa": "2026-12-20T15:00:00-05:00",
@@ -1689,7 +1681,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_55",
+      "id": "evt_51",
       "titulo": "Washington Wizards vs Brooklyn Nets",
       "hora": "20:00",
       "fecha_completa": "2026-12-20T15:00:00-05:00",
@@ -1715,7 +1707,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_56",
+      "id": "evt_52",
       "titulo": "Houston Rockets vs Toronto Raptors",
       "hora": "20:30",
       "fecha_completa": "2026-12-20T15:30:00-05:00",
@@ -1741,7 +1733,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_57",
+      "id": "evt_53",
       "titulo": "Phoenix Suns vs Memphis Grizzlies",
       "hora": "21:00",
       "fecha_completa": "2026-12-20T16:00:00-05:00",
@@ -1767,7 +1759,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_58",
+      "id": "evt_54",
       "titulo": "New York Jets vs Arizona Cardinals",
       "hora": "21:05",
       "fecha_completa": "2026-12-20T16:05:00-05:00",
@@ -1793,7 +1785,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_59",
+      "id": "evt_55",
       "titulo": "Dallas Cowboys vs Los Angeles Rams",
       "hora": "21:25",
       "fecha_completa": "2026-12-20T16:25:00-05:00",
@@ -1819,7 +1811,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_60",
+      "id": "evt_56",
       "titulo": "Despedida de Carlos Tévez",
       "hora": "22:00",
       "fecha_completa": "2026-12-20T17:00:00-05:00",
@@ -1849,7 +1841,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_61",
+      "id": "evt_57",
       "titulo": "Utah Jazz vs Cleveland Cavaliers",
       "hora": "23:00",
       "fecha_completa": "2026-12-20T18:00:00-05:00",
@@ -1875,7 +1867,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_62",
+      "id": "evt_58",
       "titulo": "Sacramento Kings vs Miami Heat",
       "hora": "23:00",
       "fecha_completa": "2026-12-20T18:00:00-05:00",
@@ -1901,7 +1893,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_63",
+      "id": "evt_59",
       "titulo": "Municipal vs Xelajú",
       "hora": "00:00",
       "fecha_completa": "2026-12-20T19:00:00-05:00",
@@ -1927,7 +1919,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_64",
+      "id": "evt_60",
       "titulo": "Oklahoma City Thunder vs Atlanta Hawks",
       "hora": "00:00",
       "fecha_completa": "2026-12-20T19:00:00-05:00",
@@ -1953,7 +1945,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_65",
+      "id": "evt_61",
       "titulo": "San Antonio Spurs vs New Orleans Pelicans",
       "hora": "00:00",
       "fecha_completa": "2026-12-20T19:00:00-05:00",
@@ -1979,7 +1971,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_66",
+      "id": "evt_62",
       "titulo": "Detroit Pistons vs Boston Celtics",
       "hora": "01:00",
       "fecha_completa": "2026-12-20T20:00:00-05:00",
@@ -2005,7 +1997,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_67",
+      "id": "evt_63",
       "titulo": "Golden State Warriors vs Milwaukee Bucks",
       "hora": "01:00",
       "fecha_completa": "2026-12-20T20:00:00-05:00",
@@ -2031,7 +2023,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_68",
+      "id": "evt_64",
       "titulo": "Detroit Lions vs Minnesota Vikings",
       "hora": "01:20",
       "fecha_completa": "2026-12-20T20:20:00-05:00",
@@ -2057,7 +2049,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_69",
+      "id": "evt_65",
       "titulo": "Indiana Pacers vs Los Angeles Clippers",
       "hora": "03:00",
       "fecha_completa": "2026-12-20T22:00:00-05:00",
