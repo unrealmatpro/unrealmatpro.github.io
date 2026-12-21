@@ -1,63 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-20T22:57:01Z",
-  "total": 9,
+  "fecha_actualizacion": "2026-12-21T01:43:19Z",
+  "total": 5,
   "eventos": [
     {
-      "id": "evt_3",
-      "titulo": "New York Jets vs Arizona Cardinals",
-      "hora": "21:05",
-      "fecha_completa": "2026-12-20T16:05:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 7",
-          "url": "https://streamxhd1.com/live1.php?stream=espn7"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "TmV3IFlvcmsgSmV0cyB2cyBBcml6b25hIENhcmRpbmFsc3xBcml6b25hIENhcmRpbmFsc3wyMDI2LTEyLTIwVDE2OjA1OjAwLTA1OjAwfE5GTA",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_4",
-      "titulo": "Dallas Cowboys vs Los Angeles Rams",
-      "hora": "21:25",
-      "fecha_completa": "2026-12-20T16:25:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "RGFsbGFzIENvd2JveXMgdnMgTG9zIEFuZ2VsZXMgUmFtc3xMb3MgQW5nZWxlcyBSYW1zfDIwMjYtMTItMjBUMTY6MjU6MDAtMDU6MDB8TkZM",
-      "card_meta": "Dallas Cowboys vs Los Angeles Rams|Los Angeles Rams|2026-12-20T16:25:00-05:00|NFL",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_13",
+      "id": "evt_7",
       "titulo": "Detroit Lions vs Minnesota Vikings",
       "hora": "01:20",
       "fecha_completa": "2026-12-20T20:20:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -78,7 +28,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_32",
+      "id": "evt_26",
       "titulo": "New England Patriots vs Kansas City Chiefs",
       "hora": "01:15",
       "fecha_completa": "2026-12-21T20:15:00-05:00",
@@ -103,56 +53,10 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_35",
-      "titulo": "RedZone",
-      "hora": "10:00",
-      "fecha_completa": "2026-12-20T13:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 4",
-          "url": "https://streamxhd1.com/live1.php?stream=espn4"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "UmVkWm9uZXx8MjAyNi0xMi0yMFQxMzowMDowMC0wNTowMHxORkw",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_36",
-      "titulo": "Cincinnati Bengals vs Carolina Panthers",
-      "hora": "10:00",
-      "fecha_completa": "2026-12-20T13:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "Q2luY2lubmF0aSBCZW5nYWxzIHZzIENhcm9saW5hIFBhbnRoZXJzfENhcm9saW5hIFBhbnRoZXJzfDIwMjYtMTItMjBUMTM6MDA6MDAtMDU6MDB8TkZM",
-      "card_meta": "Cincinnati Bengals vs Carolina Panthers|Carolina Panthers|2026-12-20T13:00:00-05:00|NFL",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_37",
-      "titulo": "Baltimore Ravens vs Pittsburgh Steelers",
-      "hora": "10:00",
-      "fecha_completa": "2026-12-20T13:00:00-05:00",
+      "id": "evt_31",
+      "titulo": "New York Jets vs Arizona Cardinals",
+      "hora": "15:05",
+      "fecha_completa": "2026-12-20T16:05:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
         {
@@ -162,7 +66,7 @@
       ],
       "torneo": "NFL",
       "source": "json",
-      "card_id": "QmFsdGltb3JlIFJhdmVucyB2cyBQaXR0c2J1cmdoIFN0ZWVsZXJzfFBpdHRzYnVyZ2ggU3RlZWxlcnN8MjAyNi0xMi0yMFQxMzowMDowMC0wNTowMHxORkw",
+      "card_id": "TmV3IFlvcmsgSmV0cyB2cyBBcml6b25hIENhcmRpbmFsc3xBcml6b25hIENhcmRpbmFsc3wyMDI2LTEyLTIwVDE2OjA1OjAwLTA1OjAwfE5GTA",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
@@ -172,21 +76,21 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_38",
-      "titulo": "Cleveland Browns vs New York Giants",
-      "hora": "10:00",
-      "fecha_completa": "2026-12-20T13:00:00-05:00",
+      "id": "evt_32",
+      "titulo": "Dallas Cowboys vs Los Angeles Rams",
+      "hora": "15:25",
+      "fecha_completa": "2026-12-20T16:25:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
         {
-          "nombre": "Canal 9 MX",
-          "url": "https://streamxhd1.com/live1.php?stream=canal9mx"
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
         }
       ],
       "torneo": "NFL",
       "source": "json",
-      "card_id": "Q2xldmVsYW5kIEJyb3ducyB2cyBOZXcgWW9yayBHaWFudHN8TmV3IFlvcmsgR2lhbnRzfDIwMjYtMTItMjBUMTM6MDA6MDAtMDU6MDB8TkZM",
-      "card_meta": "Cleveland Browns vs New York Giants|New York Giants|2026-12-20T13:00:00-05:00|NFL",
+      "card_id": "RGFsbGFzIENvd2JveXMgdnMgTG9zIEFuZ2VsZXMgUmFtc3xMb3MgQW5nZWxlcyBSYW1zfDIwMjYtMTItMjBUMTY6MjU6MDAtMDU6MDB8TkZM",
+      "card_meta": "Dallas Cowboys vs Los Angeles Rams|Los Angeles Rams|2026-12-20T16:25:00-05:00|NFL",
       "confirmado_en": [
         "https://streamxhd.click/",
         "https://streamxhd.st/"
@@ -197,8 +101,8 @@
     {
       "id": "wsl_live_i7JNDlshFdg",
       "titulo": "RE-AIR Lexus Pipe Masters 2026 - FINALS DAY PREVIOUSLY RECORDED",
-      "hora": "22:56",
-      "fecha_completa": "2026-12-20T22:56:57Z",
+      "hora": "01:43",
+      "fecha_completa": "2026-12-21T01:43:14Z",
       "status": "EN VIVO",
       "servidores": [
         {
@@ -208,10 +112,10 @@
         }
       ],
       "torneo": "WSL · World Surf League",
-      "source": "youtube_wsl",
+      "source": "youtube_wsl_agenda",
       "card_id": "youtube_i7JNDlshFdg",
       "confirmado_en": [
-        "youtube_wsl"
+        "youtube_wsl_agenda"
       ],
       "deporte": "OTROS",
       "subdeporte": "SURF"

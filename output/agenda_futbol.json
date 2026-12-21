@@ -1,42 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-20T22:57:01Z",
-  "total": 18,
+  "fecha_actualizacion": "2026-12-21T01:43:19Z",
+  "total": 11,
   "eventos": [
     {
-      "id": "evt_5",
-      "titulo": "Despedida de Carlos Tévez",
-      "hora": "22:00",
-      "fecha_completa": "2026-12-20T17:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN",
-          "url": "https://streamxhd1.com/live1.php?stream=espn"
-        },
-        {
-          "nombre": "ESPN AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espnar"
-        }
-      ],
-      "torneo": "Adiós Apache",
-      "source": "json",
-      "card_id": "RGVzcGVkaWRhIGRlIENhcmxvcyBUw6l2ZXp8fDIwMjYtMTItMjBUMTc6MDA6MDAtMDU6MDB8QWRpw7NzIEFwYWNoZQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_8",
+      "id": "evt_2",
       "titulo": "Municipal vs Xelajú",
       "hora": "00:00",
       "fecha_completa": "2026-12-20T19:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "FOX DEPORTES USA",
@@ -57,7 +28,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_15",
+      "id": "evt_9",
       "titulo": "Al Riyadh vs Al Hilal",
       "hora": "14:45",
       "fecha_completa": "2026-12-21T09:45:00-05:00",
@@ -82,7 +53,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_16",
+      "id": "evt_10",
       "titulo": "Trabzonspor vs Kocaelispor",
       "hora": "17:00",
       "fecha_completa": "2026-12-21T12:00:00-05:00",
@@ -111,7 +82,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_17",
+      "id": "evt_11",
       "titulo": "Al Ittihad vs Al Shabab",
       "hora": "17:00",
       "fecha_completa": "2026-12-21T12:00:00-05:00",
@@ -136,7 +107,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_18",
+      "id": "evt_12",
       "titulo": "Rio Ave vs Benfica",
       "hora": "18:45",
       "fecha_completa": "2026-12-21T13:45:00-05:00",
@@ -161,7 +132,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_19",
+      "id": "evt_13",
       "titulo": "Celta Fortuna vs Eldense",
       "hora": "19:30",
       "fecha_completa": "2026-12-21T14:30:00-05:00",
@@ -186,7 +157,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_20",
+      "id": "evt_14",
       "titulo": "Chelsea vs Aston Villa",
       "hora": "20:00",
       "fecha_completa": "2026-12-21T15:00:00-05:00",
@@ -211,8 +182,8 @@
       ],
       "torneo": "Premier League",
       "source": "json",
-      "card_id": "Q2hlbHNlYSB2cyBBc3RvbiBWaWxsYXxBc3RvbiBWaWxsYXwyMDI2LTEyLTIxVDE1OjAwOjAwLTA1OjAwfFByZW1pZXIgTGVhZ3Vl",
-      "card_meta": "Chelsea vs Aston Villa|Aston Villa|2026-12-21T15:00:00-05:00|Premier League",
+      "card_id": "Q2hlbHNlYSB2cyBBc3RvbiBWaWxsYXxBc3RvbiBWaWxsYXwyMDI2LTEyLTIxIDE1OjAwfFByZW1pZXIgTGVhZ3Vl",
+      "card_meta": "Chelsea vs Aston Villa|Aston Villa|2026-12-21 15:00|Premier League",
       "confirmado_en": [
         "https://streamxhd.click/",
         "https://streamxhd.com/",
@@ -223,7 +194,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_21",
+      "id": "evt_15",
       "titulo": "Athletic Club vs Real Betis",
       "hora": "20:00",
       "fecha_completa": "2026-12-21T15:00:00-05:00",
@@ -264,7 +235,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_22",
+      "id": "evt_16",
       "titulo": "Famalicão vs FC Porto",
       "hora": "20:45",
       "fecha_completa": "2026-12-21T15:45:00-05:00",
@@ -289,7 +260,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_23",
+      "id": "evt_17",
       "titulo": "Sorteo Oficial",
       "hora": "00:00",
       "fecha_completa": "2026-12-21T19:00:00-05:00",
@@ -314,174 +285,24 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_39",
-      "titulo": "Schalke 04 vs Borussia Mönchengladbach",
-      "hora": "10:30",
-      "fecha_completa": "2026-12-20T13:30:00-05:00",
+      "id": "evt_33",
+      "titulo": "Despedida de Carlos Tévez",
+      "hora": "16:00",
+      "fecha_completa": "2026-12-20T17:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
         {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney19"
-        }
-      ],
-      "torneo": "Bundesliga",
-      "source": "json",
-      "card_id": "U2NoYWxrZSAwNCB2cyBCb3J1c3NpYSBNw7ZuY2hlbmdsYWRiYWNofEJvcnVzc2lhIE3Dtm5jaGVuZ2xhZGJhY2h8MjAyNi0xMi0yMFQxMzozMDowMC0wNTowMHxCdW5kZXNsaWdh",
-      "card_meta": "Schalke 04 vs Borussia Mönchengladbach|Borussia Mönchengladbach|2026-12-20T13:30:00-05:00|Bundesliga",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_40",
-      "titulo": "PSV vs PEC Zwolle",
-      "hora": "11:00",
-      "fecha_completa": "2026-12-20T14:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney20"
-        }
-      ],
-      "torneo": "Eredivisie",
-      "source": "json",
-      "card_id": "UFNWIHZzIFBFQyBad29sbGV8UEVDIFp3b2xsZXwyMDI2LTEyLTIwVDE0OjAwOjAwLTA1OjAwfEVyZWRpdmlzaWU",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_41",
-      "titulo": "Logroño United vs FC Barcelona",
-      "hora": "11:00",
-      "fecha_completa": "2026-12-20T14:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney21"
-        }
-      ],
-      "torneo": "Copa de la Reina",
-      "source": "json",
-      "card_id": "TG9ncm/DsW8gVW5pdGVkIHZzIEZDIEJhcmNlbG9uYXxGQyBCYXJjZWxvbmF8MjAyNi0xMi0yMFQxNDowMDowMC0wNTowMHxDb3BhIGRlIGxhIFJlaW5h",
-      "card_meta": "Logroño United vs FC Barcelona|FC Barcelona|2026-12-20T14:00:00-05:00|Copa de la Reina",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_42",
-      "titulo": "Atalanta vs Napoli",
-      "hora": "11:45",
-      "fecha_completa": "2026-12-20T14:45:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "Disney +",
-          "url": "https://streamxhd1.com/live1.php?stream=disney22"
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
         },
         {
-          "nombre": "ESPN 3",
-          "url": "https://streamxhd1.com/live1.php?stream=espn3"
+          "nombre": "ESPN AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espnar"
         }
       ],
-      "torneo": "Serie A",
+      "torneo": "Adiós Apache",
       "source": "json",
-      "card_id": "QXRhbGFudGEgdnMgTmFwb2xpfE5hcG9saXwyMDI2LTEyLTIwIDE0OjQ1fFNlcmllIEE",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_43",
-      "titulo": "Deportivo La Coruña vs Real Madrid",
-      "hora": "12:00",
-      "fecha_completa": "2026-12-20T15:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "DSPORTS",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports"
-        },
-        {
-          "nombre": "DSports PE",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportspe"
-        },
-        {
-          "nombre": "ESPN DEPORTES",
-          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
-        },
-        {
-          "nombre": "ESPN + 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espnplus2"
-        }
-      ],
-      "torneo": "LaLiga",
-      "source": "json",
-      "card_id": "RGVwb3J0aXZvIExhIENvcnXDsWEgdnMgUmVhbCBNYWRyaWR8UmVhbCBNYWRyaWR8MjAyNi0xMi0yMFQxNTowMDowMC0wNTowMHxMYUxpZ2E",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_44",
-      "titulo": "RC Lens vs Reipertswiller",
-      "hora": "12:00",
-      "fecha_completa": "2026-12-20T15:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "WIN SPORTS +",
-          "url": "https://streamxhd1.com/live1.php?stream=winplus"
-        }
-      ],
-      "torneo": "Copa de Francia",
-      "source": "json",
-      "card_id": "UkMgTGVucyB2cyBSZWlwZXJ0c3dpbGxlcnxSZWlwZXJ0c3dpbGxlcnwyMDI2LTEyLTIwVDE1OjAwOjAwLTA1OjAwfENvcGEgZGUgRnJhbmNpYQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_45",
-      "titulo": "Castellón vs Granada",
-      "hora": "12:00",
-      "fecha_completa": "2026-12-20T15:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "LALIGA HYPERMOTION",
-          "url": "https://streamxhd1.com/live1.php?stream=laligahypermotion"
-        }
-      ],
-      "torneo": "LaLiga Hypermotion",
-      "source": "json",
-      "card_id": "Q2FzdGVsbMOzbiB2cyBHcmFuYWRhfEdyYW5hZGF8MjAyNi0xMi0yMFQxNTowMDowMC0wNTowMHxMYUxpZ2EgSHlwZXJtb3Rpb24",
+      "card_id": "RGVzcGVkaWRhIGRlIENhcmxvcyBUw6l2ZXp8fDIwMjYtMTItMjBUMTc6MDA6MDAtMDU6MDB8QWRpw7NzIEFwYWNoZQ",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
