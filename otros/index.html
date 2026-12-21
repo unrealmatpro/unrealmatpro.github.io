@@ -19,7 +19,6 @@
       --toast-accent:#c77dff; 
     }
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    
     body { 
       background: var(--otros-dark); 
       color: var(--text-main); 
@@ -31,9 +30,7 @@
         radial-gradient(circle at 50% -10%, rgba(157, 78, 221, 0.35) 0%, transparent 60%),
         radial-gradient(circle at 90% 90%, rgba(255, 183, 0, 0.1) 0%, transparent 50%);
     }
-    
     .stadium-app { width: 100%; height: 100vh; display: flex; flex-direction: column; }
-    
     header { 
       height: 76px; 
       display: flex; 
@@ -49,21 +46,17 @@
     .brand-box { display: flex; align-items: center; gap: 20px; }
     .brand-box h1 { font-family: 'Bebas Neue', sans-serif; font-size: 32px; letter-spacing: 2px; text-transform: uppercase; line-height: 1; text-shadow: 0 0 10px rgba(157, 78, 221, 0.4); }
     .brand-box h1 span { color: var(--otros-gold); text-shadow: 0 0 15px rgba(255, 183, 0, 0.5); }
-    
     .btn-return, .btn-refresh { font-family: 'Outfit', sans-serif; font-size: 13px; color: #fff; text-decoration: none; border: 1px solid rgba(255,255,255,0.2); padding: 8px 16px; border-radius: 4px; transition: 0.3s; background: transparent; cursor: pointer; display: flex; align-items: center; gap: 8px; font-weight: 700; text-transform: uppercase; }
     .btn-return:hover, .btn-refresh:hover { background: var(--otros-purple); border-color: var(--otros-purple); box-shadow: 0 0 15px rgba(157, 78, 221, 0.4); }
     .btn-refresh i { transition: transform 0.5s ease; }
     .btn-refresh.spinning i { transform: rotate(360deg); }
-    
     .stadium-controls { display: flex; gap: 10px; align-items: center; }
     .grid-btn { height: 40px; padding: 0 16px; border: none; background: #1e0f33; color: #b8a9d4; font-size: 12px; font-weight: 800; cursor: pointer; border-radius: 4px; display: flex; align-items: center; gap: 8px; font-family: 'Outfit', sans-serif; transition: 0.2s; }
     .grid-btn:hover { background: #2d154a; color: #fff; }
     .active-grid { background: var(--otros-purple); color: white; box-shadow: 0 0 15px rgba(157, 78, 221, 0.4); }
     .cinema-btn { background: #2d132c; color: #ff7b89; border: 1px solid #801336; }
     .cinema-btn:hover { background: #801336; }
-    
     .stadium-main { flex: 1; display: grid; grid-template-columns: 1fr 420px; overflow: hidden; height: calc(100vh - 118px); }
-    
     .stadium-player-zone { display: flex; flex-direction: column; background: #000; height: 100%; width: 100%; min-height: 0; }
     .video-wrapper { width: 100%; flex: 1; min-height: 0; position: relative; }
     #stadium-grid-mesh { width: 100%; height: 100%; display: grid; gap: 10px; background: #000; }
@@ -74,29 +67,24 @@
     .mute-badge { position: absolute; top: 42px; right: 8px; background: rgba(157,78,221,0.92); color: #fff; padding: 5px 10px; border-radius: 4px; font-size: 10px; font-weight: 800; z-index: 50; display: none; align-items: center; gap: 5px; cursor: pointer; border: 1px solid rgba(255,255,255,0.3); }
     .mute-badge.visible { display: flex; }
     .mute-badge:hover { background: rgba(199,125,255,0.98); }
-    
     #alternative-servers-panel { display: none; padding: 15px; background: var(--otros-surface); border-bottom: 2px solid rgba(255,255,255,0.05); flex-shrink: 0; max-height: 120px; overflow-y: auto; }
     .alt-servers-title { color: var(--otros-gold); font-size: 12px; font-weight: 800; margin-bottom: 10px; text-transform: uppercase; font-family: 'JetBrains Mono'; letter-spacing: 1px; }
     .alt-servers-list { display: flex; flex-wrap: wrap; gap: 8px; }
     .alt-btn { background: rgba(255,255,255,0.05); color: #fff; border: 1px solid rgba(255,255,255,0.1); padding: 8px 16px; border-radius: 4px; cursor: pointer; font-size: 12px; font-weight: 800; transition: 0.2s; text-transform: uppercase; }
     .alt-btn:hover { background: var(--otros-purple); border-color: var(--otros-purple); box-shadow: 0 0 10px rgba(157, 78, 221, 0.4); }
-    
     .stadium-sidebar { background: #0f0620; border-left: 1px solid rgba(255,255,255,0.05); display: flex; flex-direction: column; height: 100%; overflow: hidden; }
     .tab-navigation { display: flex; background: rgba(0, 0, 0, 0.4); border-bottom: 2px solid var(--otros-purple); flex-shrink: 0; }
     .tab-link { flex: 1; padding: 14px; background: transparent; border: none; color: var(--text-soft); font-weight: 800; font-size: 12px; text-align: center; text-transform: uppercase; letter-spacing: 1px; }
     .tab-link.active-tab { color: #fff; background: rgba(157, 78, 221, 0.2); }
-    
     .search-container { padding: 12px; background: #0a0612; border-bottom: 1px solid rgba(255,255,255,0.05); position: relative; flex-shrink: 0; }
     .search-input { width: 100%; background: #1e0f33; border: 1px solid rgba(255,255,255,0.1); color: #fff; padding: 10px 10px 10px 35px; border-radius: 4px; font-family: 'Outfit', sans-serif; font-size: 13px; outline: none; transition: border 0.2s; font-weight: 600; }
     .search-input:focus { border-color: var(--otros-purple); box-shadow: 0 0 10px rgba(157, 78, 221, 0.2); }
     .search-icon { position: absolute; left: 22px; top: 50%; transform: translateY(-50%); color: var(--text-soft); }
-    
     .tab-content { flex: 1; overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 8px; min-height: 0; }
     .tab-content::-webkit-scrollbar { width: 6px; }
     .tab-content::-webkit-scrollbar-track { background: #0a0612; }
     .tab-content::-webkit-scrollbar-thumb { background: var(--otros-purple); border-radius: 3px; }
     .tab-content::-webkit-scrollbar-thumb:hover { background: var(--otros-gold); }
-    
     .stadium-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.05); border-radius: 4px; padding: 12px; cursor: pointer; transition: 0.2s; position: relative; border-left: 4px solid var(--otros-purple); flex-shrink: 0; }
     .stadium-card:hover { background: rgba(255,255,255,0.07); border-left-color: var(--otros-gold); transform: translateX(3px); box-shadow: 0 4px 12px rgba(0,0,0,0.5); }
     .card-top { display: flex; justify-content: space-between; margin-bottom: 6px; align-items: center; }
@@ -104,10 +92,8 @@
     .card-live { font-size: 9px; font-family: 'JetBrains Mono'; font-weight: bold; padding: 2px 6px; border-radius: 2px; }
     .card-title { font-size: 17px; font-family: 'Outfit', sans-serif; font-weight: 800; margin-bottom: 8px; line-height: 1.2; }
     .card-bottom { display: flex; justify-content: space-between; color: var(--text-soft); font-size: 11px; font-weight: 600; }
-    
     #exit-cinema-btn { position: fixed; bottom: 24px; right: 24px; background: var(--otros-purple); color: white; border: none; padding: 14px 22px; border-radius: 50px; font-size: 12px; font-weight: 800; cursor: pointer; z-index: 99999; display: none; box-shadow: 0 6px 20px rgba(0,0,0,0.7); transition: 0.2s; text-transform: uppercase; letter-spacing: 1px; }
     #exit-cinema-btn:hover { background: #7a3eb0; }
-    
     .sport-badge { display: inline-flex; align-items: center; gap: 4px; font-size: 9px; font-weight: 800; padding: 2px 7px; border-radius: 3px; text-transform: uppercase; letter-spacing: 0.5px; }
     .sport-badge.WRESTLING { background: rgba(255,183,0,0.15); color: #ffb700; border: 1px solid rgba(255,183,0,0.35); }
     .sport-badge.NHL { background: rgba(56,189,248,0.15); color: #38bdf8; border: 1px solid rgba(56,189,248,0.35); }
@@ -118,7 +104,6 @@
     .sport-badge.BOXEO { background: rgba(220,38,38,0.15); color: #f87171; border: 1px solid rgba(220,38,38,0.35); }
     .sport-badge.SURF { background: rgba(14,165,233,0.15); color: #38bdf8; border: 1px solid rgba(14,165,233,0.35); }
     .sport-badge.OTROS { background: rgba(157,78,221,0.15); color: #c77dff; border: 1px solid rgba(157,78,221,0.35); }
-    
     .um-toast-container { position: fixed; bottom: 20px; right: 20px; z-index: 99998; display: flex; flex-direction: column; gap: 10px; max-width: 340px; }
     .um-toast { background: linear-gradient(135deg, #1e0f33 0%, #0a0612 100%); border: 1px solid var(--toast-accent); border-left: 4px solid var(--toast-accent); border-radius: 8px; padding: 14px 16px; box-shadow: 0 8px 32px rgba(0,0,0,0.6); display: flex; flex-direction: column; gap: 10px; animation: toastSlideIn 0.3s ease; }
     .um-toast-header { display: flex; align-items: center; gap: 8px; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: var(--toast-accent); }
@@ -133,7 +118,6 @@
     .um-toast-btn.dismiss:hover { color: #fff; border-color: #fff; }
     @keyframes toastSlideIn { from { transform: translateX(120%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
     @keyframes toastSlideOut { from { transform: translateX(0); opacity: 1; } to { transform: translateX(120%); opacity: 0; } }
-    
     @media(max-width: 900px) {
       body { overflow-y: auto; }
       .stadium-app { height: auto; min-height: 100vh; }
@@ -262,7 +246,6 @@
   function jsonAttr(s){ return escapeHTML(JSON.stringify(s==null?'':s)); }
   function normalizar(t){ return (t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase(); }
 
-  /* ============ VALIDACIÓN Y CONVERSIÓN A EMBED ============ */
   function isValidStreamUrl(url){
     if(!url || typeof url !== 'string') return false;
     try{
@@ -315,10 +298,13 @@
     return null;
   }
 
+  /* CLAVE: respetar status real del scraper; para SURF/PRONTO no convertir a EN VIVO por paso de tiempo */
   function getDynamicStatus(date, orig){
-    if(orig === 'EN VIVO') return 'EN VIVO';
-    if(orig === 'FINALIZADO') return 'FINALIZADO';
-    if(!date) return orig || 'PRÓXIMO';
+    const o = (orig || '').toString().trim().toUpperCase();
+    if(o === 'EN VIVO') return 'EN VIVO';
+    if(o === 'FINALIZADO') return 'FINALIZADO';
+    if(o === 'PRONTO' || o === 'PRÓXIMO' || o === 'PROXIMO' || o === 'UPCOMING') return 'PRÓXIMO';
+    if(!date) return 'PRÓXIMO';
     const dur = getDuracionMs(DEPORTE_ACTUAL);
     const diff = (new Date().getTime() - date.getTime());
     if(diff < 0) return 'PRÓXIMO';
@@ -404,11 +390,9 @@
   function renderStream(slotIdx, url, muted){
     const core=document.getElementById('stadium-core-'+slotIdx); if(!core) return;
     if(!isValidStreamUrl(url)){ core.innerHTML='<div style="color:#ff3b30;padding:20px;text-align:center;"><i class="fas fa-shield-alt" style="font-size:30px;margin-bottom:10px;"></i><br>URL bloqueada.</div>'; return; }
-
     const yt = isYouTubeUrl(url);
     const finalUrl = toEmbedUrl(url, muted);
     const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
-
     core.innerHTML='';
     const f=document.createElement('iframe');
     f.src=finalUrl;
@@ -418,13 +402,10 @@
     f.setAttribute('mozallowfullscreen','true');
     f.allow='autoplay; encrypted-media; picture-in-picture';
     f.setAttribute('referrerpolicy','no-referrer-when-downgrade');
-
     if(!yt){
       f.setAttribute('sandbox','allow-scripts allow-same-origin allow-presentation allow-popups allow-popups-to-escape-sandbox allow-forms');
     }
-
     core.appendChild(f);
-
     if(isMobile){
       const ov=document.createElement('div'); ov.style.cssText='position:absolute;bottom:10px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,0.85);color:#ffcc00;padding:8px 15px;border-radius:6px;font-size:10px;font-weight:bold;text-align:center;width:90%;max-width:400px;z-index:99999;border:1px solid #ffcc00;pointer-events:none;';
       ov.innerHTML='⚠️ Si el video no carga, activa el <b>bloqueador de ventanas emergentes</b>.';
@@ -449,7 +430,6 @@
           item.servidores = [];
         }
         item.eventDateObj = parseEventDate(item);
-
         if(!item.subdeporte){
           const t = normalizar((item.titulo||'') + ' ' + (item.torneo||''));
           if(/WWE|AEW|TNA|NJPW|IMPACT|WRESTLING|SMACKDOWN|RAW/.test(t)) item.subdeporte = 'WRESTLING';
@@ -469,7 +449,7 @@
         if(status === 'FINALIZADO') continue;
         if(!item.eventDateObj && !item.card_id) continue;
 
-        const key = item.card_id || (
+        const key = item.wsl_event_key || item.card_id || (
           normalizar(item.titulo || item.summary).replace(/[^A-Z0-9]/g, '') +
           '_' + (item.eventDateObj ? item.eventDateObj.toISOString().split('.')[0] : 'nodate')
         );
@@ -483,6 +463,8 @@
               ex.servidores.push(srv);
             }
           });
+          // Preferir EN VIVO si uno de los agrupados ya está EN VIVO
+          if(item.status === 'EN VIVO') ex.status = 'EN VIVO';
         }
       }
 
