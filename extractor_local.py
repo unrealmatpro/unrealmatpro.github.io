@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-import asyncio, base64, json, logging, os, re, sys, subprocess, unicodedata
+import asyncio, base64, json, logging, os, re, sys, subprocess, time, unicodedata
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from typing import List, Dict, Tuple, Optional
@@ -21,6 +21,9 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 TIMEOUT_MS = 30000
 WAIT_AFTER_LOAD = 5000
 
+# ============================================================
+# AGENDA SURF (WSL) — ventana de publicación
+# ============================================================
 AGENDA_SURF_PATH = LOCAL_OUT / "agenda_surf.json"
 SURF_VENTANA_ANTES = timedelta(minutes=5)
 SURF_VENTANA_DESPUES = timedelta(hours=24)
@@ -52,6 +55,7 @@ def clave_dedup(titulo: str, hora: str, fecha_completa: Optional[str] = None) ->
     t = re.sub(r"\b(V|VS|VRS|VS\.|V\.S\.|V/S)\b", "VS", t)
     t = re.sub(r"[\-–—_,\.\|·/]+", " ", t)
     t = re.sub(r"\s+", " ", t).strip()
+
     if fecha_completa:
         try:
             dt = datetime.fromisoformat(fecha_completa.replace("Z", "+00:00"))
@@ -63,6 +67,7 @@ def clave_dedup(titulo: str, hora: str, fecha_completa: Optional[str] = None) ->
             fecha_key = (hora or "00:00").zfill(5)
     else:
         fecha_key = (hora or "00:00").zfill(5)
+
     return f"{t}__{fecha_key}"
 
 def _clave_evento(e: Dict) -> str:
@@ -146,6 +151,9 @@ RUGBY_KEYWORDS = [normalizar(k) for k in ["RUGBY", "SIX NATIONS", "SEIS NACIONES
 MOTOR_OTROS_KEYWORDS = [normalizar(k) for k in ["WRC", "RALLY", "RALLYCROSS", "WORLD RALLY", "DAKAR", "NASCAR", "SUPERCARS", "DTM", "WTCC", "WEC", "LE MANS", "24 HORAS"]]
 SURF_KEYWORDS = [normalizar(k) for k in ["SURF", "SURFING", "WSL", "WORLD SURF LEAGUE", "CHAMPIONSHIP TOUR", "CHALLENGER SERIES", "BIG WAVE", "PIPE MASTERS", "HEAT"]]
 
+# ============================================================
+# EQUIPOS POR DEPORTE
+# ============================================================
 EQUIPOS_POR_DEPORTE: Dict[str, List[str]] = {
     "NBA": ["LAKERS", "CELTICS", "BULLS", "HEAT", "WARRIORS", "BUCKS", "SUNS", "MAVERICKS", "KNICKS", "BLAZERS", "NETS", "76ERS", "SIXERS", "NUGGETS", "CLIPPERS", "SPURS", "ROCKETS", "GRIZZLIES", "PELICANS", "THUNDER", "TIMBERWOLVES", "CAVALIERS", "PISTONS", "PACERS", "HORNETS", "WIZARDS", "MAGIC", "HAWKS", "RAPTORS", "KINGS", "JAZZ"],
     "NFL": ["RAVENS", "JAGUARS", "CHIEFS", "PATRIOTS", "COWBOYS", "PACKERS", "49ERS", "EAGLES", "STEELERS", "BRONCOS", "VIKINGS", "BILLS", "DOLPHINS", "LIONS", "BENGALS", "TEXANS", "SEAHAWKS", "FALCONS", "SAINTS", "RAMS", "CHARGERS", "RAIDERS", "BEARS", "COMMANDERS", "BUCCANEERS", "CARDINALS", "TITANS", "COLTS", "GIANTS", "JETS", "PANTHERS", "BROWNS"],
@@ -159,6 +167,9 @@ for _dep, _equipos in EQUIPOS_POR_DEPORTE.items():
 
 ONBOARD_RE = re.compile(r"\bON\s*-?\s*BOARD\b", re.IGNORECASE)
 
+# ============================================================
+# EXTRACCIÓN DE URLs DE STREAM
+# ============================================================
 STREAM_URL_RE = re.compile(r"(https?://[a-zA-Z0-9.-]+/[^\s\"'<>]*\.php\?[^\s\"'<>]+)")
 
 def es_url_stream(url: str) -> bool:
@@ -204,15 +215,9 @@ def _clasificar_por_equipo(t: str, tor_up: str, hint: str) -> Tuple[Optional[str
     return None, True
 
 # ============================================================
-# WSL: utilidades de agrupación EN/PT
+# WSL: utilidades
 # ============================================================
 def wsl_event_key(titulo: str) -> str:
-    """
-    Normaliza títulos WSL para agrupar EN/PT del mismo evento:
-      'AO VIVO Lexus Pipe Masters 2026 - Dia 3'   -> 'LEXUS PIPE MASTERS 2026 DAY 3'
-      'WATCH LIVE Lexus Pipe Masters 2026 - Day 3' -> 'LEXUS PIPE MASTERS 2026 DAY 3'
-    No elimina 'RE-AIR' ni 'PREVIOUSLY RECORDED' para no mezclar re-emisiones.
-    """
     t = normalizar(titulo)
     t = re.sub(r"\b(AO VIVO|WATCH LIVE|EN VIVO|LIVE NOW|ASSISTA)\b", " ", t)
     t = re.sub(r"\bDIA\b", "DAY", t)
@@ -220,9 +225,6 @@ def wsl_event_key(titulo: str) -> str:
     t = re.sub(r"\s+", " ", t).strip()
     return t
 
-# ============================================================
-# AGENDA SURF / YOUTUBE WSL
-# ============================================================
 def _parse_iso_utc(s: Optional[str]) -> Optional[datetime]:
     return _parse_timestamp(s)
 
@@ -236,11 +238,6 @@ def cargar_agenda_surf() -> List[Dict]:
         return []
 
 def guardar_agenda_surf(items: List[Dict]) -> None:
-    """
-    Guarda en agenda_surf.json la última detección real de YouTube WSL.
-    Fusiona por videoId pero actualiza estado (is_live/is_upcoming) según
-    lo detectado ahora, para que una sala de espera no quede como is_live.
-    """
     ahora_dt = datetime.now(timezone.utc)
     existentes = cargar_agenda_surf()
     por_vid: Dict[str, Dict] = {}
@@ -302,12 +299,6 @@ def guardar_agenda_surf(items: List[Dict]) -> None:
     LOG.info(f"💾 agenda_surf.json actualizado ({len(vigentes)} streams)")
 
 async def _estado_stream_yt(video_id: str) -> Optional[Dict]:
-    """
-    Estado real de un video YouTube:
-      - is_upcoming: sala de espera / LIVE_STREAM_OFFLINE / cuenta atrás COMENZARÁ
-      - is_live: liveBroadcastDetails.isLiveNow === true (y no es was_live)
-      - was_live: transmisión terminada
-    """
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=True, args=["--no-sandbox"])
         try:
@@ -342,7 +333,6 @@ async def _estado_stream_yt(video_id: str) -> Optional[Dict]:
                             bodyTxt.includes("WAITING")
                         );
 
-                        // 1) PRIMERO: upcoming / waiting room / offline
                         if (
                             ps.status === "LIVE_STREAM_OFFLINE" ||
                             isWaitingCountdown ||
@@ -356,7 +346,6 @@ async def _estado_stream_yt(video_id: str) -> Optional[Dict]:
                             };
                         }
 
-                        // 2) was_live
                         if (isEnded || (vd.isLiveContent === true && lbd.isLiveNow !== true && lbd.endTimestamp)) {
                             return {
                                 status: "was_live",
@@ -366,7 +355,6 @@ async def _estado_stream_yt(video_id: str) -> Optional[Dict]:
                             };
                         }
 
-                        // 3) is_live real: solo si isLiveNow === true (o isLive === true sin señales de espera)
                         if (lbd.isLiveNow === true || (vd.isLive === true && !isWaitingCountdown)) {
                             return {
                                 status: "is_live",
@@ -456,7 +444,7 @@ async def obtener_surf_por_agenda() -> List[Dict]:
     return eventos_surf
 
 # ============================================================
-# WSL: LIVE + UPCOMING DESDE @wsl/streams + VERIFICACIÓN REAL
+# WSL: LIVE + UPCOMING DESDE @wsl/streams
 # ============================================================
 async def _aceptar_cookies_yt(page) -> None:
     for selector in [
@@ -475,11 +463,25 @@ async def _aceptar_cookies_yt(page) -> None:
         except Exception:
             pass
 
-async def obtener_wsl_en_vivo() -> List[Dict]:
+async def obtener_wsl_en_vivo() -> Tuple[List[Dict], Dict]:
     eventos_wsl: List[Dict] = []
     live_by_id: Dict[str, Dict] = {}
     upcoming_by_id: Dict[str, Dict] = {}
     surf_json_items: List[Dict] = []
+
+    # Fase 1.1: métricas para health.json
+    wsl_metrics: Dict = {
+        "url_streams": WSL_STREAMS_URL,
+        "url_live_fallback": WSL_LIVE_URL,
+        "candidates_live": 0,
+        "candidates_upcoming": 0,
+        "verified_live": 0,
+        "verified_upcoming": 0,
+        "rejected_false_positive": 0,
+        "duration_ms": 0,
+    }
+    _wsl_t0 = time.time()
+    verified_from_candidates = 0
 
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=True, args=["--no-sandbox"])
@@ -699,6 +701,8 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
 
             live_candidates = raw.get("live", []) if isinstance(raw, dict) else []
             upcoming_list = raw.get("upcoming", []) if isinstance(raw, dict) else []
+            wsl_metrics["candidates_live"] = len(live_candidates)
+            wsl_metrics["candidates_upcoming"] = len(upcoming_list)
             LOG.info(f"🔎 /@wsl/streams candidatos: {len(live_candidates)} live(s), {len(upcoming_list)} upcoming(s)")
 
             if live_candidates:
@@ -731,6 +735,7 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
                             upcoming_list.append(res)
                         else:
                             live_by_id[res["video_id"]] = res
+                            verified_from_candidates += 1
 
             if not live_by_id:
                 LOG.info(f"Verificando respaldo {WSL_LIVE_URL}")
@@ -866,21 +871,28 @@ async def obtener_wsl_en_vivo() -> List[Dict]:
             if surf_json_items:
                 guardar_agenda_surf(surf_json_items)
 
+            wsl_metrics["verified_live"] = len(live_by_id)
+            wsl_metrics["verified_upcoming"] = len(upcoming_by_id)
+            wsl_metrics["rejected_false_positive"] = max(0, len(live_candidates) - verified_from_candidates)
+            wsl_metrics["duration_ms"] = int((time.time() - _wsl_t0) * 1000)
+
             LOG.info(f"🏄 WSL detectados: {len(live_by_id)} en vivo, {len(upcoming_by_id)} programados en ventana")
             await context.close()
         except Exception as e:
             LOG.error(f"Error consultando WSL: {e}")
+            wsl_metrics["duration_ms"] = int((time.time() - _wsl_t0) * 1000)
         finally:
             await browser.close()
 
-    return eventos_wsl
+    return eventos_wsl, wsl_metrics
 
 # ============================================================
 # SCRAPING STREAMXHD
 # ============================================================
-async def _scrape_url_logic(url: str, context) -> List[Dict]:
+async def _scrape_url_logic(url: str, context) -> Tuple[List[Dict], Dict]:
     eventos: List[Dict] = []
     stats = {"total_articles": 0, "sin_titulo": 0, "sin_servidores": 0, "ok": 0}
+    _t0 = time.time()
     page = await context.new_page()
     try:
         LOG.info(f"Probando: {url}")
@@ -1071,7 +1083,9 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
 
         if eventos:
             LOG.info(f"✅ {url}: {stats['ok']} eventos válidos (descartados: {stats['sin_titulo']} sin título, {stats['sin_servidores']} sin servidores)")
-            return eventos
+            stats["ok_flag"] = True
+            stats["duration_ms"] = int((time.time() - _t0) * 1000)
+            return eventos, stats
 
         LOG.warning(f"⚠️ {url}: 0 eventos válidos. Stats: {stats}")
         debug_file = DEBUG_DIR / f"debug_{url.replace('https://','').replace('/','_').replace('.','_')}.html"
@@ -1080,21 +1094,26 @@ async def _scrape_url_logic(url: str, context) -> List[Dict]:
             LOG.warning(f"📄 HTML guardado en {debug_file}")
         except Exception as e:
             LOG.error(f"No se pudo guardar HTML de debug: {e}")
-        return eventos
+        stats["ok_flag"] = True
+        stats["duration_ms"] = int((time.time() - _t0) * 1000)
+        return eventos, stats
     except Exception as e:
         LOG.error(f"Error en {url}: {e}")
-        return eventos
+        stats["ok_flag"] = False
+        stats["error"] = str(e)
+        stats["duration_ms"] = int((time.time() - _t0) * 1000)
+        return eventos, stats
     finally:
         try:
             await page.close()
         except Exception:
             pass
 
-async def _scrape_varios(urls: List[str]) -> List[Tuple[str, List[Dict]]]:
+async def _scrape_varios(urls: List[str]) -> List[Tuple[str, List[Dict], Dict]]:
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=True, args=["--no-sandbox"])
         try:
-            async def one(url: str) -> List[Dict]:
+            async def one(url: str) -> Tuple[List[Dict], Dict]:
                 ctx = await browser.new_context(user_agent=UA, locale="es-ES")
                 try:
                     return await _scrape_url_logic(url, ctx)
@@ -1104,30 +1123,50 @@ async def _scrape_varios(urls: List[str]) -> List[Tuple[str, List[Dict]]]:
                     except Exception:
                         pass
             resultados = await asyncio.gather(*[one(u) for u in urls], return_exceptions=True)
-            pares: List[Tuple[str, List[Dict]]] = []
+            pares: List[Tuple[str, List[Dict], Dict]] = []
             for url, res in zip(urls, resultados):
                 if isinstance(res, Exception):
                     LOG.error(f"Fallo total en {url}: {res}")
-                    pares.append((url, []))
+                    pares.append((url, [], {"ok_flag": False, "error": str(res), "duration_ms": 0}))
                 else:
-                    pares.append((url, res))
+                    eventos, stats = res
+                    pares.append((url, eventos, stats))
             return pares
         finally:
             await browser.close()
 
-async def obtener_eventos() -> List[Dict]:
+async def obtener_eventos() -> Tuple[List[Dict], Dict]:
     from collections import defaultdict
     pares = await _scrape_varios(BASE_URLS)
     todos: List[Dict] = []
     origenes_por_clave: Dict[str, set] = defaultdict(set)
     dominios_con_eventos = 0
 
-    for url, eventos in pares:
+    # Fase 1.1: recolectores de métricas
+    metrics_dominios: Dict[str, Dict] = {}
+    metrics_youtube_wsl: Dict = {}
+    metrics_had_errors = False
+
+    for url, eventos, stats in pares:
         if eventos:
             dominios_con_eventos += 1
         for e in eventos:
             todos.append(e)
             origenes_por_clave[_clave_evento(e)].add(url)
+
+        dominio_host = url.replace("https://", "").replace("http://", "").strip("/")
+        metrics_dominios[dominio_host] = {
+            "ok": bool(stats.get("ok_flag", False)),
+            "http_status": None,
+            "duration_ms": int(stats.get("duration_ms", 0)),
+            "articles_found": int(stats.get("total_articles", 0)),
+            "events_valid": int(stats.get("ok", 0)),
+            "discarded_no_title": int(stats.get("sin_titulo", 0)),
+            "discarded_no_servers": int(stats.get("sin_servidores", 0)),
+            "health_check": None,
+        }
+        if stats.get("error"):
+            metrics_had_errors = True
 
     for e in todos:
         k = _clave_evento(e)
@@ -1139,12 +1178,15 @@ async def obtener_eventos() -> List[Dict]:
     LOG.info(f"Dominios con eventos: {dominios_con_eventos}/{len(BASE_URLS)} · eventos crudos: {len(todos)}")
 
     try:
-        wsl_live = await obtener_wsl_en_vivo()
+        wsl_live, wsl_metrics = await obtener_wsl_en_vivo()
         for w in wsl_live:
             w["confirmado_en"] = ["youtube_wsl"]
         todos.extend(wsl_live)
+        metrics_youtube_wsl = wsl_metrics
     except Exception as e:
         LOG.error(f"Fallo al obtener WSL: {e}")
+        metrics_youtube_wsl = {"error": str(e)}
+        metrics_had_errors = True
 
     try:
         surf_agenda = await obtener_surf_por_agenda()
@@ -1154,7 +1196,13 @@ async def obtener_eventos() -> List[Dict]:
     except Exception as e:
         LOG.error(f"Fallo al obtener WSL por agenda: {e}")
 
-    return todos
+    metrics_pack = {
+        "dominios": metrics_dominios,
+        "youtube_wsl": metrics_youtube_wsl,
+        "calendars": {},
+        "had_errors": metrics_had_errors,
+    }
+    return todos, metrics_pack
 
 def deduplicar_eventos(eventos: List[Dict]) -> List[Dict]:
     dedup: Dict[str, Dict] = {}
@@ -1170,7 +1218,6 @@ def deduplicar_eventos(eventos: List[Dict]) -> List[Dict]:
                     existing["servidores"].append(srv)
                     urls_vistas.add(srv["url"])
 
-            # Para WSL agrupado EN/PT: preferir EN VIVO sobre PRONTO
             if e["status"] == "EN VIVO" and existing["status"] != "EN VIVO":
                 existing["status"] = "EN VIVO"
                 if e.get("fecha_completa"):
@@ -1182,7 +1229,6 @@ def deduplicar_eventos(eventos: List[Dict]) -> List[Dict]:
             elif e["status"] == "PRONTO" and existing["status"] == "FINALIZADO":
                 existing["status"] = "PRONTO"
 
-            # Si ambos PRONTO, conservar la hora programada más temprana
             if existing["status"] == "PRONTO" and e["status"] == "PRONTO":
                 try:
                     d1 = _parse_timestamp(existing.get("fecha_completa"))
@@ -1377,6 +1423,9 @@ def clasificar_eventos(eventos: List[Dict]) -> Dict[str, List[Dict]]:
         clasificados[deporte].append(e)
     return clasificados
 
+# ============================================================
+# SALIDA
+# ============================================================
 def _ts(fecha_iso: str) -> float:
     if not fecha_iso: return 0
     try:
@@ -1396,7 +1445,8 @@ def generar_agenda_all(clasificados: Dict[str, List[Dict]], ahora_iso: str) -> s
     return json.dumps(payload, ensure_ascii=False, indent=2)
 
 async def main():
-    eventos_crudos = await obtener_eventos()
+    t_start = time.time()
+    eventos_crudos, metrics_pack = await obtener_eventos()
     if not eventos_crudos:
         LOG.error("❌ No se extrajeron eventos válidos.")
         return 1
@@ -1443,6 +1493,75 @@ async def main():
     contenido_all = generar_agenda_all(clasificados, ahora)
     (LOCAL_OUT / "agenda_all.json").write_text(contenido_all, encoding="utf-8")
     LOG.info("✅ Guardado agenda_all.json (unificado)")
+
+    # ============================================================
+    # Fase 1.1: escribir health.json
+    # ============================================================
+    try:
+        from health_writer import (
+            build_health as _build_health,
+            validate_health as _validate_health,
+            write_health as _write_health,
+            get_github_context as _get_gh_ctx,
+            is_manual_dispatch as _is_manual_dispatch,
+        )
+
+        health_enabled_by_flag = False
+        try:
+            cfg_path = Path(__file__).parent / "monitor_config.json"
+            if cfg_path.exists():
+                cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
+                health_enabled_by_flag = bool(cfg.get("features", {}).get("health_file_enabled", False))
+        except Exception as e:
+            LOG.warning(f"No se pudo leer monitor_config.json: {e}")
+
+        should_write_health = health_enabled_by_flag or _is_manual_dispatch()
+
+        if should_write_health:
+            ctx = _get_gh_ctx()
+            duration_ms = int((time.time() - t_start) * 1000)
+
+            total_by_sport = {dep: len(lista) for dep, lista in clasificados.items()}
+            total_events = sum(total_by_sport.values())
+            by_subdeporte: Dict[str, int] = {}
+            for lista in clasificados.values():
+                for e in lista:
+                    sub = e.get("subdeporte", "OTROS")
+                    by_subdeporte[sub] = by_subdeporte.get(sub, 0) + 1
+
+            run_data = {
+                "run_id": ctx.get("run_id", "local"),
+                "commit_sha": ctx.get("commit_sha", ""),
+                "duration_ms": duration_ms,
+                "had_errors": metrics_pack.get("had_errors", False),
+                "dominios": metrics_pack.get("dominios", {}),
+                "youtube_wsl": metrics_pack.get("youtube_wsl", {}),
+                "calendars": {},
+                "classification": {
+                    "total_events": total_events,
+                    "by_sport": total_by_sport,
+                    "by_subdeporte": by_subdeporte,
+                },
+                "flags": flags_count,
+                "alerts": [],
+                "warnings": [],
+            }
+
+            health = _build_health(run_data)
+            errors_validacion = _validate_health(health)
+            if errors_validacion:
+                LOG.error("❌ health.json NO escrito por errores de validación:")
+                for err in errors_validacion:
+                    LOG.error(f"   - {err}")
+            else:
+                _write_health(health, output_dir=str(LOCAL_OUT))
+                LOG.info(f"✅ Guardado output/health.json (status={health['status']})")
+        else:
+            LOG.info("ℹ️ health.json no escrito en esta corrida (flag off, no manual)")
+    except ImportError as e:
+        LOG.warning(f"health_writer no disponible, saltando health.json: {e}")
+    except Exception as e:
+        LOG.error(f"❌ Error escribiendo health.json (no crítico, la corrida sigue): {e}")
 
     return 0
 
