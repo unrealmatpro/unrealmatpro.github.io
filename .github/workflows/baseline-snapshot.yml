@@ -1,0 +1,161 @@
+name: Baseline Snapshot
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag_suffix:
+        description: 'Sufijo opcional para el tag (ej: pre-fase1)'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install --upgrade pip
+          pip install playwright beautifulsoup4 lxml
+          playwright install chromium --with-deps
+
+      - name: Run extractor
+        id: extract
+        run: python extractor_local.py
+        continue-on-error: true
+
+      - name: Generate summary
+        id: summary
+        run: |
+          python - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+
+          out_dir = "output"
+          files = {
+              "futbol": f"{out_dir}/agenda_futbol.json",
+              "nba":    f"{out_dir}/agenda_nba.json",
+              "f1":     f"{out_dir}/agenda_f1.json",
+              "otros":  f"{out_dir}/agenda_otros.json",
+              "all":    f"{out_dir}/agenda_all.json",
+              "surf":   f"{out_dir}/agenda_surf.json",
+          }
+
+          resumen = {}
+          for key, path in files.items():
+              if not os.path.exists(path):
+                  resumen[key] = {"missing": True}
+                  continue
+              try:
+                  data = json.load(open(path, encoding="utf-8"))
+              except Exception as ex:
+                  resumen[key] = {"error": str(ex)}
+                  continue
+
+              eventos = data.get("eventos", [])
+              if key == "surf":
+                  resumen[key] = {
+                      "total": data.get("total", len(eventos)),
+                      "actualizacion": data.get("fecha_actualizacion", "?"),
+                  }
+              else:
+                  subs, ests = {}, {}
+                  for e in eventos:
+                      sub = e.get("subdeporte", "OTROS")
+                      subs[sub] = subs.get(sub, 0) + 1
+                      st = (e.get("status") or "?")
+                      ests[st] = ests.get(st, 0) + 1
+                  resumen[key] = {
+                      "total": data.get("total", len(eventos)),
+                      "actualizacion": data.get("fecha_actualizacion", "?"),
+                      "subdeportes": subs,
+                      "estados": ests,
+                  }
+
+          now = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"date={now}\n")
+
+          lines = [f"## Baseline snapshot — {now}", ""]
+          for key in ["futbol", "nba", "f1", "otros", "all", "surf"]:
+              info = resumen[key]
+              if "error" in info:
+                  lines.append(f"- **{key}**: ERROR — {info['error']}")
+              elif "missing" in info:
+                  lines.append(f"- **{key}**: sin archivo")
+              elif key == "surf":
+                  lines.append(f"- **{key}**: {info['total']} streams · actualizado {info['actualizacion']}")
+              else:
+                  lines.append(f"- **{key}**: {info['total']} eventos · actualizado {info['actualizacion']}")
+                  if info["subdeportes"]:
+                      sub_str = ", ".join(f"{k}={v}" for k, v in sorted(info["subdeportes"].items()))
+                      lines.append(f"  - subdeportes: {sub_str}")
+                  if info["estados"]:
+                      st_str = ", ".join(f"{k}={v}" for k, v in sorted(info["estados"].items()))
+                      lines.append(f"  - estados: {st_str}")
+
+          md = "\n".join(lines)
+          with open("baseline-summary.md", "w", encoding="utf-8") as f:
+              f.write(md)
+          print(md)
+          PY
+
+      - name: Append summary to job
+        run: |
+          if [ -f baseline-summary.md ]; then
+            cat baseline-summary.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Package outputs
+        run: |
+          mkdir -p baseline-pkg
+          cp -r output/*.json baseline-pkg/ 2>/dev/null || true
+          cp baseline-summary.md baseline-pkg/ 2>/dev/null || true
+          {
+            echo "commit: ${{ github.sha }}"
+            echo "ref: ${{ github.ref }}"
+            echo "run_id: ${{ github.run_id }}"
+            echo "run_number: ${{ github.run_number }}"
+            echo "triggered_by: ${{ github.actor }}"
+            echo "date_utc: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          } > baseline-pkg/_meta.txt
+          cd baseline-pkg
+          zip -r ../baseline.zip .
+          cd ..
+          echo "--- contenido del paquete ---"
+          ls -la baseline.zip
+          unzip -l baseline.zip || true
+
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="baseline-${{ steps.summary.outputs.date }}"
+          if [ -n "${{ inputs.tag_suffix }}" ]; then
+            TAG="${TAG}-${{ inputs.tag_suffix }}"
+          fi
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            TAG="${TAG}-r${{ github.run_number }}"
+          fi
+          echo "→ Creando release con tag: $TAG"
+          gh release create "$TAG" baseline.zip \
+            --title "Baseline $TAG" \
+            --notes-file baseline-summary.md
+
+      - name: Failing extractor warning
+        if: steps.extract.outcome == 'failure'
+        run: |
+          echo "⚠️ El extractor terminó con código distinto de cero. El baseline puede estar incompleto o vacío."
+          exit 1
