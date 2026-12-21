@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-21T17:56:30Z",
+  "fecha_actualizacion": "2026-12-21T23:55:14Z",
   "total": 10,
   "eventos": [
     {
-      "id": "evt_8",
+      "id": "evt_1",
       "titulo": "Philadelphia 76ers vs Charlotte Hornets",
       "hora": "00:00",
       "fecha_completa": "2026-12-21T19:00:00-05:00",
@@ -28,7 +28,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_9",
+      "id": "evt_2",
       "titulo": "New York Knicks vs Cleveland Cavaliers",
       "hora": "00:00",
       "fecha_completa": "2026-12-21T19:00:00-05:00",
@@ -53,7 +53,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_10",
+      "id": "evt_3",
       "titulo": "Sacramento Kings vs Orlando Magic",
       "hora": "00:00",
       "fecha_completa": "2026-12-21T19:00:00-05:00",
@@ -78,7 +78,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_11",
+      "id": "evt_4",
       "titulo": "Portland Trail Blazers vs Brooklyn Nets",
       "hora": "00:30",
       "fecha_completa": "2026-12-21T19:30:00-05:00",
@@ -103,7 +103,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_12",
+      "id": "evt_5",
       "titulo": "Chicago Bulls vs Miami Heat",
       "hora": "00:30",
       "fecha_completa": "2026-12-21T19:30:00-05:00",
@@ -128,7 +128,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_13",
+      "id": "evt_6",
       "titulo": "Memphis Grizzlies vs New Orleans Pelicans",
       "hora": "01:00",
       "fecha_completa": "2026-12-21T20:00:00-05:00",
@@ -153,7 +153,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_14",
+      "id": "evt_7",
       "titulo": "Phoenix Suns vs Minnesota Timberwolves",
       "hora": "01:00",
       "fecha_completa": "2026-12-21T20:00:00-05:00",
@@ -178,7 +178,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_15",
+      "id": "evt_8",
       "titulo": "Milwaukee Bucks vs San Antonio Spurs",
       "hora": "01:00",
       "fecha_completa": "2026-12-21T20:00:00-05:00",
@@ -203,7 +203,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_17",
+      "id": "evt_10",
       "titulo": "Indiana Pacers vs Los Angeles Lakers",
       "hora": "03:00",
       "fecha_completa": "2026-12-21T22:00:00-05:00",
@@ -228,7 +228,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_18",
+      "id": "evt_11",
       "titulo": "Denver Nuggets vs Los Angeles Clippers",
       "hora": "03:30",
       "fecha_completa": "2026-12-21T22:30:00-05:00",

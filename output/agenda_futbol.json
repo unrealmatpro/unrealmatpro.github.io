@@ -1,13 +1,61 @@
 {
-  "fecha_actualizacion": "2026-12-21T17:56:30Z",
+  "fecha_actualizacion": "2026-12-21T23:55:14Z",
   "total": 9,
   "eventos": [
     {
       "id": "evt_0",
+      "titulo": "Sorteo Oficial",
+      "hora": "00:00",
+      "fecha_completa": "2026-12-21T19:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 2",
+          "url": "https://streamxhd1.com/live1.php?stream=disney2"
+        }
+      ],
+      "torneo": "Copa de Campeones 2027",
+      "source": "json",
+      "card_id": "U29ydGVvIE9maWNpYWx8fDIwMjYtMTItMjFUMTk6MDA6MDAtMDU6MDB8Q29wYSBkZSBDYW1wZW9uZXMgMjAyNw",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_12",
+      "titulo": "Al Riyadh vs Al Hilal",
+      "hora": "09:45",
+      "fecha_completa": "2026-12-21T09:45:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "FOX Sports 2 USA",
+          "url": "https://streamxhd1.com/live1.php?stream=f2usa"
+        }
+      ],
+      "torneo": "Saudi Pro League",
+      "source": "json",
+      "card_id": "QWwgUml5YWRoIHZzIEFsIEhpbGFsfEFsIEhpbGFsfDIwMjYtMTItMjFUMDk6NDU6MDAtMDU6MDB8U2F1ZGkgUHJvIExlYWd1ZQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_13",
       "titulo": "Trabzonspor vs Kocaelispor",
-      "hora": "17:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-21T12:00:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN 5",
@@ -24,19 +72,17 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_1",
+      "id": "evt_14",
       "titulo": "Al Ittihad vs Al Shabab",
-      "hora": "17:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-21T12:00:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "FOX DEPORTES USA",
@@ -49,19 +95,17 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_2",
+      "id": "evt_15",
       "titulo": "Rio Ave vs Benfica",
-      "hora": "18:45",
+      "hora": "13:45",
       "fecha_completa": "2026-12-21T13:45:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSports 2",
@@ -74,19 +118,17 @@
       "card_meta": "Rio Ave vs Benfica|Benfica|2026-12-21T13:45:00-05:00|Primeira Liga",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_3",
+      "id": "evt_16",
       "titulo": "Celta Fortuna vs Eldense",
-      "hora": "19:30",
+      "hora": "14:30",
       "fecha_completa": "2026-12-21T14:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "LALIGA HYPERMOTION",
@@ -99,19 +141,17 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_4",
+      "id": "evt_17",
       "titulo": "Chelsea vs Aston Villa",
-      "hora": "20:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-21T15:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 1",
@@ -136,19 +176,17 @@
       "card_meta": "Chelsea vs Aston Villa|Aston Villa|2026-12-21 15:00|Premier League",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_5",
+      "id": "evt_18",
       "titulo": "Athletic Club vs Real Betis",
-      "hora": "20:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-21T15:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSPORTS",
@@ -177,19 +215,17 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_6",
+      "id": "evt_19",
       "titulo": "Famalicão vs FC Porto",
-      "hora": "20:45",
+      "hora": "15:45",
       "fecha_completa": "2026-12-21T15:45:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSports 2",
@@ -199,56 +235,6 @@
       "torneo": "Primeira Liga",
       "source": "json",
       "card_id": "RmFtYWxpY8OjbyB2cyBGQyBQb3J0b3xGQyBQb3J0b3wyMDI2LTEyLTIxVDE1OjQ1OjAwLTA1OjAwfFByaW1laXJhIExpZ2E",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_7",
-      "titulo": "Sorteo Oficial",
-      "hora": "00:00",
-      "fecha_completa": "2026-12-21T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 2",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2"
-        }
-      ],
-      "torneo": "Copa de Campeones 2027",
-      "source": "json",
-      "card_id": "U29ydGVvIE9maWNpYWx8fDIwMjYtMTItMjFUMTk6MDA6MDAtMDU6MDB8Q29wYSBkZSBDYW1wZW9uZXMgMjAyNw",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_19",
-      "titulo": "Al Riyadh vs Al Hilal",
-      "hora": "09:45",
-      "fecha_completa": "2026-12-21T09:45:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "FOX Sports 2 USA",
-          "url": "https://streamxhd1.com/live1.php?stream=f2usa"
-        }
-      ],
-      "torneo": "Saudi Pro League",
-      "source": "json",
-      "card_id": "QWwgUml5YWRoIHZzIEFsIEhpbGFsfEFsIEhpbGFsfDIwMjYtMTItMjFUMDk6NDU6MDAtMDU6MDB8U2F1ZGkgUHJvIExlYWd1ZQ",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",

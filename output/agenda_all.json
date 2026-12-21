@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-21T17:56:30Z",
+  "fecha_actualizacion": "2026-12-21T23:55:14Z",
   "total": 20,
   "eventos": [
     {
-      "id": "evt_19",
+      "id": "evt_12",
       "titulo": "Al Riyadh vs Al Hilal",
       "hora": "09:45",
       "fecha_completa": "2026-12-21T09:45:00-05:00",
@@ -27,11 +27,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_0",
+      "id": "evt_13",
       "titulo": "Trabzonspor vs Kocaelispor",
-      "hora": "17:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-21T12:00:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN 5",
@@ -48,8 +48,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -57,11 +55,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_1",
+      "id": "evt_14",
       "titulo": "Al Ittihad vs Al Shabab",
-      "hora": "17:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-21T12:00:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "FOX DEPORTES USA",
@@ -74,8 +72,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -83,11 +79,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_2",
+      "id": "evt_15",
       "titulo": "Rio Ave vs Benfica",
-      "hora": "18:45",
+      "hora": "13:45",
       "fecha_completa": "2026-12-21T13:45:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSports 2",
@@ -100,8 +96,6 @@
       "card_meta": "Rio Ave vs Benfica|Benfica|2026-12-21T13:45:00-05:00|Primeira Liga",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -109,11 +103,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_3",
+      "id": "evt_16",
       "titulo": "Celta Fortuna vs Eldense",
-      "hora": "19:30",
+      "hora": "14:30",
       "fecha_completa": "2026-12-21T14:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "LALIGA HYPERMOTION",
@@ -126,8 +120,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -135,11 +127,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_4",
+      "id": "evt_17",
       "titulo": "Chelsea vs Aston Villa",
-      "hora": "20:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-21T15:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 1",
@@ -164,8 +156,6 @@
       "card_meta": "Chelsea vs Aston Villa|Aston Villa|2026-12-21 15:00|Premier League",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -173,11 +163,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_5",
+      "id": "evt_18",
       "titulo": "Athletic Club vs Real Betis",
-      "hora": "20:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-21T15:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSPORTS",
@@ -206,8 +196,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -215,11 +203,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_6",
+      "id": "evt_19",
       "titulo": "Famalicão vs FC Porto",
-      "hora": "20:45",
+      "hora": "15:45",
       "fecha_completa": "2026-12-21T15:45:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSports 2",
@@ -232,8 +220,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -241,7 +227,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_7",
+      "id": "evt_0",
       "titulo": "Sorteo Oficial",
       "hora": "00:00",
       "fecha_completa": "2026-12-21T19:00:00-05:00",
@@ -267,7 +253,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_8",
+      "id": "evt_1",
       "titulo": "Philadelphia 76ers vs Charlotte Hornets",
       "hora": "00:00",
       "fecha_completa": "2026-12-21T19:00:00-05:00",
@@ -293,7 +279,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_9",
+      "id": "evt_2",
       "titulo": "New York Knicks vs Cleveland Cavaliers",
       "hora": "00:00",
       "fecha_completa": "2026-12-21T19:00:00-05:00",
@@ -319,7 +305,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_10",
+      "id": "evt_3",
       "titulo": "Sacramento Kings vs Orlando Magic",
       "hora": "00:00",
       "fecha_completa": "2026-12-21T19:00:00-05:00",
@@ -345,7 +331,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_11",
+      "id": "evt_4",
       "titulo": "Portland Trail Blazers vs Brooklyn Nets",
       "hora": "00:30",
       "fecha_completa": "2026-12-21T19:30:00-05:00",
@@ -371,7 +357,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_12",
+      "id": "evt_5",
       "titulo": "Chicago Bulls vs Miami Heat",
       "hora": "00:30",
       "fecha_completa": "2026-12-21T19:30:00-05:00",
@@ -397,7 +383,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_13",
+      "id": "evt_6",
       "titulo": "Memphis Grizzlies vs New Orleans Pelicans",
       "hora": "01:00",
       "fecha_completa": "2026-12-21T20:00:00-05:00",
@@ -423,7 +409,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_14",
+      "id": "evt_7",
       "titulo": "Phoenix Suns vs Minnesota Timberwolves",
       "hora": "01:00",
       "fecha_completa": "2026-12-21T20:00:00-05:00",
@@ -449,7 +435,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_15",
+      "id": "evt_8",
       "titulo": "Milwaukee Bucks vs San Antonio Spurs",
       "hora": "01:00",
       "fecha_completa": "2026-12-21T20:00:00-05:00",
@@ -475,7 +461,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_16",
+      "id": "evt_9",
       "titulo": "New England Patriots vs Kansas City Chiefs",
       "hora": "01:15",
       "fecha_completa": "2026-12-21T20:15:00-05:00",
@@ -501,7 +487,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_17",
+      "id": "evt_10",
       "titulo": "Indiana Pacers vs Los Angeles Lakers",
       "hora": "03:00",
       "fecha_completa": "2026-12-21T22:00:00-05:00",
@@ -527,7 +513,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_18",
+      "id": "evt_11",
       "titulo": "Denver Nuggets vs Los Angeles Clippers",
       "hora": "03:30",
       "fecha_completa": "2026-12-21T22:30:00-05:00",
