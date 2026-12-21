@@ -1,34 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-21T01:43:19Z",
-  "total": 5,
+  "fecha_actualizacion": "2026-12-21T08:01:47Z",
+  "total": 4,
   "eventos": [
     {
-      "id": "evt_7",
-      "titulo": "Detroit Lions vs Minnesota Vikings",
-      "hora": "01:20",
-      "fecha_completa": "2026-12-20T20:20:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "RGV0cm9pdCBMaW9ucyB2cyBNaW5uZXNvdGEgVmlraW5nc3xNaW5uZXNvdGEgVmlraW5nc3wyMDI2LTEyLTIwVDIwOjIwOjAwLTA1OjAwfE5GTA",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_26",
+      "id": "evt_17",
       "titulo": "New England Patriots vs Kansas City Chiefs",
       "hora": "01:15",
       "fecha_completa": "2026-12-21T20:15:00-05:00",
@@ -53,9 +28,9 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_31",
+      "id": "evt_22",
       "titulo": "New York Jets vs Arizona Cardinals",
-      "hora": "15:05",
+      "hora": "13:05",
       "fecha_completa": "2026-12-20T16:05:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -76,9 +51,9 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_32",
+      "id": "evt_23",
       "titulo": "Dallas Cowboys vs Los Angeles Rams",
-      "hora": "15:25",
+      "hora": "13:25",
       "fecha_completa": "2026-12-20T16:25:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -99,26 +74,27 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "wsl_live_i7JNDlshFdg",
-      "titulo": "RE-AIR Lexus Pipe Masters 2026 - FINALS DAY PREVIOUSLY RECORDED",
-      "hora": "01:43",
-      "fecha_completa": "2026-12-21T01:43:14Z",
-      "status": "EN VIVO",
+      "id": "evt_32",
+      "titulo": "Detroit Lions vs Minnesota Vikings",
+      "hora": "17:20",
+      "fecha_completa": "2026-12-20T20:20:00-05:00",
+      "status": "FINALIZADO",
       "servidores": [
         {
-          "nombre": "YOUTUBE WSL LIVE",
-          "url": "https://www.youtube.com/watch?v=i7JNDlshFdg",
-          "tipo": "youtube"
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
         }
       ],
-      "torneo": "WSL · World Surf League",
-      "source": "youtube_wsl_agenda",
-      "card_id": "youtube_i7JNDlshFdg",
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "RGV0cm9pdCBMaW9ucyB2cyBNaW5uZXNvdGEgVmlraW5nc3xNaW5uZXNvdGEgVmlraW5nc3wyMDI2LTEyLTIwVDIwOjIwOjAwLTA1OjAwfE5GTA",
+      "card_meta": "",
       "confirmado_en": [
-        "youtube_wsl_agenda"
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
-      "subdeporte": "SURF"
+      "subdeporte": "NFL"
     }
   ]
 }
