@@ -1,0 +1,69 @@
+{
+  "$schema_version": "1",
+  "_comment": "Configuración de monitoreo y alertas. Todos los flags arrancan en false en Fase 0. Cada sub-fase de Fase 1 y 2 activa solo lo que necesita.",
+  "enabled": false,
+
+  "thresholds": {
+    "_comment": "Umbrales calibrados con línea base histórica. Se ajustan tras Fase 1.1.",
+    "dominio_min_events": {
+      "critical_if_zero_and_median_gt": 10,
+      "warning_if_below_ratio_of_median": 0.5
+    },
+    "discarded_no_servers_ratio": {
+      "warning_if_above": 0.25,
+      "critical_if_above": 0.5
+    },
+    "total_events": {
+      "critical_if_below_ratio_of_median": 0.4,
+      "warning_if_below_ratio_of_median": 0.7
+    },
+    "corrida_no_ejecutada": {
+      "critical_if_minutes_since_last": 120
+    },
+    "e2e": {
+      "warning_if_success_below": 0.7,
+      "critical_if_success_below_consecutive_runs": 2,
+      "critical_if_success_below_ratio": 0.5,
+      "critical_if_domain_success_below": 0.5,
+      "warning_if_live_event_fails_twice": true,
+      "max_samples_per_run": 10,
+      "sample_timeout_ms": 8000
+    }
+  },
+
+  "notifications": {
+    "_comment": "Canal principal es GitHub. Nada de Telegram/Discord en Fase 0. Si más adelante se quiere otro canal, se agrega acá.",
+    "channel": "github_issues",
+    "issue_repo": "self",
+    "_issue_repo_options": "self = mismo repo (público); si se quiere otro repo, especificar 'owner/repo' (debe ser privado para no filtrar métricas)",
+    "issue_labels": {
+      "info": "alert:info",
+      "warning": "alert:warning",
+      "critical": "alert:critical"
+    },
+    "dedup_window_hours": 12,
+    "quiet_hours": {
+      "enabled": false,
+      "from_local": "23:00",
+      "to_local": "08:00",
+      "timezone": "America/Montevideo",
+      "_comment": "Las críticas ignoran quiet_hours. Solo aplica a warnings."
+    }
+  },
+
+  "features": {
+    "health_file_enabled": false,
+    "alerting_enabled": false,
+    "e2e_enabled": false,
+    "health_check_enabled": false,
+    "smart_routing_enabled": false
+  },
+
+  "_feature_notes": {
+    "health_file_enabled": "Fase 1.1 — el extractor empieza a escribir output/health.json",
+    "alerting_enabled":   "Fase 1.2 — se emiten alertas según thresholds",
+    "e2e_enabled":        "Fase 1.3 — verificación end-to-end de reproducción",
+    "health_check_enabled": "Fase 2.1 — chequeo rápido de salud por dominio",
+    "smart_routing_enabled": "Fase 2.2 — fallback y priorización de dominios"
+  }
+}
