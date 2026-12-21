@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-21T08:01:47Z",
-  "total": 4,
+  "fecha_actualizacion": "2026-12-21T17:56:30Z",
+  "total": 1,
   "eventos": [
     {
-      "id": "evt_17",
+      "id": "evt_16",
       "titulo": "New England Patriots vs Kansas City Chiefs",
       "hora": "01:15",
       "fecha_completa": "2026-12-21T20:15:00-05:00",
@@ -22,75 +22,6 @@
         "https://streamxhd.click/",
         "https://streamxhd.com/",
         "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_22",
-      "titulo": "New York Jets vs Arizona Cardinals",
-      "hora": "13:05",
-      "fecha_completa": "2026-12-20T16:05:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 7",
-          "url": "https://streamxhd1.com/live1.php?stream=espn7"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "TmV3IFlvcmsgSmV0cyB2cyBBcml6b25hIENhcmRpbmFsc3xBcml6b25hIENhcmRpbmFsc3wyMDI2LTEyLTIwVDE2OjA1OjAwLTA1OjAwfE5GTA",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_23",
-      "titulo": "Dallas Cowboys vs Los Angeles Rams",
-      "hora": "13:25",
-      "fecha_completa": "2026-12-20T16:25:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "RGFsbGFzIENvd2JveXMgdnMgTG9zIEFuZ2VsZXMgUmFtc3xMb3MgQW5nZWxlcyBSYW1zfDIwMjYtMTItMjBUMTY6MjU6MDAtMDU6MDB8TkZM",
-      "card_meta": "Dallas Cowboys vs Los Angeles Rams|Los Angeles Rams|2026-12-20T16:25:00-05:00|NFL",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_32",
-      "titulo": "Detroit Lions vs Minnesota Vikings",
-      "hora": "17:20",
-      "fecha_completa": "2026-12-20T20:20:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "RGV0cm9pdCBMaW9ucyB2cyBNaW5uZXNvdGEgVmlraW5nc3xNaW5uZXNvdGEgVmlraW5nc3wyMDI2LTEyLTIwVDIwOjIwOjAwLTA1OjAwfE5GTA",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",

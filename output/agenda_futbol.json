@@ -1,38 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-21T08:01:47Z",
-  "total": 11,
+  "fecha_actualizacion": "2026-12-21T17:56:30Z",
+  "total": 9,
   "eventos": [
     {
       "id": "evt_0",
-      "titulo": "Al Riyadh vs Al Hilal",
-      "hora": "14:45",
-      "fecha_completa": "2026-12-21T09:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "FOX Sports 2 USA",
-          "url": "https://streamxhd1.com/live1.php?stream=f2usa"
-        }
-      ],
-      "torneo": "Saudi Pro League",
-      "source": "json",
-      "card_id": "QWwgUml5YWRoIHZzIEFsIEhpbGFsfEFsIEhpbGFsfDIwMjYtMTItMjFUMDk6NDU6MDAtMDU6MDB8U2F1ZGkgUHJvIExlYWd1ZQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_1",
       "titulo": "Trabzonspor vs Kocaelispor",
       "hora": "17:00",
       "fecha_completa": "2026-12-21T12:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 5",
@@ -57,11 +32,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_2",
+      "id": "evt_1",
       "titulo": "Al Ittihad vs Al Shabab",
       "hora": "17:00",
       "fecha_completa": "2026-12-21T12:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "FOX DEPORTES USA",
@@ -82,7 +57,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_3",
+      "id": "evt_2",
       "titulo": "Rio Ave vs Benfica",
       "hora": "18:45",
       "fecha_completa": "2026-12-21T13:45:00-05:00",
@@ -107,7 +82,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_4",
+      "id": "evt_3",
       "titulo": "Celta Fortuna vs Eldense",
       "hora": "19:30",
       "fecha_completa": "2026-12-21T14:30:00-05:00",
@@ -132,7 +107,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_5",
+      "id": "evt_4",
       "titulo": "Chelsea vs Aston Villa",
       "hora": "20:00",
       "fecha_completa": "2026-12-21T15:00:00-05:00",
@@ -169,7 +144,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_6",
+      "id": "evt_5",
       "titulo": "Athletic Club vs Real Betis",
       "hora": "20:00",
       "fecha_completa": "2026-12-21T15:00:00-05:00",
@@ -210,7 +185,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_7",
+      "id": "evt_6",
       "titulo": "Famalicão vs FC Porto",
       "hora": "20:45",
       "fecha_completa": "2026-12-21T15:45:00-05:00",
@@ -235,7 +210,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_8",
+      "id": "evt_7",
       "titulo": "Sorteo Oficial",
       "hora": "00:00",
       "fecha_completa": "2026-12-21T19:00:00-05:00",
@@ -260,47 +235,20 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_24",
-      "titulo": "Despedida de Carlos Tévez",
-      "hora": "14:00",
-      "fecha_completa": "2026-12-20T17:00:00-05:00",
+      "id": "evt_19",
+      "titulo": "Al Riyadh vs Al Hilal",
+      "hora": "09:45",
+      "fecha_completa": "2026-12-21T09:45:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
         {
-          "nombre": "ESPN",
-          "url": "https://streamxhd1.com/live1.php?stream=espn"
-        },
-        {
-          "nombre": "ESPN AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espnar"
+          "nombre": "FOX Sports 2 USA",
+          "url": "https://streamxhd1.com/live1.php?stream=f2usa"
         }
       ],
-      "torneo": "Adiós Apache",
+      "torneo": "Saudi Pro League",
       "source": "json",
-      "card_id": "RGVzcGVkaWRhIGRlIENhcmxvcyBUw6l2ZXp8fDIwMjYtMTItMjBUMTc6MDA6MDAtMDU6MDB8QWRpw7NzIEFwYWNoZQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_27",
-      "titulo": "Municipal vs Xelajú",
-      "hora": "16:00",
-      "fecha_completa": "2026-12-20T19:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "FOX DEPORTES USA",
-          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
-        }
-      ],
-      "torneo": "Liga Nacional",
-      "source": "json",
-      "card_id": "TXVuaWNpcGFsIHZzIFhlbGFqw7p8WGVsYWrDunwyMDI2LTEyLTIwVDE5OjAwOjAwLTA1OjAwfExpZ2EgTmFjaW9uYWw",
+      "card_id": "QWwgUml5YWRoIHZzIEFsIEhpbGFsfEFsIEhpbGFsfDIwMjYtMTItMjFUMDk6NDU6MDAtMDU6MDB8U2F1ZGkgUHJvIExlYWd1ZQ",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
