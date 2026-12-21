@@ -182,7 +182,7 @@
     </div>
   </noscript>
 
-  <script>
+<script>
     const APP_CONFIG = {
       apiKey: 'AIzaSyAX5ciAJoCdwnz4PGrvVXG2KlKJlrACVgM',
       jsonSources: [
@@ -205,7 +205,8 @@
     const DURACION_MS = {
       FUTBOL: 2 * HOUR_MS, NBA: 2.5 * HOUR_MS, F1: 1.5 * HOUR_MS,
       NFL: 3 * HOUR_MS, NHL: 3 * HOUR_MS, MLB: 3 * HOUR_MS, TENIS: 3 * HOUR_MS,
-      UFC: 6 * HOUR_MS, MMA: 6 * HOUR_MS, BOXEO: 6 * HOUR_MS, WRESTLING: 6 * HOUR_MS, OTROS: 3 * HOUR_MS
+      UFC: 6 * HOUR_MS, MMA: 6 * HOUR_MS, BOXEO: 6 * HOUR_MS, WRESTLING: 6 * HOUR_MS,
+      SURF: 12 * HOUR_MS, OTROS: 3 * HOUR_MS
     };
     function getDuracionMs(sportKey, subdeporte){
       if(subdeporte && DURACION_MS[subdeporte]) return DURACION_MS[subdeporte];
@@ -214,6 +215,7 @@
     }
     function detectSubdeporte(name, torneo){
       const t = normalizar((name||'') + ' ' + (torneo||''));
+      if(/SURF|WSL|WORLD SURF LEAGUE|PIPE MASTERS|CHAMPIONSHIP TOUR|CHALLENGER SERIES/.test(t)) return 'SURF';
       if(/WWE|AEW|TNA|NJPW|IMPACT|WRESTLING|SMACKDOWN|RAW|DYNAMITE|RAMPAGE|COLLISION/.test(t)) return 'WRESTLING';
       if(/UFC|MMA|BELLATOR|PFL|ONE CHAMPIONSHIP|PELEA|FIGHT|CANELO|MCGREGOR/.test(t)) return 'UFC';
       if(/BOXING|BOXEO/.test(t)) return 'BOXEO';
@@ -224,7 +226,7 @@
       return null;
     }
 
-    const CACHE_KEY = 'um_events_v18';
+    const CACHE_KEY = 'um_events_v19';
     const CACHE_TTL = 10 * 60 * 1000;
     let cachedPool = [];
     let lastTickerHtml = '';
@@ -240,10 +242,43 @@
     function truncate(s,n){ s=String(s||''); return s.length>n?s.substring(0,n-1)+'…':s; }
     function timeElapsed(ts){ const m=Math.max(0,Math.floor((Date.now()-ts)/60000)); if(m<60) return `hace ${m} min`; const h=Math.floor(m/60); const r=m%60; return `hace ${h}h ${r}m`; }
 
-    function isLive(e){
-      const n = Date.now();
+    function normalizeStatus(raw){
+      const s = String(raw || '').trim().toUpperCase();
+      if(s === 'EN VIVO' || s === 'LIVE' || s === 'AO VIVO') return 'EN VIVO';
+      if(s === 'FINALIZADO' || s === 'FINAL' || s === 'ENDED') return 'FINALIZADO';
+      if(s === 'PRONTO' || s === 'PRÓXIMO' || s === 'PROXIMO' || s === 'UPCOMING') return 'PRÓXIMO';
+      return '';
+    }
+
+    function isSurfOrYouTube(e){
+      const sub = String(e.subdeporte || e.deporte || '').toUpperCase();
+      const urls = (e.servidores || []).map(s => String(s.url || '').toLowerCase());
+      if(e.streamUrl) urls.push(String(e.streamUrl).toLowerCase());
+      const esYouTube = urls.some(u => u.includes('youtube.com') || u.includes('youtu.be'));
+      return sub.includes('SURF') || esYouTube;
+    }
+
+    function getEventStatus(e){
+      const raw = normalizeStatus(e.status || e.estado);
+      if(raw === 'EN VIVO') return 'EN VIVO';
+      if(raw === 'FINALIZADO') return 'FINALIZADO';
+      if(raw === 'PRÓXIMO') return 'PRÓXIMO';
+
+      const d = e.time;
+      if(!d || !isFinite(d)) return 'PRÓXIMO';
+      const now = Date.now();
+      if(d > now) return 'PRÓXIMO';
+
+      // No convertir por tiempo a EN VIVO si es SURF/YouTube y no vino con estado EN VIVO
+      if(isSurfOrYouTube(e)) return 'PRÓXIMO';
+
       const dur = getDuracionMs(e.sportKey, e.subdeporte);
-      return e.time <= n && e.time >= n - dur;
+      if(d >= now - dur) return 'EN VIVO';
+      return 'FINALIZADO';
+    }
+
+    function isLive(e){
+      return getEventStatus(e) === 'EN VIVO';
     }
 
     function parseEventDate(e){
@@ -251,33 +286,76 @@
       if(e.hora && e.hora!=='00:00'){ const now=new Date(); const utc=new Date(now.getTime()-(5*60*60*1000)); const iso=`${utc.getUTCFullYear()}-${String(utc.getUTCMonth()+1).padStart(2,'0')}-${String(utc.getUTCDate()).padStart(2,'0')}T${e.hora}:00-05:00`; let d3=new Date(iso); if(!isNaN(d3.getTime())) return d3; }
       return null;
     }
+
     function isValidStreamUrl(url){
       if(!url || typeof url !== 'string') return false;
       try{
         const u = new URL(url);
         if(u.protocol !== 'https:' && u.protocol !== 'http:') return false;
-        return /^streamxhd\d*\.[a-z]{2,}$/.test(u.hostname.toLowerCase());
+        const h = u.hostname.toLowerCase();
+        return /^streamxhd\d*\.[a-z]{2,}$/.test(h)
+            || /^stream\d+\.[a-z]{2,}$/.test(h)
+            || /(^|\.)youtube\.com$/.test(h)
+            || /(^|\.)youtu\.be$/.test(h);
       }catch(e){ return false; }
     }
-    function buildDeepLink(e){ const p=new URLSearchParams(); if(e.streamUrl && isValidStreamUrl(e.streamUrl)) p.set('auto',e.streamUrl); p.set('event',e.name); p.set('t',String(e.time)); return `${e.blogUrl}?${p.toString()}`; }
-    
-    // LÓGICA DE DEDUPLICACIÓN MEJORADA (Evita duplicados exactos sin importar la hora exacta al minuto)
-    function dedupPool(pool){ 
-      const map = new Map(); 
-      for(const e of pool){ 
-        const norm = normalizar(e.name).replace(/[^A-Z0-9]/g,''); 
-        const dateStr = new Date(e.time).toISOString().split('T')[0]; // YYYY-MM-DD
-        const k = `${e.sportKey}|${norm}|${dateStr}`; 
-        const ex = map.get(k); 
-        if(!ex) {
-          map.set(k, e); 
+
+    function buildDeepLink(e){
+      const p=new URLSearchParams();
+      if(e.streamUrl && isValidStreamUrl(e.streamUrl)) p.set('auto',e.streamUrl);
+      p.set('event',e.name);
+      p.set('t',String(e.time));
+      return `${e.blogUrl}?${p.toString()}`;
+    }
+
+    function wslEventKey(name){
+      return normalizar(name || '')
+        .replace(/\b(AO VIVO|WATCH LIVE|EN VIVO|LIVE NOW|ASSISTA)\b/g, ' ')
+        .replace(/\bDIA\b/g, 'DAY')
+        .replace(/[^A-Z0-9]+/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    // DEDUP: WSL EN/PT por wsl_event_key; resto por card_id o título+fecha
+    function dedupPool(pool){
+      const map = new Map();
+      for(const e of pool){
+        const sub = e.subdeporte || detectSubdeporte(e.name, e.torneo);
+        const wkey = e.wsl_event_key || (sub === 'SURF' ? wslEventKey(e.name) : '');
+        const norm = normalizar(e.name).replace(/[^A-Z0-9]/g,'');
+        const dateStr = e.time ? new Date(e.time).toISOString().split('T')[0] : 'nodate';
+        const k = wkey
+          ? `WSL|${wkey}`
+          : (e.card_id ? `CARD|${e.card_id}` : `${e.sportKey}|${norm}|${dateStr}`);
+
+        const ex = map.get(k);
+        if(!ex){
+          map.set(k, { ...e, servidores: [...(e.servidores || [])] });
         } else {
-          if(ex.source === 'calendar' && e.source === 'json') {
-            map.set(k, e);
+          (e.servidores || []).forEach(srv => {
+            if(!ex.servidores.some(s => s.url === srv.url)) ex.servidores.push(srv);
+          });
+
+          // Preferir EN VIVO real
+          if(getEventStatus(e) === 'EN VIVO' && getEventStatus(ex) !== 'EN VIVO'){
+            ex.status = 'EN VIVO';
+            ex.time = e.time;
+            ex.streamUrl = e.streamUrl || ex.streamUrl;
+            if(e.name) ex.name = e.name;
           }
+
+          // Si ex era calendar y entra json, preferir json conservando servidores
+          if(ex.source === 'calendar' && e.source === 'json'){
+            const mergedServers = ex.servidores;
+            Object.assign(ex, e);
+            ex.servidores = mergedServers;
+          }
+
+          if(!ex.streamUrl && e.streamUrl) ex.streamUrl = e.streamUrl;
         }
-      } 
-      return Array.from(map.values()); 
+      }
+      return Array.from(map.values());
     }
 
     /* ============ BANNERS ============ */
@@ -287,12 +365,12 @@
         if(!res.ok) throw new Error('Banners no encontrados');
         const data = await res.json();
         const ahora = Date.now();
-        
+
         upcomingBanners = (data.eventos || []).filter(e => {
           const t = new Date(e.fecha).getTime();
-          return t > ahora; 
+          return t > ahora;
         }).sort((a, b) => new Date(a.fecha) - new Date(b.fecha));
-        
+
         renderBanners();
       } catch (err) {
         console.warn("Error cargando banners:", err);
@@ -304,15 +382,15 @@
     function renderBanners() {
       const container = document.getElementById('banner-container');
       if (!container) return;
-      
+
       if (!upcomingBanners || upcomingBanners.length === 0) {
-        container.innerHTML = ''; 
+        container.innerHTML = '';
         if (bannerInterval) clearInterval(bannerInterval);
         return;
       }
 
       const displayBanners = upcomingBanners.slice(0, 3);
-      
+
       container.innerHTML = displayBanners.map(e => {
         return `<div class="banner-badge" data-target="${new Date(e.fecha).getTime()}">
           <span class="banner-sport">${e.deporte}</span>
@@ -329,27 +407,27 @@
     function updateTimers() {
       const ahora = Date.now();
       let needRender = false;
-      
+
       document.querySelectorAll('.banner-badge').forEach(badge => {
         const target = parseInt(badge.getAttribute('data-target'));
         const timerSpan = badge.querySelector('.banner-timer');
         const diff = target - ahora;
-        
+
         if (diff <= 0) {
-          needRender = true; 
+          needRender = true;
         } else if (timerSpan) {
           const d = Math.floor(diff / (1000 * 60 * 60 * 24));
           const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
           const m = Math.floor((diff / 1000 / 60) % 60);
           const s = Math.floor((diff / 1000) % 60);
-          
+
           let timeStr = '';
           if (d > 0) timeStr += `${d}d `;
           timeStr += `${h.toString().padStart(2,'0')}:${m.toString().padStart(2,'0')}:${s.toString().padStart(2,'0')}`;
           timerSpan.textContent = timeStr;
         }
       });
-      
+
       if (needRender) {
         upcomingBanners = upcomingBanners.filter(e => new Date(e.fecha).getTime() > ahora);
         renderBanners();
@@ -389,6 +467,7 @@
       const pool=[]; const errors=[]; const statsPerSource = {};
       const timeMin = new Date(Date.now() - 6*HOUR_MS).toISOString();
       const nowTs = Date.now();
+
       await Promise.all(APP_CONFIG.jsonSources.map(async src=>{
         try{
           const res = await fetchWithBackoff(src.jsonUrl);
@@ -397,14 +476,37 @@
           (data.eventos||[]).forEach(e=>{
             const d = parseEventDate(e);
             if(!d) return;
-            const subdeporte = detectSubdeporte(e.titulo, e.torneo);
+
+            const subdeporte = e.subdeporte || detectSubdeporte(e.titulo, e.torneo);
+            const st = normalizeStatus(e.status || e.estado);
+            const timeMs = d.getTime();
+
+            if(st === 'FINALIZADO') return;
+
             const dur = getDuracionMs(src.sportKey, subdeporte);
-            if(d.getTime() >= nowTs - dur){
-              const servers = e.servidores || [];
-              const streamUrl = servers.length>0 ? servers[0].url : null;
-              pool.push({ name:e.titulo||'Evento', sportKey:src.sportKey, subdeporte, subTag:src.label, source:'json', torneo:e.torneo||src.label, time:d.getTime(), streamUrl, blogUrl:src.blogUrl });
-              count++;
-            }
+            // Incluir EN VIVO real siempre; PRONTO/resto con ventana amplia (24h) o futuro
+            const incluir = (st === 'EN VIVO') || timeMs > nowTs || timeMs >= nowTs - Math.max(dur, 24*HOUR_MS);
+            if(!incluir) return;
+
+            const servers = e.servidores || [];
+            const streamUrl = servers.length>0 ? servers[0].url : null;
+
+            pool.push({
+              name: e.titulo || 'Evento',
+              sportKey: src.sportKey,
+              subdeporte,
+              subTag: src.label,
+              source: 'json',
+              torneo: e.torneo || src.label,
+              time: timeMs,
+              streamUrl,
+              servidores: servers,
+              status: st || (e.status || ''),
+              card_id: e.card_id || null,
+              wsl_event_key: e.wsl_event_key || null,
+              blogUrl: src.blogUrl
+            });
+            count++;
           });
           statsPerSource[src.sportKey] = { ok: true, count, total: (data.eventos||[]).length };
         }catch(err){
@@ -412,6 +514,7 @@
           statsPerSource[src.sportKey] = { ok: false, error: err.message };
         }
       }));
+
       await Promise.all(APP_CONFIG.calendars.map(async cal=>{
         try{
           const url = `https://www.googleapis.com/calendar/v3/calendars/${encodeURIComponent(cal.id)}/events?key=${APP_CONFIG.apiKey}&timeMin=${timeMin}&maxResults=20&singleEvents=true&orderBy=startTime`;
@@ -424,7 +527,21 @@
             if(evTs >= nowTs - 6*HOUR_MS){
               const name = ev.summary||'Sin título';
               const subdeporte = detectSubdeporte(name, cal.label);
-              pool.push({ name, sportKey:cal.sportKey, subdeporte, subTag:cal.label, source:'calendar', torneo:cal.label, time:evTs, streamUrl:null, blogUrl:cal.blogUrl });
+              pool.push({
+                name,
+                sportKey: cal.sportKey,
+                subdeporte,
+                subTag: cal.label,
+                source: 'calendar',
+                torneo: cal.label,
+                time: evTs,
+                streamUrl: null,
+                servidores: [],
+                status: '',
+                card_id: null,
+                wsl_event_key: null,
+                blogUrl: cal.blogUrl
+              });
               count++;
             }
           });
@@ -465,28 +582,28 @@
       mount.innerHTML = finalHtml;
       mount.style.animationDuration=`${Math.max(slice.length*3,15)}s`;
     }
-    
+
     function updateCards(pool){
       document.querySelectorAll('.card-v4').forEach(card=>{
         const sport=card.dataset.sport;
         const sportEvents=pool.filter(e=>e.sportKey===sport);
         const liveEvent=sportEvents.find(e=>isLive(e));
-        const nextEvent=sportEvents.find(e=>e.time>Date.now());
+        const nextEvent=sportEvents.find(e=>getEventStatus(e)==='PRÓXIMO');
         const badge=card.querySelector('.card-live-badge');
         const nextLabel=card.querySelector('.card-next');
-        
-        if(liveEvent){ 
-          badge.classList.add('active'); 
-          card.classList.add('has-live'); 
-          nextLabel.textContent=`${truncate(liveEvent.name,28)} · ${timeElapsed(liveEvent.time)}`; 
-          nextLabel.style.color='var(--live)'; 
+
+        if(liveEvent){
+          badge.classList.add('active');
+          card.classList.add('has-live');
+          nextLabel.textContent=`${truncate(liveEvent.name,28)} · ${timeElapsed(liveEvent.time)}`;
+          nextLabel.style.color='var(--live)';
         }
-        else { 
-          badge.classList.remove('active'); 
-          card.classList.remove('has-live'); 
-          if(nextEvent) nextLabel.textContent=`${truncate(nextEvent.name,28)} · ${fmtDate(nextEvent.time)} ${fmtTime(nextEvent.time)}`; 
-          else nextLabel.textContent='Sin eventos próximos'; 
-          nextLabel.style.color=''; 
+        else {
+          badge.classList.remove('active');
+          card.classList.remove('has-live');
+          if(nextEvent) nextLabel.textContent=`${truncate(nextEvent.name,28)} · ${fmtDate(nextEvent.time)} ${fmtTime(nextEvent.time)}`;
+          else nextLabel.textContent='Sin eventos próximos';
+          nextLabel.style.color='';
         }
       });
     }
@@ -496,7 +613,7 @@
       const liveEvents=pool.filter(e=>isLive(e));
       const section=document.getElementById('live-section'); const grid=document.getElementById('live-grid');
       const counter=document.getElementById('live-counter'); const counterSpan=document.getElementById('live-count');
-      const emptyState=document.getElementById('empty-state'); const emptyMsg=document.getElementById('empty-msg'); const debugInfo=document.getElementById('debug-info');
+      const emptyState=document.getElementById('empty-state'); const emptyMsg=document.getElementById('empty-msg');
 
       if(liveEvents.length===0){
         section.style.display='none';
@@ -530,15 +647,18 @@
       }).join('');
       requestAnimationFrame(()=>{ window.scrollTo(0, scrollY); });
     }
-    
+
     function refreshHome(){
       const nowTs=Date.now();
-      const active=cachedPool.filter(e=>isLive(e) || e.time > nowTs);
+      const active=cachedPool.filter(e=>{
+        const st = getEventStatus(e);
+        return st === 'EN VIVO' || st === 'PRÓXIMO' || e.time > nowTs;
+      });
       renderTicker(active);
       updateCards(active);
       renderLiveSection(active);
     }
-    
+
     function updateLastUpdated(ts){ const el=document.getElementById('ticker-updated'); if(el){ const d=ts?new Date(ts):new Date(); el.textContent='Actualizado '+d.toLocaleTimeString('es-UY',{hour:'2-digit',minute:'2-digit'}); } }
 
     async function syncEvents(isManual=false){
@@ -616,13 +736,13 @@
 
     document.addEventListener('DOMContentLoaded', ()=>{
       if(!navigator.onLine) showOfflineBanner('Sin conexión. Mostrando datos en caché.');
-      
-      fetchBanners(); // Inicia la carga de banners
+
+      fetchBanners();
       syncEvents();
-      
+
       setInterval(syncEvents, 5*60*1000);
       setInterval(refreshHome, 60*1000);
-      
+
       const pauseBtn=document.getElementById('ticker-pause');
       if(pauseBtn){ pauseBtn.addEventListener('click', ()=>{ const canvas=document.getElementById('ticker-mount'); const paused=canvas.classList.toggle('paused'); pauseBtn.textContent=paused?'▶':'⏸'; }); }
     });
