@@ -1,22 +1,22 @@
 {
-  "fecha_actualizacion": "2026-12-22T12:34:32Z",
-  "total": 8,
+  "fecha_actualizacion": "2026-12-21T23:55:41Z",
+  "total": 9,
   "eventos": [
     {
       "id": "evt_0",
       "titulo": "Sorteo Oficial",
-      "hora": "17:00",
-      "fecha_completa": "2026-12-22T12:00:00-05:00",
+      "hora": "00:00",
+      "fecha_completa": "2026-12-21T19:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "TyC Sports",
-          "url": "https://streamxhd1.com/live1.php?stream=tycsports"
+          "nombre": "DISNEY+ 2",
+          "url": "https://streamxhd1.com/live1.php?stream=disney2"
         }
       ],
-      "torneo": "Copa Argentina 2027",
+      "torneo": "Copa de Campeones 2027",
       "source": "json",
-      "card_id": "U29ydGVvIE9maWNpYWx8fDIwMjYtMTItMjJUMTI6MDA6MDAtMDU6MDB8Q29wYSBBcmdlbnRpbmEgMjAyNw",
+      "card_id": "U29ydGVvIE9maWNpYWx8fDIwMjYtMTItMjFUMTk6MDA6MDAtMDU6MDB8Q29wYSBkZSBDYW1wZW9uZXMgMjAyNw",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
@@ -28,61 +28,165 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_1",
-      "titulo": "Besiktas vs Fenerbahce",
-      "hora": "17:00",
-      "fecha_completa": "2026-12-22T12:00:00-05:00",
-      "status": "PRONTO",
+      "id": "evt_12",
+      "titulo": "Al Riyadh vs Al Hilal",
+      "hora": "09:45",
+      "fecha_completa": "2026-12-21T09:45:00-05:00",
+      "status": "FINALIZADO",
       "servidores": [
         {
-          "nombre": "DSports Plus",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
+          "nombre": "FOX Sports 2 USA",
+          "url": "https://streamxhd1.com/live1.php?stream=f2usa"
         }
       ],
-      "torneo": "Euroliga",
+      "torneo": "Saudi Pro League",
       "source": "json",
-      "card_id": "QmVzaWt0YXMgdnMgRmVuZXJiYWhjZXxGZW5lcmJhaGNlfDIwMjYtMTItMjJUMTI6MDA6MDAtMDU6MDB8RXVyb2xpZ2E",
+      "card_id": "QWwgUml5YWRoIHZzIEFsIEhpbGFsfEFsIEhpbGFsfDIwMjYtMTItMjFUMDk6NDU6MDAtMDU6MDB8U2F1ZGkgUHJvIExlYWd1ZQ",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_2",
-      "titulo": "Virtus Bologna vs Real Madrid",
-      "hora": "19:30",
-      "fecha_completa": "2026-12-22T14:30:00-05:00",
-      "status": "PRONTO",
+      "id": "evt_13",
+      "titulo": "Trabzonspor vs Kocaelispor",
+      "hora": "12:00",
+      "fecha_completa": "2026-12-21T12:00:00-05:00",
+      "status": "FINALIZADO",
       "servidores": [
         {
-          "nombre": "DSports Plus",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        },
+        {
+          "nombre": "FOX SPORTS 1 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=fox1ar"
         }
       ],
-      "torneo": "Euroliga",
+      "torneo": "Superliga Turquía",
       "source": "json",
-      "card_id": "VmlydHVzIEJvbG9nbmEgdnMgUmVhbCBNYWRyaWR8UmVhbCBNYWRyaWR8MjAyNi0xMi0yMlQxNDozMDowMC0wNTowMHxFdXJvbGlnYQ",
+      "card_id": "VHJhYnpvbnNwb3IgdnMgS29jYWVsaXNwb3J8S29jYWVsaXNwb3J8MjAyNi0xMi0yMVQxMjowMDowMC0wNTowMHxTdXBlcmxpZ2EgVHVycXXDrWE",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_3",
-      "titulo": "Inter de Milán vs Lazio",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-22T15:00:00-05:00",
-      "status": "PRONTO",
+      "id": "evt_14",
+      "titulo": "Al Ittihad vs Al Shabab",
+      "hora": "12:00",
+      "fecha_completa": "2026-12-21T12:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "FOX DEPORTES USA",
+          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
+        }
+      ],
+      "torneo": "Saudi Pro League",
+      "source": "json",
+      "card_id": "QWwgSXR0aWhhZCB2cyBBbCBTaGFiYWJ8QWwgU2hhYmFifDIwMjYtMTItMjFUMTI6MDA6MDAtMDU6MDB8U2F1ZGkgUHJvIExlYWd1ZQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_15",
+      "titulo": "Rio Ave vs Benfica",
+      "hora": "13:45",
+      "fecha_completa": "2026-12-21T13:45:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DSports 2",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
+        }
+      ],
+      "torneo": "Primeira Liga",
+      "source": "json",
+      "card_id": "UmlvIEF2ZSB2cyBCZW5maWNhfEJlbmZpY2F8MjAyNi0xMi0yMVQxMzo0NTowMC0wNTowMHxQcmltZWlyYSBMaWdh",
+      "card_meta": "Rio Ave vs Benfica|Benfica|2026-12-21T13:45:00-05:00|Primeira Liga",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_16",
+      "titulo": "Celta Fortuna vs Eldense",
+      "hora": "14:30",
+      "fecha_completa": "2026-12-21T14:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "LALIGA HYPERMOTION",
+          "url": "https://streamxhd1.com/live1.php?stream=laligahypermotion"
+        }
+      ],
+      "torneo": "LaLiga Hypermotion",
+      "source": "json",
+      "card_id": "Q2VsdGEgRm9ydHVuYSB2cyBFbGRlbnNlfEVsZGVuc2V8MjAyNi0xMi0yMVQxNDozMDowMC0wNTowMHxMYUxpZ2EgSHlwZXJtb3Rpb24",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_17",
+      "titulo": "Chelsea vs Aston Villa",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-21T15:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 1",
+          "url": "https://streamxhd1.com/live1.php?stream=disney1"
+        },
+        {
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
+        },
+        {
+          "nombre": "ESPN AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espnar"
+        },
+        {
+          "nombre": "UNIVERSO",
+          "url": "https://streamxhd1.com/live1.php?stream=universo"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "Q2hlbHNlYSB2cyBBc3RvbiBWaWxsYXxBc3RvbiBWaWxsYXwyMDI2LTEyLTIxIDE1OjAwfFByZW1pZXIgTGVhZ3Vl",
+      "card_meta": "Chelsea vs Aston Villa|Aston Villa|2026-12-21 15:00|Premier League",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_18",
+      "titulo": "Athletic Club vs Real Betis",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-21T15:00:00-05:00",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSPORTS",
@@ -93,41 +197,35 @@
           "url": "https://streamxhd1.com/live1.php?stream=dsportspe"
         },
         {
-          "nombre": "DSports CL",
+          "nombre": "Dsports CL",
           "url": "https://streamxhd1.com/live1.php?stream=dsportscl"
         },
         {
-          "nombre": "DSports COL",
+          "nombre": "Dsports COL",
           "url": "https://streamxhd1.com/live1.php?stream=dsportscol"
         },
         {
-          "nombre": "DSports AR",
+          "nombre": "Dsports AR",
           "url": "https://streamxhd1.com/live1.php?stream=dsportsar"
-        },
-        {
-          "nombre": "Telemundo",
-          "url": "https://streamxhd1.com/live1.php?stream=telemundo"
         }
       ],
-      "torneo": "Supercopa de Italia - Final",
+      "torneo": "LaLiga",
       "source": "json",
-      "card_id": "SW50ZXIgZGUgTWlsw6FuIHZzIExhemlvfExhemlvfDIwMjYtMTItMjJUMTU6MDA6MDAtMDU6MDB8U3VwZXJjb3BhIGRlIEl0YWxpYSAtIEZpbmFs",
-      "card_meta": "Inter de Milán vs Lazio|Lazio|2026-12-22T15:00:00-05:00|Supercopa de Italia - Final",
+      "card_id": "QXRobGV0aWMgQ2x1YiB2cyBSZWFsIEJldGlzfFJlYWwgQmV0aXN8MjAyNi0xMi0yMVQxNTowMDowMC0wNTowMHxMYUxpZ2E",
+      "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_4",
-      "titulo": "Sporting CP vs Estoril Praia",
-      "hora": "20:45",
-      "fecha_completa": "2026-12-22T15:45:00-05:00",
-      "status": "PRONTO",
+      "id": "evt_19",
+      "titulo": "Famalicão vs FC Porto",
+      "hora": "15:45",
+      "fecha_completa": "2026-12-21T15:45:00-05:00",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSports 2",
@@ -136,95 +234,10 @@
       ],
       "torneo": "Primeira Liga",
       "source": "json",
-      "card_id": "U3BvcnRpbmcgQ1AgdnMgRXN0b3JpbCBQcmFpYXxFc3RvcmlsIFByYWlhfDIwMjYtMTItMjIgMTU6NDV8UHJpbWVpcmEgTGlnYQ",
+      "card_id": "RmFtYWxpY8OjbyB2cyBGQyBQb3J0b3xGQyBQb3J0b3wyMDI2LTEyLTIxVDE1OjQ1OjAwLTA1OjAwfFByaW1laXJhIExpZ2E",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_5",
-      "titulo": "Caimanes de Barranquilla vs Leones BBC",
-      "hora": "00:00",
-      "fecha_completa": "2026-12-22T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "Liga Profesional de Béisbol",
-      "source": "json",
-      "card_id": "Q2FpbWFuZXMgZGUgQmFycmFucXVpbGxhIHZzIExlb25lcyBCQkN8TGVvbmVzIEJCQ3wyMDI2LTEyLTIyVDE5OjAwOjAwLTA1OjAwfExpZ2EgUHJvZmVzaW9uYWwgZGUgQsOpaXNib2w",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_9",
-      "titulo": "Lanús vs San Lorenzo",
-      "hora": "01:05",
-      "fecha_completa": "2026-12-22T20:05:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "TyC Sports",
-          "url": "https://streamxhd1.com/live1.php?stream=tycsports"
-        }
-      ],
-      "torneo": "Liga Nacional Básquet",
-      "source": "json",
-      "card_id": "TGFuw7pzIHZzIFNhbiBMb3JlbnpvfFNhbiBMb3JlbnpvfDIwMjYtMTItMjJUMjA6MDU6MDAtMDU6MDB8TGlnYSBOYWNpb25hbCBCw6FzcXVldA",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_10",
-      "titulo": "América vs Monterrey",
-      "hora": "02:00",
-      "fecha_completa": "2026-12-22T21:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "TUDN MX",
-          "url": "https://streamxhd1.com/live1.php?stream=tudnmx"
-        },
-        {
-          "nombre": "TUDN USA",
-          "url": "https://streamxhd1.com/live1.php?stream=tudn_usa"
-        },
-        {
-          "nombre": "Canal 9 MX",
-          "url": "https://streamxhd1.com/live1.php?stream=canal9mx"
-        }
-      ],
-      "torneo": "Liga MX Femenil - Final",
-      "source": "json",
-      "card_id": "QW3DqXJpY2EgdnMgTW9udGVycmV5fE1vbnRlcnJleXwyMDI2LTEyLTIyVDIxOjAwOjAwLTA1OjAwfExpZ2EgTVggRmVtZW5pbCAtIEZpbmFs",
-      "card_meta": "América vs Monterrey|Monterrey|2026-12-22T21:00:00-05:00|Liga MX Femenil - Final",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
