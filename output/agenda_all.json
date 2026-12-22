@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-22T19:23:51Z",
+  "fecha_actualizacion": "2026-12-22T23:57:00Z",
   "total": 13,
   "eventos": [
     {
-      "id": "evt_11",
+      "id": "evt_8",
       "titulo": "Sorteo Oficial",
       "hora": "12:00",
       "fecha_completa": "2026-12-22T12:00:00-05:00",
@@ -27,7 +27,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_12",
+      "id": "evt_9",
       "titulo": "Besiktas vs Fenerbahce",
       "hora": "12:00",
       "fecha_completa": "2026-12-22T12:00:00-05:00",
@@ -51,11 +51,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_0",
+      "id": "evt_10",
       "titulo": "Virtus Bologna vs Real Madrid",
-      "hora": "19:30",
+      "hora": "14:30",
       "fecha_completa": "2026-12-22T14:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSports Plus",
@@ -68,8 +68,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -77,11 +75,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_1",
+      "id": "evt_11",
       "titulo": "Inter de Milán vs Lazio",
-      "hora": "20:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-22T15:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSPORTS",
@@ -114,8 +112,6 @@
       "card_meta": "Inter de Milán vs Lazio|Lazio|2026-12-22T15:00:00-05:00|Supercopa de Italia - Final",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -123,11 +119,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_2",
+      "id": "evt_12",
       "titulo": "Sporting CP vs Estoril Praia",
-      "hora": "20:45",
+      "hora": "15:45",
       "fecha_completa": "2026-12-22T15:45:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSports 2",
@@ -140,8 +136,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -149,7 +143,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_3",
+      "id": "evt_0",
       "titulo": "Caimanes de Barranquilla vs Leones BBC",
       "hora": "00:00",
       "fecha_completa": "2026-12-22T19:00:00-05:00",
@@ -175,7 +169,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_4",
+      "id": "evt_1",
       "titulo": "Toronto Raptors vs Washington Wizards",
       "hora": "00:00",
       "fecha_completa": "2026-12-22T19:00:00-05:00",
@@ -201,7 +195,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_5",
+      "id": "evt_2",
       "titulo": "Toronto Maple Leafs vs Detroit Red Wings",
       "hora": "00:00",
       "fecha_completa": "2026-12-22T19:00:00-05:00",
@@ -227,7 +221,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_6",
+      "id": "evt_3",
       "titulo": "Detroit Pistons vs Oklahoma City Thunder",
       "hora": "01:00",
       "fecha_completa": "2026-12-22T20:00:00-05:00",
@@ -253,7 +247,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_7",
+      "id": "evt_4",
       "titulo": "Lanús vs San Lorenzo",
       "hora": "01:05",
       "fecha_completa": "2026-12-22T20:05:00-05:00",
@@ -279,7 +273,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_8",
+      "id": "evt_5",
       "titulo": "América vs Monterrey",
       "hora": "02:00",
       "fecha_completa": "2026-12-22T21:00:00-05:00",
@@ -313,7 +307,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_9",
+      "id": "evt_6",
       "titulo": "Vegas Golden Knights vs Anaheim Ducks",
       "hora": "02:30",
       "fecha_completa": "2026-12-22T21:30:00-05:00",
@@ -339,7 +333,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_10",
+      "id": "evt_7",
       "titulo": "Dallas Mavericks vs Golden State Warriors",
       "hora": "03:30",
       "fecha_completa": "2026-12-22T22:30:00-05:00",

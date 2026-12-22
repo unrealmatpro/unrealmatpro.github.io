@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-22T19:23:51Z",
+  "fecha_actualizacion": "2026-12-22T23:57:00Z",
   "total": 2,
   "eventos": [
     {
-      "id": "evt_5",
+      "id": "evt_2",
       "titulo": "Toronto Maple Leafs vs Detroit Red Wings",
       "hora": "00:00",
       "fecha_completa": "2026-12-22T19:00:00-05:00",
@@ -28,7 +28,7 @@
       "subdeporte": "NHL"
     },
     {
-      "id": "evt_9",
+      "id": "evt_6",
       "titulo": "Vegas Golden Knights vs Anaheim Ducks",
       "hora": "02:30",
       "fecha_completa": "2026-12-22T21:30:00-05:00",

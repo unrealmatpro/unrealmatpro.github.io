@@ -1,104 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-22T19:23:51Z",
+  "fecha_actualizacion": "2026-12-22T23:57:00Z",
   "total": 8,
   "eventos": [
     {
       "id": "evt_0",
-      "titulo": "Virtus Bologna vs Real Madrid",
-      "hora": "19:30",
-      "fecha_completa": "2026-12-22T14:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports Plus",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
-        }
-      ],
-      "torneo": "Euroliga",
-      "source": "json",
-      "card_id": "VmlydHVzIEJvbG9nbmEgdnMgUmVhbCBNYWRyaWR8UmVhbCBNYWRyaWR8MjAyNi0xMi0yMlQxNDozMDowMC0wNTowMHxFdXJvbGlnYQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_1",
-      "titulo": "Inter de Milán vs Lazio",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-22T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSPORTS",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports"
-        },
-        {
-          "nombre": "DSports PE",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportspe"
-        },
-        {
-          "nombre": "DSports CL",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportscl"
-        },
-        {
-          "nombre": "DSports COL",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportscol"
-        },
-        {
-          "nombre": "DSports AR",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportsar"
-        },
-        {
-          "nombre": "Telemundo",
-          "url": "https://streamxhd1.com/live1.php?stream=telemundo"
-        }
-      ],
-      "torneo": "Supercopa de Italia - Final",
-      "source": "json",
-      "card_id": "SW50ZXIgZGUgTWlsw6FuIHZzIExhemlvfExhemlvfDIwMjYtMTItMjJUMTU6MDA6MDAtMDU6MDB8U3VwZXJjb3BhIGRlIEl0YWxpYSAtIEZpbmFs",
-      "card_meta": "Inter de Milán vs Lazio|Lazio|2026-12-22T15:00:00-05:00|Supercopa de Italia - Final",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_2",
-      "titulo": "Sporting CP vs Estoril Praia",
-      "hora": "20:45",
-      "fecha_completa": "2026-12-22T15:45:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
-        }
-      ],
-      "torneo": "Primeira Liga",
-      "source": "json",
-      "card_id": "U3BvcnRpbmcgQ1AgdnMgRXN0b3JpbCBQcmFpYXxFc3RvcmlsIFByYWlhfDIwMjYtMTItMjIgMTU6NDV8UHJpbWVpcmEgTGlnYQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_3",
       "titulo": "Caimanes de Barranquilla vs Leones BBC",
       "hora": "00:00",
       "fecha_completa": "2026-12-22T19:00:00-05:00",
@@ -123,7 +28,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_7",
+      "id": "evt_4",
       "titulo": "Lanús vs San Lorenzo",
       "hora": "01:05",
       "fecha_completa": "2026-12-22T20:05:00-05:00",
@@ -148,7 +53,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_8",
+      "id": "evt_5",
       "titulo": "América vs Monterrey",
       "hora": "02:00",
       "fecha_completa": "2026-12-22T21:00:00-05:00",
@@ -181,7 +86,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_11",
+      "id": "evt_8",
       "titulo": "Sorteo Oficial",
       "hora": "12:00",
       "fecha_completa": "2026-12-22T12:00:00-05:00",
@@ -204,7 +109,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_12",
+      "id": "evt_9",
       "titulo": "Besiktas vs Fenerbahce",
       "hora": "12:00",
       "fecha_completa": "2026-12-22T12:00:00-05:00",
@@ -218,6 +123,95 @@
       "torneo": "Euroliga",
       "source": "json",
       "card_id": "QmVzaWt0YXMgdnMgRmVuZXJiYWhjZXxGZW5lcmJhaGNlfDIwMjYtMTItMjJUMTI6MDA6MDAtMDU6MDB8RXVyb2xpZ2E",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_10",
+      "titulo": "Virtus Bologna vs Real Madrid",
+      "hora": "14:30",
+      "fecha_completa": "2026-12-22T14:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DSports Plus",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportsplus"
+        }
+      ],
+      "torneo": "Euroliga",
+      "source": "json",
+      "card_id": "VmlydHVzIEJvbG9nbmEgdnMgUmVhbCBNYWRyaWR8UmVhbCBNYWRyaWR8MjAyNi0xMi0yMlQxNDozMDowMC0wNTowMHxFdXJvbGlnYQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_11",
+      "titulo": "Inter de Milán vs Lazio",
+      "hora": "15:00",
+      "fecha_completa": "2026-12-22T15:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DSPORTS",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports"
+        },
+        {
+          "nombre": "DSports PE",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportspe"
+        },
+        {
+          "nombre": "DSports CL",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportscl"
+        },
+        {
+          "nombre": "DSports COL",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportscol"
+        },
+        {
+          "nombre": "DSports AR",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportsar"
+        },
+        {
+          "nombre": "Telemundo",
+          "url": "https://streamxhd1.com/live1.php?stream=telemundo"
+        }
+      ],
+      "torneo": "Supercopa de Italia - Final",
+      "source": "json",
+      "card_id": "SW50ZXIgZGUgTWlsw6FuIHZzIExhemlvfExhemlvfDIwMjYtMTItMjJUMTU6MDA6MDAtMDU6MDB8U3VwZXJjb3BhIGRlIEl0YWxpYSAtIEZpbmFs",
+      "card_meta": "Inter de Milán vs Lazio|Lazio|2026-12-22T15:00:00-05:00|Supercopa de Italia - Final",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_12",
+      "titulo": "Sporting CP vs Estoril Praia",
+      "hora": "15:45",
+      "fecha_completa": "2026-12-22T15:45:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DSports 2",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
+        }
+      ],
+      "torneo": "Primeira Liga",
+      "source": "json",
+      "card_id": "U3BvcnRpbmcgQ1AgdnMgRXN0b3JpbCBQcmFpYXxFc3RvcmlsIFByYWlhfDIwMjYtMTItMjIgMTU6NDV8UHJpbWVpcmEgTGlnYQ",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
