@@ -36,75 +36,80 @@ jobs:
         run: python extractor_local.py
         continue-on-error: true
 
-      - name: Generate summary
+      - name: Generate summary from health.json
         id: summary
         run: |
           python - <<'PY'
           import json, os
           from datetime import datetime, timezone
 
-          out_dir = "output"
-          files = {
-              "futbol": f"{out_dir}/agenda_futbol.json",
-              "nba":    f"{out_dir}/agenda_nba.json",
-              "f1":     f"{out_dir}/agenda_f1.json",
-              "otros":  f"{out_dir}/agenda_otros.json",
-              "all":    f"{out_dir}/agenda_all.json",
-              "surf":   f"{out_dir}/agenda_surf.json",
-          }
-
-          resumen = {}
-          for key, path in files.items():
-              if not os.path.exists(path):
-                  resumen[key] = {"missing": True}
-                  continue
-              try:
-                  data = json.load(open(path, encoding="utf-8"))
-              except Exception as ex:
-                  resumen[key] = {"error": str(ex)}
-                  continue
-
-              eventos = data.get("eventos", [])
-              if key == "surf":
-                  resumen[key] = {
-                      "total": data.get("total", len(eventos)),
-                      "actualizacion": data.get("fecha_actualizacion", "?"),
-                  }
-              else:
-                  subs, ests = {}, {}
-                  for e in eventos:
-                      sub = e.get("subdeporte", "OTROS")
-                      subs[sub] = subs.get(sub, 0) + 1
-                      st = (e.get("status") or "?")
-                      ests[st] = ests.get(st, 0) + 1
-                  resumen[key] = {
-                      "total": data.get("total", len(eventos)),
-                      "actualizacion": data.get("fecha_actualizacion", "?"),
-                      "subdeportes": subs,
-                      "estados": ests,
-                  }
-
           now = datetime.now(timezone.utc).strftime("%Y-%m-%d")
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write(f"date={now}\n")
 
-          lines = [f"## Baseline snapshot — {now}", ""]
-          for key in ["futbol", "nba", "f1", "otros", "all", "surf"]:
-              info = resumen[key]
-              if "error" in info:
-                  lines.append(f"- **{key}**: ERROR — {info['error']}")
-              elif "missing" in info:
-                  lines.append(f"- **{key}**: sin archivo")
-              elif key == "surf":
-                  lines.append(f"- **{key}**: {info['total']} streams · actualizado {info['actualizacion']}")
-              else:
-                  lines.append(f"- **{key}**: {info['total']} eventos · actualizado {info['actualizacion']}")
-                  if info["subdeportes"]:
-                      sub_str = ", ".join(f"{k}={v}" for k, v in sorted(info["subdeportes"].items()))
-                      lines.append(f"  - subdeportes: {sub_str}")
-                  if info["estados"]:
-                      st_str = ", ".join(f"{k}={v}" for k, v in sorted(info["estados"].items()))
-                      lines.append(f"  - estados: {st_str}")
+          health_path = "output/health.json"
+          if not os.path.exists(health_path):
+              print("⚠️ output/health.json no encontrado. Se genera resumen mínimo.")
+              lines = [f"## Baseline snapshot — {now}", "", "- health.json ausente (posible fallo del extractor)"]
+              with open("baseline-summary.md", "w", encoding="utf-8") as f:
+                  f.write("\n".join(lines))
+              print("\n".join(lines))
+              raise SystemExit(0)
+
+          try:
+              h = json.load(open(health_path, encoding="utf-8"))
+          except Exception as e:
+              print(f"⚠️ health.json corrupto: {e}")
+              raise SystemExit(0)
+
+          status_emoji = {"ok": "✅", "warning": "⚠️", "error": "❌"}.get(h.get("status", "?"), "❓")
+          lines = [
+              f"## Corrida — {h.get('timestamp_utc','?')} · status: {status_emoji} **{h.get('status','?').upper()}**",
+              "",
+              "### Fuentes",
+              "",
+              "| Fuente | Estado | Eventos | Duración |",
+              "|---|---|---|---|",
+          ]
+
+          sources = h.get("sources", {})
+          for dom, info in sorted(sources.get("dominios", {}).items()):
+              ok = "✅" if info.get("ok") else "❌"
+              found = info.get("articles_found", 0)
+              valid = info.get("events_valid", 0)
+              dur = info.get("duration_ms", 0)
+              lines.append(f"| {dom} | {ok} | {valid}/{found} | {dur/1000:.1f}s |")
+
+          yt = sources.get("youtube_wsl", {})
+          if yt:
+              verified_live = yt.get("verified_live", 0)
+              verified_up = yt.get("verified_upcoming", 0)
+              rej = yt.get("rejected_false_positive", 0)
+              dur = yt.get("duration_ms", 0)
+              lines.append(f"| YouTube WSL | ✅ | {verified_live} vivo / {verified_up} próximo | {dur/1000:.1f}s (rechazados: {rej}) |")
+
+          cls = h.get("classification", {})
+          lines.append("")
+          lines.append("### Clasificación")
+          lines.append("")
+          lines.append(f"- **Total eventos**: {cls.get('total_events', 0)}")
+          for sport, cnt in sorted(cls.get("by_sport", {}).items()):
+              lines.append(f"- {sport}: {cnt}")
+          if cls.get("by_subdeporte"):
+              sub_str = ", ".join(f"{k}={v}" for k, v in sorted(cls["by_subdeporte"].items()))
+              lines.append(f"- Subdeportes: {sub_str}")
+
+          flags = h.get("flags", {})
+          if flags:
+              lines.append("")
+              lines.append("### Flags")
+              lines.append("")
+              for f_name, f_cnt in sorted(flags.items()):
+                  lines.append(f"- `{f_name}`: {f_cnt}")
+
+          duration_total = h.get("duration_ms", 0)
+          lines.append("")
+          lines.append(f"**Duración total**: {duration_total/1000:.1f}s · **Run ID**: {h.get('run_id','?')} · **Commit**: `{h.get('commit_sha','?')}`")
 
           md = "\n".join(lines)
           with open("baseline-summary.md", "w", encoding="utf-8") as f:
