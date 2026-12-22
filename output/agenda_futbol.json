@@ -1,36 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-21T23:55:14Z",
+  "fecha_actualizacion": "2026-12-22T04:42:30Z",
   "total": 9,
   "eventos": [
     {
-      "id": "evt_0",
-      "titulo": "Sorteo Oficial",
-      "hora": "00:00",
-      "fecha_completa": "2026-12-21T19:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 2",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2"
-        }
-      ],
-      "torneo": "Copa de Campeones 2027",
-      "source": "json",
-      "card_id": "U29ydGVvIE9maWNpYWx8fDIwMjYtMTItMjFUMTk6MDA6MDAtMDU6MDB8Q29wYSBkZSBDYW1wZW9uZXMgMjAyNw",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_12",
+      "id": "evt_2",
       "titulo": "Al Riyadh vs Al Hilal",
-      "hora": "09:45",
+      "hora": "06:45",
       "fecha_completa": "2026-12-21T09:45:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -51,9 +26,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_13",
+      "id": "evt_3",
       "titulo": "Trabzonspor vs Kocaelispor",
-      "hora": "12:00",
+      "hora": "09:00",
       "fecha_completa": "2026-12-21T12:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -78,9 +53,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_14",
+      "id": "evt_4",
       "titulo": "Al Ittihad vs Al Shabab",
-      "hora": "12:00",
+      "hora": "09:00",
       "fecha_completa": "2026-12-21T12:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -101,9 +76,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_15",
+      "id": "evt_5",
       "titulo": "Rio Ave vs Benfica",
-      "hora": "13:45",
+      "hora": "10:45",
       "fecha_completa": "2026-12-21T13:45:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -124,9 +99,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_16",
+      "id": "evt_6",
       "titulo": "Celta Fortuna vs Eldense",
-      "hora": "14:30",
+      "hora": "11:30",
       "fecha_completa": "2026-12-21T14:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -147,9 +122,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_17",
+      "id": "evt_7",
       "titulo": "Chelsea vs Aston Villa",
-      "hora": "15:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-21T15:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -182,9 +157,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_18",
+      "id": "evt_8",
       "titulo": "Athletic Club vs Real Betis",
-      "hora": "15:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-21T15:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -221,9 +196,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_19",
+      "id": "evt_9",
       "titulo": "Famalicão vs FC Porto",
-      "hora": "15:45",
+      "hora": "12:45",
       "fecha_completa": "2026-12-21T15:45:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -235,6 +210,29 @@
       "torneo": "Primeira Liga",
       "source": "json",
       "card_id": "RmFtYWxpY8OjbyB2cyBGQyBQb3J0b3xGQyBQb3J0b3wyMDI2LTEyLTIxVDE1OjQ1OjAwLTA1OjAwfFByaW1laXJhIExpZ2E",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_10",
+      "titulo": "Sorteo Oficial",
+      "hora": "16:00",
+      "fecha_completa": "2026-12-21T19:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 2",
+          "url": "https://streamxhd1.com/live1.php?stream=disney2"
+        }
+      ],
+      "torneo": "Copa de Campeones 2027",
+      "source": "json",
+      "card_id": "U29ydGVvIE9maWNpYWx8fDIwMjYtMTItMjFUMTk6MDA6MDAtMDU6MDB8Q29wYSBkZSBDYW1wZW9uZXMgMjAyNw",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
