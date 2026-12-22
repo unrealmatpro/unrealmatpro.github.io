@@ -1,52 +1,56 @@
 {
-  "fecha_actualizacion": "2026-12-22T04:42:30Z",
+  "fecha_actualizacion": "2026-12-22T12:34:32Z",
   "total": 2,
   "eventos": [
     {
-      "id": "evt_19",
-      "titulo": "New England Patriots vs Kansas City Chiefs",
-      "hora": "17:15",
-      "fecha_completa": "2026-12-21T20:15:00-05:00",
-      "status": "FINALIZADO",
+      "id": "evt_7",
+      "titulo": "Toronto Maple Leafs vs Detroit Red Wings",
+      "hora": "00:00",
+      "fecha_completa": "2026-12-22T19:00:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+          "nombre": "ESPN 3",
+          "url": "https://streamxhd1.com/live1.php?stream=espn3"
         }
       ],
-      "torneo": "NFL",
+      "torneo": "NHL",
       "source": "json",
-      "card_id": "TmV3IEVuZ2xhbmQgUGF0cmlvdHMgdnMgS2Fuc2FzIENpdHkgQ2hpZWZzfEthbnNhcyBDaXR5IENoaWVmc3wyMDI2LTEyLTIxVDIwOjE1OjAwLTA1OjAwfE5GTA",
+      "card_id": "VG9yb250byBNYXBsZSBMZWFmcyB2cyBEZXRyb2l0IFJlZCBXaW5nc3xEZXRyb2l0IFJlZCBXaW5nc3wyMDI2LTEyLTIyVDE5OjAwOjAwLTA1OjAwfE5ITA",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
-      "subdeporte": "NFL"
+      "subdeporte": "NHL"
     },
     {
-      "id": "wsl_live_txZtTkzFd2k",
-      "titulo": "RE-AIR Lexus Pipe Masters 2026 - FINALS DAY PREVIOUSLY RECORDED",
-      "hora": "04:42",
-      "fecha_completa": "2026-12-22T04:42:26Z",
-      "status": "EN VIVO",
+      "id": "evt_11",
+      "titulo": "Vegas Golden Knights vs Anaheim Ducks",
+      "hora": "02:30",
+      "fecha_completa": "2026-12-22T21:30:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "YOUTUBE WSL LIVE (EN)",
-          "url": "https://www.youtube.com/watch?v=txZtTkzFd2k",
-          "tipo": "youtube"
+          "nombre": "ESPN 3",
+          "url": "https://streamxhd1.com/live1.php?stream=espn3"
         }
       ],
-      "torneo": "WSL · World Surf League",
-      "source": "youtube_wsl",
-      "card_id": "youtube_txZtTkzFd2k",
-      "wsl_event_key": "RE AIR LEXUS PIPE MASTERS 2026 FINALS DAY PREVIOUSLY RECORDED",
+      "torneo": "NHL",
+      "source": "json",
+      "card_id": "VmVnYXMgR29sZGVuIEtuaWdodHMgdnMgQW5haGVpbSBEdWNrc3xBbmFoZWltIER1Y2tzfDIwMjYtMTItMjIgMjE6MzB8TkhM",
+      "card_meta": "Vegas Golden Knights vs Anaheim Ducks|Anaheim Ducks|2026-12-22 21:30|NHL",
       "confirmado_en": [
-        "youtube_wsl"
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
-      "subdeporte": "SURF"
+      "subdeporte": "NHL"
     }
   ]
 }
