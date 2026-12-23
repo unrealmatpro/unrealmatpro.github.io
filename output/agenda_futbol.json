@@ -1,42 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-23T04:09:01Z",
+  "fecha_actualizacion": "2026-12-23T11:30:25Z",
   "total": 5,
   "eventos": [
     {
       "id": "evt_0",
-      "titulo": "América vs Monterrey",
-      "hora": "02:00",
-      "fecha_completa": "2026-12-22T21:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "TUDN MX",
-          "url": "https://streamxhd1.com/live1.php?stream=tudnmx"
-        },
-        {
-          "nombre": "TUDN USA",
-          "url": "https://streamxhd1.com/live1.php?stream=tudn_usa"
-        },
-        {
-          "nombre": "Canal 9 MX",
-          "url": "https://streamxhd1.com/live1.php?stream=canal9mx"
-        }
-      ],
-      "torneo": "Liga MX Femenil - Final",
-      "source": "json",
-      "card_id": "QW3DqXJpY2EgdnMgTW9udGVycmV5fE1vbnRlcnJleXwyMDI2LTEyLTIyVDIxOjAwOjAwLTA1OjAwfExpZ2EgTVggRmVtZW5pbCAtIEZpbmFs",
-      "card_meta": "América vs Monterrey|Monterrey|2026-12-22T21:00:00-05:00|Liga MX Femenil - Final",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_3",
       "titulo": "Dubai Basketball vs Panathinaikos",
       "hora": "16:00",
       "fecha_completa": "2026-12-23T11:00:00-05:00",
@@ -61,7 +28,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_4",
+      "id": "evt_1",
       "titulo": "Al Nassr vs Al Ahli",
       "hora": "16:00",
       "fecha_completa": "2026-12-23T11:00:00-05:00",
@@ -86,9 +53,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_20",
+      "id": "evt_17",
       "titulo": "Caimanes de Barranquilla vs Leones BBC",
-      "hora": "16:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-22T19:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -109,9 +76,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_24",
+      "id": "evt_21",
       "titulo": "Lanús vs San Lorenzo",
-      "hora": "17:05",
+      "hora": "19:05",
       "fecha_completa": "2026-12-22T20:05:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -124,6 +91,37 @@
       "source": "json",
       "card_id": "TGFuw7pzIHZzIFNhbiBMb3JlbnpvfFNhbiBMb3JlbnpvfDIwMjYtMTItMjJUMjA6MDU6MDAtMDU6MDB8TGlnYSBOYWNpb25hbCBCw6FzcXVldA",
       "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_22",
+      "titulo": "América vs Monterrey",
+      "hora": "20:00",
+      "fecha_completa": "2026-12-22T21:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "TUDN MX",
+          "url": "https://streamxhd1.com/live1.php?stream=tudnmx"
+        },
+        {
+          "nombre": "TUDN USA",
+          "url": "https://streamxhd1.com/live1.php?stream=tudn_usa"
+        },
+        {
+          "nombre": "Canal 9 MX",
+          "url": "https://streamxhd1.com/live1.php?stream=canal9mx"
+        }
+      ],
+      "torneo": "Liga MX Femenil - Final",
+      "source": "json",
+      "card_id": "QW3DqXJpY2EgdnMgTW9udGVycmV5fE1vbnRlcnJleXwyMDI2LTEyLTIyVDIxOjAwOjAwLTA1OjAwfExpZ2EgTVggRmVtZW5pbCAtIEZpbmFs",
+      "card_meta": "América vs Monterrey|Monterrey|2026-12-22T21:00:00-05:00|Liga MX Femenil - Final",
       "confirmado_en": [
         "https://streamxhd.click/",
         "https://streamxhd.st/"
