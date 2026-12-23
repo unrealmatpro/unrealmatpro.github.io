@@ -1,13 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-23T11:30:25Z",
-  "total": 5,
+  "fecha_actualizacion": "2026-12-23T18:10:29Z",
+  "total": 2,
   "eventos": [
     {
-      "id": "evt_0",
+      "id": "evt_15",
       "titulo": "Dubai Basketball vs Panathinaikos",
-      "hora": "16:00",
+      "hora": "11:00",
       "fecha_completa": "2026-12-23T11:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSports Plus",
@@ -20,19 +20,17 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_1",
+      "id": "evt_16",
       "titulo": "Al Nassr vs Al Ahli",
-      "hora": "16:00",
+      "hora": "11:00",
       "fecha_completa": "2026-12-23T11:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "FOX DEPORTES USA",
@@ -43,85 +41,6 @@
       "source": "json",
       "card_id": "QWwgTmFzc3IgdnMgQWwgQWhsaXxBbCBBaGxpfDIwMjYtMTItMjNUMTE6MDA6MDAtMDU6MDB8U3VwZXJjb3BhIEFyYWJpYSBTYXVkaXRhIC0gRmluYWw",
       "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_17",
-      "titulo": "Caimanes de Barranquilla vs Leones BBC",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-22T19:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "Liga Profesional de Béisbol",
-      "source": "json",
-      "card_id": "Q2FpbWFuZXMgZGUgQmFycmFucXVpbGxhIHZzIExlb25lcyBCQkN8TGVvbmVzIEJCQ3wyMDI2LTEyLTIyVDE5OjAwOjAwLTA1OjAwfExpZ2EgUHJvZmVzaW9uYWwgZGUgQsOpaXNib2w",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_21",
-      "titulo": "Lanús vs San Lorenzo",
-      "hora": "19:05",
-      "fecha_completa": "2026-12-22T20:05:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "TyC Sports",
-          "url": "https://streamxhd1.com/live1.php?stream=tycsports"
-        }
-      ],
-      "torneo": "Liga Nacional Básquet",
-      "source": "json",
-      "card_id": "TGFuw7pzIHZzIFNhbiBMb3JlbnpvfFNhbiBMb3JlbnpvfDIwMjYtMTItMjJUMjA6MDU6MDAtMDU6MDB8TGlnYSBOYWNpb25hbCBCw6FzcXVldA",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_22",
-      "titulo": "América vs Monterrey",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-22T21:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "TUDN MX",
-          "url": "https://streamxhd1.com/live1.php?stream=tudnmx"
-        },
-        {
-          "nombre": "TUDN USA",
-          "url": "https://streamxhd1.com/live1.php?stream=tudn_usa"
-        },
-        {
-          "nombre": "Canal 9 MX",
-          "url": "https://streamxhd1.com/live1.php?stream=canal9mx"
-        }
-      ],
-      "torneo": "Liga MX Femenil - Final",
-      "source": "json",
-      "card_id": "QW3DqXJpY2EgdnMgTW9udGVycmV5fE1vbnRlcnJleXwyMDI2LTEyLTIyVDIxOjAwOjAwLTA1OjAwfExpZ2EgTVggRmVtZW5pbCAtIEZpbmFs",
-      "card_meta": "América vs Monterrey|Monterrey|2026-12-22T21:00:00-05:00|Liga MX Femenil - Final",
       "confirmado_en": [
         "https://streamxhd.click/",
         "https://streamxhd.st/"

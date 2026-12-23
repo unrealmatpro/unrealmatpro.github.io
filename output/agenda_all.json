@@ -1,213 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-23T11:30:25Z",
-  "total": 25,
+  "fecha_actualizacion": "2026-12-23T18:10:29Z",
+  "total": 17,
   "eventos": [
     {
-      "id": "evt_17",
-      "titulo": "Caimanes de Barranquilla vs Leones BBC",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-22T19:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "Liga Profesional de Béisbol",
-      "source": "json",
-      "card_id": "Q2FpbWFuZXMgZGUgQmFycmFucXVpbGxhIHZzIExlb25lcyBCQkN8TGVvbmVzIEJCQ3wyMDI2LTEyLTIyVDE5OjAwOjAwLTA1OjAwfExpZ2EgUHJvZmVzaW9uYWwgZGUgQsOpaXNib2w",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_18",
-      "titulo": "Toronto Raptors vs Washington Wizards",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-22T19:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 1",
-          "url": "https://streamxhd1.com/live1.php?stream=nba1"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "card_id": "VG9yb250byBSYXB0b3JzIHZzIFdhc2hpbmd0b24gV2l6YXJkc3xXYXNoaW5ndG9uIFdpemFyZHN8MjAyNi0xMi0yMlQxOTowMDowMC0wNTowMHxOQkE",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_19",
-      "titulo": "Toronto Maple Leafs vs Detroit Red Wings",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-22T19:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 3",
-          "url": "https://streamxhd1.com/live1.php?stream=espn3"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "card_id": "VG9yb250byBNYXBsZSBMZWFmcyB2cyBEZXRyb2l0IFJlZCBXaW5nc3xEZXRyb2l0IFJlZCBXaW5nc3wyMDI2LTEyLTIyVDE5OjAwOjAwLTA1OjAwfE5ITA",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_20",
-      "titulo": "Detroit Pistons vs Oklahoma City Thunder",
-      "hora": "19:00",
-      "fecha_completa": "2026-12-22T20:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 2",
-          "url": "https://streamxhd1.com/live1.php?stream=nba2"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "card_id": "RGV0cm9pdCBQaXN0b25zIHZzIE9rbGFob21hIENpdHkgVGh1bmRlcnxPa2xhaG9tYSBDaXR5IFRodW5kZXJ8MjAyNi0xMi0yMlQyMDowMDowMC0wNTowMHxOQkE",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_21",
-      "titulo": "Lanús vs San Lorenzo",
-      "hora": "19:05",
-      "fecha_completa": "2026-12-22T20:05:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "TyC Sports",
-          "url": "https://streamxhd1.com/live1.php?stream=tycsports"
-        }
-      ],
-      "torneo": "Liga Nacional Básquet",
-      "source": "json",
-      "card_id": "TGFuw7pzIHZzIFNhbiBMb3JlbnpvfFNhbiBMb3JlbnpvfDIwMjYtMTItMjJUMjA6MDU6MDAtMDU6MDB8TGlnYSBOYWNpb25hbCBCw6FzcXVldA",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_22",
-      "titulo": "América vs Monterrey",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-22T21:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "TUDN MX",
-          "url": "https://streamxhd1.com/live1.php?stream=tudnmx"
-        },
-        {
-          "nombre": "TUDN USA",
-          "url": "https://streamxhd1.com/live1.php?stream=tudn_usa"
-        },
-        {
-          "nombre": "Canal 9 MX",
-          "url": "https://streamxhd1.com/live1.php?stream=canal9mx"
-        }
-      ],
-      "torneo": "Liga MX Femenil - Final",
-      "source": "json",
-      "card_id": "QW3DqXJpY2EgdnMgTW9udGVycmV5fE1vbnRlcnJleXwyMDI2LTEyLTIyVDIxOjAwOjAwLTA1OjAwfExpZ2EgTVggRmVtZW5pbCAtIEZpbmFs",
-      "card_meta": "América vs Monterrey|Monterrey|2026-12-22T21:00:00-05:00|Liga MX Femenil - Final",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_23",
-      "titulo": "Vegas Golden Knights vs Anaheim Ducks",
-      "hora": "20:30",
-      "fecha_completa": "2026-12-22T21:30:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 3",
-          "url": "https://streamxhd1.com/live1.php?stream=espn3"
-        }
-      ],
-      "torneo": "NHL",
-      "source": "json",
-      "card_id": "VmVnYXMgR29sZGVuIEtuaWdodHMgdnMgQW5haGVpbSBEdWNrc3xBbmFoZWltIER1Y2tzfDIwMjYtMTItMjIgMjE6MzB8TkhM",
-      "card_meta": "Vegas Golden Knights vs Anaheim Ducks|Anaheim Ducks|2026-12-22 21:30|NHL",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NHL",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_24",
-      "titulo": "Dallas Mavericks vs Golden State Warriors",
-      "hora": "21:30",
-      "fecha_completa": "2026-12-22T22:30:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 3",
-          "url": "https://streamxhd1.com/live1.php?stream=nba3"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "card_id": "RGFsbGFzIE1hdmVyaWNrcyB2cyBHb2xkZW4gU3RhdGUgV2FycmlvcnN8R29sZGVuIFN0YXRlIFdhcnJpb3JzfDIwMjYtMTItMjJUMjI6MzA6MDAtMDU6MDB8TkJB",
-      "card_meta": "Dallas Mavericks vs Golden State Warriors|Golden State Warriors|2026-12-22T22:30:00-05:00|NBA",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_0",
+      "id": "evt_15",
       "titulo": "Dubai Basketball vs Panathinaikos",
-      "hora": "16:00",
+      "hora": "11:00",
       "fecha_completa": "2026-12-23T11:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSports Plus",
@@ -220,8 +20,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -229,11 +27,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_1",
+      "id": "evt_16",
       "titulo": "Al Nassr vs Al Ahli",
-      "hora": "16:00",
+      "hora": "11:00",
       "fecha_completa": "2026-12-23T11:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "FOX DEPORTES USA",
@@ -246,8 +44,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -255,7 +51,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_2",
+      "id": "evt_0",
       "titulo": "Detroit Pistons vs Atlanta Hawks",
       "hora": "00:00",
       "fecha_completa": "2026-12-23T19:00:00-05:00",
@@ -281,7 +77,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_3",
+      "id": "evt_1",
       "titulo": "Charlotte Hornets vs Orlando Magic",
       "hora": "00:00",
       "fecha_completa": "2026-12-23T19:00:00-05:00",
@@ -307,7 +103,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_4",
+      "id": "evt_2",
       "titulo": "Cleveland Cavaliers vs Washington Wizards",
       "hora": "00:00",
       "fecha_completa": "2026-12-23T19:00:00-05:00",
@@ -333,7 +129,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_5",
+      "id": "evt_3",
       "titulo": "Portland Trail Blazers vs Boston Celtics",
       "hora": "00:30",
       "fecha_completa": "2026-12-23T19:30:00-05:00",
@@ -359,7 +155,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_6",
+      "id": "evt_4",
       "titulo": "Chicago Bulls vs Miami Heat",
       "hora": "00:30",
       "fecha_completa": "2026-12-23T19:30:00-05:00",
@@ -385,7 +181,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_7",
+      "id": "evt_5",
       "titulo": "San Antonio Spurs vs Brooklyn Nets",
       "hora": "00:30",
       "fecha_completa": "2026-12-23T19:30:00-05:00",
@@ -411,7 +207,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_8",
+      "id": "evt_6",
       "titulo": "Utah Jazz vs New York Knicks",
       "hora": "00:30",
       "fecha_completa": "2026-12-23T19:30:00-05:00",
@@ -437,7 +233,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_9",
+      "id": "evt_7",
       "titulo": "Houston Rockets vs Philadelphia 76ers",
       "hora": "00:30",
       "fecha_completa": "2026-12-23T19:30:00-05:00",
@@ -463,7 +259,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_10",
+      "id": "evt_8",
       "titulo": "Oklahoma City Thunder vs New Orleans Pelicans",
       "hora": "01:00",
       "fecha_completa": "2026-12-23T20:00:00-05:00",
@@ -489,7 +285,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_11",
+      "id": "evt_9",
       "titulo": "Minnesota Timberwolves vs Milwaukee Bucks",
       "hora": "01:00",
       "fecha_completa": "2026-12-23T20:00:00-05:00",
@@ -515,7 +311,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_12",
+      "id": "evt_10",
       "titulo": "Toronto Raptors vs Memphis Grizzlies",
       "hora": "01:00",
       "fecha_completa": "2026-12-23T20:00:00-05:00",
@@ -541,7 +337,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_13",
+      "id": "evt_11",
       "titulo": "Indiana Pacers vs Phoenix Suns",
       "hora": "02:00",
       "fecha_completa": "2026-12-23T21:00:00-05:00",
@@ -567,7 +363,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_14",
+      "id": "evt_12",
       "titulo": "Denver Nuggets vs Los Angeles Lakers",
       "hora": "03:00",
       "fecha_completa": "2026-12-23T22:00:00-05:00",
@@ -593,7 +389,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_15",
+      "id": "evt_13",
       "titulo": "Dallas Mavericks vs Sacramento Kings",
       "hora": "03:00",
       "fecha_completa": "2026-12-23T22:00:00-05:00",
@@ -619,7 +415,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_16",
+      "id": "evt_14",
       "titulo": "Golden State Warriors vs Los Angeles Clippers",
       "hora": "03:30",
       "fecha_completa": "2026-12-23T22:30:00-05:00",
