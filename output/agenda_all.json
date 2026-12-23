@@ -1,55 +1,7 @@
 {
-  "fecha_actualizacion": "2026-12-23T18:10:29Z",
-  "total": 17,
+  "fecha_actualizacion": "2026-12-23T22:58:59Z",
+  "total": 15,
   "eventos": [
-    {
-      "id": "evt_15",
-      "titulo": "Dubai Basketball vs Panathinaikos",
-      "hora": "11:00",
-      "fecha_completa": "2026-12-23T11:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "DSports Plus",
-          "url": "https://stream04.xyz/libre/live1.php?stream=dsportsplus"
-        }
-      ],
-      "torneo": "Euroliga",
-      "source": "json",
-      "card_id": "RHViYWkgQmFza2V0YmFsbCB2cyBQYW5hdGhpbmFpa29zfFBhbmF0aGluYWlrb3N8MjAyNi0xMi0yMyAxMTowMHxFdXJvbGlnYQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
-    {
-      "id": "evt_16",
-      "titulo": "Al Nassr vs Al Ahli",
-      "hora": "11:00",
-      "fecha_completa": "2026-12-23T11:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "FOX DEPORTES USA",
-          "url": "https://stream04.xyz/libre/live1.php?stream=fox_deportes_usa"
-        }
-      ],
-      "torneo": "Supercopa Arabia Saudita - Final",
-      "source": "json",
-      "card_id": "QWwgTmFzc3IgdnMgQWwgQWhsaXxBbCBBaGxpfDIwMjYtMTItMjNUMTE6MDA6MDAtMDU6MDB8U3VwZXJjb3BhIEFyYWJpYSBTYXVkaXRhIC0gRmluYWw",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL",
-      "deporte_upper": "FUTBOL"
-    },
     {
       "id": "evt_0",
       "titulo": "Detroit Pistons vs Atlanta Hawks",
@@ -64,7 +16,7 @@
       ],
       "torneo": "NBA",
       "source": "json",
-      "card_id": "RGV0cm9pdCBQaXN0b25zIHZzIEF0bGFudGEgSGF3a3N8QXRsYW50YSBIYXdrc3wyMDI2LTEyLTIzVDE5OjAwOjAwLTA1OjAwfE5CQQ",
+      "card_id": "RGV0cm9pdCBQaXN0b25zIHZzIEF0bGFudGEgSGF3a3N8QXRsYW50YSBIYXdrc3wyMDI2LTEyLTIzIDE5OjAwfE5CQQ",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
