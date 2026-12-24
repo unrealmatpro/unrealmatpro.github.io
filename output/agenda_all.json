@@ -1,13 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-23T22:58:59Z",
-  "total": 15,
+  "fecha_actualizacion": "2026-12-24T03:00:07Z",
+  "total": 17,
   "eventos": [
     {
       "id": "evt_0",
       "titulo": "Detroit Pistons vs Atlanta Hawks",
       "hora": "00:00",
       "fecha_completa": "2026-12-23T19:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 1",
@@ -33,7 +33,7 @@
       "titulo": "Charlotte Hornets vs Orlando Magic",
       "hora": "00:00",
       "fecha_completa": "2026-12-23T19:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 2",
@@ -59,7 +59,7 @@
       "titulo": "Cleveland Cavaliers vs Washington Wizards",
       "hora": "00:00",
       "fecha_completa": "2026-12-23T19:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 3",
@@ -85,7 +85,7 @@
       "titulo": "Portland Trail Blazers vs Boston Celtics",
       "hora": "00:30",
       "fecha_completa": "2026-12-23T19:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 4",
@@ -111,7 +111,7 @@
       "titulo": "Chicago Bulls vs Miami Heat",
       "hora": "00:30",
       "fecha_completa": "2026-12-23T19:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 5",
@@ -137,7 +137,7 @@
       "titulo": "San Antonio Spurs vs Brooklyn Nets",
       "hora": "00:30",
       "fecha_completa": "2026-12-23T19:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 6",
@@ -163,7 +163,7 @@
       "titulo": "Utah Jazz vs New York Knicks",
       "hora": "00:30",
       "fecha_completa": "2026-12-23T19:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 7",
@@ -189,7 +189,7 @@
       "titulo": "Houston Rockets vs Philadelphia 76ers",
       "hora": "00:30",
       "fecha_completa": "2026-12-23T19:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 8",
@@ -215,7 +215,7 @@
       "titulo": "Oklahoma City Thunder vs New Orleans Pelicans",
       "hora": "01:00",
       "fecha_completa": "2026-12-23T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 9",
@@ -241,7 +241,7 @@
       "titulo": "Minnesota Timberwolves vs Milwaukee Bucks",
       "hora": "01:00",
       "fecha_completa": "2026-12-23T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA League Pass 10",
@@ -267,7 +267,7 @@
       "titulo": "Toronto Raptors vs Memphis Grizzlies",
       "hora": "01:00",
       "fecha_completa": "2026-12-23T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA League Pass 11",
@@ -293,7 +293,7 @@
       "titulo": "Indiana Pacers vs Phoenix Suns",
       "hora": "02:00",
       "fecha_completa": "2026-12-23T21:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA League Pass 12",
@@ -391,6 +391,58 @@
       "deporte": "NBA",
       "subdeporte": "NBA",
       "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_15",
+      "titulo": "Wyoming vs Tulane",
+      "hora": "19:30",
+      "fecha_completa": "2026-12-24T14:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN DEPORTES",
+          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
+        }
+      ],
+      "torneo": "New Mexico Bowl",
+      "source": "json",
+      "card_id": "V3lvbWluZyB2cyBUdWxhbmV8VHVsYW5lfDIwMjYtMTItMjRUMTQ6MzA6MDAtMDU6MDB8TmV3IE1leGljbyBCb3ds",
+      "card_meta": "Wyoming vs Tulane|Tulane|2026-12-24T14:30:00-05:00|New Mexico Bowl",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA",
+      "deporte_upper": "NBA"
+    },
+    {
+      "id": "evt_16",
+      "titulo": "Houston Texans vs Philadelphia Eagles",
+      "hora": "01:15",
+      "fecha_completa": "2026-12-24T20:15:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "SG91c3RvbiBUZXhhbnMgdnMgUGhpbGFkZWxwaGlhIEVhZ2xlc3xQaGlsYWRlbHBoaWEgRWFnbGVzfDIwMjYtMTItMjQgMjA6MTV8TkZM",
+      "card_meta": "Houston Texans vs Philadelphia Eagles|Philadelphia Eagles|2026-12-24 20:15|NFL",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL",
+      "deporte_upper": "OTROS"
     }
   ]
 }

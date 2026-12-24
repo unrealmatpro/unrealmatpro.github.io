@@ -1,5 +1,31 @@
 {
-  "fecha_actualizacion": "2026-12-23T22:58:59Z",
-  "total": 0,
-  "eventos": []
+  "fecha_actualizacion": "2026-12-24T03:00:07Z",
+  "total": 1,
+  "eventos": [
+    {
+      "id": "evt_16",
+      "titulo": "Houston Texans vs Philadelphia Eagles",
+      "hora": "01:15",
+      "fecha_completa": "2026-12-24T20:15:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "SG91c3RvbiBUZXhhbnMgdnMgUGhpbGFkZWxwaGlhIEVhZ2xlc3xQaGlsYWRlbHBoaWEgRWFnbGVzfDIwMjYtMTItMjQgMjA6MTV8TkZM",
+      "card_meta": "Houston Texans vs Philadelphia Eagles|Philadelphia Eagles|2026-12-24 20:15|NFL",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    }
+  ]
 }
