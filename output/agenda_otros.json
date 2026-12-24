@@ -1,6 +1,6 @@
 {
-  "fecha_actualizacion": "2026-12-24T16:55:20Z",
-  "total": 1,
+  "fecha_actualizacion": "2026-12-24T21:43:56Z",
+  "total": 4,
   "eventos": [
     {
       "id": "evt_1",
@@ -18,6 +18,85 @@
       "source": "json",
       "card_id": "SG91c3RvbiBUZXhhbnMgdnMgUGhpbGFkZWxwaGlhIEVhZ2xlc3xQaGlsYWRlbHBoaWEgRWFnbGVzfDIwMjYtMTItMjQgMjA6MTV8TkZM",
       "card_meta": "Houston Texans vs Philadelphia Eagles|Philadelphia Eagles|2026-12-24 20:15|NFL",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_3",
+      "titulo": "Green Bay Packers vs Chicago Bears",
+      "hora": "18:00",
+      "fecha_completa": "2026-12-25T13:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Netflix",
+          "url": "https://streamxhd1.com/live1.php?stream=evento1"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "R3JlZW4gQmF5IFBhY2tlcnMgdnMgQ2hpY2FnbyBCZWFyc3xDaGljYWdvIEJlYXJzfDIwMjYtMTItMjVUMTM6MDA6MDAtMDU6MDB8TkZM",
+      "card_meta": "Green Bay Packers vs Chicago Bears|Chicago Bears|2026-12-25T13:00:00-05:00|NFL",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_5",
+      "titulo": "Buffalo Bills vs Denver Broncos",
+      "hora": "21:30",
+      "fecha_completa": "2026-12-25T16:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Netflix",
+          "url": "https://streamxhd1.com/live1.php?stream=evento2"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "QnVmZmFsbyBCaWxscyB2cyBEZW52ZXIgQnJvbmNvc3xEZW52ZXIgQnJvbmNvc3wyMDI2LTEyLTI1IDE2OjMwfE5GTA",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_8",
+      "titulo": "Los Angeles Rams vs Seattle Seahawks",
+      "hora": "01:15",
+      "fecha_completa": "2026-12-25T20:15:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        },
+        {
+          "nombre": "FOX DEPORTES USA",
+          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "TG9zIEFuZ2VsZXMgUmFtcyB2cyBTZWF0dGxlIFNlYWhhd2tzfFNlYXR0bGUgU2VhaGF3a3N8MjAyNi0xMi0yNVQyMDoxNTowMC0wNTowMHxORkw",
+      "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
         "https://streamxhd.com/",
