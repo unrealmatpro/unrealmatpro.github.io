@@ -1,13 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-25T02:04:48Z",
+  "fecha_actualizacion": "2026-12-25T08:31:58Z",
   "total": 9,
   "eventos": [
     {
-      "id": "evt_0",
+      "id": "evt_8",
       "titulo": "Houston Texans vs Philadelphia Eagles",
-      "hora": "01:15",
+      "hora": "19:15",
       "fecha_completa": "2026-12-24T20:15:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN 5",
@@ -20,8 +20,6 @@
       "card_meta": "Houston Texans vs Philadelphia Eagles|Philadelphia Eagles|2026-12-24 20:15|NFL",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
@@ -29,7 +27,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_1",
+      "id": "evt_0",
       "titulo": "San Antonio Spurs vs New York Knicks",
       "hora": "17:00",
       "fecha_completa": "2026-12-25T12:00:00-05:00",
@@ -55,7 +53,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_2",
+      "id": "evt_1",
       "titulo": "Green Bay Packers vs Chicago Bears",
       "hora": "18:00",
       "fecha_completa": "2026-12-25T13:00:00-05:00",
@@ -81,7 +79,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_3",
+      "id": "evt_2",
       "titulo": "Miami Heat vs Boston Celtics",
       "hora": "19:30",
       "fecha_completa": "2026-12-25T14:30:00-05:00",
@@ -107,7 +105,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_4",
+      "id": "evt_3",
       "titulo": "Buffalo Bills vs Denver Broncos",
       "hora": "21:30",
       "fecha_completa": "2026-12-25T16:30:00-05:00",
@@ -133,7 +131,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_5",
+      "id": "evt_4",
       "titulo": "Philadelphia 76ers vs Los Angeles Lakers",
       "hora": "22:00",
       "fecha_completa": "2026-12-25T17:00:00-05:00",
@@ -159,7 +157,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_6",
+      "id": "evt_5",
       "titulo": "Oklahoma City Thunder vs Minnesota Timberwolves",
       "hora": "01:00",
       "fecha_completa": "2026-12-25T20:00:00-05:00",
@@ -185,7 +183,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_7",
+      "id": "evt_6",
       "titulo": "Los Angeles Rams vs Seattle Seahawks",
       "hora": "01:15",
       "fecha_completa": "2026-12-25T20:15:00-05:00",
@@ -215,7 +213,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_8",
+      "id": "evt_7",
       "titulo": "Denver Nuggets vs Golden State Warriors",
       "hora": "03:30",
       "fecha_completa": "2026-12-25T22:30:00-05:00",

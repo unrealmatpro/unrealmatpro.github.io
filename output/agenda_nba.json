@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-25T02:04:48Z",
+  "fecha_actualizacion": "2026-12-25T08:31:58Z",
   "total": 5,
   "eventos": [
     {
-      "id": "evt_1",
+      "id": "evt_0",
       "titulo": "San Antonio Spurs vs New York Knicks",
       "hora": "17:00",
       "fecha_completa": "2026-12-25T12:00:00-05:00",
@@ -28,7 +28,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_3",
+      "id": "evt_2",
       "titulo": "Miami Heat vs Boston Celtics",
       "hora": "19:30",
       "fecha_completa": "2026-12-25T14:30:00-05:00",
@@ -53,7 +53,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_5",
+      "id": "evt_4",
       "titulo": "Philadelphia 76ers vs Los Angeles Lakers",
       "hora": "22:00",
       "fecha_completa": "2026-12-25T17:00:00-05:00",
@@ -78,7 +78,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_6",
+      "id": "evt_5",
       "titulo": "Oklahoma City Thunder vs Minnesota Timberwolves",
       "hora": "01:00",
       "fecha_completa": "2026-12-25T20:00:00-05:00",
@@ -103,7 +103,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_8",
+      "id": "evt_7",
       "titulo": "Denver Nuggets vs Golden State Warriors",
       "hora": "03:30",
       "fecha_completa": "2026-12-25T22:30:00-05:00",
