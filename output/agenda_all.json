@@ -1,37 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-25T15:57:12Z",
-  "total": 9,
+  "fecha_actualizacion": "2026-12-25T21:02:13Z",
+  "total": 8,
   "eventos": [
     {
-      "id": "evt_8",
-      "titulo": "Houston Texans vs Philadelphia Eagles",
-      "hora": "19:15",
-      "fecha_completa": "2026-12-24T20:15:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "SG91c3RvbiBUZXhhbnMgdnMgUGhpbGFkZWxwaGlhIEVhZ2xlc3xQaGlsYWRlbHBoaWEgRWFnbGVzfDIwMjYtMTItMjQgMjA6MTV8TkZM",
-      "card_meta": "Houston Texans vs Philadelphia Eagles|Philadelphia Eagles|2026-12-24 20:15|NFL",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_0",
+      "id": "evt_6",
       "titulo": "San Antonio Spurs vs New York Knicks",
-      "hora": "17:00",
+      "hora": "09:00",
       "fecha_completa": "2026-12-25T12:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 1",
@@ -44,8 +20,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -53,11 +27,11 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_1",
+      "id": "evt_7",
       "titulo": "Green Bay Packers vs Chicago Bears",
-      "hora": "18:00",
+      "hora": "10:00",
       "fecha_completa": "2026-12-25T13:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "Netflix",
@@ -70,8 +44,6 @@
       "card_meta": "Green Bay Packers vs Chicago Bears|Chicago Bears|2026-12-25T13:00:00-05:00|NFL",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
@@ -79,11 +51,11 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_2",
+      "id": "evt_0",
       "titulo": "Miami Heat vs Boston Celtics",
       "hora": "19:30",
       "fecha_completa": "2026-12-25T14:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 2",
@@ -105,7 +77,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_3",
+      "id": "evt_1",
       "titulo": "Buffalo Bills vs Denver Broncos",
       "hora": "21:30",
       "fecha_completa": "2026-12-25T16:30:00-05:00",
@@ -131,7 +103,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_4",
+      "id": "evt_2",
       "titulo": "Philadelphia 76ers vs Los Angeles Lakers",
       "hora": "22:00",
       "fecha_completa": "2026-12-25T17:00:00-05:00",
@@ -157,7 +129,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_5",
+      "id": "evt_3",
       "titulo": "Oklahoma City Thunder vs Minnesota Timberwolves",
       "hora": "01:00",
       "fecha_completa": "2026-12-25T20:00:00-05:00",
@@ -183,7 +155,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_6",
+      "id": "evt_4",
       "titulo": "Los Angeles Rams vs Seattle Seahawks",
       "hora": "01:15",
       "fecha_completa": "2026-12-25T20:15:00-05:00",
@@ -213,7 +185,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_7",
+      "id": "evt_5",
       "titulo": "Denver Nuggets vs Golden State Warriors",
       "hora": "03:30",
       "fecha_completa": "2026-12-25T22:30:00-05:00",

@@ -1,38 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-25T15:57:12Z",
+  "fecha_actualizacion": "2026-12-25T21:02:13Z",
   "total": 5,
   "eventos": [
     {
       "id": "evt_0",
-      "titulo": "San Antonio Spurs vs New York Knicks",
-      "hora": "17:00",
-      "fecha_completa": "2026-12-25T12:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 1",
-          "url": "https://streamxhd1.com/live1.php?stream=nba1"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "card_id": "U2FuIEFudG9uaW8gU3B1cnMgdnMgTmV3IFlvcmsgS25pY2tzfE5ldyBZb3JrIEtuaWNrc3wyMDI2LTEyLTI1IDEyOjAwfE5CQQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_2",
       "titulo": "Miami Heat vs Boston Celtics",
       "hora": "19:30",
       "fecha_completa": "2026-12-25T14:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 2",
@@ -53,7 +28,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_4",
+      "id": "evt_2",
       "titulo": "Philadelphia 76ers vs Los Angeles Lakers",
       "hora": "22:00",
       "fecha_completa": "2026-12-25T17:00:00-05:00",
@@ -78,7 +53,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_5",
+      "id": "evt_3",
       "titulo": "Oklahoma City Thunder vs Minnesota Timberwolves",
       "hora": "01:00",
       "fecha_completa": "2026-12-25T20:00:00-05:00",
@@ -103,7 +78,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_7",
+      "id": "evt_5",
       "titulo": "Denver Nuggets vs Golden State Warriors",
       "hora": "03:30",
       "fecha_completa": "2026-12-25T22:30:00-05:00",
@@ -122,6 +97,29 @@
         "https://streamxhd.click/",
         "https://streamxhd.com/",
         "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_6",
+      "titulo": "San Antonio Spurs vs New York Knicks",
+      "hora": "09:00",
+      "fecha_completa": "2026-12-25T12:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 1",
+          "url": "https://streamxhd1.com/live1.php?stream=nba1"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "card_id": "U2FuIEFudG9uaW8gU3B1cnMgdnMgTmV3IFlvcmsgS25pY2tzfE5ldyBZb3JrIEtuaWNrc3wyMDI2LTEyLTI1IDEyOjAwfE5CQQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
