@@ -1,39 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-24T21:43:56Z",
-  "total": 10,
+  "fecha_actualizacion": "2026-12-25T02:04:48Z",
+  "total": 9,
   "eventos": [
     {
       "id": "evt_0",
-      "titulo": "Wyoming vs Tulane",
-      "hora": "19:30",
-      "fecha_completa": "2026-12-24T14:30:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN DEPORTES",
-          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
-        }
-      ],
-      "torneo": "New Mexico Bowl",
-      "source": "json",
-      "card_id": "V3lvbWluZyB2cyBUdWxhbmV8VHVsYW5lfDIwMjYtMTItMjQgMTQ6MzB8TmV3IE1leGljbyBCb3ds",
-      "card_meta": "Wyoming vs Tulane|Tulane|2026-12-24 14:30|New Mexico Bowl",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_1",
       "titulo": "Houston Texans vs Philadelphia Eagles",
       "hora": "01:15",
       "fecha_completa": "2026-12-24T20:15:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 5",
@@ -55,7 +29,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_2",
+      "id": "evt_1",
       "titulo": "San Antonio Spurs vs New York Knicks",
       "hora": "17:00",
       "fecha_completa": "2026-12-25T12:00:00-05:00",
@@ -68,7 +42,7 @@
       ],
       "torneo": "NBA",
       "source": "json",
-      "card_id": "U2FuIEFudG9uaW8gU3B1cnMgdnMgTmV3IFlvcmsgS25pY2tzfE5ldyBZb3JrIEtuaWNrc3wyMDI2LTEyLTI1VDEyOjAwOjAwLTA1OjAwfE5CQQ",
+      "card_id": "U2FuIEFudG9uaW8gU3B1cnMgdnMgTmV3IFlvcmsgS25pY2tzfE5ldyBZb3JrIEtuaWNrc3wyMDI2LTEyLTI1IDEyOjAwfE5CQQ",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
@@ -81,7 +55,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_3",
+      "id": "evt_2",
       "titulo": "Green Bay Packers vs Chicago Bears",
       "hora": "18:00",
       "fecha_completa": "2026-12-25T13:00:00-05:00",
@@ -107,7 +81,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_4",
+      "id": "evt_3",
       "titulo": "Miami Heat vs Boston Celtics",
       "hora": "19:30",
       "fecha_completa": "2026-12-25T14:30:00-05:00",
@@ -133,7 +107,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_5",
+      "id": "evt_4",
       "titulo": "Buffalo Bills vs Denver Broncos",
       "hora": "21:30",
       "fecha_completa": "2026-12-25T16:30:00-05:00",
@@ -159,7 +133,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_6",
+      "id": "evt_5",
       "titulo": "Philadelphia 76ers vs Los Angeles Lakers",
       "hora": "22:00",
       "fecha_completa": "2026-12-25T17:00:00-05:00",
@@ -185,7 +159,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_7",
+      "id": "evt_6",
       "titulo": "Oklahoma City Thunder vs Minnesota Timberwolves",
       "hora": "01:00",
       "fecha_completa": "2026-12-25T20:00:00-05:00",
@@ -211,7 +185,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_8",
+      "id": "evt_7",
       "titulo": "Los Angeles Rams vs Seattle Seahawks",
       "hora": "01:15",
       "fecha_completa": "2026-12-25T20:15:00-05:00",
@@ -241,7 +215,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_9",
+      "id": "evt_8",
       "titulo": "Denver Nuggets vs Golden State Warriors",
       "hora": "03:30",
       "fecha_completa": "2026-12-25T22:30:00-05:00",
