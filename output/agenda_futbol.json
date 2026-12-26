@@ -1,91 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-26T18:53:18Z",
+  "fecha_actualizacion": "2026-12-26T22:32:41Z",
   "total": 12,
   "eventos": [
     {
-      "id": "evt_0",
-      "titulo": "Hull City vs Liverpool",
-      "hora": "17:30",
-      "fecha_completa": "2026-12-26T12:30:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 8",
-          "url": "https://streamxhd1.com/live1.php?stream=disney8"
-        },
-        {
-          "nombre": "ESPN",
-          "url": "https://streamxhd1.com/live1.php?stream=espn"
-        },
-        {
-          "nombre": "ESPN AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espnar"
-        },
-        {
-          "nombre": "Telemundo",
-          "url": "https://streamxhd1.com/live1.php?stream=telemundo"
-        },
-        {
-          "nombre": "UNIVERSO",
-          "url": "https://streamxhd1.com/live1.php?stream=universo"
-        }
-      ],
-      "torneo": "Premier League",
-      "source": "json",
-      "card_id": "SHVsbCBDaXR5IHZzIExpdmVycG9vbHxMaXZlcnBvb2x8MjAyNi0xMi0yNiAxMjozMHxQcmVtaWVyIExlYWd1ZQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_2",
-      "titulo": "Newcastle United vs Manchester City",
-      "hora": "20:00",
-      "fecha_completa": "2026-12-26T15:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 9",
-          "url": "https://streamxhd1.com/live1.php?stream=disney9"
-        },
-        {
-          "nombre": "ESPN",
-          "url": "https://streamxhd1.com/live1.php?stream=espn"
-        },
-        {
-          "nombre": "ESPN AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espnar"
-        },
-        {
-          "nombre": "Telemundo",
-          "url": "https://streamxhd1.com/live1.php?stream=telemundo"
-        },
-        {
-          "nombre": "UNIVERSO",
-          "url": "https://streamxhd1.com/live1.php?stream=universo"
-        }
-      ],
-      "torneo": "Premier League",
-      "source": "json",
-      "card_id": "TmV3Y2FzdGxlIFVuaXRlZCB2cyBNYW5jaGVzdGVyIENpdHl8TWFuY2hlc3RlciBDaXR5fDIwMjYtMTItMjZUMTU6MDA6MDAtMDU6MDB8UHJlbWllciBMZWFndWU",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_13",
+      "id": "evt_10",
       "titulo": "Coventry City vs Chelsea",
       "hora": "14:00",
       "fecha_completa": "2026-12-27T09:00:00-05:00",
@@ -122,7 +40,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_14",
+      "id": "evt_11",
       "titulo": "Vannes vs La Rochelle",
       "hora": "15:00",
       "fecha_completa": "2026-12-27T10:00:00-05:00",
@@ -147,7 +65,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_15",
+      "id": "evt_12",
       "titulo": "Al Nassr vs Al Wasl",
       "hora": "16:00",
       "fecha_completa": "2026-12-27T11:00:00-05:00",
@@ -176,7 +94,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_16",
+      "id": "evt_13",
       "titulo": "Manchester United vs Nottingham Forest",
       "hora": "16:30",
       "fecha_completa": "2026-12-27T11:30:00-05:00",
@@ -213,7 +131,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_21",
+      "id": "evt_18",
       "titulo": "Crystal Palace vs Arsenal",
       "hora": "19:00",
       "fecha_completa": "2026-12-27T14:00:00-05:00",
@@ -250,9 +168,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_37",
+      "id": "evt_34",
       "titulo": "Everton vs Sunderland",
-      "hora": "10:00",
+      "hora": "07:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -281,9 +199,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_38",
+      "id": "evt_35",
       "titulo": "Tottenham Hotspur vs Bournemouth",
-      "hora": "10:00",
+      "hora": "07:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -304,9 +222,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_39",
+      "id": "evt_36",
       "titulo": "Fulham vs Brighton",
-      "hora": "10:00",
+      "hora": "07:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -331,9 +249,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_40",
+      "id": "evt_37",
       "titulo": "Ipswich Town vs Brentford",
-      "hora": "10:00",
+      "hora": "07:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -354,9 +272,9 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_41",
+      "id": "evt_38",
       "titulo": "Blackburn Rovers vs Birmingham City",
-      "hora": "10:00",
+      "hora": "07:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -373,6 +291,84 @@
       "source": "json",
       "card_id": "QmxhY2tidXJuIFJvdmVycyB2cyBCaXJtaW5naGFtIENpdHl8QmlybWluZ2hhbSBDaXR5fDIwMjYtMTItMjZUMTA6MDA6MDAtMDU6MDB8Q2hhbXBpb25zaGlw",
       "card_meta": "Blackburn Rovers vs Birmingham City|Birmingham City|2026-12-26T10:00:00-05:00|Championship",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_39",
+      "titulo": "Hull City vs Liverpool",
+      "hora": "09:30",
+      "fecha_completa": "2026-12-26T12:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 8",
+          "url": "https://streamxhd1.com/live1.php?stream=disney8"
+        },
+        {
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
+        },
+        {
+          "nombre": "ESPN AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espnar"
+        },
+        {
+          "nombre": "Telemundo",
+          "url": "https://streamxhd1.com/live1.php?stream=telemundo"
+        },
+        {
+          "nombre": "UNIVERSO",
+          "url": "https://streamxhd1.com/live1.php?stream=universo"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "SHVsbCBDaXR5IHZzIExpdmVycG9vbHxMaXZlcnBvb2x8MjAyNi0xMi0yNiAxMjozMHxQcmVtaWVyIExlYWd1ZQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_41",
+      "titulo": "Newcastle United vs Manchester City",
+      "hora": "12:00",
+      "fecha_completa": "2026-12-26T15:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 9",
+          "url": "https://streamxhd1.com/live1.php?stream=disney9"
+        },
+        {
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
+        },
+        {
+          "nombre": "ESPN AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espnar"
+        },
+        {
+          "nombre": "Telemundo",
+          "url": "https://streamxhd1.com/live1.php?stream=telemundo"
+        },
+        {
+          "nombre": "UNIVERSO",
+          "url": "https://streamxhd1.com/live1.php?stream=universo"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "TmV3Y2FzdGxlIFVuaXRlZCB2cyBNYW5jaGVzdGVyIENpdHl8TWFuY2hlc3RlciBDaXR5fDIwMjYtMTItMjZUMTU6MDA6MDAtMDU6MDB8UHJlbWllciBMZWFndWU",
+      "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
         "https://streamxhd.st/"

@@ -1,38 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-26T18:53:18Z",
+  "fecha_actualizacion": "2026-12-26T22:32:41Z",
   "total": 21,
   "eventos": [
     {
-      "id": "evt_1",
-      "titulo": "Portland Trail Blazers vs Washington Wizards",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-26T13:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 1",
-          "url": "https://streamxhd1.com/live1.php?stream=nba1"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "card_id": "UG9ydGxhbmQgVHJhaWwgQmxhemVycyB2cyBXYXNoaW5ndG9uIFdpemFyZHN8V2FzaGluZ3RvbiBXaXphcmRzfDIwMjYtMTItMjYgMTM6MDB8TkJB",
-      "card_meta": "Portland Trail Blazers vs Washington Wizards|Washington Wizards|2026-12-26 13:00|NBA",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_3",
+      "id": "evt_0",
       "titulo": "Charlotte Hornets vs Atlanta Hawks",
       "hora": "20:30",
       "fecha_completa": "2026-12-26T15:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 2",
@@ -53,11 +28,11 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_5",
+      "id": "evt_2",
       "titulo": "Indiana Pacers vs Utah Jazz",
       "hora": "22:00",
       "fecha_completa": "2026-12-26T17:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 3",
@@ -78,7 +53,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_6",
+      "id": "evt_3",
       "titulo": "New Orleans Pelicans vs Brooklyn Nets",
       "hora": "23:00",
       "fecha_completa": "2026-12-26T18:00:00-05:00",
@@ -103,7 +78,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_7",
+      "id": "evt_4",
       "titulo": "Toronto Raptors vs Orlando Magic",
       "hora": "00:00",
       "fecha_completa": "2026-12-26T19:00:00-05:00",
@@ -128,7 +103,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_8",
+      "id": "evt_5",
       "titulo": "Detroit Pistons vs Chicago Bulls",
       "hora": "01:00",
       "fecha_completa": "2026-12-26T20:00:00-05:00",
@@ -153,7 +128,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_9",
+      "id": "evt_6",
       "titulo": "Phoenix Suns vs Dallas Mavericks",
       "hora": "01:00",
       "fecha_completa": "2026-12-26T20:00:00-05:00",
@@ -178,7 +153,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_11",
+      "id": "evt_8",
       "titulo": "Memphis Grizzlies vs Los Angeles Clippers",
       "hora": "03:30",
       "fecha_completa": "2026-12-26T22:30:00-05:00",
@@ -203,7 +178,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_22",
+      "id": "evt_19",
       "titulo": "Oklahoma City Thunder vs Houston Rockets",
       "hora": "20:30",
       "fecha_completa": "2026-12-27T15:30:00-05:00",
@@ -228,7 +203,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_24",
+      "id": "evt_21",
       "titulo": "Charlotte Hornets vs Miami Heat",
       "hora": "23:00",
       "fecha_completa": "2026-12-27T18:00:00-05:00",
@@ -253,7 +228,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_25",
+      "id": "evt_22",
       "titulo": "Brooklyn Nets vs New York Knicks",
       "hora": "23:00",
       "fecha_completa": "2026-12-27T18:00:00-05:00",
@@ -278,7 +253,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_26",
+      "id": "evt_23",
       "titulo": "Milwaukee Bucks vs Orlando Magic",
       "hora": "23:00",
       "fecha_completa": "2026-12-27T18:00:00-05:00",
@@ -303,7 +278,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_27",
+      "id": "evt_24",
       "titulo": "Washington Wizards vs Cleveland Cavaliers",
       "hora": "23:00",
       "fecha_completa": "2026-12-27T18:00:00-05:00",
@@ -328,7 +303,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_28",
+      "id": "evt_25",
       "titulo": "Utah Jazz vs Sacramento Kings",
       "hora": "23:00",
       "fecha_completa": "2026-12-27T18:00:00-05:00",
@@ -353,7 +328,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_29",
+      "id": "evt_26",
       "titulo": "Portland Trail Blazers vs Detroit Pistons",
       "hora": "00:00",
       "fecha_completa": "2026-12-27T19:00:00-05:00",
@@ -378,7 +353,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_30",
+      "id": "evt_27",
       "titulo": "Atlanta Hawks vs San Antonio Spurs",
       "hora": "00:00",
       "fecha_completa": "2026-12-27T19:00:00-05:00",
@@ -403,7 +378,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_31",
+      "id": "evt_28",
       "titulo": "Indiana Pacers vs Denver Nuggets",
       "hora": "01:00",
       "fecha_completa": "2026-12-27T20:00:00-05:00",
@@ -428,7 +403,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_32",
+      "id": "evt_29",
       "titulo": "Olímpico vs Quimsa",
       "hora": "01:05",
       "fecha_completa": "2026-12-27T20:05:00-05:00",
@@ -453,7 +428,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_34",
+      "id": "evt_31",
       "titulo": "Minnesota Timberwolves vs Golden State Warriors",
       "hora": "01:30",
       "fecha_completa": "2026-12-27T20:30:00-05:00",
@@ -478,7 +453,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_35",
+      "id": "evt_32",
       "titulo": "Philadelphia 76ers vs Los Angeles Clippers",
       "hora": "02:00",
       "fecha_completa": "2026-12-27T21:00:00-05:00",
@@ -503,7 +478,7 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_36",
+      "id": "evt_33",
       "titulo": "Memphis Grizzlies vs Los Angeles Lakers",
       "hora": "02:00",
       "fecha_completa": "2026-12-27T21:00:00-05:00",
@@ -522,6 +497,29 @@
         "https://streamxhd.click/",
         "https://streamxhd.com/",
         "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_40",
+      "titulo": "Portland Trail Blazers vs Washington Wizards",
+      "hora": "10:00",
+      "fecha_completa": "2026-12-26T13:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 1",
+          "url": "https://streamxhd1.com/live1.php?stream=nba1"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "card_id": "UG9ydGxhbmQgVHJhaWwgQmxhemVycyB2cyBXYXNoaW5ndG9uIFdpemFyZHN8V2FzaGluZ3RvbiBXaXphcmRzfDIwMjYtMTItMjYgMTM6MDB8TkJB",
+      "card_meta": "Portland Trail Blazers vs Washington Wizards|Washington Wizards|2026-12-26 13:00|NBA",
+      "confirmado_en": [
+        "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",

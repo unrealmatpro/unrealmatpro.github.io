@@ -1,13 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-26T18:53:18Z",
+  "fecha_actualizacion": "2026-12-26T22:32:41Z",
   "total": 9,
   "eventos": [
     {
-      "id": "evt_4",
+      "id": "evt_1",
       "titulo": "Cincinnati Bengals vs Indianapolis Colts",
       "hora": "21:30",
       "fecha_completa": "2026-12-26T16:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -36,7 +36,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_10",
+      "id": "evt_7",
       "titulo": "Washington Commanders vs Minnesota Vikings",
       "hora": "01:00",
       "fecha_completa": "2026-12-26T20:00:00-05:00",
@@ -69,7 +69,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_12",
+      "id": "evt_9",
       "titulo": "Section Paloise vs ASM Clermont",
       "hora": "13:00",
       "fecha_completa": "2026-12-27T08:00:00-05:00",
@@ -94,7 +94,7 @@
       "subdeporte": "RUGBY"
     },
     {
-      "id": "evt_17",
+      "id": "evt_14",
       "titulo": "RedZone",
       "hora": "18:00",
       "fecha_completa": "2026-12-27T13:00:00-05:00",
@@ -119,7 +119,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_18",
+      "id": "evt_15",
       "titulo": "Carolina Panthers vs Pittsburgh Steelers",
       "hora": "18:00",
       "fecha_completa": "2026-12-27T13:00:00-05:00",
@@ -152,7 +152,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_19",
+      "id": "evt_16",
       "titulo": "New England Patriots vs New York Jets",
       "hora": "18:00",
       "fecha_completa": "2026-12-27T13:00:00-05:00",
@@ -181,7 +181,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_20",
+      "id": "evt_17",
       "titulo": "Los Angeles Chargers vs Miami Dolphins",
       "hora": "18:00",
       "fecha_completa": "2026-12-27T13:00:00-05:00",
@@ -206,7 +206,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_23",
+      "id": "evt_20",
       "titulo": "San Francisco 49ers vs Kansas City Chiefs",
       "hora": "21:25",
       "fecha_completa": "2026-12-27T16:25:00-05:00",
@@ -239,7 +239,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_33",
+      "id": "evt_30",
       "titulo": "Jacksonville Jaguars vs Dallas Cowboys",
       "hora": "01:20",
       "fecha_completa": "2026-12-27T20:20:00-05:00",
