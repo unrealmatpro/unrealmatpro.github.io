@@ -1,34 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-25T21:02:13Z",
-  "total": 3,
+  "fecha_actualizacion": "2026-12-26T01:12:47Z",
+  "total": 4,
   "eventos": [
     {
       "id": "evt_1",
-      "titulo": "Buffalo Bills vs Denver Broncos",
-      "hora": "21:30",
-      "fecha_completa": "2026-12-25T16:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "Netflix",
-          "url": "https://streamxhd1.com/live1.php?stream=evento2"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "QnVmZmFsbyBCaWxscyB2cyBEZW52ZXIgQnJvbmNvc3xEZW52ZXIgQnJvbmNvc3wyMDI2LTEyLTI1IDE2OjMwfE5GTA",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_4",
       "titulo": "Los Angeles Rams vs Seattle Seahawks",
       "hora": "01:15",
       "fecha_completa": "2026-12-25T20:15:00-05:00",
@@ -57,21 +32,87 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_7",
-      "titulo": "Green Bay Packers vs Chicago Bears",
-      "hora": "10:00",
-      "fecha_completa": "2026-12-25T13:00:00-05:00",
-      "status": "FINALIZADO",
+      "id": "evt_14",
+      "titulo": "Cincinnati Bengals vs Indianapolis Colts",
+      "hora": "21:30",
+      "fecha_completa": "2026-12-26T16:30:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "Netflix",
-          "url": "https://streamxhd1.com/live1.php?stream=evento1"
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
+        },
+        {
+          "nombre": "SPORTV 1",
+          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr1"
         }
       ],
       "torneo": "NFL",
       "source": "json",
-      "card_id": "R3JlZW4gQmF5IFBhY2tlcnMgdnMgQ2hpY2FnbyBCZWFyc3xDaGljYWdvIEJlYXJzfDIwMjYtMTItMjVUMTM6MDA6MDAtMDU6MDB8TkZM",
-      "card_meta": "Green Bay Packers vs Chicago Bears|Chicago Bears|2026-12-25T13:00:00-05:00|NFL",
+      "card_id": "Q2luY2lubmF0aSBCZW5nYWxzIHZzIEluZGlhbmFwb2xpcyBDb2x0c3xJbmRpYW5hcG9saXMgQ29sdHN8MjAyNi0xMi0yNlQxNjozMDowMC0wNTowMHxORkw",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_20",
+      "titulo": "Washington Commanders vs Minnesota Vikings",
+      "hora": "01:00",
+      "fecha_completa": "2026-12-26T20:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
+        },
+        {
+          "nombre": "SPORTV 1",
+          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr1"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "V2FzaGluZ3RvbiBDb21tYW5kZXJzIHZzIE1pbm5lc290YSBWaWtpbmdzfE1pbm5lc290YSBWaWtpbmdzfDIwMjYtMTItMjZUMjA6MDA6MDAtMDU6MDB8TkZM",
+      "card_meta": "Washington Commanders vs Minnesota Vikings|Minnesota Vikings|2026-12-26T20:00:00-05:00|NFL",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_23",
+      "titulo": "Buffalo Bills vs Denver Broncos",
+      "hora": "16:30",
+      "fecha_completa": "2026-12-25T16:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "Netflix",
+          "url": "https://streamxhd1.com/live1.php?stream=evento2"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "QnVmZmFsbyBCaWxscyB2cyBEZW52ZXIgQnJvbmNvc3xEZW52ZXIgQnJvbmNvc3wyMDI2LTEyLTI1IDE2OjMwfE5GTA",
+      "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
         "https://streamxhd.st/"
