@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-26T07:18:33Z",
+  "fecha_actualizacion": "2026-12-26T14:15:30Z",
   "total": 9,
   "eventos": [
     {
@@ -7,7 +7,7 @@
       "titulo": "Aston Villa vs Leeds United",
       "hora": "12:30",
       "fecha_completa": "2026-12-26T07:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 1",
@@ -44,7 +44,7 @@
       "titulo": "Sheffield United vs Middlesbrough",
       "hora": "12:30",
       "fecha_completa": "2026-12-26T07:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 2",

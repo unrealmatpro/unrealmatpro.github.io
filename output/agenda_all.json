@@ -1,161 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-26T07:18:33Z",
-  "total": 25,
+  "fecha_actualizacion": "2026-12-26T14:15:30Z",
+  "total": 19,
   "eventos": [
-    {
-      "id": "evt_19",
-      "titulo": "Miami Heat vs Boston Celtics",
-      "hora": "11:30",
-      "fecha_completa": "2026-12-25T14:30:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 2",
-          "url": "https://streamxhd1.com/live1.php?stream=nba2"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "card_id": "TWlhbWkgSGVhdCB2cyBCb3N0b24gQ2VsdGljc3xCb3N0b24gQ2VsdGljc3wyMDI2LTEyLTI1IDE0OjMwfE5CQQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_20",
-      "titulo": "Buffalo Bills vs Denver Broncos",
-      "hora": "13:30",
-      "fecha_completa": "2026-12-25T16:30:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "Netflix",
-          "url": "https://streamxhd1.com/live1.php?stream=evento2"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "QnVmZmFsbyBCaWxscyB2cyBEZW52ZXIgQnJvbmNvc3xEZW52ZXIgQnJvbmNvc3wyMDI2LTEyLTI1IDE2OjMwfE5GTA",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_21",
-      "titulo": "Philadelphia 76ers vs Los Angeles Lakers",
-      "hora": "14:00",
-      "fecha_completa": "2026-12-25T17:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 3",
-          "url": "https://streamxhd1.com/live1.php?stream=nba3"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "card_id": "UGhpbGFkZWxwaGlhIDc2ZXJzIHZzIExvcyBBbmdlbGVzIExha2Vyc3xMb3MgQW5nZWxlcyBMYWtlcnN8MjAyNi0xMi0yNVQxNzowMDowMC0wNTowMHxOQkE",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_22",
-      "titulo": "Oklahoma City Thunder vs Minnesota Timberwolves",
-      "hora": "17:00",
-      "fecha_completa": "2026-12-25T20:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 4",
-          "url": "https://streamxhd1.com/live1.php?stream=nba4"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "card_id": "T2tsYWhvbWEgQ2l0eSBUaHVuZGVyIHZzIE1pbm5lc290YSBUaW1iZXJ3b2x2ZXN8TWlubmVzb3RhIFRpbWJlcndvbHZlc3wyMDI2LTEyLTI1VDIwOjAwOjAwLTA1OjAwfE5CQQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_23",
-      "titulo": "Los Angeles Rams vs Seattle Seahawks",
-      "hora": "17:15",
-      "fecha_completa": "2026-12-25T20:15:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "FOX DEPORTES USA",
-          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "TG9zIEFuZ2VsZXMgUmFtcyB2cyBTZWF0dGxlIFNlYWhhd2tzfFNlYXR0bGUgU2VhaGF3a3N8MjAyNi0xMi0yNVQyMDoxNTowMC0wNTowMHxORkw",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL",
-      "deporte_upper": "OTROS"
-    },
-    {
-      "id": "evt_24",
-      "titulo": "Denver Nuggets vs Golden State Warriors",
-      "hora": "19:30",
-      "fecha_completa": "2026-12-25T22:30:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 5",
-          "url": "https://streamxhd1.com/live1.php?stream=nba5"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "card_id": "RGVudmVyIE51Z2dldHMgdnMgR29sZGVuIFN0YXRlIFdhcnJpb3JzfEdvbGRlbiBTdGF0ZSBXYXJyaW9yc3wyMDI2LTEyLTI1VDIyOjMwOjAwLTA1OjAwfE5CQQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
     {
       "id": "evt_0",
       "titulo": "Aston Villa vs Leeds United",
       "hora": "12:30",
       "fecha_completa": "2026-12-26T07:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 1",
@@ -193,7 +45,7 @@
       "titulo": "Sheffield United vs Middlesbrough",
       "hora": "12:30",
       "fecha_completa": "2026-12-26T07:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 2",
@@ -420,8 +272,8 @@
       ],
       "torneo": "NBA",
       "source": "json",
-      "card_id": "UG9ydGxhbmQgVHJhaWwgQmxhemVycyB2cyBXYXNoaW5ndG9uIFdpemFyZHN8V2FzaGluZ3RvbiBXaXphcmRzfDIwMjYtMTItMjZUMTM6MDA6MDAtMDU6MDB8TkJB",
-      "card_meta": "Portland Trail Blazers vs Washington Wizards|Washington Wizards|2026-12-26T13:00:00-05:00|NBA",
+      "card_id": "UG9ydGxhbmQgVHJhaWwgQmxhemVycyB2cyBXYXNoaW5ndG9uIFdpemFyZHN8V2FzaGluZ3RvbiBXaXphcmRzfDIwMjYtMTItMjYgMTM6MDB8TkJB",
+      "card_meta": "Portland Trail Blazers vs Washington Wizards|Washington Wizards|2026-12-26 13:00|NBA",
       "confirmado_en": [
         "https://streamxhd.click/",
         "https://streamxhd.com/",
