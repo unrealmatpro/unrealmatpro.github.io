@@ -1,38 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-26T01:12:47Z",
+  "fecha_actualizacion": "2026-12-26T07:18:33Z",
   "total": 4,
   "eventos": [
     {
-      "id": "evt_1",
-      "titulo": "Los Angeles Rams vs Seattle Seahawks",
-      "hora": "01:15",
-      "fecha_completa": "2026-12-25T20:15:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "FOX DEPORTES USA",
-          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "TG9zIEFuZ2VsZXMgUmFtcyB2cyBTZWF0dGxlIFNlYWhhd2tzfFNlYXR0bGUgU2VhaGF3a3N8MjAyNi0xMi0yNVQyMDoxNTowMC0wNTowMHxORkw",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_14",
+      "id": "evt_11",
       "titulo": "Cincinnati Bengals vs Indianapolis Colts",
       "hora": "21:30",
       "fecha_completa": "2026-12-26T16:30:00-05:00",
@@ -65,7 +36,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_20",
+      "id": "evt_17",
       "titulo": "Washington Commanders vs Minnesota Vikings",
       "hora": "01:00",
       "fecha_completa": "2026-12-26T20:00:00-05:00",
@@ -98,9 +69,9 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_23",
+      "id": "evt_20",
       "titulo": "Buffalo Bills vs Denver Broncos",
-      "hora": "16:30",
+      "hora": "13:30",
       "fecha_completa": "2026-12-25T16:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -112,6 +83,33 @@
       "torneo": "NFL",
       "source": "json",
       "card_id": "QnVmZmFsbyBCaWxscyB2cyBEZW52ZXIgQnJvbmNvc3xEZW52ZXIgQnJvbmNvc3wyMDI2LTEyLTI1IDE2OjMwfE5GTA",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_23",
+      "titulo": "Los Angeles Rams vs Seattle Seahawks",
+      "hora": "17:15",
+      "fecha_completa": "2026-12-25T20:15:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        },
+        {
+          "nombre": "FOX DEPORTES USA",
+          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "TG9zIEFuZ2VsZXMgUmFtcyB2cyBTZWF0dGxlIFNlYWhhd2tzfFNlYXR0bGUgU2VhaGF3a3N8MjAyNi0xMi0yNVQyMDoxNTowMC0wNTowMHxORkw",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
