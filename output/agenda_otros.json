@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-26T14:15:30Z",
-  "total": 2,
+  "fecha_actualizacion": "2026-12-26T18:53:18Z",
+  "total": 9,
   "eventos": [
     {
-      "id": "evt_11",
+      "id": "evt_4",
       "titulo": "Cincinnati Bengals vs Indianapolis Colts",
       "hora": "21:30",
       "fecha_completa": "2026-12-26T16:30:00-05:00",
@@ -36,7 +36,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_17",
+      "id": "evt_10",
       "titulo": "Washington Commanders vs Minnesota Vikings",
       "hora": "01:00",
       "fecha_completa": "2026-12-26T20:00:00-05:00",
@@ -59,6 +59,209 @@
       "source": "json",
       "card_id": "V2FzaGluZ3RvbiBDb21tYW5kZXJzIHZzIE1pbm5lc290YSBWaWtpbmdzfE1pbm5lc290YSBWaWtpbmdzfDIwMjYtMTItMjZUMjA6MDA6MDAtMDU6MDB8TkZM",
       "card_meta": "Washington Commanders vs Minnesota Vikings|Minnesota Vikings|2026-12-26T20:00:00-05:00|NFL",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_12",
+      "titulo": "Section Paloise vs ASM Clermont",
+      "hora": "13:00",
+      "fecha_completa": "2026-12-27T08:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        }
+      ],
+      "torneo": "Top 14",
+      "source": "json",
+      "card_id": "U2VjdGlvbiBQYWxvaXNlIHZzIEFTTSBDbGVybW9udHxBU00gQ2xlcm1vbnR8MjAyNi0xMi0yNyAwODowMHxUb3AgMTQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "RUGBY"
+    },
+    {
+      "id": "evt_17",
+      "titulo": "RedZone",
+      "hora": "18:00",
+      "fecha_completa": "2026-12-27T13:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 4",
+          "url": "https://streamxhd1.com/live1.php?stream=espn4"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "UmVkWm9uZXx8MjAyNi0xMi0yN1QxMzowMDowMC0wNTowMHxORkw",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_18",
+      "titulo": "Carolina Panthers vs Pittsburgh Steelers",
+      "hora": "18:00",
+      "fecha_completa": "2026-12-27T13:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        },
+        {
+          "nombre": "FOX SPORTS 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=fox2ar"
+        },
+        {
+          "nombre": "Canal 9 MX",
+          "url": "https://streamxhd1.com/live1.php?stream=canal9mx"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "Q2Fyb2xpbmEgUGFudGhlcnMgdnMgUGl0dHNidXJnaCBTdGVlbGVyc3xQaXR0c2J1cmdoIFN0ZWVsZXJzfDIwMjYtMTItMjdUMTM6MDA6MDAtMDU6MDB8TkZM",
+      "card_meta": "Carolina Panthers vs Pittsburgh Steelers|Pittsburgh Steelers|2026-12-27T13:00:00-05:00|NFL",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_19",
+      "titulo": "New England Patriots vs New York Jets",
+      "hora": "18:00",
+      "fecha_completa": "2026-12-27T13:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 7",
+          "url": "https://streamxhd1.com/live1.php?stream=espn7"
+        },
+        {
+          "nombre": "FOX SPORTS 3 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=fox3ar"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "TmV3IEVuZ2xhbmQgUGF0cmlvdHMgdnMgTmV3IFlvcmsgSmV0c3xOZXcgWW9yayBKZXRzfDIwMjYtMTItMjdUMTM6MDA6MDAtMDU6MDB8TkZM",
+      "card_meta": "New England Patriots vs New York Jets|New York Jets|2026-12-27T13:00:00-05:00|NFL",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_20",
+      "titulo": "Los Angeles Chargers vs Miami Dolphins",
+      "hora": "18:00",
+      "fecha_completa": "2026-12-27T13:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "FOX SPORTS 1 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=fox1ar"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "TG9zIEFuZ2VsZXMgQ2hhcmdlcnMgdnMgTWlhbWkgRG9scGhpbnN8TWlhbWkgRG9scGhpbnN8MjAyNi0xMi0yN1QxMzowMDowMC0wNTowMHxORkw",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_23",
+      "titulo": "San Francisco 49ers vs Kansas City Chiefs",
+      "hora": "21:25",
+      "fecha_completa": "2026-12-27T16:25:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        },
+        {
+          "nombre": "FOX SPORTS 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=fox2ar"
+        },
+        {
+          "nombre": "Canal 5 MX",
+          "url": "https://streamxhd1.com/live1.php?stream=canal5mx"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "U2FuIEZyYW5jaXNjbyA0OWVycyB2cyBLYW5zYXMgQ2l0eSBDaGllZnN8S2Fuc2FzIENpdHkgQ2hpZWZzfDIwMjYtMTItMjdUMTY6MjU6MDAtMDU6MDB8TkZM",
+      "card_meta": "San Francisco 49ers vs Kansas City Chiefs|Kansas City Chiefs|2026-12-27T16:25:00-05:00|NFL",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_33",
+      "titulo": "Jacksonville Jaguars vs Dallas Cowboys",
+      "hora": "01:20",
+      "fecha_completa": "2026-12-27T20:20:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
+        },
+        {
+          "nombre": "Telemundo",
+          "url": "https://streamxhd1.com/live1.php?stream=telemundo"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "SmFja3NvbnZpbGxlIEphZ3VhcnMgdnMgRGFsbGFzIENvd2JveXN8RGFsbGFzIENvd2JveXN8MjAyNi0xMi0yN1QyMDoyMDowMC0wNTowMHxORkw",
+      "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
         "https://streamxhd.com/",
