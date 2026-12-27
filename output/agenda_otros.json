@@ -1,46 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-26T22:32:41Z",
+  "fecha_actualizacion": "2026-12-27T01:52:18Z",
   "total": 9,
   "eventos": [
     {
-      "id": "evt_1",
-      "titulo": "Cincinnati Bengals vs Indianapolis Colts",
-      "hora": "21:30",
-      "fecha_completa": "2026-12-26T16:30:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        },
-        {
-          "nombre": "ESPN 2 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
-        },
-        {
-          "nombre": "SPORTV 1",
-          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr1"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "Q2luY2lubmF0aSBCZW5nYWxzIHZzIEluZGlhbmFwb2xpcyBDb2x0c3xJbmRpYW5hcG9saXMgQ29sdHN8MjAyNi0xMi0yNlQxNjozMDowMC0wNTowMHxORkw",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_7",
+      "id": "evt_4",
       "titulo": "Washington Commanders vs Minnesota Vikings",
       "hora": "01:00",
       "fecha_completa": "2026-12-26T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -69,7 +36,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_9",
+      "id": "evt_6",
       "titulo": "Section Paloise vs ASM Clermont",
       "hora": "13:00",
       "fecha_completa": "2026-12-27T08:00:00-05:00",
@@ -94,7 +61,7 @@
       "subdeporte": "RUGBY"
     },
     {
-      "id": "evt_14",
+      "id": "evt_11",
       "titulo": "RedZone",
       "hora": "18:00",
       "fecha_completa": "2026-12-27T13:00:00-05:00",
@@ -119,7 +86,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_15",
+      "id": "evt_12",
       "titulo": "Carolina Panthers vs Pittsburgh Steelers",
       "hora": "18:00",
       "fecha_completa": "2026-12-27T13:00:00-05:00",
@@ -152,7 +119,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_16",
+      "id": "evt_13",
       "titulo": "New England Patriots vs New York Jets",
       "hora": "18:00",
       "fecha_completa": "2026-12-27T13:00:00-05:00",
@@ -181,7 +148,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_17",
+      "id": "evt_14",
       "titulo": "Los Angeles Chargers vs Miami Dolphins",
       "hora": "18:00",
       "fecha_completa": "2026-12-27T13:00:00-05:00",
@@ -206,7 +173,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_20",
+      "id": "evt_17",
       "titulo": "San Francisco 49ers vs Kansas City Chiefs",
       "hora": "21:25",
       "fecha_completa": "2026-12-27T16:25:00-05:00",
@@ -239,7 +206,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_30",
+      "id": "evt_27",
       "titulo": "Jacksonville Jaguars vs Dallas Cowboys",
       "hora": "01:20",
       "fecha_completa": "2026-12-27T20:20:00-05:00",
@@ -266,6 +233,37 @@
         "https://streamxhd.click/",
         "https://streamxhd.com/",
         "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_40",
+      "titulo": "Cincinnati Bengals vs Indianapolis Colts",
+      "hora": "13:30",
+      "fecha_completa": "2026-12-26T16:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
+        },
+        {
+          "nombre": "SPORTV 1",
+          "url": "https://streamxhd1.com/live1.php?stream=sporttvbr1"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "Q2luY2lubmF0aSBCZW5nYWxzIHZzIEluZGlhbmFwb2xpcyBDb2x0c3xJbmRpYW5hcG9saXMgQ29sdHN8MjAyNi0xMi0yNlQxNjozMDowMC0wNTowMHxORkw",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",

@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-26T22:32:41Z",
+  "fecha_actualizacion": "2026-12-27T01:52:18Z",
   "total": 42,
   "eventos": [
     {
-      "id": "evt_34",
+      "id": "evt_31",
       "titulo": "Everton vs Sunderland",
       "hora": "07:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
@@ -35,7 +35,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_35",
+      "id": "evt_32",
       "titulo": "Tottenham Hotspur vs Bournemouth",
       "hora": "07:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
@@ -59,7 +59,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_36",
+      "id": "evt_33",
       "titulo": "Fulham vs Brighton",
       "hora": "07:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
@@ -87,7 +87,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_37",
+      "id": "evt_34",
       "titulo": "Ipswich Town vs Brentford",
       "hora": "07:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
@@ -111,7 +111,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_38",
+      "id": "evt_35",
       "titulo": "Blackburn Rovers vs Birmingham City",
       "hora": "07:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
@@ -139,7 +139,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_39",
+      "id": "evt_36",
       "titulo": "Hull City vs Liverpool",
       "hora": "09:30",
       "fecha_completa": "2026-12-26T12:30:00-05:00",
@@ -179,7 +179,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_40",
+      "id": "evt_37",
       "titulo": "Portland Trail Blazers vs Washington Wizards",
       "hora": "10:00",
       "fecha_completa": "2026-12-26T13:00:00-05:00",
@@ -203,7 +203,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_41",
+      "id": "evt_38",
       "titulo": "Newcastle United vs Manchester City",
       "hora": "12:00",
       "fecha_completa": "2026-12-26T15:00:00-05:00",
@@ -243,11 +243,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_0",
+      "id": "evt_39",
       "titulo": "Charlotte Hornets vs Atlanta Hawks",
-      "hora": "20:30",
+      "hora": "12:30",
       "fecha_completa": "2026-12-26T15:30:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 2",
@@ -260,8 +260,6 @@
       "card_meta": "Charlotte Hornets vs Atlanta Hawks|Atlanta Hawks|2026-12-26T15:30:00-05:00|NBA",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -269,11 +267,11 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_1",
+      "id": "evt_40",
       "titulo": "Cincinnati Bengals vs Indianapolis Colts",
-      "hora": "21:30",
+      "hora": "13:30",
       "fecha_completa": "2026-12-26T16:30:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -294,8 +292,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
@@ -303,11 +299,11 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_2",
+      "id": "evt_41",
       "titulo": "Indiana Pacers vs Utah Jazz",
-      "hora": "22:00",
+      "hora": "14:00",
       "fecha_completa": "2026-12-26T17:00:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 3",
@@ -320,8 +316,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
@@ -329,11 +323,11 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_3",
+      "id": "evt_0",
       "titulo": "New Orleans Pelicans vs Brooklyn Nets",
       "hora": "23:00",
       "fecha_completa": "2026-12-26T18:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 4",
@@ -355,11 +349,11 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_4",
+      "id": "evt_1",
       "titulo": "Toronto Raptors vs Orlando Magic",
       "hora": "00:00",
       "fecha_completa": "2026-12-26T19:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 5",
@@ -381,11 +375,11 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_5",
+      "id": "evt_2",
       "titulo": "Detroit Pistons vs Chicago Bulls",
       "hora": "01:00",
       "fecha_completa": "2026-12-26T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 6",
@@ -407,11 +401,11 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_6",
+      "id": "evt_3",
       "titulo": "Phoenix Suns vs Dallas Mavericks",
       "hora": "01:00",
       "fecha_completa": "2026-12-26T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 7",
@@ -433,11 +427,11 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_7",
+      "id": "evt_4",
       "titulo": "Washington Commanders vs Minnesota Vikings",
       "hora": "01:00",
       "fecha_completa": "2026-12-26T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -467,7 +461,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_8",
+      "id": "evt_5",
       "titulo": "Memphis Grizzlies vs Los Angeles Clippers",
       "hora": "03:30",
       "fecha_completa": "2026-12-26T22:30:00-05:00",
@@ -493,7 +487,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_9",
+      "id": "evt_6",
       "titulo": "Section Paloise vs ASM Clermont",
       "hora": "13:00",
       "fecha_completa": "2026-12-27T08:00:00-05:00",
@@ -519,7 +513,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_10",
+      "id": "evt_7",
       "titulo": "Coventry City vs Chelsea",
       "hora": "14:00",
       "fecha_completa": "2026-12-27T09:00:00-05:00",
@@ -557,7 +551,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_11",
+      "id": "evt_8",
       "titulo": "Vannes vs La Rochelle",
       "hora": "15:00",
       "fecha_completa": "2026-12-27T10:00:00-05:00",
@@ -583,7 +577,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_12",
+      "id": "evt_9",
       "titulo": "Al Nassr vs Al Wasl",
       "hora": "16:00",
       "fecha_completa": "2026-12-27T11:00:00-05:00",
@@ -613,7 +607,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_13",
+      "id": "evt_10",
       "titulo": "Manchester United vs Nottingham Forest",
       "hora": "16:30",
       "fecha_completa": "2026-12-27T11:30:00-05:00",
@@ -651,7 +645,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_14",
+      "id": "evt_11",
       "titulo": "RedZone",
       "hora": "18:00",
       "fecha_completa": "2026-12-27T13:00:00-05:00",
@@ -677,7 +671,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_15",
+      "id": "evt_12",
       "titulo": "Carolina Panthers vs Pittsburgh Steelers",
       "hora": "18:00",
       "fecha_completa": "2026-12-27T13:00:00-05:00",
@@ -711,7 +705,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_16",
+      "id": "evt_13",
       "titulo": "New England Patriots vs New York Jets",
       "hora": "18:00",
       "fecha_completa": "2026-12-27T13:00:00-05:00",
@@ -741,7 +735,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_17",
+      "id": "evt_14",
       "titulo": "Los Angeles Chargers vs Miami Dolphins",
       "hora": "18:00",
       "fecha_completa": "2026-12-27T13:00:00-05:00",
@@ -767,7 +761,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_18",
+      "id": "evt_15",
       "titulo": "Crystal Palace vs Arsenal",
       "hora": "19:00",
       "fecha_completa": "2026-12-27T14:00:00-05:00",
@@ -805,7 +799,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_19",
+      "id": "evt_16",
       "titulo": "Oklahoma City Thunder vs Houston Rockets",
       "hora": "20:30",
       "fecha_completa": "2026-12-27T15:30:00-05:00",
@@ -831,7 +825,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_20",
+      "id": "evt_17",
       "titulo": "San Francisco 49ers vs Kansas City Chiefs",
       "hora": "21:25",
       "fecha_completa": "2026-12-27T16:25:00-05:00",
@@ -865,7 +859,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_21",
+      "id": "evt_18",
       "titulo": "Charlotte Hornets vs Miami Heat",
       "hora": "23:00",
       "fecha_completa": "2026-12-27T18:00:00-05:00",
@@ -891,7 +885,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_22",
+      "id": "evt_19",
       "titulo": "Brooklyn Nets vs New York Knicks",
       "hora": "23:00",
       "fecha_completa": "2026-12-27T18:00:00-05:00",
@@ -917,7 +911,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_23",
+      "id": "evt_20",
       "titulo": "Milwaukee Bucks vs Orlando Magic",
       "hora": "23:00",
       "fecha_completa": "2026-12-27T18:00:00-05:00",
@@ -943,7 +937,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_24",
+      "id": "evt_21",
       "titulo": "Washington Wizards vs Cleveland Cavaliers",
       "hora": "23:00",
       "fecha_completa": "2026-12-27T18:00:00-05:00",
@@ -969,7 +963,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_25",
+      "id": "evt_22",
       "titulo": "Utah Jazz vs Sacramento Kings",
       "hora": "23:00",
       "fecha_completa": "2026-12-27T18:00:00-05:00",
@@ -995,7 +989,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_26",
+      "id": "evt_23",
       "titulo": "Portland Trail Blazers vs Detroit Pistons",
       "hora": "00:00",
       "fecha_completa": "2026-12-27T19:00:00-05:00",
@@ -1021,7 +1015,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_27",
+      "id": "evt_24",
       "titulo": "Atlanta Hawks vs San Antonio Spurs",
       "hora": "00:00",
       "fecha_completa": "2026-12-27T19:00:00-05:00",
@@ -1047,7 +1041,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_28",
+      "id": "evt_25",
       "titulo": "Indiana Pacers vs Denver Nuggets",
       "hora": "01:00",
       "fecha_completa": "2026-12-27T20:00:00-05:00",
@@ -1073,7 +1067,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_29",
+      "id": "evt_26",
       "titulo": "Olímpico vs Quimsa",
       "hora": "01:05",
       "fecha_completa": "2026-12-27T20:05:00-05:00",
@@ -1099,7 +1093,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_30",
+      "id": "evt_27",
       "titulo": "Jacksonville Jaguars vs Dallas Cowboys",
       "hora": "01:20",
       "fecha_completa": "2026-12-27T20:20:00-05:00",
@@ -1133,7 +1127,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_31",
+      "id": "evt_28",
       "titulo": "Minnesota Timberwolves vs Golden State Warriors",
       "hora": "01:30",
       "fecha_completa": "2026-12-27T20:30:00-05:00",
@@ -1159,7 +1153,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_32",
+      "id": "evt_29",
       "titulo": "Philadelphia 76ers vs Los Angeles Clippers",
       "hora": "02:00",
       "fecha_completa": "2026-12-27T21:00:00-05:00",
@@ -1185,7 +1179,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_33",
+      "id": "evt_30",
       "titulo": "Memphis Grizzlies vs Los Angeles Lakers",
       "hora": "02:00",
       "fecha_completa": "2026-12-27T21:00:00-05:00",

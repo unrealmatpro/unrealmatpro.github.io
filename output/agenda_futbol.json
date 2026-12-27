@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-26T22:32:41Z",
+  "fecha_actualizacion": "2026-12-27T01:52:18Z",
   "total": 12,
   "eventos": [
     {
-      "id": "evt_10",
+      "id": "evt_7",
       "titulo": "Coventry City vs Chelsea",
       "hora": "14:00",
       "fecha_completa": "2026-12-27T09:00:00-05:00",
@@ -40,7 +40,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_11",
+      "id": "evt_8",
       "titulo": "Vannes vs La Rochelle",
       "hora": "15:00",
       "fecha_completa": "2026-12-27T10:00:00-05:00",
@@ -65,7 +65,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_12",
+      "id": "evt_9",
       "titulo": "Al Nassr vs Al Wasl",
       "hora": "16:00",
       "fecha_completa": "2026-12-27T11:00:00-05:00",
@@ -94,7 +94,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_13",
+      "id": "evt_10",
       "titulo": "Manchester United vs Nottingham Forest",
       "hora": "16:30",
       "fecha_completa": "2026-12-27T11:30:00-05:00",
@@ -131,7 +131,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_18",
+      "id": "evt_15",
       "titulo": "Crystal Palace vs Arsenal",
       "hora": "19:00",
       "fecha_completa": "2026-12-27T14:00:00-05:00",
@@ -168,7 +168,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_34",
+      "id": "evt_31",
       "titulo": "Everton vs Sunderland",
       "hora": "07:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
@@ -199,7 +199,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_35",
+      "id": "evt_32",
       "titulo": "Tottenham Hotspur vs Bournemouth",
       "hora": "07:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
@@ -222,7 +222,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_36",
+      "id": "evt_33",
       "titulo": "Fulham vs Brighton",
       "hora": "07:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
@@ -249,7 +249,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_37",
+      "id": "evt_34",
       "titulo": "Ipswich Town vs Brentford",
       "hora": "07:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
@@ -272,7 +272,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_38",
+      "id": "evt_35",
       "titulo": "Blackburn Rovers vs Birmingham City",
       "hora": "07:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
@@ -299,7 +299,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_39",
+      "id": "evt_36",
       "titulo": "Hull City vs Liverpool",
       "hora": "09:30",
       "fecha_completa": "2026-12-26T12:30:00-05:00",
@@ -338,7 +338,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_41",
+      "id": "evt_38",
       "titulo": "Newcastle United vs Manchester City",
       "hora": "12:00",
       "fecha_completa": "2026-12-26T15:00:00-05:00",
