@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-27T07:56:48Z",
+  "fecha_actualizacion": "2026-12-27T14:57:12Z",
   "total": 21,
   "eventos": [
     {
@@ -330,7 +330,7 @@
     {
       "id": "evt_31",
       "titulo": "Portland Trail Blazers vs Washington Wizards",
-      "hora": "10:00",
+      "hora": "13:00",
       "fecha_completa": "2026-12-26T13:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -353,7 +353,7 @@
     {
       "id": "evt_33",
       "titulo": "Charlotte Hornets vs Atlanta Hawks",
-      "hora": "12:30",
+      "hora": "15:30",
       "fecha_completa": "2026-12-26T15:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -376,7 +376,7 @@
     {
       "id": "evt_35",
       "titulo": "Indiana Pacers vs Utah Jazz",
-      "hora": "14:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-26T17:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -399,7 +399,7 @@
     {
       "id": "evt_36",
       "titulo": "New Orleans Pelicans vs Brooklyn Nets",
-      "hora": "15:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-26T18:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -422,7 +422,7 @@
     {
       "id": "evt_37",
       "titulo": "Toronto Raptors vs Orlando Magic",
-      "hora": "16:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-26T19:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -445,7 +445,7 @@
     {
       "id": "evt_38",
       "titulo": "Detroit Pistons vs Chicago Bulls",
-      "hora": "17:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-26T20:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -468,7 +468,7 @@
     {
       "id": "evt_39",
       "titulo": "Phoenix Suns vs Dallas Mavericks",
-      "hora": "17:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-26T20:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -491,7 +491,7 @@
     {
       "id": "evt_41",
       "titulo": "Memphis Grizzlies vs Los Angeles Clippers",
-      "hora": "19:30",
+      "hora": "22:30",
       "fecha_completa": "2026-12-26T22:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [

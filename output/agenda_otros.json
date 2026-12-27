@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-27T07:56:48Z",
+  "fecha_actualizacion": "2026-12-27T14:57:12Z",
   "total": 9,
   "eventos": [
     {
@@ -7,7 +7,7 @@
       "titulo": "Section Paloise vs ASM Clermont",
       "hora": "13:00",
       "fecha_completa": "2026-12-27T08:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -208,7 +208,7 @@
     {
       "id": "evt_34",
       "titulo": "Cincinnati Bengals vs Indianapolis Colts",
-      "hora": "13:30",
+      "hora": "16:30",
       "fecha_completa": "2026-12-26T16:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -239,7 +239,7 @@
     {
       "id": "evt_40",
       "titulo": "Washington Commanders vs Minnesota Vikings",
-      "hora": "17:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-26T20:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [

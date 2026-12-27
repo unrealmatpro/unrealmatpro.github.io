@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-27T07:56:48Z",
+  "fecha_actualizacion": "2026-12-27T14:57:12Z",
   "total": 12,
   "eventos": [
     {
@@ -7,7 +7,7 @@
       "titulo": "Coventry City vs Chelsea",
       "hora": "14:00",
       "fecha_completa": "2026-12-27T09:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 1",
@@ -170,7 +170,7 @@
     {
       "id": "evt_25",
       "titulo": "Everton vs Sunderland",
-      "hora": "07:00",
+      "hora": "10:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -201,7 +201,7 @@
     {
       "id": "evt_26",
       "titulo": "Tottenham Hotspur vs Bournemouth",
-      "hora": "07:00",
+      "hora": "10:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -224,7 +224,7 @@
     {
       "id": "evt_27",
       "titulo": "Fulham vs Brighton",
-      "hora": "07:00",
+      "hora": "10:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -251,7 +251,7 @@
     {
       "id": "evt_28",
       "titulo": "Ipswich Town vs Brentford",
-      "hora": "07:00",
+      "hora": "10:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -274,7 +274,7 @@
     {
       "id": "evt_29",
       "titulo": "Blackburn Rovers vs Birmingham City",
-      "hora": "07:00",
+      "hora": "10:00",
       "fecha_completa": "2026-12-26T10:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -301,7 +301,7 @@
     {
       "id": "evt_30",
       "titulo": "Hull City vs Liverpool",
-      "hora": "09:30",
+      "hora": "12:30",
       "fecha_completa": "2026-12-26T12:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -340,7 +340,7 @@
     {
       "id": "evt_32",
       "titulo": "Newcastle United vs Manchester City",
-      "hora": "12:00",
+      "hora": "15:00",
       "fecha_completa": "2026-12-26T15:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
