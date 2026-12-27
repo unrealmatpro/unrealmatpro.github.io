@@ -1,46 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-27T19:21:50Z",
+  "fecha_actualizacion": "2026-12-27T23:13:22Z",
   "total": 8,
   "eventos": [
     {
-      "id": "evt_4",
-      "titulo": "Crystal Palace vs Arsenal",
-      "hora": "19:00",
-      "fecha_completa": "2026-12-27T14:00:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 4",
-          "url": "https://streamxhd1.com/live1.php?stream=disney4"
-        },
-        {
-          "nombre": "ESPN",
-          "url": "https://streamxhd1.com/live1.php?stream=espn"
-        },
-        {
-          "nombre": "ESPN AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espnar"
-        },
-        {
-          "nombre": "Telemundo",
-          "url": "https://streamxhd1.com/live1.php?stream=telemundo"
-        }
-      ],
-      "torneo": "Premier League",
-      "source": "json",
-      "card_id": "Q3J5c3RhbCBQYWxhY2UgdnMgQXJzZW5hbHxBcnNlbmFsfDIwMjYtMTItMjdUMTQ6MDA6MDAtMDU6MDB8UHJlbWllciBMZWFndWU",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_20",
+      "id": "evt_15",
       "titulo": "Fase de grupos",
       "hora": "11:27",
       "fecha_completa": "2026-12-28T06:27:00-05:00",
@@ -65,7 +28,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_21",
+      "id": "evt_16",
       "titulo": "Cuartos de final",
       "hora": "17:27",
       "fecha_completa": "2026-12-28T12:27:00-05:00",
@@ -90,7 +53,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_22",
+      "id": "evt_17",
       "titulo": "Marítimo vs Sporting Braga",
       "hora": "18:00",
       "fecha_completa": "2026-12-28T13:00:00-05:00",
@@ -127,7 +90,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_23",
+      "id": "evt_18",
       "titulo": "FC Porto vs Nacional",
       "hora": "20:45",
       "fecha_completa": "2026-12-28T15:45:00-05:00",
@@ -164,7 +127,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_24",
+      "id": "evt_19",
       "titulo": "Ferro vs San Lorenzo",
       "hora": "23:05",
       "fecha_completa": "2026-12-28T18:05:00-05:00",
@@ -189,7 +152,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_33",
+      "id": "evt_28",
       "titulo": "Al Nassr vs Al Wasl",
       "hora": "11:00",
       "fecha_completa": "2026-12-27T11:00:00-05:00",
@@ -216,7 +179,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_34",
+      "id": "evt_29",
       "titulo": "Manchester United vs Nottingham Forest",
       "hora": "11:30",
       "fecha_completa": "2026-12-27T11:30:00-05:00",
@@ -242,6 +205,41 @@
       "torneo": "Premier League",
       "source": "json",
       "card_id": "TWFuY2hlc3RlciBVbml0ZWQgdnMgTm90dGluZ2hhbSBGb3Jlc3R8Tm90dGluZ2hhbSBGb3Jlc3R8MjAyNi0xMi0yN1QxMTozMDowMC0wNTowMHxQcmVtaWVyIExlYWd1ZQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_34",
+      "titulo": "Crystal Palace vs Arsenal",
+      "hora": "14:00",
+      "fecha_completa": "2026-12-27T14:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 4",
+          "url": "https://streamxhd1.com/live1.php?stream=disney4"
+        },
+        {
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
+        },
+        {
+          "nombre": "ESPN AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espnar"
+        },
+        {
+          "nombre": "Telemundo",
+          "url": "https://streamxhd1.com/live1.php?stream=telemundo"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "Q3J5c3RhbCBQYWxhY2UgdnMgQXJzZW5hbHxBcnNlbmFsfDIwMjYtMTItMjdUMTQ6MDA6MDAtMDU6MDB8UHJlbWllciBMZWFndWU",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
