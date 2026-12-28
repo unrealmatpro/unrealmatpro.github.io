@@ -52,7 +52,7 @@
   },
 
   "features": {
-    "health_file_enabled": false,
+    "health_file_enabled": true,
     "alerting_enabled": false,
     "e2e_enabled": false,
     "health_check_enabled": false,
