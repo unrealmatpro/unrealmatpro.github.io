@@ -1,42 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-28T02:52:36Z",
+  "fecha_actualizacion": "2026-12-28T10:32:47Z",
   "total": 3,
   "eventos": [
     {
-      "id": "evt_4",
-      "titulo": "Jacksonville Jaguars vs Dallas Cowboys",
-      "hora": "01:20",
-      "fecha_completa": "2026-12-27T20:20:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        },
-        {
-          "nombre": "ESPN 2 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
-        },
-        {
-          "nombre": "Telemundo",
-          "url": "https://streamxhd1.com/live1.php?stream=telemundo"
-        }
-      ],
-      "torneo": "NFL",
-      "source": "json",
-      "card_id": "SmFja3NvbnZpbGxlIEphZ3VhcnMgdnMgRGFsbGFzIENvd2JveXN8RGFsbGFzIENvd2JveXN8MjAyNi0xMi0yN1QyMDoyMDowMC0wNTowMHxORkw",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_13",
+      "id": "evt_5",
       "titulo": "Vaqueros de Montería vs Leones de Barranquilla",
       "hora": "00:00",
       "fecha_completa": "2026-12-28T19:00:00-05:00",
@@ -61,7 +28,7 @@
       "subdeporte": "MLB"
     },
     {
-      "id": "evt_17",
+      "id": "evt_9",
       "titulo": "New York Giants vs Detroit Lions",
       "hora": "01:15",
       "fecha_completa": "2026-12-28T20:15:00-05:00",
@@ -88,6 +55,37 @@
         "https://streamxhd.click/",
         "https://streamxhd.com/",
         "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_21",
+      "titulo": "Jacksonville Jaguars vs Dallas Cowboys",
+      "hora": "20:20",
+      "fecha_completa": "2026-12-27T20:20:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
+        },
+        {
+          "nombre": "Telemundo",
+          "url": "https://streamxhd1.com/live1.php?stream=telemundo"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "SmFja3NvbnZpbGxlIEphZ3VhcnMgdnMgRGFsbGFzIENvd2JveXN8RGFsbGFzIENvd2JveXN8MjAyNi0xMi0yN1QyMDoyMDowMC0wNTowMHxORkw",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",

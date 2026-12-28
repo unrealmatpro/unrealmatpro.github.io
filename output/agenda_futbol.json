@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-28T02:52:36Z",
+  "fecha_actualizacion": "2026-12-28T10:32:47Z",
   "total": 5,
   "eventos": [
     {
-      "id": "evt_8",
+      "id": "evt_0",
       "titulo": "Fase de grupos",
       "hora": "11:27",
       "fecha_completa": "2026-12-28T06:27:00-05:00",
@@ -28,7 +28,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_9",
+      "id": "evt_1",
       "titulo": "Cuartos de final",
       "hora": "17:27",
       "fecha_completa": "2026-12-28T12:27:00-05:00",
@@ -53,7 +53,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_10",
+      "id": "evt_2",
       "titulo": "Marítimo vs Sporting Braga",
       "hora": "18:00",
       "fecha_completa": "2026-12-28T13:00:00-05:00",
@@ -90,7 +90,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_11",
+      "id": "evt_3",
       "titulo": "FC Porto vs Nacional",
       "hora": "20:45",
       "fecha_completa": "2026-12-28T15:45:00-05:00",
@@ -127,7 +127,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_12",
+      "id": "evt_4",
       "titulo": "Ferro vs San Lorenzo",
       "hora": "23:05",
       "fecha_completa": "2026-12-28T18:05:00-05:00",
