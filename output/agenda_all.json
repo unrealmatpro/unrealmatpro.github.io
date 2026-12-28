@@ -1,11 +1,11 @@
 {
-  "fecha_actualizacion": "2026-12-28T10:32:47Z",
+  "fecha_actualizacion": "2026-12-28T21:05:29Z",
   "total": 25,
   "eventos": [
     {
-      "id": "evt_12",
+      "id": "evt_9",
       "titulo": "Charlotte Hornets vs Miami Heat",
-      "hora": "18:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-27T18:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -27,9 +27,9 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_13",
+      "id": "evt_10",
       "titulo": "Brooklyn Nets vs New York Knicks",
-      "hora": "18:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-27T18:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -51,9 +51,9 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_14",
+      "id": "evt_11",
       "titulo": "Milwaukee Bucks vs Orlando Magic",
-      "hora": "18:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-27T18:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -75,9 +75,9 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_15",
+      "id": "evt_12",
       "titulo": "Washington Wizards vs Cleveland Cavaliers",
-      "hora": "18:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-27T18:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -99,9 +99,9 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_16",
+      "id": "evt_13",
       "titulo": "Utah Jazz vs Sacramento Kings",
-      "hora": "18:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-27T18:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -123,9 +123,9 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_17",
+      "id": "evt_14",
       "titulo": "Portland Trail Blazers vs Detroit Pistons",
-      "hora": "19:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-27T19:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -147,9 +147,9 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_18",
+      "id": "evt_15",
       "titulo": "Atlanta Hawks vs San Antonio Spurs",
-      "hora": "19:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-27T19:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -171,9 +171,9 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_19",
+      "id": "evt_16",
       "titulo": "Indiana Pacers vs Denver Nuggets",
-      "hora": "20:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-27T20:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -195,9 +195,9 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_20",
+      "id": "evt_17",
       "titulo": "Olímpico vs Quimsa",
-      "hora": "20:05",
+      "hora": "19:05",
       "fecha_completa": "2026-12-27T20:05:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -219,9 +219,9 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_21",
+      "id": "evt_18",
       "titulo": "Jacksonville Jaguars vs Dallas Cowboys",
-      "hora": "20:20",
+      "hora": "19:20",
       "fecha_completa": "2026-12-27T20:20:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -251,9 +251,9 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_22",
+      "id": "evt_19",
       "titulo": "Minnesota Timberwolves vs Golden State Warriors",
-      "hora": "20:30",
+      "hora": "19:30",
       "fecha_completa": "2026-12-27T20:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -275,9 +275,9 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_23",
+      "id": "evt_20",
       "titulo": "Philadelphia 76ers vs Los Angeles Clippers",
-      "hora": "21:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-27T21:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -299,9 +299,9 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_24",
+      "id": "evt_21",
       "titulo": "Memphis Grizzlies vs Los Angeles Lakers",
-      "hora": "21:00",
+      "hora": "20:00",
       "fecha_completa": "2026-12-27T21:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -323,11 +323,11 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_0",
+      "id": "evt_22",
       "titulo": "Fase de grupos",
-      "hora": "11:27",
+      "hora": "05:27",
       "fecha_completa": "2026-12-28T06:27:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSports 2",
@@ -340,8 +340,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -349,11 +347,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_1",
+      "id": "evt_23",
       "titulo": "Cuartos de final",
-      "hora": "17:27",
+      "hora": "11:27",
       "fecha_completa": "2026-12-28T12:27:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSports 2",
@@ -366,8 +364,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -375,11 +371,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_2",
+      "id": "evt_24",
       "titulo": "Marítimo vs Sporting Braga",
-      "hora": "18:00",
+      "hora": "12:00",
       "fecha_completa": "2026-12-28T13:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DSports PE",
@@ -404,8 +400,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -413,11 +407,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_3",
+      "id": "evt_0",
       "titulo": "FC Porto vs Nacional",
       "hora": "20:45",
       "fecha_completa": "2026-12-28T15:45:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DSports PE",
@@ -451,7 +445,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_4",
+      "id": "evt_1",
       "titulo": "Ferro vs San Lorenzo",
       "hora": "23:05",
       "fecha_completa": "2026-12-28T18:05:00-05:00",
@@ -477,7 +471,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_5",
+      "id": "evt_2",
       "titulo": "Vaqueros de Montería vs Leones de Barranquilla",
       "hora": "00:00",
       "fecha_completa": "2026-12-28T19:00:00-05:00",
@@ -503,7 +497,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_6",
+      "id": "evt_3",
       "titulo": "New Orleans Pelicans vs Toronto Raptors",
       "hora": "00:30",
       "fecha_completa": "2026-12-28T19:30:00-05:00",
@@ -529,7 +523,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_7",
+      "id": "evt_4",
       "titulo": "Cleveland Cavaliers vs Boston Celtics",
       "hora": "01:00",
       "fecha_completa": "2026-12-28T20:00:00-05:00",
@@ -555,7 +549,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_8",
+      "id": "evt_5",
       "titulo": "Platense vs Boca Juniors",
       "hora": "01:05",
       "fecha_completa": "2026-12-28T20:05:00-05:00",
@@ -581,7 +575,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_9",
+      "id": "evt_6",
       "titulo": "New York Giants vs Detroit Lions",
       "hora": "01:15",
       "fecha_completa": "2026-12-28T20:15:00-05:00",
@@ -615,7 +609,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_10",
+      "id": "evt_7",
       "titulo": "Golden State Warriors vs Phoenix Suns",
       "hora": "02:00",
       "fecha_completa": "2026-12-28T21:00:00-05:00",
@@ -641,7 +635,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_11",
+      "id": "evt_8",
       "titulo": "Minnesota Timberwolves vs Denver Nuggets",
       "hora": "03:30",
       "fecha_completa": "2026-12-28T22:30:00-05:00",

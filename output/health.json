@@ -1,13 +1,13 @@
 {
   "schema_version": "1",
-  "timestamp_utc": "2026-12-21T23:55:41Z",
-  "run_id": "local-1797897341",
-  "commit_sha": "",
-  "duration_ms": 24320,
+  "timestamp_utc": "2026-12-28T21:05:29Z",
+  "run_id": "52385290696",
+  "commit_sha": "1d9621df",
+  "duration_ms": 21559,
   "status": "ok",
   "extractor": {
     "version": "1.0",
-    "python_version": "3.14.2",
+    "python_version": "3.12.16",
     "playwright_version": "unknown"
   },
   "sources": {
@@ -15,9 +15,9 @@
       "streamxhd.com": {
         "ok": true,
         "http_status": null,
-        "duration_ms": 6272,
-        "articles_found": 12,
-        "events_valid": 12,
+        "duration_ms": 5828,
+        "articles_found": 9,
+        "events_valid": 9,
         "discarded_no_title": 0,
         "discarded_no_servers": 0,
         "health_check": null
@@ -25,9 +25,9 @@
       "streamxhd.st": {
         "ok": true,
         "http_status": null,
-        "duration_ms": 6191,
-        "articles_found": 20,
-        "events_valid": 20,
+        "duration_ms": 5932,
+        "articles_found": 25,
+        "events_valid": 25,
         "discarded_no_title": 0,
         "discarded_no_servers": 0,
         "health_check": null
@@ -35,9 +35,9 @@
       "streamxhd.click": {
         "ok": true,
         "http_status": null,
-        "duration_ms": 5986,
-        "articles_found": 20,
-        "events_valid": 20,
+        "duration_ms": 5876,
+        "articles_found": 25,
+        "events_valid": 25,
         "discarded_no_title": 0,
         "discarded_no_servers": 0,
         "health_check": null
@@ -45,9 +45,9 @@
       "streamxhd.sbs": {
         "ok": true,
         "http_status": null,
-        "duration_ms": 6444,
-        "articles_found": 12,
-        "events_valid": 12,
+        "duration_ms": 6033,
+        "articles_found": 9,
+        "events_valid": 9,
         "discarded_no_title": 0,
         "discarded_no_servers": 0,
         "health_check": null
@@ -61,22 +61,23 @@
       "verified_live": 0,
       "verified_upcoming": 0,
       "rejected_false_positive": 0,
-      "duration_ms": 15343
+      "duration_ms": 15025
     },
     "calendars": {}
   },
   "classification": {
-    "total_events": 20,
+    "total_events": 25,
     "by_sport": {
-      "futbol": 9,
-      "nba": 10,
+      "futbol": 5,
+      "nba": 17,
       "f1": 0,
-      "otros": 1
+      "otros": 3
     },
     "by_subdeporte": {
-      "FUTBOL": 9,
-      "NBA": 10,
-      "NFL": 1
+      "FUTBOL": 5,
+      "NBA": 17,
+      "MLB": 1,
+      "NFL": 2
     }
   },
   "e2e": {},

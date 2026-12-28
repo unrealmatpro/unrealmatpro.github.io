@@ -1,100 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-28T10:32:47Z",
+  "fecha_actualizacion": "2026-12-28T21:05:29Z",
   "total": 5,
   "eventos": [
     {
       "id": "evt_0",
-      "titulo": "Fase de grupos",
-      "hora": "11:27",
-      "fecha_completa": "2026-12-28T06:27:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
-        }
-      ],
-      "torneo": "LaLiga FC Futures",
-      "source": "json",
-      "card_id": "RmFzZSBkZSBncnVwb3N8fDIwMjYtMTItMjhUMDY6Mjc6MDAtMDU6MDB8TGFMaWdhIEZDIEZ1dHVyZXM",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_1",
-      "titulo": "Cuartos de final",
-      "hora": "17:27",
-      "fecha_completa": "2026-12-28T12:27:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports 2",
-          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
-        }
-      ],
-      "torneo": "LaLiga FC Futures",
-      "source": "json",
-      "card_id": "Q3VhcnRvcyBkZSBmaW5hbHx8MjAyNi0xMi0yOFQxMjoyNzowMC0wNTowMHxMYUxpZ2EgRkMgRnV0dXJlcw",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_2",
-      "titulo": "Marítimo vs Sporting Braga",
-      "hora": "18:00",
-      "fecha_completa": "2026-12-28T13:00:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DSports PE",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportspe"
-        },
-        {
-          "nombre": "DSports CL",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportscl"
-        },
-        {
-          "nombre": "DSports COL",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportscol"
-        },
-        {
-          "nombre": "DSports AR",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportsar"
-        }
-      ],
-      "torneo": "Primeira Liga",
-      "source": "json",
-      "card_id": "TWFyw610aW1vIHZzIFNwb3J0aW5nIEJyYWdhfFNwb3J0aW5nIEJyYWdhfDIwMjYtMTItMjggMTM6MDB8UHJpbWVpcmEgTGlnYQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_3",
       "titulo": "FC Porto vs Nacional",
       "hora": "20:45",
       "fecha_completa": "2026-12-28T15:45:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DSports PE",
@@ -127,7 +40,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_4",
+      "id": "evt_1",
       "titulo": "Ferro vs San Lorenzo",
       "hora": "23:05",
       "fecha_completa": "2026-12-28T18:05:00-05:00",
@@ -146,6 +59,87 @@
         "https://streamxhd.click/",
         "https://streamxhd.com/",
         "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_22",
+      "titulo": "Fase de grupos",
+      "hora": "05:27",
+      "fecha_completa": "2026-12-28T06:27:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DSports 2",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
+        }
+      ],
+      "torneo": "LaLiga FC Futures",
+      "source": "json",
+      "card_id": "RmFzZSBkZSBncnVwb3N8fDIwMjYtMTItMjhUMDY6Mjc6MDAtMDU6MDB8TGFMaWdhIEZDIEZ1dHVyZXM",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_23",
+      "titulo": "Cuartos de final",
+      "hora": "11:27",
+      "fecha_completa": "2026-12-28T12:27:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DSports 2",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
+        }
+      ],
+      "torneo": "LaLiga FC Futures",
+      "source": "json",
+      "card_id": "Q3VhcnRvcyBkZSBmaW5hbHx8MjAyNi0xMi0yOFQxMjoyNzowMC0wNTowMHxMYUxpZ2EgRkMgRnV0dXJlcw",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_24",
+      "titulo": "Marítimo vs Sporting Braga",
+      "hora": "12:00",
+      "fecha_completa": "2026-12-28T13:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DSports PE",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportspe"
+        },
+        {
+          "nombre": "DSports CL",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportscl"
+        },
+        {
+          "nombre": "DSports COL",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportscol"
+        },
+        {
+          "nombre": "DSports AR",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportsar"
+        }
+      ],
+      "torneo": "Primeira Liga",
+      "source": "json",
+      "card_id": "TWFyw610aW1vIHZzIFNwb3J0aW5nIEJyYWdhfFNwb3J0aW5nIEJyYWdhfDIwMjYtMTItMjggMTM6MDB8UHJpbWVpcmEgTGlnYQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",

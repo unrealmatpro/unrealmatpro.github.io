@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-28T10:32:47Z",
+  "fecha_actualizacion": "2026-12-28T21:05:29Z",
   "total": 3,
   "eventos": [
     {
-      "id": "evt_5",
+      "id": "evt_2",
       "titulo": "Vaqueros de Montería vs Leones de Barranquilla",
       "hora": "00:00",
       "fecha_completa": "2026-12-28T19:00:00-05:00",
@@ -28,7 +28,7 @@
       "subdeporte": "MLB"
     },
     {
-      "id": "evt_9",
+      "id": "evt_6",
       "titulo": "New York Giants vs Detroit Lions",
       "hora": "01:15",
       "fecha_completa": "2026-12-28T20:15:00-05:00",
@@ -61,9 +61,9 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_21",
+      "id": "evt_18",
       "titulo": "Jacksonville Jaguars vs Dallas Cowboys",
-      "hora": "20:20",
+      "hora": "19:20",
       "fecha_completa": "2026-12-27T20:20:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
