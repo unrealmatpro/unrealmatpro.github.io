@@ -1,13 +1,36 @@
 {
-  "fecha_actualizacion": "2026-12-29T03:43:43Z",
+  "fecha_actualizacion": "2026-12-29T11:49:31Z",
   "total": 2,
   "eventos": [
     {
-      "id": "evt_1",
+      "id": "evt_37",
+      "titulo": "Vaqueros de Montería vs Leones de Barranquilla",
+      "hora": "19:00",
+      "fecha_completa": "2026-12-28T19:00:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        }
+      ],
+      "torneo": "Liga Profesional de Béisbol",
+      "source": "json",
+      "card_id": "VmFxdWVyb3MgZGUgTW9udGVyw61hIHZzIExlb25lcyBkZSBCYXJyYW5xdWlsbGF8TGVvbmVzIGRlIEJhcnJhbnF1aWxsYXwyMDI2LTEyLTI4IDE5OjAwfExpZ2EgUHJvZmVzaW9uYWwgZGUgQsOpaXNib2w",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "MLB"
+    },
+    {
+      "id": "evt_41",
       "titulo": "New York Giants vs Detroit Lions",
-      "hora": "01:15",
+      "hora": "20:15",
       "fecha_completa": "2026-12-28T20:15:00-05:00",
-      "status": "EN VIVO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN 2",
@@ -28,35 +51,10 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "OTROS",
       "subdeporte": "NFL"
-    },
-    {
-      "id": "evt_41",
-      "titulo": "Vaqueros de Montería vs Leones de Barranquilla",
-      "hora": "16:00",
-      "fecha_completa": "2026-12-28T19:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        }
-      ],
-      "torneo": "Liga Profesional de Béisbol",
-      "source": "json",
-      "card_id": "VmFxdWVyb3MgZGUgTW9udGVyw61hIHZzIExlb25lcyBkZSBCYXJyYW5xdWlsbGF8TGVvbmVzIGRlIEJhcnJhbnF1aWxsYXwyMDI2LTEyLTI4IDE5OjAwfExpZ2EgUHJvZmVzaW9uYWwgZGUgQsOpaXNib2w",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "OTROS",
-      "subdeporte": "MLB"
     }
   ]
 }
