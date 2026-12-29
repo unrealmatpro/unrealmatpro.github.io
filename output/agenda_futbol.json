@@ -1,49 +1,12 @@
 {
-  "fecha_actualizacion": "2026-12-28T21:05:29Z",
-  "total": 5,
+  "fecha_actualizacion": "2026-12-29T03:43:43Z",
+  "total": 19,
   "eventos": [
     {
-      "id": "evt_0",
-      "titulo": "FC Porto vs Nacional",
-      "hora": "20:45",
-      "fecha_completa": "2026-12-28T15:45:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DSports PE",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportspe"
-        },
-        {
-          "nombre": "DSports CL",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportscl"
-        },
-        {
-          "nombre": "DSports COL",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportscol"
-        },
-        {
-          "nombre": "DSports AR",
-          "url": "https://streamxhd1.com/live1.php?stream=dsportsar"
-        }
-      ],
-      "torneo": "Primeira Liga",
-      "source": "json",
-      "card_id": "RkMgUG9ydG8gdnMgTmFjaW9uYWx8TmFjaW9uYWx8MjAyNi0xMi0yOFQxNTo0NTowMC0wNTowMHxQcmltZWlyYSBMaWdh",
-      "card_meta": "FC Porto vs Nacional|Nacional|2026-12-28T15:45:00-05:00|Primeira Liga",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_1",
-      "titulo": "Ferro vs San Lorenzo",
-      "hora": "23:05",
-      "fecha_completa": "2026-12-28T18:05:00-05:00",
+      "id": "evt_4",
+      "titulo": "Juventus vs Real Madrid",
+      "hora": "11:00",
+      "fecha_completa": "2026-12-29T06:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
@@ -51,10 +14,10 @@
           "url": "https://streamxhd1.com/live1.php?stream=dsports2"
         }
       ],
-      "torneo": "Liga Nacional de Básquet",
+      "torneo": "LaLiga FC Futures",
       "source": "json",
-      "card_id": "RmVycm8gdnMgU2FuIExvcmVuem98U2FuIExvcmVuem98MjAyNi0xMi0yOFQxODowNTowMC0wNTowMHxMaWdhIE5hY2lvbmFsIGRlIELDoXNxdWV0",
-      "card_meta": "Ferro vs San Lorenzo|San Lorenzo|2026-12-28T18:05:00-05:00|Liga Nacional de Básquet",
+      "card_id": "SnV2ZW50dXMgdnMgUmVhbCBNYWRyaWR8UmVhbCBNYWRyaWR8MjAyNi0xMi0yOSAwNjowMHxMYUxpZ2EgRkMgRnV0dXJlcw",
+      "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
         "https://streamxhd.com/",
@@ -65,11 +28,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_22",
-      "titulo": "Fase de grupos",
-      "hora": "05:27",
-      "fecha_completa": "2026-12-28T06:27:00-05:00",
-      "status": "FINALIZADO",
+      "id": "evt_5",
+      "titulo": "Real Betis vs PSG",
+      "hora": "11:45",
+      "fecha_completa": "2026-12-29T06:45:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
           "nombre": "DSports 2",
@@ -78,21 +41,52 @@
       ],
       "torneo": "LaLiga FC Futures",
       "source": "json",
-      "card_id": "RmFzZSBkZSBncnVwb3N8fDIwMjYtMTItMjhUMDY6Mjc6MDAtMDU6MDB8TGFMaWdhIEZDIEZ1dHVyZXM",
+      "card_id": "UmVhbCBCZXRpcyB2cyBQU0d8UFNHfDIwMjYtMTItMjkgMDY6NDV8TGFMaWdhIEZDIEZ1dHVyZXM",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_23",
-      "titulo": "Cuartos de final",
-      "hora": "11:27",
-      "fecha_completa": "2026-12-28T12:27:00-05:00",
-      "status": "FINALIZADO",
+      "id": "evt_7",
+      "titulo": "Wrexham vs Blackburn Rovers",
+      "hora": "18:00",
+      "fecha_completa": "2026-12-29T13:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        },
+        {
+          "nombre": "FOX SPORTS 1 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=fox1ar"
+        }
+      ],
+      "torneo": "Championship",
+      "source": "json",
+      "card_id": "V3JleGhhbSB2cyBCbGFja2J1cm4gUm92ZXJzfEJsYWNrYnVybiBSb3ZlcnN8MjAyNi0xMi0yOVQxMzowMDowMC0wNTowMHxDaGFtcGlvbnNoaXA",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_8",
+      "titulo": "Tercer puesto",
+      "hora": "18:30",
+      "fecha_completa": "2026-12-29T13:30:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
           "nombre": "DSports 2",
@@ -101,21 +95,176 @@
       ],
       "torneo": "LaLiga FC Futures",
       "source": "json",
-      "card_id": "Q3VhcnRvcyBkZSBmaW5hbHx8MjAyNi0xMi0yOFQxMjoyNzowMC0wNTowMHxMYUxpZ2EgRkMgRnV0dXJlcw",
+      "card_id": "VGVyY2VyIHB1ZXN0b3x8MjAyNi0xMi0yOVQxMzozMDowMC0wNTowMHxMYUxpZ2EgRkMgRnV0dXJlcw",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_24",
-      "titulo": "Marítimo vs Sporting Braga",
-      "hora": "12:00",
-      "fecha_completa": "2026-12-28T13:00:00-05:00",
-      "status": "FINALIZADO",
+      "id": "evt_9",
+      "titulo": "Gran Final",
+      "hora": "19:00",
+      "fecha_completa": "2026-12-29T14:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSports 2",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports2"
+        }
+      ],
+      "torneo": "LaLiga FC Futures",
+      "source": "json",
+      "card_id": "R3JhbiBGaW5hbHx8MjAyNi0xMi0yOVQxNDowMDowMC0wNTowMHxMYUxpZ2EgRkMgRnV0dXJlcw",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_10",
+      "titulo": "Tottenham Hotspur vs Brighton",
+      "hora": "19:30",
+      "fecha_completa": "2026-12-29T14:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 1",
+          "url": "https://streamxhd1.com/live1.php?stream=disney1"
+        },
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "VG90dGVuaGFtIEhvdHNwdXIgdnMgQnJpZ2h0b258QnJpZ2h0b258MjAyNi0xMi0yOVQxNDozMDowMC0wNTowMHxQcmVtaWVyIExlYWd1ZQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_11",
+      "titulo": "Hull City vs Leeds United",
+      "hora": "19:30",
+      "fecha_completa": "2026-12-29T14:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 2",
+          "url": "https://streamxhd1.com/live1.php?stream=disney2"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "SHVsbCBDaXR5IHZzIExlZWRzIFVuaXRlZHxMZWVkcyBVbml0ZWR8MjAyNi0xMi0yOVQxNDozMDowMC0wNTowMHxQcmVtaWVyIExlYWd1ZQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_12",
+      "titulo": "Southampton vs West Ham United",
+      "hora": "20:15",
+      "fecha_completa": "2026-12-29T15:15:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 4",
+          "url": "https://streamxhd1.com/live1.php?stream=disney4"
+        },
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        },
+        {
+          "nombre": "FOX SPORTS 1 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=fox1ar"
+        }
+      ],
+      "torneo": "Championship",
+      "source": "json",
+      "card_id": "U291dGhhbXB0b24gdnMgV2VzdCBIYW0gVW5pdGVkfFdlc3QgSGFtIFVuaXRlZHwyMDI2LTEyLTI5VDE1OjE1OjAwLTA1OjAwfENoYW1waW9uc2hpcA",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_13",
+      "titulo": "Everton vs Manchester City",
+      "hora": "20:15",
+      "fecha_completa": "2026-12-29T15:15:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 3",
+          "url": "https://streamxhd1.com/live1.php?stream=disney3"
+        },
+        {
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
+        },
+        {
+          "nombre": "ESPN AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espnar"
+        },
+        {
+          "nombre": "UNIVERSO",
+          "url": "https://streamxhd1.com/live1.php?stream=universo"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "RXZlcnRvbiB2cyBNYW5jaGVzdGVyIENpdHl8TWFuY2hlc3RlciBDaXR5fDIwMjYtMTItMjlUMTU6MTU6MDAtMDU6MDB8UHJlbWllciBMZWFndWU",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_14",
+      "titulo": "Benfica vs Sporting CP",
+      "hora": "20:45",
+      "fecha_completa": "2026-12-29T15:45:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
           "nombre": "DSports PE",
@@ -136,10 +285,265 @@
       ],
       "torneo": "Primeira Liga",
       "source": "json",
-      "card_id": "TWFyw610aW1vIHZzIFNwb3J0aW5nIEJyYWdhfFNwb3J0aW5nIEJyYWdhfDIwMjYtMTItMjggMTM6MDB8UHJpbWVpcmEgTGlnYQ",
+      "card_id": "QmVuZmljYSB2cyBTcG9ydGluZyBDUHxTcG9ydGluZyBDUHwyMDI2LTEyLTI5VDE1OjQ1OjAwLTA1OjAwfFByaW1laXJhIExpZ2E",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_21",
+      "titulo": "San Martín vs Regatas Corrientes",
+      "hora": "01:05",
+      "fecha_completa": "2026-12-29T20:05:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "TyC Sports",
+          "url": "https://streamxhd1.com/live1.php?stream=tycsports"
+        }
+      ],
+      "torneo": "Liga Nacional de Básquet",
+      "source": "json",
+      "card_id": "U2FuIE1hcnTDrW4gdnMgUmVnYXRhcyBDb3JyaWVudGVzfFJlZ2F0YXMgQ29ycmllbnRlc3wyMDI2LTEyLTI5VDIwOjA1OjAwLTA1OjAwfExpZ2EgTmFjaW9uYWwgZGUgQsOhc3F1ZXQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_26",
+      "titulo": "Newcastle United vs Nottingham Forest",
+      "hora": "19:30",
+      "fecha_completa": "2026-12-30T14:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 1",
+          "url": "https://streamxhd1.com/live1.php?stream=disney1"
+        },
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "TmV3Y2FzdGxlIFVuaXRlZCB2cyBOb3R0aW5naGFtIEZvcmVzdHxOb3R0aW5naGFtIEZvcmVzdHwyMDI2LTEyLTMwVDE0OjMwOjAwLTA1OjAwfFByZW1pZXIgTGVhZ3Vl",
+      "card_meta": "Newcastle United vs Nottingham Forest|Nottingham Forest|2026-12-30T14:30:00-05:00|Premier League",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_27",
+      "titulo": "Fulham vs Arsenal",
+      "hora": "19:30",
+      "fecha_completa": "2026-12-30T14:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 2",
+          "url": "https://streamxhd1.com/live1.php?stream=disney2"
+        },
+        {
+          "nombre": "ESPN 3",
+          "url": "https://streamxhd1.com/live1.php?stream=espn3"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "RnVsaGFtIHZzIEFyc2VuYWx8QXJzZW5hbHwyMDI2LTEyLTMwVDE0OjMwOjAwLTA1OjAwfFByZW1pZXIgTGVhZ3Vl",
+      "card_meta": "Fulham vs Arsenal|Arsenal|2026-12-30T14:30:00-05:00|Premier League",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_28",
+      "titulo": "Manchester United vs Sunderland",
+      "hora": "19:30",
+      "fecha_completa": "2026-12-30T14:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 3",
+          "url": "https://streamxhd1.com/live1.php?stream=disney3"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "TWFuY2hlc3RlciBVbml0ZWQgdnMgU3VuZGVybGFuZHxTdW5kZXJsYW5kfDIwMjYtMTItMzBUMTQ6MzA6MDAtMDU6MDB8UHJlbWllciBMZWFndWU",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_29",
+      "titulo": "Crystal Palace vs Bournemouth",
+      "hora": "19:30",
+      "fecha_completa": "2026-12-30T14:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 4",
+          "url": "https://streamxhd1.com/live1.php?stream=disney4"
+        },
+        {
+          "nombre": "ESPN 4",
+          "url": "https://streamxhd1.com/live1.php?stream=espn4"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "Q3J5c3RhbCBQYWxhY2UgdnMgQm91cm5lbW91dGh8Qm91cm5lbW91dGh8MjAyNi0xMi0zMFQxNDozMDowMC0wNTowMHxQcmVtaWVyIExlYWd1ZQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_30",
+      "titulo": "Coventry City vs Brentford",
+      "hora": "19:30",
+      "fecha_completa": "2026-12-30T14:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 5",
+          "url": "https://streamxhd1.com/live1.php?stream=disney5"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "Q292ZW50cnkgQ2l0eSB2cyBCcmVudGZvcmR8QnJlbnRmb3JkfDIwMjYtMTItMzBUMTQ6MzA6MDAtMDU6MDB8UHJlbWllciBMZWFndWU",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_32",
+      "titulo": "Aston Villa vs Liverpool",
+      "hora": "20:15",
+      "fecha_completa": "2026-12-30T15:15:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 6",
+          "url": "https://streamxhd1.com/live1.php?stream=disney6"
+        },
+        {
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
+        },
+        {
+          "nombre": "ESPN AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espnar"
+        },
+        {
+          "nombre": "UNIVERSO",
+          "url": "https://streamxhd1.com/live1.php?stream=universo"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "QXN0b24gVmlsbGEgdnMgTGl2ZXJwb29sfExpdmVycG9vbHwyMDI2LTEyLTMwVDE1OjE1OjAwLTA1OjAwfFByZW1pZXIgTGVhZ3Vl",
+      "card_meta": "Aston Villa vs Liverpool|Liverpool|2026-12-30T15:15:00-05:00|Premier League",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_33",
+      "titulo": "Ipswich Town vs Chelsea",
+      "hora": "20:15",
+      "fecha_completa": "2026-12-30T15:15:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 7",
+          "url": "https://streamxhd1.com/live1.php?stream=disney7"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "SXBzd2ljaCBUb3duIHZzIENoZWxzZWF8Q2hlbHNlYXwyMDI2LTEyLTMwVDE1OjE1OjAwLTA1OjAwfFByZW1pZXIgTGVhZ3Vl",
+      "card_meta": "Ipswich Town vs Chelsea|Chelsea|2026-12-30T15:15:00-05:00|Premier League",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_36",
+      "titulo": "Miami Hurricanes vs Utah Utes",
+      "hora": "00:30",
+      "fecha_completa": "2026-12-30T19:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 4",
+          "url": "https://streamxhd1.com/live1.php?stream=espn4"
+        }
+      ],
+      "torneo": "Fiesta Bowl",
+      "source": "json",
+      "card_id": "TWlhbWkgSHVycmljYW5lcyB2cyBVdGFoIFV0ZXN8VXRhaCBVdGVzfDIwMjYtMTItMzAgMTk6MzB8Rmllc3RhIEJvd2w",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",

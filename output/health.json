@@ -1,9 +1,9 @@
 {
   "schema_version": "1",
-  "timestamp_utc": "2026-12-28T21:05:29Z",
-  "run_id": "52385290696",
-  "commit_sha": "1d9621df",
-  "duration_ms": 21559,
+  "timestamp_utc": "2026-12-29T03:43:43Z",
+  "run_id": "52443074344",
+  "commit_sha": "a692ddff",
+  "duration_ms": 21874,
   "status": "ok",
   "extractor": {
     "version": "1.0",
@@ -15,9 +15,9 @@
       "streamxhd.com": {
         "ok": true,
         "http_status": null,
-        "duration_ms": 5828,
-        "articles_found": 9,
-        "events_valid": 9,
+        "duration_ms": 5907,
+        "articles_found": 41,
+        "events_valid": 41,
         "discarded_no_title": 0,
         "discarded_no_servers": 0,
         "health_check": null
@@ -25,9 +25,9 @@
       "streamxhd.st": {
         "ok": true,
         "http_status": null,
-        "duration_ms": 5932,
-        "articles_found": 25,
-        "events_valid": 25,
+        "duration_ms": 6202,
+        "articles_found": 44,
+        "events_valid": 44,
         "discarded_no_title": 0,
         "discarded_no_servers": 0,
         "health_check": null
@@ -35,9 +35,9 @@
       "streamxhd.click": {
         "ok": true,
         "http_status": null,
-        "duration_ms": 5876,
-        "articles_found": 25,
-        "events_valid": 25,
+        "duration_ms": 6040,
+        "articles_found": 44,
+        "events_valid": 44,
         "discarded_no_title": 0,
         "discarded_no_servers": 0,
         "health_check": null
@@ -45,9 +45,9 @@
       "streamxhd.sbs": {
         "ok": true,
         "http_status": null,
-        "duration_ms": 6033,
-        "articles_found": 9,
-        "events_valid": 9,
+        "duration_ms": 6464,
+        "articles_found": 41,
+        "events_valid": 41,
         "discarded_no_title": 0,
         "discarded_no_servers": 0,
         "health_check": null
@@ -61,23 +61,23 @@
       "verified_live": 0,
       "verified_upcoming": 0,
       "rejected_false_positive": 0,
-      "duration_ms": 15025
+      "duration_ms": 14830
     },
     "calendars": {}
   },
   "classification": {
-    "total_events": 25,
+    "total_events": 44,
     "by_sport": {
-      "futbol": 5,
-      "nba": 17,
+      "futbol": 19,
+      "nba": 23,
       "f1": 0,
-      "otros": 3
+      "otros": 2
     },
     "by_subdeporte": {
-      "FUTBOL": 5,
-      "NBA": 17,
-      "MLB": 1,
-      "NFL": 2
+      "FUTBOL": 19,
+      "NBA": 23,
+      "NFL": 1,
+      "MLB": 1
     }
   },
   "e2e": {},
