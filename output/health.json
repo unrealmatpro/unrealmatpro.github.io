@@ -1,9 +1,9 @@
 {
   "schema_version": "1",
-  "timestamp_utc": "2026-12-30T07:28:42Z",
-  "run_id": "52703158329",
-  "commit_sha": "5871f8f7",
-  "duration_ms": 22158,
+  "timestamp_utc": "2026-12-30T15:31:21Z",
+  "run_id": "52781245928",
+  "commit_sha": "ea147cde",
+  "duration_ms": 21481,
   "status": "ok",
   "extractor": {
     "version": "1.0",
@@ -15,7 +15,7 @@
       "streamxhd.com": {
         "ok": true,
         "http_status": null,
-        "duration_ms": 5667,
+        "duration_ms": 6154,
         "articles_found": 16,
         "events_valid": 16,
         "discarded_no_title": 0,
@@ -25,7 +25,7 @@
       "streamxhd.st": {
         "ok": true,
         "http_status": null,
-        "duration_ms": 5808,
+        "duration_ms": 6073,
         "articles_found": 26,
         "events_valid": 26,
         "discarded_no_title": 0,
@@ -35,7 +35,7 @@
       "streamxhd.click": {
         "ok": true,
         "http_status": null,
-        "duration_ms": 5907,
+        "duration_ms": 6222,
         "articles_found": 26,
         "events_valid": 26,
         "discarded_no_title": 0,
@@ -45,7 +45,7 @@
       "streamxhd.sbs": {
         "ok": true,
         "http_status": null,
-        "duration_ms": 6015,
+        "duration_ms": 6495,
         "articles_found": 16,
         "events_valid": 16,
         "discarded_no_title": 0,
@@ -61,7 +61,7 @@
       "verified_live": 0,
       "verified_upcoming": 0,
       "rejected_false_positive": 0,
-      "duration_ms": 15571
+      "duration_ms": 14582
     },
     "calendars": {}
   },
