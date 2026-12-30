@@ -1,13 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-30T15:31:21Z",
+  "fecha_actualizacion": "2026-12-30T21:38:43Z",
   "total": 9,
   "eventos": [
     {
-      "id": "evt_1",
+      "id": "evt_0",
       "titulo": "Newcastle United vs Nottingham Forest",
       "hora": "19:30",
       "fecha_completa": "2026-12-30T14:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 1",
@@ -36,11 +36,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_2",
+      "id": "evt_1",
       "titulo": "Fulham vs Arsenal",
       "hora": "19:30",
       "fecha_completa": "2026-12-30T14:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 2",
@@ -65,11 +65,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_3",
+      "id": "evt_2",
       "titulo": "Manchester United vs Sunderland",
       "hora": "19:30",
       "fecha_completa": "2026-12-30T14:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 3",
@@ -90,11 +90,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_4",
+      "id": "evt_3",
       "titulo": "Crystal Palace vs Bournemouth",
       "hora": "19:30",
       "fecha_completa": "2026-12-30T14:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 4",
@@ -119,11 +119,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_5",
+      "id": "evt_4",
       "titulo": "Coventry City vs Brentford",
       "hora": "19:30",
       "fecha_completa": "2026-12-30T14:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 5",
@@ -144,11 +144,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_7",
+      "id": "evt_6",
       "titulo": "Aston Villa vs Liverpool",
       "hora": "20:15",
       "fecha_completa": "2026-12-30T15:15:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 6",
@@ -181,11 +181,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_8",
+      "id": "evt_7",
       "titulo": "Ipswich Town vs Chelsea",
       "hora": "20:15",
       "fecha_completa": "2026-12-30T15:15:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 7",
@@ -206,7 +206,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_11",
+      "id": "evt_10",
       "titulo": "Miami Hurricanes vs Utah Utes",
       "hora": "00:30",
       "fecha_completa": "2026-12-30T19:30:00-05:00",
@@ -231,7 +231,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_22",
+      "id": "evt_21",
       "titulo": "San Martín vs Regatas Corrientes",
       "hora": "17:05",
       "fecha_completa": "2026-12-29T20:05:00-05:00",
