@@ -1,34 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-31T01:56:03Z",
+  "fecha_actualizacion": "2026-12-31T08:44:21Z",
   "total": 2,
   "eventos": [
     {
-      "id": "evt_2",
-      "titulo": "Miami Hurricanes vs Utah Utes",
-      "hora": "00:30",
-      "fecha_completa": "2026-12-30T19:30:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "ESPN 4",
-          "url": "https://streamxhd1.com/live1.php?stream=espn4"
-        }
-      ],
-      "torneo": "Fiesta Bowl",
-      "source": "json",
-      "card_id": "TWlhbWkgSHVycmljYW5lcyB2cyBVdGFoIFV0ZXN8VXRhaCBVdGVzfDIwMjYtMTItMzAgMTk6MzB8Rmllc3RhIEJvd2w",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_7",
+      "id": "evt_0",
       "titulo": "Al Ittihad vs Al Taawoun",
       "hora": "17:00",
       "fecha_completa": "2026-12-31T12:00:00-05:00",
@@ -47,6 +22,29 @@
         "https://streamxhd.click/",
         "https://streamxhd.com/",
         "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_14",
+      "titulo": "Miami Hurricanes vs Utah Utes",
+      "hora": "18:30",
+      "fecha_completa": "2026-12-30T19:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "ESPN 4",
+          "url": "https://streamxhd1.com/live1.php?stream=espn4"
+        }
+      ],
+      "torneo": "Fiesta Bowl",
+      "source": "json",
+      "card_id": "TWlhbWkgSHVycmljYW5lcyB2cyBVdGFoIFV0ZXN8VXRhaCBVdGVzfDIwMjYtMTItMzAgMTk6MzB8Rmllc3RhIEJvd2w",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
