@@ -1,216 +1,13 @@
 {
-  "fecha_actualizacion": "2026-12-30T21:38:43Z",
-  "total": 9,
+  "fecha_actualizacion": "2026-12-31T01:56:03Z",
+  "total": 2,
   "eventos": [
     {
-      "id": "evt_0",
-      "titulo": "Newcastle United vs Nottingham Forest",
-      "hora": "19:30",
-      "fecha_completa": "2026-12-30T14:30:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 1",
-          "url": "https://streamxhd1.com/live1.php?stream=disney1"
-        },
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        },
-        {
-          "nombre": "ESPN 2 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
-        }
-      ],
-      "torneo": "Premier League",
-      "source": "json",
-      "card_id": "TmV3Y2FzdGxlIFVuaXRlZCB2cyBOb3R0aW5naGFtIEZvcmVzdHxOb3R0aW5naGFtIEZvcmVzdHwyMDI2LTEyLTMwVDE0OjMwOjAwLTA1OjAwfFByZW1pZXIgTGVhZ3Vl",
-      "card_meta": "Newcastle United vs Nottingham Forest|Nottingham Forest|2026-12-30T14:30:00-05:00|Premier League",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_1",
-      "titulo": "Fulham vs Arsenal",
-      "hora": "19:30",
-      "fecha_completa": "2026-12-30T14:30:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 2",
-          "url": "https://streamxhd1.com/live1.php?stream=disney2"
-        },
-        {
-          "nombre": "ESPN 3",
-          "url": "https://streamxhd1.com/live1.php?stream=espn3"
-        }
-      ],
-      "torneo": "Premier League",
-      "source": "json",
-      "card_id": "RnVsaGFtIHZzIEFyc2VuYWx8QXJzZW5hbHwyMDI2LTEyLTMwVDE0OjMwOjAwLTA1OjAwfFByZW1pZXIgTGVhZ3Vl",
-      "card_meta": "Fulham vs Arsenal|Arsenal|2026-12-30T14:30:00-05:00|Premier League",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
       "id": "evt_2",
-      "titulo": "Manchester United vs Sunderland",
-      "hora": "19:30",
-      "fecha_completa": "2026-12-30T14:30:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 3",
-          "url": "https://streamxhd1.com/live1.php?stream=disney3"
-        }
-      ],
-      "torneo": "Premier League",
-      "source": "json",
-      "card_id": "TWFuY2hlc3RlciBVbml0ZWQgdnMgU3VuZGVybGFuZHxTdW5kZXJsYW5kfDIwMjYtMTItMzBUMTQ6MzA6MDAtMDU6MDB8UHJlbWllciBMZWFndWU",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_3",
-      "titulo": "Crystal Palace vs Bournemouth",
-      "hora": "19:30",
-      "fecha_completa": "2026-12-30T14:30:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 4",
-          "url": "https://streamxhd1.com/live1.php?stream=disney4"
-        },
-        {
-          "nombre": "ESPN 4",
-          "url": "https://streamxhd1.com/live1.php?stream=espn4"
-        }
-      ],
-      "torneo": "Premier League",
-      "source": "json",
-      "card_id": "Q3J5c3RhbCBQYWxhY2UgdnMgQm91cm5lbW91dGh8Qm91cm5lbW91dGh8MjAyNi0xMi0zMFQxNDozMDowMC0wNTowMHxQcmVtaWVyIExlYWd1ZQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_4",
-      "titulo": "Coventry City vs Brentford",
-      "hora": "19:30",
-      "fecha_completa": "2026-12-30T14:30:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 5",
-          "url": "https://streamxhd1.com/live1.php?stream=disney5"
-        }
-      ],
-      "torneo": "Premier League",
-      "source": "json",
-      "card_id": "Q292ZW50cnkgQ2l0eSB2cyBCcmVudGZvcmR8QnJlbnRmb3JkfDIwMjYtMTItMzBUMTQ6MzA6MDAtMDU6MDB8UHJlbWllciBMZWFndWU",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_6",
-      "titulo": "Aston Villa vs Liverpool",
-      "hora": "20:15",
-      "fecha_completa": "2026-12-30T15:15:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 6",
-          "url": "https://streamxhd1.com/live1.php?stream=disney6"
-        },
-        {
-          "nombre": "ESPN",
-          "url": "https://streamxhd1.com/live1.php?stream=espn"
-        },
-        {
-          "nombre": "ESPN AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espnar"
-        },
-        {
-          "nombre": "UNIVERSO",
-          "url": "https://streamxhd1.com/live1.php?stream=universo"
-        }
-      ],
-      "torneo": "Premier League",
-      "source": "json",
-      "card_id": "QXN0b24gVmlsbGEgdnMgTGl2ZXJwb29sfExpdmVycG9vbHwyMDI2LTEyLTMwVDE1OjE1OjAwLTA1OjAwfFByZW1pZXIgTGVhZ3Vl",
-      "card_meta": "Aston Villa vs Liverpool|Liverpool|2026-12-30T15:15:00-05:00|Premier League",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_7",
-      "titulo": "Ipswich Town vs Chelsea",
-      "hora": "20:15",
-      "fecha_completa": "2026-12-30T15:15:00-05:00",
-      "status": "EN VIVO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 7",
-          "url": "https://streamxhd1.com/live1.php?stream=disney7"
-        }
-      ],
-      "torneo": "Premier League",
-      "source": "json",
-      "card_id": "SXBzd2ljaCBUb3duIHZzIENoZWxzZWF8Q2hlbHNlYXwyMDI2LTEyLTMwVDE1OjE1OjAwLTA1OjAwfFByZW1pZXIgTGVhZ3Vl",
-      "card_meta": "Ipswich Town vs Chelsea|Chelsea|2026-12-30T15:15:00-05:00|Premier League",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_10",
       "titulo": "Miami Hurricanes vs Utah Utes",
       "hora": "00:30",
       "fecha_completa": "2026-12-30T19:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 4",
@@ -231,23 +28,25 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_21",
-      "titulo": "San Martín vs Regatas Corrientes",
-      "hora": "17:05",
-      "fecha_completa": "2026-12-29T20:05:00-05:00",
-      "status": "FINALIZADO",
+      "id": "evt_7",
+      "titulo": "Al Ittihad vs Al Taawoun",
+      "hora": "17:00",
+      "fecha_completa": "2026-12-31T12:00:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
-          "nombre": "TyC Sports",
-          "url": "https://streamxhd1.com/live1.php?stream=tycsports"
+          "nombre": "FOX DEPORTES USA",
+          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
         }
       ],
-      "torneo": "Liga Nacional de Básquet",
+      "torneo": "Saudi Pro League",
       "source": "json",
-      "card_id": "U2FuIE1hcnTDrW4gdnMgUmVnYXRhcyBDb3JyaWVudGVzfFJlZ2F0YXMgQ29ycmllbnRlc3wyMDI2LTEyLTI5VDIwOjA1OjAwLTA1OjAwfExpZ2EgTmFjaW9uYWwgZGUgQsOhc3F1ZXQ",
-      "card_meta": "",
+      "card_id": "QWwgSXR0aWhhZCB2cyBBbCBUYWF3b3VufEFsIFRhYXdvdW58MjAyNi0xMi0zMVQxMjowMDowMC0wNTowMHxTYXVkaSBQcm8gTGVhZ3Vl",
+      "card_meta": "Al Ittihad vs Al Taawoun|Al Taawoun|2026-12-31T12:00:00-05:00|Saudi Pro League",
       "confirmado_en": [
         "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",

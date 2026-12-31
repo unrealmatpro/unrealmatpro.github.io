@@ -1,5 +1,60 @@
 {
-  "fecha_actualizacion": "2026-12-30T21:38:43Z",
-  "total": 0,
-  "eventos": []
+  "fecha_actualizacion": "2026-12-31T01:56:03Z",
+  "total": 2,
+  "eventos": [
+    {
+      "id": "evt_16",
+      "titulo": "Baltimore Ravens vs Cincinnati Bengals",
+      "hora": "01:15",
+      "fecha_completa": "2026-12-31T20:15:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        },
+        {
+          "nombre": "FOX SPORTS 3 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=fox3ar"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "QmFsdGltb3JlIFJhdmVucyB2cyBDaW5jaW5uYXRpIEJlbmdhbHN8Q2luY2lubmF0aSBCZW5nYWxzfDIwMjYtMTItMzFUMjA6MTU6MDAtMDU6MDB8TkZM",
+      "card_meta": "Baltimore Ravens vs Cincinnati Bengals|Cincinnati Bengals|2026-12-31T20:15:00-05:00|NFL",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_18",
+      "titulo": "Croacia vs Kazajistán",
+      "hora": "02:00",
+      "fecha_completa": "2026-12-31T21:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "TyC Sports",
+          "url": "https://streamxhd1.com/live1.php?stream=tycsports"
+        }
+      ],
+      "torneo": "United Cup",
+      "source": "json",
+      "card_id": "Q3JvYWNpYSB2cyBLYXphamlzdMOhbnxLYXphamlzdMOhbnwyMDI2LTEyLTMxVDIxOjAwOjAwLTA1OjAwfFVuaXRlZCBDdXA",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "TENIS"
+    }
+  ]
 }
