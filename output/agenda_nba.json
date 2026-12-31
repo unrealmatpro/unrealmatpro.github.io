@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-31T08:44:21Z",
+  "fecha_actualizacion": "2026-12-31T16:51:51Z",
   "total": 15,
   "eventos": [
     {
@@ -234,7 +234,7 @@
     {
       "id": "evt_12",
       "titulo": "New Orleans Pelicans vs Detroit Pistons",
-      "hora": "18:00",
+      "hora": "16:00",
       "fecha_completa": "2026-12-30T19:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -257,7 +257,7 @@
     {
       "id": "evt_13",
       "titulo": "Washington Wizards vs Toronto Raptors",
-      "hora": "18:30",
+      "hora": "16:30",
       "fecha_completa": "2026-12-30T19:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -280,7 +280,7 @@
     {
       "id": "evt_15",
       "titulo": "Boston Celtics vs Chicago Bulls",
-      "hora": "19:00",
+      "hora": "17:00",
       "fecha_completa": "2026-12-30T20:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -303,7 +303,7 @@
     {
       "id": "evt_16",
       "titulo": "Philadelphia 76ers vs Phoenix Suns",
-      "hora": "20:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-30T21:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -326,7 +326,7 @@
     {
       "id": "evt_17",
       "titulo": "New York Knicks vs Utah Jazz",
-      "hora": "20:00",
+      "hora": "18:00",
       "fecha_completa": "2026-12-30T21:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
@@ -349,7 +349,7 @@
     {
       "id": "evt_18",
       "titulo": "Houston Rockets vs Golden State Warriors",
-      "hora": "21:00",
+      "hora": "19:00",
       "fecha_completa": "2026-12-30T22:00:00-05:00",
       "status": "FINALIZADO",
       "servidores": [

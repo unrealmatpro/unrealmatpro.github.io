@@ -1,5 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-31T08:44:21Z",
+  "fecha_actualizacion": "2026-12-31T16:51:51Z",
   "total": 2,
   "eventos": [
     {
@@ -30,7 +30,7 @@
     {
       "id": "evt_14",
       "titulo": "Miami Hurricanes vs Utah Utes",
-      "hora": "18:30",
+      "hora": "16:30",
       "fecha_completa": "2026-12-30T19:30:00-05:00",
       "status": "FINALIZADO",
       "servidores": [
