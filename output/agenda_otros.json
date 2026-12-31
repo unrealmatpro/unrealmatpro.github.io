@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2026-12-31T16:51:51Z",
+  "fecha_actualizacion": "2026-12-31T22:23:38Z",
   "total": 2,
   "eventos": [
     {
-      "id": "evt_9",
+      "id": "evt_7",
       "titulo": "Baltimore Ravens vs Cincinnati Bengals",
       "hora": "01:15",
       "fecha_completa": "2026-12-31T20:15:00-05:00",
@@ -32,7 +32,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_11",
+      "id": "evt_9",
       "titulo": "Croacia vs Kazajistán",
       "hora": "02:00",
       "fecha_completa": "2026-12-31T21:00:00-05:00",
