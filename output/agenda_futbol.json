@@ -1,29 +1,5 @@
 {
-  "fecha_actualizacion": "2026-12-31T22:23:38Z",
-  "total": 1,
-  "eventos": [
-    {
-      "id": "evt_10",
-      "titulo": "Al Ittihad vs Al Taawoun",
-      "hora": "11:00",
-      "fecha_completa": "2026-12-31T12:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "FOX DEPORTES USA",
-          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
-        }
-      ],
-      "torneo": "Saudi Pro League",
-      "source": "json",
-      "card_id": "QWwgSXR0aWhhZCB2cyBBbCBUYWF3b3VufEFsIFRhYXdvdW58MjAyNi0xMi0zMVQxMjowMDowMC0wNTowMHxTYXVkaSBQcm8gTGVhZ3Vl",
-      "card_meta": "Al Ittihad vs Al Taawoun|Al Taawoun|2026-12-31T12:00:00-05:00|Saudi Pro League",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    }
-  ]
+  "fecha_actualizacion": "2027-01-01T03:09:37Z",
+  "total": 0,
+  "eventos": []
 }
