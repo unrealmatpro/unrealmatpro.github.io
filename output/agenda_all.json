@@ -1,13 +1,13 @@
 {
-  "fecha_actualizacion": "2027-01-01T11:10:11Z",
+  "fecha_actualizacion": "2027-01-01T18:52:51Z",
   "total": 12,
   "eventos": [
     {
-      "id": "evt_0",
+      "id": "evt_10",
       "titulo": "Millwall vs Wolverhampton Wanderers",
-      "hora": "12:30",
+      "hora": "06:30",
       "fecha_completa": "2027-01-01T07:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN 5",
@@ -24,8 +24,6 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -33,11 +31,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_1",
+      "id": "evt_11",
       "titulo": "Al Nassr vs Al Hilal",
-      "hora": "16:30",
+      "hora": "10:30",
       "fecha_completa": "2027-01-01T11:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "FOX DEPORTES USA",
@@ -50,8 +48,6 @@
       "card_meta": "Al Nassr vs Al Hilal|Al Hilal|2027-01-01 11:30|Saudi Pro League",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -59,11 +55,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_2",
+      "id": "evt_0",
       "titulo": "Burnley vs Sheffield United",
       "hora": "17:30",
       "fecha_completa": "2027-01-01T12:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 5",
@@ -89,7 +85,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_3",
+      "id": "evt_1",
       "titulo": "Leeds United vs Everton",
       "hora": "20:00",
       "fecha_completa": "2027-01-01T15:00:00-05:00",
@@ -127,7 +123,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_4",
+      "id": "evt_2",
       "titulo": "BYU Cougars vs Georgia Bulldogs",
       "hora": "21:00",
       "fecha_completa": "2027-01-01T16:00:00-05:00",
@@ -153,7 +149,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_5",
+      "id": "evt_3",
       "titulo": "San Antonio Spurs vs Washington Wizards",
       "hora": "22:00",
       "fecha_completa": "2027-01-01T17:00:00-05:00",
@@ -179,7 +175,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_6",
+      "id": "evt_4",
       "titulo": "Orlando Magic vs Detroit Pistons",
       "hora": "00:30",
       "fecha_completa": "2027-01-01T19:30:00-05:00",
@@ -205,7 +201,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_7",
+      "id": "evt_5",
       "titulo": "Los Angeles Clippers vs Toronto Raptors",
       "hora": "00:30",
       "fecha_completa": "2027-01-01T19:30:00-05:00",
@@ -231,7 +227,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_8",
+      "id": "evt_6",
       "titulo": "Philadelphia 76ers vs Milwaukee Bucks",
       "hora": "01:00",
       "fecha_completa": "2027-01-01T20:00:00-05:00",
@@ -257,7 +253,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_9",
+      "id": "evt_7",
       "titulo": "Texas Longhorns vs Wake Forest",
       "hora": "01:00",
       "fecha_completa": "2027-01-01T20:00:00-05:00",
@@ -283,7 +279,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_10",
+      "id": "evt_8",
       "titulo": "Dallas Mavericks vs Houston Rockets",
       "hora": "01:30",
       "fecha_completa": "2027-01-01T20:30:00-05:00",
@@ -309,7 +305,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_11",
+      "id": "evt_9",
       "titulo": "Boston Celtics vs Utah Jazz",
       "hora": "02:30",
       "fecha_completa": "2027-01-01T21:30:00-05:00",

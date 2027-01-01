@@ -1,9 +1,9 @@
 {
   "schema_version": "1",
-  "timestamp_utc": "2027-01-01T11:10:11Z",
-  "run_id": "53129735541",
-  "commit_sha": "008b0879",
-  "duration_ms": 21458,
+  "timestamp_utc": "2027-01-01T18:52:51Z",
+  "run_id": "53183536854",
+  "commit_sha": "f2188481",
+  "duration_ms": 20714,
   "status": "ok",
   "extractor": {
     "version": "1.0",
@@ -15,9 +15,9 @@
       "streamxhd.com": {
         "ok": true,
         "http_status": null,
-        "duration_ms": 5941,
-        "articles_found": 12,
-        "events_valid": 12,
+        "duration_ms": 5657,
+        "articles_found": 10,
+        "events_valid": 10,
         "discarded_no_title": 0,
         "discarded_no_servers": 0,
         "health_check": null
@@ -25,7 +25,7 @@
       "streamxhd.st": {
         "ok": true,
         "http_status": null,
-        "duration_ms": 5987,
+        "duration_ms": 5962,
         "articles_found": 12,
         "events_valid": 12,
         "discarded_no_title": 0,
@@ -35,7 +35,7 @@
       "streamxhd.click": {
         "ok": true,
         "http_status": null,
-        "duration_ms": 6033,
+        "duration_ms": 5689,
         "articles_found": 12,
         "events_valid": 12,
         "discarded_no_title": 0,
@@ -45,9 +45,9 @@
       "streamxhd.sbs": {
         "ok": true,
         "http_status": null,
-        "duration_ms": 6179,
-        "articles_found": 12,
-        "events_valid": 12,
+        "duration_ms": 6135,
+        "articles_found": 10,
+        "events_valid": 10,
         "discarded_no_title": 0,
         "discarded_no_servers": 0,
         "health_check": null
@@ -61,7 +61,7 @@
       "verified_live": 0,
       "verified_upcoming": 0,
       "rejected_false_positive": 0,
-      "duration_ms": 14515
+      "duration_ms": 14147
     },
     "calendars": {}
   },

@@ -1,67 +1,13 @@
 {
-  "fecha_actualizacion": "2027-01-01T11:10:11Z",
+  "fecha_actualizacion": "2027-01-01T18:52:51Z",
   "total": 4,
   "eventos": [
     {
       "id": "evt_0",
-      "titulo": "Millwall vs Wolverhampton Wanderers",
-      "hora": "12:30",
-      "fecha_completa": "2027-01-01T07:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "ESPN 5",
-          "url": "https://streamxhd1.com/live1.php?stream=espn5"
-        },
-        {
-          "nombre": "FOX SPORTS 1 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=fox1ar"
-        }
-      ],
-      "torneo": "Championship",
-      "source": "json",
-      "card_id": "TWlsbHdhbGwgdnMgV29sdmVyaGFtcHRvbiBXYW5kZXJlcnN8V29sdmVyaGFtcHRvbiBXYW5kZXJlcnN8MjAyNy0wMS0wMVQwNzozMDowMC0wNTowMHxDaGFtcGlvbnNoaXA",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_1",
-      "titulo": "Al Nassr vs Al Hilal",
-      "hora": "16:30",
-      "fecha_completa": "2027-01-01T11:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "FOX DEPORTES USA",
-          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
-        }
-      ],
-      "torneo": "Saudi Pro League",
-      "source": "json",
-      "card_id": "QWwgTmFzc3IgdnMgQWwgSGlsYWx8QWwgSGlsYWx8MjAyNy0wMS0wMSAxMTozMHxTYXVkaSBQcm8gTGVhZ3Vl",
-      "card_meta": "Al Nassr vs Al Hilal|Al Hilal|2027-01-01 11:30|Saudi Pro League",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_2",
       "titulo": "Burnley vs Sheffield United",
       "hora": "17:30",
       "fecha_completa": "2027-01-01T12:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "ESPN 5",
@@ -86,7 +32,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_3",
+      "id": "evt_1",
       "titulo": "Leeds United vs Everton",
       "hora": "20:00",
       "fecha_completa": "2027-01-01T15:00:00-05:00",
@@ -117,6 +63,56 @@
         "https://streamxhd.click/",
         "https://streamxhd.com/",
         "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_10",
+      "titulo": "Millwall vs Wolverhampton Wanderers",
+      "hora": "06:30",
+      "fecha_completa": "2027-01-01T07:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        },
+        {
+          "nombre": "FOX SPORTS 1 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=fox1ar"
+        }
+      ],
+      "torneo": "Championship",
+      "source": "json",
+      "card_id": "TWlsbHdhbGwgdnMgV29sdmVyaGFtcHRvbiBXYW5kZXJlcnN8V29sdmVyaGFtcHRvbiBXYW5kZXJlcnN8MjAyNy0wMS0wMVQwNzozMDowMC0wNTowMHxDaGFtcGlvbnNoaXA",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_11",
+      "titulo": "Al Nassr vs Al Hilal",
+      "hora": "10:30",
+      "fecha_completa": "2027-01-01T11:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "FOX DEPORTES USA",
+          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
+        }
+      ],
+      "torneo": "Saudi Pro League",
+      "source": "json",
+      "card_id": "QWwgTmFzc3IgdnMgQWwgSGlsYWx8QWwgSGlsYWx8MjAyNy0wMS0wMSAxMTozMHxTYXVkaSBQcm8gTGVhZ3Vl",
+      "card_meta": "Al Nassr vs Al Hilal|Al Hilal|2027-01-01 11:30|Saudi Pro League",
+      "confirmado_en": [
+        "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
