@@ -1,5 +1,126 @@
 {
-  "fecha_actualizacion": "2027-01-01T03:09:37Z",
-  "total": 0,
-  "eventos": []
+  "fecha_actualizacion": "2027-01-01T11:10:11Z",
+  "total": 4,
+  "eventos": [
+    {
+      "id": "evt_0",
+      "titulo": "Millwall vs Wolverhampton Wanderers",
+      "hora": "12:30",
+      "fecha_completa": "2027-01-01T07:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        },
+        {
+          "nombre": "FOX SPORTS 1 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=fox1ar"
+        }
+      ],
+      "torneo": "Championship",
+      "source": "json",
+      "card_id": "TWlsbHdhbGwgdnMgV29sdmVyaGFtcHRvbiBXYW5kZXJlcnN8V29sdmVyaGFtcHRvbiBXYW5kZXJlcnN8MjAyNy0wMS0wMVQwNzozMDowMC0wNTowMHxDaGFtcGlvbnNoaXA",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_1",
+      "titulo": "Al Nassr vs Al Hilal",
+      "hora": "16:30",
+      "fecha_completa": "2027-01-01T11:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "FOX DEPORTES USA",
+          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
+        }
+      ],
+      "torneo": "Saudi Pro League",
+      "source": "json",
+      "card_id": "QWwgTmFzc3IgdnMgQWwgSGlsYWx8QWwgSGlsYWx8MjAyNy0wMS0wMSAxMTozMHxTYXVkaSBQcm8gTGVhZ3Vl",
+      "card_meta": "Al Nassr vs Al Hilal|Al Hilal|2027-01-01 11:30|Saudi Pro League",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_2",
+      "titulo": "Burnley vs Sheffield United",
+      "hora": "17:30",
+      "fecha_completa": "2027-01-01T12:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://streamxhd1.com/live1.php?stream=espn5"
+        },
+        {
+          "nombre": "FOX SPORTS 1 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=fox1ar"
+        }
+      ],
+      "torneo": "Championship",
+      "source": "json",
+      "card_id": "QnVybmxleSB2cyBTaGVmZmllbGQgVW5pdGVkfFNoZWZmaWVsZCBVbml0ZWR8MjAyNy0wMS0wMVQxMjozMDowMC0wNTowMHxDaGFtcGlvbnNoaXA",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_3",
+      "titulo": "Leeds United vs Everton",
+      "hora": "20:00",
+      "fecha_completa": "2027-01-01T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 1",
+          "url": "https://streamxhd1.com/live1.php?stream=disney1"
+        },
+        {
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
+        },
+        {
+          "nombre": "ESPN AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espnar"
+        },
+        {
+          "nombre": "UNIVERSO",
+          "url": "https://streamxhd1.com/live1.php?stream=universo"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "TGVlZHMgVW5pdGVkIHZzIEV2ZXJ0b258RXZlcnRvbnwyMDI3LTAxLTAxVDE1OjAwOjAwLTA1OjAwfFByZW1pZXIgTGVhZ3Vl",
+      "card_meta": "Leeds United vs Everton|Everton|2027-01-01T15:00:00-05:00|Premier League",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    }
+  ]
 }
