@@ -1,5 +1,749 @@
 {
-  "fecha_actualizacion": "2027-01-02T00:22:34Z",
-  "total": 0,
-  "eventos": []
+  "fecha_actualizacion": "2027-01-02T07:00:32Z",
+  "total": 23,
+  "eventos": [
+    {
+      "id": "evt_0",
+      "titulo": "Cagliari vs Genoa",
+      "hora": "11:30",
+      "fecha_completa": "2027-01-02T06:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 1",
+          "url": "https://streamxhd1.com/live1.php?stream=disney1"
+        },
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
+        },
+        {
+          "nombre": "UNIVERSO",
+          "url": "https://streamxhd1.com/live1.php?stream=universo"
+        }
+      ],
+      "torneo": "Serie A",
+      "source": "json",
+      "card_id": "Q2FnbGlhcmkgdnMgR2Vub2F8R2Vub2F8MjAyNy0wMS0wMlQwNjozMDowMC0wNTowMHxTZXJpZSBB",
+      "card_meta": "Cagliari vs Genoa|Genoa|2027-01-02T06:30:00-05:00|Serie A",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_1",
+      "titulo": "Brighton vs Manchester United",
+      "hora": "12:30",
+      "fecha_completa": "2027-01-02T07:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 2",
+          "url": "https://streamxhd1.com/live1.php?stream=disney2"
+        },
+        {
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
+        },
+        {
+          "nombre": "ESPN AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espnar"
+        },
+        {
+          "nombre": "Telemundo",
+          "url": "https://streamxhd1.com/live1.php?stream=telemundo"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "QnJpZ2h0b24gdnMgTWFuY2hlc3RlciBVbml0ZWR8TWFuY2hlc3RlciBVbml0ZWR8MjAyNy0wMS0wMlQwNzozMDowMC0wNTowMHxQcmVtaWVyIExlYWd1ZQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_2",
+      "titulo": "Rayo Vallecano vs Atlético de Madrid",
+      "hora": "13:00",
+      "fecha_completa": "2027-01-02T08:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSPORTS",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports"
+        },
+        {
+          "nombre": "DSports PE",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportspe"
+        },
+        {
+          "nombre": "DSports CL",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportscl"
+        },
+        {
+          "nombre": "DSports COL",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportscol"
+        },
+        {
+          "nombre": "DSports AR",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportsar"
+        },
+        {
+          "nombre": "ESPN DEPORTES",
+          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
+        }
+      ],
+      "torneo": "LaLiga",
+      "source": "json",
+      "card_id": "UmF5byBWYWxsZWNhbm8gdnMgQXRsw6l0aWNvIGRlIE1hZHJpZHxBdGzDqXRpY28gZGUgTWFkcmlkfDIwMjctMDEtMDJUMDg6MDA6MDAtMDU6MDB8TGFMaWdh",
+      "card_meta": "Rayo Vallecano vs Atlético de Madrid|Atlético de Madrid|2027-01-02T08:00:00-05:00|LaLiga",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_3",
+      "titulo": "Fiorentina vs Lazio",
+      "hora": "14:00",
+      "fecha_completa": "2027-01-02T09:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 3",
+          "url": "https://streamxhd1.com/live1.php?stream=disney3"
+        },
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
+        },
+        {
+          "nombre": "UNIVERSO",
+          "url": "https://streamxhd1.com/live1.php?stream=universo"
+        }
+      ],
+      "torneo": "Serie A",
+      "source": "json",
+      "card_id": "RmlvcmVudGluYSB2cyBMYXppb3xMYXppb3wyMDI3LTAxLTAyVDA5OjAwOjAwLTA1OjAwfFNlcmllIEE",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_4",
+      "titulo": "Torino vs Venezia",
+      "hora": "14:00",
+      "fecha_completa": "2027-01-02T09:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 4",
+          "url": "https://streamxhd1.com/live1.php?stream=disney4"
+        }
+      ],
+      "torneo": "Serie A",
+      "source": "json",
+      "card_id": "VG9yaW5vIHZzIFZlbmV6aWF8VmVuZXppYXwyMDI3LTAxLTAyVDA5OjAwOjAwLTA1OjAwfFNlcmllIEE",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_5",
+      "titulo": "Arsenal vs Ipswich Town",
+      "hora": "15:00",
+      "fecha_completa": "2027-01-02T10:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 5",
+          "url": "https://streamxhd1.com/live1.php?stream=disney5"
+        },
+        {
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
+        },
+        {
+          "nombre": "ESPN AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espnar"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "QXJzZW5hbCB2cyBJcHN3aWNoIFRvd258SXBzd2ljaCBUb3dufDIwMjctMDEtMDJUMTA6MDA6MDAtMDU6MDB8UHJlbWllciBMZWFndWU",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_6",
+      "titulo": "Liverpool vs Coventry City",
+      "hora": "15:00",
+      "fecha_completa": "2027-01-02T10:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 6",
+          "url": "https://streamxhd1.com/live1.php?stream=disney6"
+        },
+        {
+          "nombre": "Telemundo",
+          "url": "https://streamxhd1.com/live1.php?stream=telemundo"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "TGl2ZXJwb29sIHZzIENvdmVudHJ5IENpdHl8Q292ZW50cnkgQ2l0eXwyMDI3LTAxLTAyVDEwOjAwOjAwLTA1OjAwfFByZW1pZXIgTGVhZ3Vl",
+      "card_meta": "Liverpool vs Coventry City|Coventry City|2027-01-02T10:00:00-05:00|Premier League",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_7",
+      "titulo": "Brentford vs Crystal Palace",
+      "hora": "15:00",
+      "fecha_completa": "2027-01-02T10:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 7",
+          "url": "https://streamxhd1.com/live1.php?stream=disney7"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "QnJlbnRmb3JkIHZzIENyeXN0YWwgUGFsYWNlfENyeXN0YWwgUGFsYWNlfDIwMjctMDEtMDJUMTA6MDA6MDAtMDU6MDB8UHJlbWllciBMZWFndWU",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_8",
+      "titulo": "Sunderland vs Hull City",
+      "hora": "15:00",
+      "fecha_completa": "2027-01-02T10:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 8",
+          "url": "https://streamxhd1.com/live1.php?stream=disney8"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "U3VuZGVybGFuZCB2cyBIdWxsIENpdHl8SHVsbCBDaXR5fDIwMjctMDEtMDJUMTA6MDA6MDAtMDU6MDB8UHJlbWllciBMZWFndWU",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_9",
+      "titulo": "Nottingham Forest vs Fulham",
+      "hora": "15:00",
+      "fecha_completa": "2027-01-02T10:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 9",
+          "url": "https://streamxhd1.com/live1.php?stream=disney9"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "Tm90dGluZ2hhbSBGb3Jlc3QgdnMgRnVsaGFtfEZ1bGhhbXwyMDI3LTAxLTAyVDEwOjAwOjAwLTA1OjAwfFByZW1pZXIgTGVhZ3Vl",
+      "card_meta": "Nottingham Forest vs Fulham|Fulham|2027-01-02T10:00:00-05:00|Premier League",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_10",
+      "titulo": "Levante vs Valencia",
+      "hora": "15:15",
+      "fecha_completa": "2027-01-02T10:15:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSPORTS",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports"
+        },
+        {
+          "nombre": "DSports PE",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportspe"
+        },
+        {
+          "nombre": "DSports CL",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportscl"
+        },
+        {
+          "nombre": "DSports COL",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportscol"
+        },
+        {
+          "nombre": "DSports AR",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportsar"
+        },
+        {
+          "nombre": "ESPN DEPORTES",
+          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
+        }
+      ],
+      "torneo": "LaLiga",
+      "source": "json",
+      "card_id": "TGV2YW50ZSB2cyBWYWxlbmNpYXxWYWxlbmNpYXwyMDI3LTAxLTAyVDEwOjE1OjAwLTA1OjAwfExhTGlnYQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_11",
+      "titulo": "Brest vs Olympique de Marsella",
+      "hora": "16:00",
+      "fecha_completa": "2027-01-02T11:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 10",
+          "url": "https://streamxhd1.com/live1.php?stream=disney10"
+        },
+        {
+          "nombre": "ESPN 4",
+          "url": "https://streamxhd1.com/live1.php?stream=espn4"
+        }
+      ],
+      "torneo": "Ligue 1",
+      "source": "json",
+      "card_id": "QnJlc3QgdnMgT2x5bXBpcXVlIGRlIE1hcnNlbGxhfE9seW1waXF1ZSBkZSBNYXJzZWxsYXwyMDI3LTAxLTAyVDExOjAwOjAwLTA1OjAwfExpZ3VlIDE",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_12",
+      "titulo": "Al Qadisiya vs Al Khaleej",
+      "hora": "16:30",
+      "fecha_completa": "2027-01-02T11:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "FOX DEPORTES USA",
+          "url": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa"
+        }
+      ],
+      "torneo": "Saudi Pro League",
+      "source": "json",
+      "card_id": "QWwgUWFkaXNpeWEgdnMgQWwgS2hhbGVlanxBbCBLaGFsZWVqfDIwMjctMDEtMDJUMTE6MzA6MDAtMDU6MDB8U2F1ZGkgUHJvIExlYWd1ZQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_13",
+      "titulo": "Roma vs Frosinone",
+      "hora": "17:00",
+      "fecha_completa": "2027-01-02T12:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 11",
+          "url": "https://streamxhd1.com/live1.php?stream=disney11"
+        },
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
+        },
+        {
+          "nombre": "Telemundo",
+          "url": "https://streamxhd1.com/live1.php?stream=telemundo"
+        }
+      ],
+      "torneo": "Serie A",
+      "source": "json",
+      "card_id": "Um9tYSB2cyBGcm9zaW5vbmV8RnJvc2lub25lfDIwMjctMDEtMDJUMTI6MDA6MDAtMDU6MDB8U2VyaWUgQQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_14",
+      "titulo": "Bournemouth vs Aston Villa",
+      "hora": "17:30",
+      "fecha_completa": "2027-01-02T12:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 12",
+          "url": "https://streamxhd1.com/live1.php?stream=disney12"
+        },
+        {
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
+        },
+        {
+          "nombre": "ESPN AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espnar"
+        },
+        {
+          "nombre": "UNIVERSO",
+          "url": "https://streamxhd1.com/live1.php?stream=universo"
+        }
+      ],
+      "torneo": "Premier League",
+      "source": "json",
+      "card_id": "Qm91cm5lbW91dGggdnMgQXN0b24gVmlsbGF8QXN0b24gVmlsbGF8MjAyNy0wMS0wMlQxMjozMDowMC0wNTowMHxQcmVtaWVyIExlYWd1ZQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_15",
+      "titulo": "Real Sociedad vs Osasuna",
+      "hora": "17:30",
+      "fecha_completa": "2027-01-02T12:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 13",
+          "url": "https://streamxhd1.com/live1.php?stream=disney13"
+        },
+        {
+          "nombre": "ESPN 3",
+          "url": "https://streamxhd1.com/live1.php?stream=espn3"
+        }
+      ],
+      "torneo": "LaLiga",
+      "source": "json",
+      "card_id": "UmVhbCBTb2NpZWRhZCB2cyBPc2FzdW5hfE9zYXN1bmF8MjAyNy0wMS0wMlQxMjozMDowMC0wNTowMHxMYUxpZ2E",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_17",
+      "titulo": "Monza vs AC Milan",
+      "hora": "19:45",
+      "fecha_completa": "2027-01-02T14:45:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 14",
+          "url": "https://streamxhd1.com/live1.php?stream=disney14"
+        },
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
+        },
+        {
+          "nombre": "Telemundo",
+          "url": "https://streamxhd1.com/live1.php?stream=telemundo"
+        }
+      ],
+      "torneo": "Serie A",
+      "source": "json",
+      "card_id": "TW9uemEgdnMgQUMgTWlsYW58QUMgTWlsYW58MjAyNy0wMS0wMlQxNDo0NTowMC0wNTowMHxTZXJpZSBB",
+      "card_meta": "Monza vs AC Milan|AC Milan|2027-01-02T14:45:00-05:00|Serie A",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_18",
+      "titulo": "Espanyol vs Barcelona",
+      "hora": "20:00",
+      "fecha_completa": "2027-01-02T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 15",
+          "url": "https://streamxhd1.com/live1.php?stream=disney15"
+        },
+        {
+          "nombre": "ESPN",
+          "url": "https://streamxhd1.com/live1.php?stream=espn"
+        },
+        {
+          "nombre": "ESPN AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espnar"
+        },
+        {
+          "nombre": "ESPN DEPORTES",
+          "url": "https://streamxhd1.com/live1.php?stream=espndeportes"
+        },
+        {
+          "nombre": "ESPN +",
+          "url": "https://streamxhd1.com/live1.php?stream=espnplus1"
+        }
+      ],
+      "torneo": "LaLiga",
+      "source": "json",
+      "card_id": "RXNwYW55b2wgdnMgQmFyY2Vsb25hfEJhcmNlbG9uYXwyMDI3LTAxLTAyVDE1OjAwOjAwLTA1OjAwfExhTGlnYQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_19",
+      "titulo": "Mónaco vs Niza",
+      "hora": "20:00",
+      "fecha_completa": "2027-01-02T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 16",
+          "url": "https://streamxhd1.com/live1.php?stream=disney16"
+        },
+        {
+          "nombre": "ESPN 3",
+          "url": "https://streamxhd1.com/live1.php?stream=espn3"
+        }
+      ],
+      "torneo": "Ligue 1",
+      "source": "json",
+      "card_id": "TcOzbmFjbyB2cyBOaXphfE5pemF8MjAyNy0wMS0wMlQxNTowMDowMC0wNTowMHxMaWd1ZSAx",
+      "card_meta": "Mónaco vs Niza|Niza|2027-01-02T15:00:00-05:00|Ligue 1",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_20",
+      "titulo": "Lorient vs Auxerre",
+      "hora": "20:00",
+      "fecha_completa": "2027-01-02T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney+",
+          "url": "https://streamxhd1.com/live1.php?stream=disney17"
+        }
+      ],
+      "torneo": "Ligue 1",
+      "source": "json",
+      "card_id": "TG9yaWVudCB2cyBBdXhlcnJlfEF1eGVycmV8MjAyNy0wMS0wMlQxNTowMDowMC0wNTowMHxMaWd1ZSAx",
+      "card_meta": "Lorient vs Auxerre|Auxerre|2027-01-02T15:00:00-05:00|Ligue 1",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_21",
+      "titulo": "Toulouse vs Angers",
+      "hora": "20:00",
+      "fecha_completa": "2027-01-02T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney+",
+          "url": "https://streamxhd1.com/live1.php?stream=disney18"
+        }
+      ],
+      "torneo": "Ligue 1",
+      "source": "json",
+      "card_id": "VG91bG91c2UgdnMgQW5nZXJzfEFuZ2Vyc3wyMDI3LTAxLTAyIDE1OjAwfExpZ3VlIDE",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_22",
+      "titulo": "Troyes vs Rennes",
+      "hora": "20:00",
+      "fecha_completa": "2027-01-02T15:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "Disney+",
+          "url": "https://streamxhd1.com/live1.php?stream=disney19"
+        }
+      ],
+      "torneo": "Ligue 1",
+      "source": "json",
+      "card_id": "VHJveWVzIHZzIFJlbm5lc3xSZW5uZXN8MjAyNy0wMS0wMlQxNTowMDowMC0wNTowMHxMaWd1ZSAx",
+      "card_meta": "Troyes vs Rennes|Rennes|2027-01-02T15:00:00-05:00|Ligue 1",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_23",
+      "titulo": "Sporting CP vs Santa Clara",
+      "hora": "20:30",
+      "fecha_completa": "2027-01-02T15:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "DSPORTS",
+          "url": "https://streamxhd1.com/live1.php?stream=dsports"
+        },
+        {
+          "nombre": "DSports PE",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportspe"
+        },
+        {
+          "nombre": "DSports CL",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportscl"
+        },
+        {
+          "nombre": "DSports COL",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportscol"
+        },
+        {
+          "nombre": "DSports AR",
+          "url": "https://streamxhd1.com/live1.php?stream=dsportsar"
+        }
+      ],
+      "torneo": "Primeira Liga",
+      "source": "json",
+      "card_id": "U3BvcnRpbmcgQ1AgdnMgU2FudGEgQ2xhcmF8U2FudGEgQ2xhcmF8MjAyNy0wMS0wMiAxNTozMHxQcmltZWlyYSBMaWdh",
+      "card_meta": "Sporting CP vs Santa Clara|Santa Clara|2027-01-02 15:30|Primeira Liga",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    }
+  ]
 }

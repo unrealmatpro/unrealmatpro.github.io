@@ -1,13 +1,13 @@
 {
-  "fecha_actualizacion": "2027-01-02T00:22:34Z",
-  "total": 8,
+  "fecha_actualizacion": "2027-01-02T07:00:32Z",
+  "total": 16,
   "eventos": [
     {
-      "id": "evt_0",
-      "titulo": "San Antonio Spurs vs Washington Wizards",
-      "hora": "22:00",
-      "fecha_completa": "2027-01-01T17:00:00-05:00",
-      "status": "EN VIVO",
+      "id": "evt_16",
+      "titulo": "Cleveland Cavaliers vs Charlotte Hornets",
+      "hora": "18:00",
+      "fecha_completa": "2027-01-02T13:00:00-05:00",
+      "status": "PRONTO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 1",
@@ -16,7 +16,7 @@
       ],
       "torneo": "NBA",
       "source": "json",
-      "card_id": "U2FuIEFudG9uaW8gU3B1cnMgdnMgV2FzaGluZ3RvbiBXaXphcmRzfFdhc2hpbmd0b24gV2l6YXJkc3wyMDI3LTAxLTAxIDE3OjAwfE5CQQ",
+      "card_id": "Q2xldmVsYW5kIENhdmFsaWVycyB2cyBDaGFybG90dGUgSG9ybmV0c3xDaGFybG90dGUgSG9ybmV0c3wyMDI3LTAxLTAyVDEzOjAwOjAwLTA1OjAwfE5CQQ",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
@@ -28,10 +28,10 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_1",
-      "titulo": "Orlando Magic vs Detroit Pistons",
-      "hora": "00:30",
-      "fecha_completa": "2027-01-01T19:30:00-05:00",
+      "id": "evt_25",
+      "titulo": "New York Knicks vs Denver Nuggets",
+      "hora": "22:00",
+      "fecha_completa": "2027-01-02T17:00:00-05:00",
       "status": "PRONTO",
       "servidores": [
         {
@@ -41,8 +41,8 @@
       ],
       "torneo": "NBA",
       "source": "json",
-      "card_id": "T3JsYW5kbyBNYWdpYyB2cyBEZXRyb2l0IFBpc3RvbnN8RGV0cm9pdCBQaXN0b25zfDIwMjctMDEtMDFUMTk6MzA6MDAtMDU6MDB8TkJB",
-      "card_meta": "Orlando Magic vs Detroit Pistons|Detroit Pistons|2027-01-01T19:30:00-05:00|NBA",
+      "card_id": "TmV3IFlvcmsgS25pY2tzIHZzIERlbnZlciBOdWdnZXRzfERlbnZlciBOdWdnZXRzfDIwMjctMDEtMDJUMTc6MDA6MDAtMDU6MDB8TkJB",
+      "card_meta": "New York Knicks vs Denver Nuggets|Denver Nuggets|2027-01-02T17:00:00-05:00|NBA",
       "confirmado_en": [
         "https://streamxhd.click/",
         "https://streamxhd.com/",
@@ -53,11 +53,234 @@
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_2",
-      "titulo": "Los Angeles Clippers vs Toronto Raptors",
-      "hora": "00:30",
-      "fecha_completa": "2027-01-01T19:30:00-05:00",
+      "id": "evt_26",
+      "titulo": "Minnesota Timberwolves vs Indiana Pacers",
+      "hora": "00:00",
+      "fecha_completa": "2027-01-02T19:00:00-05:00",
       "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 3",
+          "url": "https://streamxhd1.com/live1.php?stream=nba3"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "card_id": "TWlubmVzb3RhIFRpbWJlcndvbHZlcyB2cyBJbmRpYW5hIFBhY2Vyc3xJbmRpYW5hIFBhY2Vyc3wyMDI3LTAxLTAyVDE5OjAwOjAwLTA1OjAwfE5CQQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_27",
+      "titulo": "Miami Heat vs New Orleans Pelicans",
+      "hora": "00:00",
+      "fecha_completa": "2027-01-02T19:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 4",
+          "url": "https://streamxhd1.com/live1.php?stream=nba4"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "card_id": "TWlhbWkgSGVhdCB2cyBOZXcgT3JsZWFucyBQZWxpY2Fuc3xOZXcgT3JsZWFucyBQZWxpY2Fuc3wyMDI3LTAxLTAyVDE5OjAwOjAwLTA1OjAwfE5CQQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_28",
+      "titulo": "Dallas Mavericks vs Atlanta Hawks",
+      "hora": "00:30",
+      "fecha_completa": "2027-01-02T19:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 5",
+          "url": "https://streamxhd1.com/live1.php?stream=nba5"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "card_id": "RGFsbGFzIE1hdmVyaWNrcyB2cyBBdGxhbnRhIEhhd2tzfEF0bGFudGEgSGF3a3N8MjAyNy0wMS0wMlQxOTozMDowMC0wNTowMHxOQkE",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_29",
+      "titulo": "Los Angeles Lakers vs Chicago Bulls",
+      "hora": "01:00",
+      "fecha_completa": "2027-01-02T20:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 6",
+          "url": "https://streamxhd1.com/live1.php?stream=nba6"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "card_id": "TG9zIEFuZ2VsZXMgTGFrZXJzIHZzIENoaWNhZ28gQnVsbHN8Q2hpY2FnbyBCdWxsc3wyMDI3LTAxLTAyVDIwOjAwOjAwLTA1OjAwfE5CQQ",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_30",
+      "titulo": "Utah Jazz vs Oklahoma City Thunder",
+      "hora": "01:00",
+      "fecha_completa": "2027-01-02T20:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 7",
+          "url": "https://streamxhd1.com/live1.php?stream=nba7"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "card_id": "VXRhaCBKYXp6IHZzIE9rbGFob21hIENpdHkgVGh1bmRlcnxPa2xhaG9tYSBDaXR5IFRodW5kZXJ8MjAyNy0wMS0wMlQyMDowMDowMC0wNTowMHxOQkE",
+      "card_meta": "",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_32",
+      "titulo": "Brooklyn Nets vs Golden State Warriors",
+      "hora": "01:30",
+      "fecha_completa": "2027-01-02T20:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 8",
+          "url": "https://streamxhd1.com/live1.php?stream=nba8"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "card_id": "QnJvb2tseW4gTmV0cyB2cyBHb2xkZW4gU3RhdGUgV2FycmlvcnN8R29sZGVuIFN0YXRlIFdhcnJpb3JzfDIwMjctMDEtMDJUMjA6MzA6MDAtMDU6MDB8TkJB",
+      "card_meta": "Brooklyn Nets vs Golden State Warriors|Golden State Warriors|2027-01-02T20:30:00-05:00|NBA",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_33",
+      "titulo": "Sacramento Kings vs Phoenix Suns",
+      "hora": "02:00",
+      "fecha_completa": "2027-01-02T21:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 9",
+          "url": "https://streamxhd1.com/live1.php?stream=nba9"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "card_id": "U2FjcmFtZW50byBLaW5ncyB2cyBQaG9lbml4IFN1bnN8UGhvZW5peCBTdW5zfDIwMjctMDEtMDJUMjE6MDA6MDAtMDU6MDB8TkJB",
+      "card_meta": "Sacramento Kings vs Phoenix Suns|Phoenix Suns|2027-01-02T21:00:00-05:00|NBA",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_34",
+      "titulo": "Boston Celtics vs Portland Trail Blazers",
+      "hora": "03:00",
+      "fecha_completa": "2027-01-02T22:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "NBA League Pass 10",
+          "url": "https://streamxhd1.com/live1.php?stream=nba10"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "card_id": "Qm9zdG9uIENlbHRpY3MgdnMgUG9ydGxhbmQgVHJhaWwgQmxhemVyc3xQb3J0bGFuZCBUcmFpbCBCbGF6ZXJzfDIwMjctMDEtMDJUMjI6MDA6MDAtMDU6MDB8TkJB",
+      "card_meta": "Boston Celtics vs Portland Trail Blazers|Portland Trail Blazers|2027-01-02T22:00:00-05:00|NBA",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_35",
+      "titulo": "Orlando Magic vs Detroit Pistons",
+      "hora": "19:30",
+      "fecha_completa": "2027-01-01T19:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "NBA LEAGUE PASS 2",
+          "url": "https://streamxhd1.com/live1.php?stream=nba2"
+        }
+      ],
+      "torneo": "NBA",
+      "source": "json",
+      "card_id": "T3JsYW5kbyBNYWdpYyB2cyBEZXRyb2l0IFBpc3RvbnN8RGV0cm9pdCBQaXN0b25zfDIwMjctMDEtMDEgMTk6MzB8TkJB",
+      "card_meta": "Orlando Magic vs Detroit Pistons|Detroit Pistons|2027-01-01 19:30|NBA",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "NBA",
+      "subdeporte": "NBA"
+    },
+    {
+      "id": "evt_36",
+      "titulo": "Los Angeles Clippers vs Toronto Raptors",
+      "hora": "19:30",
+      "fecha_completa": "2027-01-01T19:30:00-05:00",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 3",
@@ -70,19 +293,17 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_3",
+      "id": "evt_37",
       "titulo": "Philadelphia 76ers vs Milwaukee Bucks",
-      "hora": "01:00",
+      "hora": "20:00",
       "fecha_completa": "2027-01-01T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 4",
@@ -95,19 +316,17 @@
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_4",
+      "id": "evt_38",
       "titulo": "Texas Longhorns vs Wake Forest",
-      "hora": "01:00",
+      "hora": "20:00",
       "fecha_completa": "2027-01-01T20:00:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "ESPN 4",
@@ -120,19 +339,17 @@
       "card_meta": "Texas Longhorns vs Wake Forest|Wake Forest|2027-01-01T20:00:00-05:00|Rose Bowl",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_5",
+      "id": "evt_39",
       "titulo": "Dallas Mavericks vs Houston Rockets",
-      "hora": "01:30",
+      "hora": "20:30",
       "fecha_completa": "2027-01-01T20:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 5",
@@ -145,19 +362,17 @@
       "card_meta": "Dallas Mavericks vs Houston Rockets|Houston Rockets|2027-01-01T20:30:00-05:00|NBA",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "NBA",
       "subdeporte": "NBA"
     },
     {
-      "id": "evt_6",
+      "id": "evt_40",
       "titulo": "Boston Celtics vs Utah Jazz",
-      "hora": "02:30",
+      "hora": "21:30",
       "fecha_completa": "2027-01-01T21:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "NBA LEAGUE PASS 6",
@@ -167,31 +382,6 @@
       "torneo": "NBA",
       "source": "json",
       "card_id": "Qm9zdG9uIENlbHRpY3MgdnMgVXRhaCBKYXp6fFV0YWggSmF6enwyMDI3LTAxLTAxVDIxOjMwOjAwLTA1OjAwfE5CQQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA"
-    },
-    {
-      "id": "evt_7",
-      "titulo": "BYU Cougars vs Georgia Bulldogs",
-      "hora": "15:00",
-      "fecha_completa": "2027-01-01T16:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 4",
-          "url": "https://streamxhd1.com/live1.php?stream=espn4"
-        }
-      ],
-      "torneo": "Peach Bowl",
-      "source": "json",
-      "card_id": "QllVIENvdWdhcnMgdnMgR2VvcmdpYSBCdWxsZG9nc3xHZW9yZ2lhIEJ1bGxkb2dzfDIwMjctMDEtMDFUMTY6MDA6MDAtMDU6MDB8UGVhY2ggQm93bA",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",

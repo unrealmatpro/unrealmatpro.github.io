@@ -1,5 +1,68 @@
 {
-  "fecha_actualizacion": "2027-01-02T00:22:34Z",
-  "total": 0,
-  "eventos": []
+  "fecha_actualizacion": "2027-01-02T07:00:32Z",
+  "total": 2,
+  "eventos": [
+    {
+      "id": "evt_24",
+      "titulo": "Washington Commanders vs Jacksonville Jaguars",
+      "hora": "21:30",
+      "fecha_completa": "2027-01-02T16:30:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
+        },
+        {
+          "nombre": "UNIVERSO",
+          "url": "https://streamxhd1.com/live1.php?stream=universo"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "V2FzaGluZ3RvbiBDb21tYW5kZXJzIHZzIEphY2tzb252aWxsZSBKYWd1YXJzfEphY2tzb252aWxsZSBKYWd1YXJzfDIwMjctMDEtMDJUMTY6MzA6MDAtMDU6MDB8TkZM",
+      "card_meta": "Washington Commanders vs Jacksonville Jaguars|Jacksonville Jaguars|2027-01-02T16:30:00-05:00|NFL",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    },
+    {
+      "id": "evt_31",
+      "titulo": "Kansas City Chiefs vs Los Angeles Chargers",
+      "hora": "01:00",
+      "fecha_completa": "2027-01-02T20:00:00-05:00",
+      "status": "PRONTO",
+      "servidores": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
+        }
+      ],
+      "torneo": "NFL",
+      "source": "json",
+      "card_id": "S2Fuc2FzIENpdHkgQ2hpZWZzIHZzIExvcyBBbmdlbGVzIENoYXJnZXJzfExvcyBBbmdlbGVzIENoYXJnZXJzfDIwMjctMDEtMDJUMjA6MDA6MDAtMDU6MDB8TkZM",
+      "card_meta": "Kansas City Chiefs vs Los Angeles Chargers|Los Angeles Chargers|2027-01-02T20:00:00-05:00|NFL",
+      "confirmado_en": [
+        "https://streamxhd.click/",
+        "https://streamxhd.com/",
+        "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "OTROS",
+      "subdeporte": "NFL"
+    }
+  ]
 }
