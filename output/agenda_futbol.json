@@ -1,50 +1,13 @@
 {
-  "fecha_actualizacion": "2027-01-02T07:00:32Z",
+  "fecha_actualizacion": "2027-01-02T14:16:53Z",
   "total": 23,
   "eventos": [
     {
       "id": "evt_0",
-      "titulo": "Cagliari vs Genoa",
-      "hora": "11:30",
-      "fecha_completa": "2027-01-02T06:30:00-05:00",
-      "status": "PRONTO",
-      "servidores": [
-        {
-          "nombre": "DISNEY+ 1",
-          "url": "https://streamxhd1.com/live1.php?stream=disney1"
-        },
-        {
-          "nombre": "ESPN 2",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2"
-        },
-        {
-          "nombre": "ESPN 2 AR",
-          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
-        },
-        {
-          "nombre": "UNIVERSO",
-          "url": "https://streamxhd1.com/live1.php?stream=universo"
-        }
-      ],
-      "torneo": "Serie A",
-      "source": "json",
-      "card_id": "Q2FnbGlhcmkgdnMgR2Vub2F8R2Vub2F8MjAyNy0wMS0wMlQwNjozMDowMC0wNTowMHxTZXJpZSBB",
-      "card_meta": "Cagliari vs Genoa|Genoa|2027-01-02T06:30:00-05:00|Serie A",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "FUTBOL",
-      "subdeporte": "FUTBOL"
-    },
-    {
-      "id": "evt_1",
       "titulo": "Brighton vs Manchester United",
       "hora": "12:30",
       "fecha_completa": "2027-01-02T07:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 2",
@@ -77,11 +40,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_2",
+      "id": "evt_1",
       "titulo": "Rayo Vallecano vs Atlético de Madrid",
       "hora": "13:00",
       "fecha_completa": "2027-01-02T08:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DSPORTS",
@@ -122,11 +85,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_3",
+      "id": "evt_2",
       "titulo": "Fiorentina vs Lazio",
       "hora": "14:00",
       "fecha_completa": "2027-01-02T09:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 3",
@@ -159,11 +122,11 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_4",
+      "id": "evt_3",
       "titulo": "Torino vs Venezia",
       "hora": "14:00",
       "fecha_completa": "2027-01-02T09:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 4",
@@ -184,7 +147,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_5",
+      "id": "evt_4",
       "titulo": "Arsenal vs Ipswich Town",
       "hora": "15:00",
       "fecha_completa": "2027-01-02T10:00:00-05:00",
@@ -217,7 +180,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_6",
+      "id": "evt_5",
       "titulo": "Liverpool vs Coventry City",
       "hora": "15:00",
       "fecha_completa": "2027-01-02T10:00:00-05:00",
@@ -246,7 +209,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_7",
+      "id": "evt_6",
       "titulo": "Brentford vs Crystal Palace",
       "hora": "15:00",
       "fecha_completa": "2027-01-02T10:00:00-05:00",
@@ -271,7 +234,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_8",
+      "id": "evt_7",
       "titulo": "Sunderland vs Hull City",
       "hora": "15:00",
       "fecha_completa": "2027-01-02T10:00:00-05:00",
@@ -296,7 +259,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_9",
+      "id": "evt_8",
       "titulo": "Nottingham Forest vs Fulham",
       "hora": "15:00",
       "fecha_completa": "2027-01-02T10:00:00-05:00",
@@ -321,7 +284,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_10",
+      "id": "evt_9",
       "titulo": "Levante vs Valencia",
       "hora": "15:15",
       "fecha_completa": "2027-01-02T10:15:00-05:00",
@@ -366,7 +329,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_11",
+      "id": "evt_10",
       "titulo": "Brest vs Olympique de Marsella",
       "hora": "16:00",
       "fecha_completa": "2027-01-02T11:00:00-05:00",
@@ -395,7 +358,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_12",
+      "id": "evt_11",
       "titulo": "Al Qadisiya vs Al Khaleej",
       "hora": "16:30",
       "fecha_completa": "2027-01-02T11:30:00-05:00",
@@ -420,7 +383,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_13",
+      "id": "evt_12",
       "titulo": "Roma vs Frosinone",
       "hora": "17:00",
       "fecha_completa": "2027-01-02T12:00:00-05:00",
@@ -457,7 +420,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_14",
+      "id": "evt_13",
       "titulo": "Bournemouth vs Aston Villa",
       "hora": "17:30",
       "fecha_completa": "2027-01-02T12:30:00-05:00",
@@ -494,7 +457,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_15",
+      "id": "evt_14",
       "titulo": "Real Sociedad vs Osasuna",
       "hora": "17:30",
       "fecha_completa": "2027-01-02T12:30:00-05:00",
@@ -523,7 +486,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_17",
+      "id": "evt_16",
       "titulo": "Monza vs AC Milan",
       "hora": "19:45",
       "fecha_completa": "2027-01-02T14:45:00-05:00",
@@ -560,7 +523,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_18",
+      "id": "evt_17",
       "titulo": "Espanyol vs Barcelona",
       "hora": "20:00",
       "fecha_completa": "2027-01-02T15:00:00-05:00",
@@ -601,7 +564,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_19",
+      "id": "evt_18",
       "titulo": "Mónaco vs Niza",
       "hora": "20:00",
       "fecha_completa": "2027-01-02T15:00:00-05:00",
@@ -630,7 +593,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_20",
+      "id": "evt_19",
       "titulo": "Lorient vs Auxerre",
       "hora": "20:00",
       "fecha_completa": "2027-01-02T15:00:00-05:00",
@@ -655,7 +618,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_21",
+      "id": "evt_20",
       "titulo": "Toulouse vs Angers",
       "hora": "20:00",
       "fecha_completa": "2027-01-02T15:00:00-05:00",
@@ -680,7 +643,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_22",
+      "id": "evt_21",
       "titulo": "Troyes vs Rennes",
       "hora": "20:00",
       "fecha_completa": "2027-01-02T15:00:00-05:00",
@@ -705,7 +668,7 @@
       "subdeporte": "FUTBOL"
     },
     {
-      "id": "evt_23",
+      "id": "evt_22",
       "titulo": "Sporting CP vs Santa Clara",
       "hora": "20:30",
       "fecha_completa": "2027-01-02T15:30:00-05:00",
@@ -740,6 +703,41 @@
         "https://streamxhd.click/",
         "https://streamxhd.com/",
         "https://streamxhd.sbs/",
+        "https://streamxhd.st/"
+      ],
+      "deporte": "FUTBOL",
+      "subdeporte": "FUTBOL"
+    },
+    {
+      "id": "evt_34",
+      "titulo": "Cagliari vs Genoa",
+      "hora": "05:30",
+      "fecha_completa": "2027-01-02T06:30:00-05:00",
+      "status": "FINALIZADO",
+      "servidores": [
+        {
+          "nombre": "DISNEY+ 1",
+          "url": "https://streamxhd1.com/live1.php?stream=disney1"
+        },
+        {
+          "nombre": "ESPN 2",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2"
+        },
+        {
+          "nombre": "ESPN 2 AR",
+          "url": "https://streamxhd1.com/live1.php?stream=espn2ar"
+        },
+        {
+          "nombre": "UNIVERSO",
+          "url": "https://streamxhd1.com/live1.php?stream=universo"
+        }
+      ],
+      "torneo": "Serie A",
+      "source": "json",
+      "card_id": "Q2FnbGlhcmkgdnMgR2Vub2F8R2Vub2F8MjAyNy0wMS0wMlQwNjozMDowMC0wNTowMHxTZXJpZSBB",
+      "card_meta": "Cagliari vs Genoa|Genoa|2027-01-02T06:30:00-05:00|Serie A",
+      "confirmado_en": [
+        "https://streamxhd.click/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",

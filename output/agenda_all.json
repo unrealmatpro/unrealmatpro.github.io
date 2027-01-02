@@ -1,157 +1,13 @@
 {
-  "fecha_actualizacion": "2027-01-02T07:00:32Z",
-  "total": 41,
+  "fecha_actualizacion": "2027-01-02T14:16:53Z",
+  "total": 35,
   "eventos": [
     {
-      "id": "evt_35",
-      "titulo": "Orlando Magic vs Detroit Pistons",
-      "hora": "19:30",
-      "fecha_completa": "2027-01-01T19:30:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 2",
-          "url": "https://streamxhd1.com/live1.php?stream=nba2"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "card_id": "T3JsYW5kbyBNYWdpYyB2cyBEZXRyb2l0IFBpc3RvbnN8RGV0cm9pdCBQaXN0b25zfDIwMjctMDEtMDEgMTk6MzB8TkJB",
-      "card_meta": "Orlando Magic vs Detroit Pistons|Detroit Pistons|2027-01-01 19:30|NBA",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_36",
-      "titulo": "Los Angeles Clippers vs Toronto Raptors",
-      "hora": "19:30",
-      "fecha_completa": "2027-01-01T19:30:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 3",
-          "url": "https://streamxhd1.com/live1.php?stream=nba3"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "card_id": "TG9zIEFuZ2VsZXMgQ2xpcHBlcnMgdnMgVG9yb250byBSYXB0b3JzfFRvcm9udG8gUmFwdG9yc3wyMDI3LTAxLTAxVDE5OjMwOjAwLTA1OjAwfE5CQQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_37",
-      "titulo": "Philadelphia 76ers vs Milwaukee Bucks",
-      "hora": "20:00",
-      "fecha_completa": "2027-01-01T20:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 4",
-          "url": "https://streamxhd1.com/live1.php?stream=nba4"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "card_id": "UGhpbGFkZWxwaGlhIDc2ZXJzIHZzIE1pbHdhdWtlZSBCdWNrc3xNaWx3YXVrZWUgQnVja3N8MjAyNy0wMS0wMVQyMDowMDowMC0wNTowMHxOQkE",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_38",
-      "titulo": "Texas Longhorns vs Wake Forest",
-      "hora": "20:00",
-      "fecha_completa": "2027-01-01T20:00:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "ESPN 4",
-          "url": "https://streamxhd1.com/live1.php?stream=espn4"
-        }
-      ],
-      "torneo": "Rose Bowl",
-      "source": "json",
-      "card_id": "VGV4YXMgTG9uZ2hvcm5zIHZzIFdha2UgRm9yZXN0fFdha2UgRm9yZXN0fDIwMjctMDEtMDFUMjA6MDA6MDAtMDU6MDB8Um9zZSBCb3ds",
-      "card_meta": "Texas Longhorns vs Wake Forest|Wake Forest|2027-01-01T20:00:00-05:00|Rose Bowl",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_39",
-      "titulo": "Dallas Mavericks vs Houston Rockets",
-      "hora": "20:30",
-      "fecha_completa": "2027-01-01T20:30:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 5",
-          "url": "https://streamxhd1.com/live1.php?stream=nba5"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "card_id": "RGFsbGFzIE1hdmVyaWNrcyB2cyBIb3VzdG9uIFJvY2tldHN8SG91c3RvbiBSb2NrZXRzfDIwMjctMDEtMDFUMjA6MzA6MDAtMDU6MDB8TkJB",
-      "card_meta": "Dallas Mavericks vs Houston Rockets|Houston Rockets|2027-01-01T20:30:00-05:00|NBA",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_40",
-      "titulo": "Boston Celtics vs Utah Jazz",
-      "hora": "21:30",
-      "fecha_completa": "2027-01-01T21:30:00-05:00",
-      "status": "FINALIZADO",
-      "servidores": [
-        {
-          "nombre": "NBA LEAGUE PASS 6",
-          "url": "https://streamxhd1.com/live1.php?stream=nba6"
-        }
-      ],
-      "torneo": "NBA",
-      "source": "json",
-      "card_id": "Qm9zdG9uIENlbHRpY3MgdnMgVXRhaCBKYXp6fFV0YWggSmF6enwyMDI3LTAxLTAxVDIxOjMwOjAwLTA1OjAwfE5CQQ",
-      "card_meta": "",
-      "confirmado_en": [
-        "https://streamxhd.click/",
-        "https://streamxhd.st/"
-      ],
-      "deporte": "NBA",
-      "subdeporte": "NBA",
-      "deporte_upper": "NBA"
-    },
-    {
-      "id": "evt_0",
+      "id": "evt_34",
       "titulo": "Cagliari vs Genoa",
-      "hora": "11:30",
+      "hora": "05:30",
       "fecha_completa": "2027-01-02T06:30:00-05:00",
-      "status": "PRONTO",
+      "status": "FINALIZADO",
       "servidores": [
         {
           "nombre": "DISNEY+ 1",
@@ -176,8 +32,6 @@
       "card_meta": "Cagliari vs Genoa|Genoa|2027-01-02T06:30:00-05:00|Serie A",
       "confirmado_en": [
         "https://streamxhd.click/",
-        "https://streamxhd.com/",
-        "https://streamxhd.sbs/",
         "https://streamxhd.st/"
       ],
       "deporte": "FUTBOL",
@@ -185,11 +39,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_1",
+      "id": "evt_0",
       "titulo": "Brighton vs Manchester United",
       "hora": "12:30",
       "fecha_completa": "2027-01-02T07:30:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 2",
@@ -223,11 +77,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_2",
+      "id": "evt_1",
       "titulo": "Rayo Vallecano vs Atlético de Madrid",
       "hora": "13:00",
       "fecha_completa": "2027-01-02T08:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DSPORTS",
@@ -269,11 +123,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_3",
+      "id": "evt_2",
       "titulo": "Fiorentina vs Lazio",
       "hora": "14:00",
       "fecha_completa": "2027-01-02T09:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 3",
@@ -307,11 +161,11 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_4",
+      "id": "evt_3",
       "titulo": "Torino vs Venezia",
       "hora": "14:00",
       "fecha_completa": "2027-01-02T09:00:00-05:00",
-      "status": "PRONTO",
+      "status": "EN VIVO",
       "servidores": [
         {
           "nombre": "DISNEY+ 4",
@@ -333,7 +187,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_5",
+      "id": "evt_4",
       "titulo": "Arsenal vs Ipswich Town",
       "hora": "15:00",
       "fecha_completa": "2027-01-02T10:00:00-05:00",
@@ -367,7 +221,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_6",
+      "id": "evt_5",
       "titulo": "Liverpool vs Coventry City",
       "hora": "15:00",
       "fecha_completa": "2027-01-02T10:00:00-05:00",
@@ -397,7 +251,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_7",
+      "id": "evt_6",
       "titulo": "Brentford vs Crystal Palace",
       "hora": "15:00",
       "fecha_completa": "2027-01-02T10:00:00-05:00",
@@ -423,7 +277,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_8",
+      "id": "evt_7",
       "titulo": "Sunderland vs Hull City",
       "hora": "15:00",
       "fecha_completa": "2027-01-02T10:00:00-05:00",
@@ -449,7 +303,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_9",
+      "id": "evt_8",
       "titulo": "Nottingham Forest vs Fulham",
       "hora": "15:00",
       "fecha_completa": "2027-01-02T10:00:00-05:00",
@@ -475,7 +329,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_10",
+      "id": "evt_9",
       "titulo": "Levante vs Valencia",
       "hora": "15:15",
       "fecha_completa": "2027-01-02T10:15:00-05:00",
@@ -521,7 +375,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_11",
+      "id": "evt_10",
       "titulo": "Brest vs Olympique de Marsella",
       "hora": "16:00",
       "fecha_completa": "2027-01-02T11:00:00-05:00",
@@ -551,7 +405,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_12",
+      "id": "evt_11",
       "titulo": "Al Qadisiya vs Al Khaleej",
       "hora": "16:30",
       "fecha_completa": "2027-01-02T11:30:00-05:00",
@@ -577,7 +431,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_13",
+      "id": "evt_12",
       "titulo": "Roma vs Frosinone",
       "hora": "17:00",
       "fecha_completa": "2027-01-02T12:00:00-05:00",
@@ -615,7 +469,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_14",
+      "id": "evt_13",
       "titulo": "Bournemouth vs Aston Villa",
       "hora": "17:30",
       "fecha_completa": "2027-01-02T12:30:00-05:00",
@@ -653,7 +507,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_15",
+      "id": "evt_14",
       "titulo": "Real Sociedad vs Osasuna",
       "hora": "17:30",
       "fecha_completa": "2027-01-02T12:30:00-05:00",
@@ -683,7 +537,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_16",
+      "id": "evt_15",
       "titulo": "Cleveland Cavaliers vs Charlotte Hornets",
       "hora": "18:00",
       "fecha_completa": "2027-01-02T13:00:00-05:00",
@@ -696,7 +550,7 @@
       ],
       "torneo": "NBA",
       "source": "json",
-      "card_id": "Q2xldmVsYW5kIENhdmFsaWVycyB2cyBDaGFybG90dGUgSG9ybmV0c3xDaGFybG90dGUgSG9ybmV0c3wyMDI3LTAxLTAyVDEzOjAwOjAwLTA1OjAwfE5CQQ",
+      "card_id": "Q2xldmVsYW5kIENhdmFsaWVycyB2cyBDaGFybG90dGUgSG9ybmV0c3xDaGFybG90dGUgSG9ybmV0c3wyMDI3LTAxLTAyIDEzOjAwfE5CQQ",
       "card_meta": "",
       "confirmado_en": [
         "https://streamxhd.click/",
@@ -709,7 +563,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_17",
+      "id": "evt_16",
       "titulo": "Monza vs AC Milan",
       "hora": "19:45",
       "fecha_completa": "2027-01-02T14:45:00-05:00",
@@ -747,7 +601,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_18",
+      "id": "evt_17",
       "titulo": "Espanyol vs Barcelona",
       "hora": "20:00",
       "fecha_completa": "2027-01-02T15:00:00-05:00",
@@ -789,7 +643,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_19",
+      "id": "evt_18",
       "titulo": "Mónaco vs Niza",
       "hora": "20:00",
       "fecha_completa": "2027-01-02T15:00:00-05:00",
@@ -819,7 +673,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_20",
+      "id": "evt_19",
       "titulo": "Lorient vs Auxerre",
       "hora": "20:00",
       "fecha_completa": "2027-01-02T15:00:00-05:00",
@@ -845,7 +699,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_21",
+      "id": "evt_20",
       "titulo": "Toulouse vs Angers",
       "hora": "20:00",
       "fecha_completa": "2027-01-02T15:00:00-05:00",
@@ -871,7 +725,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_22",
+      "id": "evt_21",
       "titulo": "Troyes vs Rennes",
       "hora": "20:00",
       "fecha_completa": "2027-01-02T15:00:00-05:00",
@@ -897,7 +751,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_23",
+      "id": "evt_22",
       "titulo": "Sporting CP vs Santa Clara",
       "hora": "20:30",
       "fecha_completa": "2027-01-02T15:30:00-05:00",
@@ -939,7 +793,7 @@
       "deporte_upper": "FUTBOL"
     },
     {
-      "id": "evt_24",
+      "id": "evt_23",
       "titulo": "Washington Commanders vs Jacksonville Jaguars",
       "hora": "21:30",
       "fecha_completa": "2027-01-02T16:30:00-05:00",
@@ -973,7 +827,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_25",
+      "id": "evt_24",
       "titulo": "New York Knicks vs Denver Nuggets",
       "hora": "22:00",
       "fecha_completa": "2027-01-02T17:00:00-05:00",
@@ -999,7 +853,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_26",
+      "id": "evt_25",
       "titulo": "Minnesota Timberwolves vs Indiana Pacers",
       "hora": "00:00",
       "fecha_completa": "2027-01-02T19:00:00-05:00",
@@ -1025,7 +879,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_27",
+      "id": "evt_26",
       "titulo": "Miami Heat vs New Orleans Pelicans",
       "hora": "00:00",
       "fecha_completa": "2027-01-02T19:00:00-05:00",
@@ -1051,7 +905,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_28",
+      "id": "evt_27",
       "titulo": "Dallas Mavericks vs Atlanta Hawks",
       "hora": "00:30",
       "fecha_completa": "2027-01-02T19:30:00-05:00",
@@ -1077,7 +931,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_29",
+      "id": "evt_28",
       "titulo": "Los Angeles Lakers vs Chicago Bulls",
       "hora": "01:00",
       "fecha_completa": "2027-01-02T20:00:00-05:00",
@@ -1103,7 +957,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_30",
+      "id": "evt_29",
       "titulo": "Utah Jazz vs Oklahoma City Thunder",
       "hora": "01:00",
       "fecha_completa": "2027-01-02T20:00:00-05:00",
@@ -1129,7 +983,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_31",
+      "id": "evt_30",
       "titulo": "Kansas City Chiefs vs Los Angeles Chargers",
       "hora": "01:00",
       "fecha_completa": "2027-01-02T20:00:00-05:00",
@@ -1159,7 +1013,7 @@
       "deporte_upper": "OTROS"
     },
     {
-      "id": "evt_32",
+      "id": "evt_31",
       "titulo": "Brooklyn Nets vs Golden State Warriors",
       "hora": "01:30",
       "fecha_completa": "2027-01-02T20:30:00-05:00",
@@ -1185,7 +1039,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_33",
+      "id": "evt_32",
       "titulo": "Sacramento Kings vs Phoenix Suns",
       "hora": "02:00",
       "fecha_completa": "2027-01-02T21:00:00-05:00",
@@ -1211,7 +1065,7 @@
       "deporte_upper": "NBA"
     },
     {
-      "id": "evt_34",
+      "id": "evt_33",
       "titulo": "Boston Celtics vs Portland Trail Blazers",
       "hora": "03:00",
       "fecha_completa": "2027-01-02T22:00:00-05:00",

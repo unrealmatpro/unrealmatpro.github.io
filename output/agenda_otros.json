@@ -1,9 +1,9 @@
 {
-  "fecha_actualizacion": "2027-01-02T07:00:32Z",
+  "fecha_actualizacion": "2027-01-02T14:16:53Z",
   "total": 2,
   "eventos": [
     {
-      "id": "evt_24",
+      "id": "evt_23",
       "titulo": "Washington Commanders vs Jacksonville Jaguars",
       "hora": "21:30",
       "fecha_completa": "2027-01-02T16:30:00-05:00",
@@ -36,7 +36,7 @@
       "subdeporte": "NFL"
     },
     {
-      "id": "evt_31",
+      "id": "evt_30",
       "titulo": "Kansas City Chiefs vs Los Angeles Chargers",
       "hora": "01:00",
       "fecha_completa": "2027-01-02T20:00:00-05:00",
